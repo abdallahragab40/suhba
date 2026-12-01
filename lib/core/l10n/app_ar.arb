@@ -950,11 +950,15 @@
   },
   "rateAppTitle": "قيّم التطبيق",
   "@rateAppTitle": {
-    "description": "Settings tile that opens the app's page in Google Play to rate it."
+    "description": "Settings tile that opens the app's store page (Google Play or the App Store) to rate it."
   },
   "rateAppHint": "في Google Play؛ تقييمك يعين غيرك على الوصول إليه",
   "@rateAppHint": {
     "description": "Subtitle of the rate-the-app tile."
+  },
+  "rateAppHintAppStore": "في App Store؛ تقييمك يعين غيرك على الوصول إليه",
+  "@rateAppHintAppStore": {
+    "description": "Subtitle of the rate-the-app tile on iOS and macOS."
   },
   "loadingApp": "جارٍ تجهيز صُحبة",
   "@loadingApp": {

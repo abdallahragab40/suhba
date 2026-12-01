@@ -1160,7 +1160,7 @@ abstract class AppLocalizations {
   /// **'خطأ، أو اقتراح، أو تصحيح في المحتوى'**
   String get feedbackHint;
 
-  /// Settings tile that opens the app's page in Google Play to rate it.
+  /// Settings tile that opens the app's store page (Google Play or the App Store) to rate it.
   ///
   /// In ar, this message translates to:
   /// **'قيّم التطبيق'**
@@ -1171,6 +1171,12 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'في Google Play؛ تقييمك يعين غيرك على الوصول إليه'**
   String get rateAppHint;
+
+  /// Subtitle of the rate-the-app tile on iOS and macOS.
+  ///
+  /// In ar, this message translates to:
+  /// **'في App Store؛ تقييمك يعين غيرك على الوصول إليه'**
+  String get rateAppHintAppStore;
 
   /// Accessibility label of the opening screen while the app loads.
   ///

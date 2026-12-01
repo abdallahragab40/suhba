@@ -657,6 +657,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get rateAppHint => 'On Google Play; your rating helps others find it';
 
   @override
+  String get rateAppHintAppStore =>
+      'On the App Store; your rating helps others find it';
+
+  @override
   String get loadingApp => 'Getting Suhba ready';
 
   @override

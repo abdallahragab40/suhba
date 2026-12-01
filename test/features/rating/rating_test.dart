@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:suhba/core/storage/settings_store.dart';
@@ -208,6 +209,24 @@ void main() {
     await tester.pump();
     expect(app.rating.listings, 1);
     expect(app.rating.reviews, 0);
+  });
+
+  testApp('on iOS the rate tile names the App Store and opens it', (
+    tester,
+  ) async {
+    debugDefaultTargetPlatformOverride = TargetPlatform.iOS;
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(600, 3200);
+    addTearDown(tester.view.reset);
+    final app = AppUnderTest(location: '/settings');
+    await app.pump(tester);
+    expect(find.textContaining('App Store'), findsOneWidget);
+    expect(find.textContaining('Google Play'), findsNothing);
+    await tester.tap(find.text('قيّم التطبيق'));
+    await tester.pump();
+    expect(app.rating.listings, 1);
+    debugDefaultTargetPlatformOverride = null;
   });
 }
 
