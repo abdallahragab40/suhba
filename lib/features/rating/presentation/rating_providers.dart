@@ -22,8 +22,12 @@ abstract interface class RatingService {
   Future<void> openStoreListing();
 }
 
-/// Google Play's in-app review. It talks to the Play Store app on the
-/// device, so the app itself still needs no Internet access.
+/// The app's Apple ID in App Store Connect (apps.apple.com/app/id6840366980).
+const appStoreId = '6840366980';
+
+/// The store's in-app review: Google Play on Android, the App Store on iOS
+/// and macOS. It talks to the store app on the device, so the app itself
+/// still needs no Internet access.
 class PlayRatingService implements RatingService {
   const PlayRatingService();
 
@@ -38,12 +42,14 @@ class PlayRatingService implements RatingService {
     }
   }
 
-  /// Opens the app's Play page link, which the Play Store app takes (or the
-  /// browser, on a device without it); the app itself fetches nothing.
+  /// Opens the app's store page: the Play Store app on Android (or the
+  /// browser, on a device without it), the App Store on iOS and macOS; the
+  /// app itself fetches nothing. The App Store needs the app's Apple ID,
+  /// without it the call throws and nothing opens.
   @override
   Future<void> openStoreListing() async {
     try {
-      await InAppReview.instance.openStoreListing();
+      await InAppReview.instance.openStoreListing(appStoreId: appStoreId);
     } on Object catch (error) {
       debugPrint('Store page unavailable: $error');
     }
