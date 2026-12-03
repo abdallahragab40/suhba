@@ -790,7 +790,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutPrivacyBody =>
-      'The app collects no data about you and sends nothing anywhere: it has no account, no ads, no tracking or analytics, and it does not connect to the internet.\n\nSaved items, reading positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.';
+      'The app collects no data about you and sends nothing anywhere: it has no account, no ads, no tracking or analytics, and it does not connect to the internet.\n\nSaved items, reading and listening positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.';
 
   @override
   String get sourceTypeQuran => 'The Qur\'an';
@@ -2242,7 +2242,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reminderUnsupported =>
-      'Reminders are available on Android in this edition.';
+      'Reminders are not available on this device.';
 
   @override
   String get reminderTimingNote =>
@@ -2558,4 +2558,11 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get narrationVoiceNote =>
       'A recorded, generated voice; it does not read Qur\'an verses';
+
+  @override
+  String get aboutCreditVoiceTitle => 'Voice';
+
+  @override
+  String get aboutCreditVoiceBody =>
+      'A generated voice, recorded in advance with Google Gemini and kept inside the app. It reads the app\'s own text, and never Qur\'an verses.';
 }

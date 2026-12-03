@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:suhba/core/design_system/tokens/motion.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
+import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
@@ -121,16 +122,26 @@ class NarrationHighlight extends ConsumerWidget {
     ref.listen(reading, (_, now) {
       if (now) _follow(context);
     });
-    return AnimatedContainer(
-      duration: AppMotion.resolve(context, AppMotion.medium),
-      // Painted behind the text and a little around it: nothing moves.
-      decoration: BoxDecoration(
-        color: ref.watch(reading)
-            ? SuhbaColors.of(context).verseSurface
-            : SuhbaColors.of(context).verseSurface.withValues(alpha: 0),
-        borderRadius: const BorderRadius.all(AppRadii.sm),
-      ),
-      child: child,
+    final color = SuhbaColors.of(context).verseSurface;
+    return Stack(
+      clipBehavior: Clip.none,
+      children: [
+        // Painted behind the text and a little around it: nothing moves.
+        PositionedDirectional(
+          start: -AppSpacing.xs,
+          end: -AppSpacing.xs,
+          top: -AppSpacing.xxs,
+          bottom: -AppSpacing.xxs,
+          child: AnimatedContainer(
+            duration: AppMotion.resolve(context, AppMotion.medium),
+            decoration: BoxDecoration(
+              color: ref.watch(reading) ? color : color.withValues(alpha: 0),
+              borderRadius: const BorderRadius.all(AppRadii.sm),
+            ),
+          ),
+        ),
+        SizedBox(width: double.infinity, child: child),
+      ],
     );
   }
 }

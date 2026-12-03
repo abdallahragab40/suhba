@@ -1,5 +1,6 @@
 {
  "companions/abd-al-rahman-ibn-awf": {
+  "audio": "307ba9b4ea0a",
   "file": "companions_abd-al-rahman-ibn-awf.m4a",
   "parts": [
    {
@@ -41,6 +42,7 @@
   "seconds": 84.35
  },
  "companions/abu-bakr": {
+  "audio": "3acb7bdbbeef",
   "file": "companions_abu-bakr.m4a",
   "parts": [
    {
@@ -82,6 +84,7 @@
   "seconds": 62.38
  },
  "companions/abu-ubaydah": {
+  "audio": "348a8dfea1e2",
   "file": "companions_abu-ubaydah.m4a",
   "parts": [
    {
@@ -123,6 +126,7 @@
   "seconds": 81.83
  },
  "companions/ali": {
+  "audio": "ef0159623215",
   "file": "companions_ali.m4a",
   "parts": [
    {
@@ -164,6 +168,7 @@
   "seconds": 75.65
  },
  "companions/sad-ibn-abi-waqqas": {
+  "audio": "90ce3ce19188",
   "file": "companions_sad-ibn-abi-waqqas.m4a",
   "parts": [
    {
@@ -205,6 +210,7 @@
   "seconds": 77.82
  },
  "companions/said-ibn-zayd": {
+  "audio": "41d6f344a6cd",
   "file": "companions_said-ibn-zayd.m4a",
   "parts": [
    {
@@ -246,6 +252,7 @@
   "seconds": 76.71
  },
  "companions/talha": {
+  "audio": "189a7f4d20a7",
   "file": "companions_talha.m4a",
   "parts": [
    {
@@ -287,6 +294,7 @@
   "seconds": 87.08
  },
  "companions/umar": {
+  "audio": "da81979cbfb6",
   "file": "companions_umar.m4a",
   "parts": [
    {
@@ -328,6 +336,7 @@
   "seconds": 65.11
  },
  "companions/uthman": {
+  "audio": "62bca41936df",
   "file": "companions_uthman.m4a",
   "parts": [
    {
@@ -369,6 +378,7 @@
   "seconds": 70.23
  },
  "companions/zubayr": {
+  "audio": "c6b876943f68",
   "file": "companions_zubayr.m4a",
   "parts": [
    {

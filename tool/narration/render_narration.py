@@ -329,9 +329,12 @@ def bundle(rows):
             joined = Path(folder) / 'joined.aac'
             joined.write_bytes(b''.join(frames))
             name = f'{item.replace("/", "_")}.m4a'
-            subprocess.run(['afconvert', '-f', 'm4af', '-d', '0', str(joined), str(BUNDLE / name)],
-                           check=True, capture_output=True)
-            tracks[item] = {'file': name, 'seconds': round(len(frames) * SECONDS_PER_FRAME, 2), 'parts': parts}
+            audio = hashlib.sha1(joined.read_bytes()).hexdigest()[:12]
+            # The container holds a timestamp: an unchanged track keeps its file.
+            if tracks.get(item, {}).get('audio') != audio or not (BUNDLE / name).exists():
+                subprocess.run(['afconvert', '-f', 'm4af', '-d', '0', str(joined), str(BUNDLE / name)],
+                               check=True, capture_output=True)
+            tracks[item] = {'file': name, 'audio': audio, 'seconds': round(len(frames) * SECONDS_PER_FRAME, 2), 'parts': parts}
     path.write_text(json.dumps(tracks, indent=1, sort_keys=True) + '\n')
     size = sum(f.stat().st_size for f in BUNDLE.glob('*.m4a'))
     print(f'{len(items)} tracks written; {len(tracks)} in the app, {size / 1e6:.1f} MB')

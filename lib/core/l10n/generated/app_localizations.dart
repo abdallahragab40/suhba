@@ -1391,7 +1391,7 @@ abstract class AppLocalizations {
   /// About: privacy policy, in short. Must stay true to what the app does; keep in step with site/privacy.html.
   ///
   /// In ar, this message translates to:
-  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.'**
+  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.'**
   String get aboutPrivacyBody;
 
   /// Source group.
@@ -3766,7 +3766,7 @@ abstract class AppLocalizations {
   /// Optional reading reminder: reminderUnsupported
   ///
   /// In ar, this message translates to:
-  /// **'التذكير متاح على أندرويد في هذا الإصدار.'**
+  /// **'التذكير غير متاح على هذا الجهاز.'**
   String get reminderUnsupported;
 
   /// Optional reading reminder: reminderTimingNote
@@ -4266,6 +4266,18 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'قراءة آلية مسجّلة، ولا تُقرأ الآيات بها'**
   String get narrationVoiceNote;
+
+  /// About, credits: heading for the recorded voice.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة الصوتية'**
+  String get aboutCreditVoiceTitle;
+
+  /// About, credits: what the recorded voice is, and that it does not read Qur'an verses.
+  ///
+  /// In ar, this message translates to:
+  /// **'صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.'**
+  String get aboutCreditVoiceBody;
 }
 
 class _AppLocalizationsDelegate
