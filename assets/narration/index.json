@@ -41,6 +41,176 @@
   ],
   "seconds": 84.35
  },
+ "companions/abdullah-ibn-abbas": {
+  "audio": "a3120a280d1b",
+  "file": "companions_abdullah-ibn-abbas.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "c6418b1d94db",
+    "unit": "name"
+   },
+   {
+    "start": 2.35,
+    "text": "291e9c69f545",
+    "unit": "summary"
+   },
+   {
+    "start": 20.61,
+    "text": "59034e5091dc",
+    "unit": "overview.0"
+   },
+   {
+    "start": 32.68,
+    "text": "3ec7582e7821",
+    "unit": "overview.1"
+   },
+   {
+    "start": 39.47,
+    "text": "fa5fd1824c06",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 53.03
+ },
+ "companions/abdullah-ibn-masud": {
+  "audio": "1233060adcc8",
+  "file": "companions_abdullah-ibn-masud.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "aa6bb47fb3bc",
+    "unit": "name"
+   },
+   {
+    "start": 2.05,
+    "text": "baebdb4d437b",
+    "unit": "summary"
+   },
+   {
+    "start": 15.91,
+    "text": "8ae0b098c961",
+    "unit": "overview.0"
+   },
+   {
+    "start": 27.65,
+    "text": "ac1d723eabfa",
+    "unit": "overview.1"
+   },
+   {
+    "start": 40.45,
+    "text": "5713e0cd9199",
+    "unit": "overview.2"
+   },
+   {
+    "start": 49.19,
+    "text": "6a4187ffef56",
+    "unit": "overview.3"
+   },
+   {
+    "start": 64.0,
+    "text": "7eb0246f35c0",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 78.21
+ },
+ "companions/abdullah-ibn-rawahah": {
+  "audio": "009b420e377f",
+  "file": "companions_abdullah-ibn-rawahah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "53880b9b1441",
+    "unit": "name"
+   },
+   {
+    "start": 2.01,
+    "text": "cf526e7f8eb7",
+    "unit": "summary"
+   },
+   {
+    "start": 14.63,
+    "text": "708fed471e69",
+    "unit": "overview.0"
+   },
+   {
+    "start": 29.78,
+    "text": "3a3dd4b11cd4",
+    "unit": "overview.1"
+   },
+   {
+    "start": 46.59,
+    "text": "46b52df0ff73",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 62.81
+ },
+ "companions/abdullah-ibn-umar": {
+  "audio": "6944fd1d8c23",
+  "file": "companions_abdullah-ibn-umar.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "15a6b38cb257",
+    "unit": "name"
+   },
+   {
+    "start": 2.26,
+    "text": "3b932d365501",
+    "unit": "summary"
+   },
+   {
+    "start": 19.37,
+    "text": "ac8ad91d43da",
+    "unit": "overview.0"
+   },
+   {
+    "start": 32.68,
+    "text": "1ad240ca5bf4",
+    "unit": "overview.1"
+   },
+   {
+    "start": 49.88,
+    "text": "c716265109e8",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 64.3
+ },
+ "companions/abu-ayyub-al-ansari": {
+  "audio": "b8706fcbe0e0",
+  "file": "companions_abu-ayyub-al-ansari.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "a67644266da5",
+    "unit": "name"
+   },
+   {
+    "start": 2.18,
+    "text": "6e746f38d92c",
+    "unit": "summary"
+   },
+   {
+    "start": 16.94,
+    "text": "85836eeacd4f",
+    "unit": "overview.0"
+   },
+   {
+    "start": 30.59,
+    "text": "127044502289",
+    "unit": "overview.1"
+   },
+   {
+    "start": 40.87,
+    "text": "014ed60204df",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 56.06
+ },
  "companions/abu-bakr": {
   "audio": "3acb7bdbbeef",
   "file": "companions_abu-bakr.m4a",
@@ -82,6 +252,107 @@
    }
   ],
   "seconds": 62.38
+ },
+ "companions/abu-dharr": {
+  "audio": "b228ebd36f2b",
+  "file": "companions_abu-dharr.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "cdaa2fee62fa",
+    "unit": "name"
+   },
+   {
+    "start": 2.09,
+    "text": "32ea6d890f0e",
+    "unit": "summary"
+   },
+   {
+    "start": 17.79,
+    "text": "e033fb134182",
+    "unit": "overview.0"
+   },
+   {
+    "start": 29.74,
+    "text": "aa07daa4dd11",
+    "unit": "overview.1"
+   },
+   {
+    "start": 42.45,
+    "text": "d566cf0bb2d2",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 54.78
+ },
+ "companions/abu-hurayrah": {
+  "audio": "a5a300d1bc5d",
+  "file": "companions_abu-hurayrah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "3fd9fd939fb4",
+    "unit": "name"
+   },
+   {
+    "start": 1.45,
+    "text": "44076c3f3f69",
+    "unit": "summary"
+   },
+   {
+    "start": 20.31,
+    "text": "5bceaec76ab8",
+    "unit": "overview.0"
+   },
+   {
+    "start": 38.23,
+    "text": "821d163f0097",
+    "unit": "overview.1"
+   },
+   {
+    "start": 52.74,
+    "text": "4cd4495dcac1",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 66.22
+ },
+ "companions/abu-musa-al-ashari": {
+  "audio": "ea69f9bda9f9",
+  "file": "companions_abu-musa-al-ashari.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "3d9f03174b7c",
+    "unit": "name"
+   },
+   {
+    "start": 1.88,
+    "text": "392e9acd2208",
+    "unit": "summary"
+   },
+   {
+    "start": 17.83,
+    "text": "6d8b2c0ffcaf",
+    "unit": "overview.0"
+   },
+   {
+    "start": 34.26,
+    "text": "892415ac3ae1",
+    "unit": "overview.1"
+   },
+   {
+    "start": 45.01,
+    "text": "132c901f66f6",
+    "unit": "overview.2"
+   },
+   {
+    "start": 58.28,
+    "text": "f7b7f6df9846",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 73.39
  },
  "companions/abu-ubaydah": {
   "audio": "348a8dfea1e2",
@@ -125,6 +396,48 @@
   ],
   "seconds": 81.83
  },
+ "companions/aisha": {
+  "audio": "66eb0c338459",
+  "file": "companions_aisha.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "2116735bbce4",
+    "unit": "name"
+   },
+   {
+    "start": 2.05,
+    "text": "259469ec4a0a",
+    "unit": "summary"
+   },
+   {
+    "start": 17.11,
+    "text": "ca11a0520af2",
+    "unit": "overview.0"
+   },
+   {
+    "start": 28.5,
+    "text": "7f379af3b652",
+    "unit": "overview.1"
+   },
+   {
+    "start": 40.75,
+    "text": "ad4f9f24d665",
+    "unit": "overview.2"
+   },
+   {
+    "start": 56.45,
+    "text": "dad2c981b936",
+    "unit": "overview.3"
+   },
+   {
+    "start": 70.14,
+    "text": "e34bd8cd1aef",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 83.16
+ },
  "companions/ali": {
   "audio": "ef0159623215",
   "file": "companions_ali.m4a",
@@ -166,6 +479,568 @@
    }
   ],
   "seconds": 75.65
+ },
+ "companions/ammar-ibn-yasir": {
+  "audio": "368063a11904",
+  "file": "companions_ammar-ibn-yasir.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "862085b4b01f",
+    "unit": "name"
+   },
+   {
+    "start": 2.01,
+    "text": "7041746d4f19",
+    "unit": "summary"
+   },
+   {
+    "start": 15.27,
+    "text": "d6d0920c768b",
+    "unit": "overview.0"
+   },
+   {
+    "start": 27.48,
+    "text": "3281bd497baa",
+    "unit": "overview.1"
+   },
+   {
+    "start": 41.64,
+    "text": "5a92fd652a8c",
+    "unit": "overview.2"
+   },
+   {
+    "start": 54.95,
+    "text": "c007f472673f",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 67.33
+ },
+ "companions/anas-ibn-malik": {
+  "audio": "8f6b8938dda0",
+  "file": "companions_anas-ibn-malik.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "0ca1456c1503",
+    "unit": "name"
+   },
+   {
+    "start": 1.54,
+    "text": "6aec954e354f",
+    "unit": "summary"
+   },
+   {
+    "start": 20.01,
+    "text": "34e37a86be3f",
+    "unit": "overview.0"
+   },
+   {
+    "start": 36.61,
+    "text": "1e08d9307fb0",
+    "unit": "overview.1"
+   },
+   {
+    "start": 50.18,
+    "text": "24eae138d4ee",
+    "unit": "overview.2"
+   },
+   {
+    "start": 66.18,
+    "text": "b3f6052d650c",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 79.27
+ },
+ "companions/asma-bint-abi-bakr": {
+  "audio": "b3eaee640881",
+  "file": "companions_asma-bint-abi-bakr.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "54db72441a78",
+    "unit": "name"
+   },
+   {
+    "start": 2.3,
+    "text": "7c8e5a128fba",
+    "unit": "summary"
+   },
+   {
+    "start": 18.35,
+    "text": "311cd1e2d8d6",
+    "unit": "overview.0"
+   },
+   {
+    "start": 36.78,
+    "text": "1a0c6014526b",
+    "unit": "overview.1"
+   },
+   {
+    "start": 47.87,
+    "text": "99f6d5f45ebc",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 65.32
+ },
+ "companions/bilal": {
+  "audio": "a614b6e4a939",
+  "file": "companions_bilal.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "24c13cbb1f37",
+    "unit": "name"
+   },
+   {
+    "start": 1.79,
+    "text": "f89856060df3",
+    "unit": "summary"
+   },
+   {
+    "start": 13.57,
+    "text": "c4481aec3954",
+    "unit": "overview.0"
+   },
+   {
+    "start": 25.73,
+    "text": "f50704418204",
+    "unit": "overview.1"
+   },
+   {
+    "start": 38.78,
+    "text": "974ba1de6955",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 52.35
+ },
+ "companions/fatimah": {
+  "audio": "785d08bdf90d",
+  "file": "companions_fatimah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "422b84a5c6a8",
+    "unit": "name"
+   },
+   {
+    "start": 2.47,
+    "text": "158aa46f8bf6",
+    "unit": "summary"
+   },
+   {
+    "start": 17.15,
+    "text": "a7b00b7f4525",
+    "unit": "overview.0"
+   },
+   {
+    "start": 25.05,
+    "text": "d9a2a27cb936",
+    "unit": "overview.1"
+   },
+   {
+    "start": 33.24,
+    "text": "2e28df79fba2",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 51.33
+ },
+ "companions/hafsa": {
+  "audio": "c3735ff6bbc8",
+  "file": "companions_hafsa.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "a8a33be2488c",
+    "unit": "name"
+   },
+   {
+    "start": 2.56,
+    "text": "d25ba4f93855",
+    "unit": "summary"
+   },
+   {
+    "start": 19.37,
+    "text": "cdf1f3d2cbe8",
+    "unit": "overview.0"
+   },
+   {
+    "start": 38.57,
+    "text": "37a360a8b893",
+    "unit": "overview.1"
+   },
+   {
+    "start": 49.24,
+    "text": "1705639295b2",
+    "unit": "overview.2"
+   },
+   {
+    "start": 62.46,
+    "text": "0fa31e640475",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 70.74
+ },
+ "companions/hamzah": {
+  "audio": "28d9751d87ae",
+  "file": "companions_hamzah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "edb992fbb46c",
+    "unit": "name"
+   },
+   {
+    "start": 2.43,
+    "text": "336cfa393722",
+    "unit": "summary"
+   },
+   {
+    "start": 14.21,
+    "text": "06a4793ed7f3",
+    "unit": "overview.0"
+   },
+   {
+    "start": 28.97,
+    "text": "7df3509ac7d8",
+    "unit": "overview.1"
+   },
+   {
+    "start": 40.75,
+    "text": "d61356a21d0f",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 49.54
+ },
+ "companions/hudhayfah-ibn-al-yaman": {
+  "audio": "0b78323d0bb0",
+  "file": "companions_hudhayfah-ibn-al-yaman.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "e9a5b4a51ee7",
+    "unit": "name"
+   },
+   {
+    "start": 2.09,
+    "text": "53a347530091",
+    "unit": "summary"
+   },
+   {
+    "start": 18.65,
+    "text": "413fa6615e4f",
+    "unit": "overview.0"
+   },
+   {
+    "start": 38.1,
+    "text": "8154ef60fc63",
+    "unit": "overview.1"
+   },
+   {
+    "start": 53.76,
+    "text": "5430fbc53f2c",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 70.74
+ },
+ "companions/jafar-ibn-abi-talib": {
+  "audio": "261b8e24f713",
+  "file": "companions_jafar-ibn-abi-talib.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "8c54b3a864fe",
+    "unit": "name"
+   },
+   {
+    "start": 2.13,
+    "text": "483599c6041d",
+    "unit": "summary"
+   },
+   {
+    "start": 17.49,
+    "text": "2704a67c5dbd",
+    "unit": "overview.0"
+   },
+   {
+    "start": 30.89,
+    "text": "1f3a29f8971a",
+    "unit": "overview.1"
+   },
+   {
+    "start": 37.5,
+    "text": "68a1fd778e83",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 49.32
+ },
+ "companions/juwayriyah": {
+  "audio": "af2d660b7c50",
+  "file": "companions_juwayriyah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "b336ea5a2988",
+    "unit": "name"
+   },
+   {
+    "start": 2.6,
+    "text": "07e81036549c",
+    "unit": "summary"
+   },
+   {
+    "start": 16.47,
+    "text": "48cfb60de823",
+    "unit": "overview.0"
+   },
+   {
+    "start": 27.9,
+    "text": "21411dd78865",
+    "unit": "overview.1"
+   },
+   {
+    "start": 38.83,
+    "text": "8a941910867a",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 72.53
+ },
+ "companions/khabbab-ibn-al-aratt": {
+  "audio": "942bfb07eeba",
+  "file": "companions_khabbab-ibn-al-aratt.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "cf62e2bbcc25",
+    "unit": "name"
+   },
+   {
+    "start": 2.13,
+    "text": "17ffced6b3f0",
+    "unit": "summary"
+   },
+   {
+    "start": 14.08,
+    "text": "860e7cd49e34",
+    "unit": "overview.0"
+   },
+   {
+    "start": 27.86,
+    "text": "207739694a9f",
+    "unit": "overview.1"
+   },
+   {
+    "start": 33.79,
+    "text": "bf4a8c21d194",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 48.51
+ },
+ "companions/khadijah": {
+  "audio": "7c07749c8b0f",
+  "file": "companions_khadijah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "867272b18e8d",
+    "unit": "name"
+   },
+   {
+    "start": 2.43,
+    "text": "60cd8b89abf6",
+    "unit": "summary"
+   },
+   {
+    "start": 20.44,
+    "text": "0221b306e2bd",
+    "unit": "overview.0"
+   },
+   {
+    "start": 30.81,
+    "text": "ae21bf49aa30",
+    "unit": "overview.1"
+   },
+   {
+    "start": 42.37,
+    "text": "8ea2458042cd",
+    "unit": "overview.2"
+   },
+   {
+    "start": 56.58,
+    "text": "8412e6195183",
+    "unit": "overview.3"
+   },
+   {
+    "start": 67.88,
+    "text": "f74d11180416",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 77.87
+ },
+ "companions/khalid-ibn-al-walid": {
+  "audio": "b6aab7526e4b",
+  "file": "companions_khalid-ibn-al-walid.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "2b1b175288bb",
+    "unit": "name"
+   },
+   {
+    "start": 1.79,
+    "text": "bbbc96e80528",
+    "unit": "summary"
+   },
+   {
+    "start": 20.01,
+    "text": "c063277880be",
+    "unit": "overview.0"
+   },
+   {
+    "start": 33.19,
+    "text": "37e8bb553554",
+    "unit": "overview.1"
+   },
+   {
+    "start": 51.54,
+    "text": "088ffb752ea5",
+    "unit": "overview.2"
+   },
+   {
+    "start": 63.74,
+    "text": "fa12d0f1cf74",
+    "unit": "overview.3"
+   },
+   {
+    "start": 75.52,
+    "text": "eb77e2b4a1bf",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 89.94
+ },
+ "companions/maymunah": {
+  "audio": "58392ca16997",
+  "file": "companions_maymunah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "ae73495f6e6f",
+    "unit": "name"
+   },
+   {
+    "start": 2.13,
+    "text": "61ac33be3b9b",
+    "unit": "summary"
+   },
+   {
+    "start": 18.94,
+    "text": "4fd1f03df75d",
+    "unit": "overview.0"
+   },
+   {
+    "start": 27.22,
+    "text": "478befe08a56",
+    "unit": "overview.1"
+   },
+   {
+    "start": 45.53,
+    "text": "81c5268c85db",
+    "unit": "overview.2"
+   },
+   {
+    "start": 58.28,
+    "text": "16ebf8775b39",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 73.09
+ },
+ "companions/muadh-ibn-jabal": {
+  "audio": "d6a35d91f734",
+  "file": "companions_muadh-ibn-jabal.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "358ee71d27f5",
+    "unit": "name"
+   },
+   {
+    "start": 1.88,
+    "text": "63ebdf907e13",
+    "unit": "summary"
+   },
+   {
+    "start": 17.58,
+    "text": "f4f4dd87e2f4",
+    "unit": "overview.0"
+   },
+   {
+    "start": 32.38,
+    "text": "2a0503783f88",
+    "unit": "overview.1"
+   },
+   {
+    "start": 53.16,
+    "text": "030ad052336e",
+    "unit": "overview.2"
+   },
+   {
+    "start": 62.55,
+    "text": "027a4082dda2",
+    "unit": "overview.3"
+   },
+   {
+    "start": 77.4,
+    "text": "735a176d26da",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 89.64
+ },
+ "companions/musab-ibn-umayr": {
+  "audio": "bf17c9548a3d",
+  "file": "companions_musab-ibn-umayr.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "2635ddaca4a7",
+    "unit": "name"
+   },
+   {
+    "start": 1.79,
+    "text": "73e301f6a787",
+    "unit": "summary"
+   },
+   {
+    "start": 15.4,
+    "text": "773335ff7c36",
+    "unit": "overview.0"
+   },
+   {
+    "start": 33.11,
+    "text": "ff74626ffab6",
+    "unit": "overview.1"
+   },
+   {
+    "start": 46.08,
+    "text": "d755a755bede",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 58.24
  },
  "companions/sad-ibn-abi-waqqas": {
   "audio": "90ce3ce19188",
@@ -209,6 +1084,75 @@
   ],
   "seconds": 77.82
  },
+ "companions/sad-ibn-muadh": {
+  "audio": "c07b858fd168",
+  "file": "companions_sad-ibn-muadh.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "e1be559c08ff",
+    "unit": "name"
+   },
+   {
+    "start": 1.79,
+    "text": "b9c66d838443",
+    "unit": "summary"
+   },
+   {
+    "start": 16.17,
+    "text": "dbdad0783135",
+    "unit": "overview.0"
+   },
+   {
+    "start": 23.17,
+    "text": "7eff135e2962",
+    "unit": "overview.1"
+   },
+   {
+    "start": 37.5,
+    "text": "afb957bbd673",
+    "unit": "overview.2"
+   },
+   {
+    "start": 43.9,
+    "text": "677353cee005",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 59.48
+ },
+ "companions/safiyyah-bint-huyayy": {
+  "audio": "ea22fee6b9a9",
+  "file": "companions_safiyyah-bint-huyayy.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "1a47739b251b",
+    "unit": "name"
+   },
+   {
+    "start": 2.13,
+    "text": "43d4cd3b2bcf",
+    "unit": "summary"
+   },
+   {
+    "start": 18.22,
+    "text": "373e67aa8b30",
+    "unit": "overview.0"
+   },
+   {
+    "start": 30.68,
+    "text": "6428f9db177f",
+    "unit": "overview.1"
+   },
+   {
+    "start": 50.99,
+    "text": "f428fb97bc43",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 54.57
+ },
  "companions/said-ibn-zayd": {
   "audio": "41d6f344a6cd",
   "file": "companions_said-ibn-zayd.m4a",
@@ -250,6 +1194,70 @@
    }
   ],
   "seconds": 76.71
+ },
+ "companions/salman-al-farisi": {
+  "audio": "a348835b83aa",
+  "file": "companions_salman-al-farisi.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "2574859102e2",
+    "unit": "name"
+   },
+   {
+    "start": 1.79,
+    "text": "08c685633b2f",
+    "unit": "summary"
+   },
+   {
+    "start": 18.18,
+    "text": "4c8ce18e9efa",
+    "unit": "overview.0"
+   },
+   {
+    "start": 30.29,
+    "text": "0e7ea916e61f",
+    "unit": "overview.1"
+   },
+   {
+    "start": 39.38,
+    "text": "2fc45873e843",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 53.21
+ },
+ "companions/sawdah": {
+  "audio": "c7894d8cac11",
+  "file": "companions_sawdah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "fbd1838be157",
+    "unit": "name"
+   },
+   {
+    "start": 1.88,
+    "text": "3257b0aa2934",
+    "unit": "summary"
+   },
+   {
+    "start": 14.42,
+    "text": "dff0be147c7c",
+    "unit": "overview.0"
+   },
+   {
+    "start": 29.91,
+    "text": "51df9b2f4c1e",
+    "unit": "overview.1"
+   },
+   {
+    "start": 43.22,
+    "text": "36b25ff98746",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 53.67
  },
  "companions/talha": {
   "audio": "189a7f4d20a7",
@@ -293,6 +1301,38 @@
   ],
   "seconds": 87.08
  },
+ "companions/ubayy-ibn-kab": {
+  "audio": "a38d7b1a8cd3",
+  "file": "companions_ubayy-ibn-kab.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "e62252c0a5d1",
+    "unit": "name"
+   },
+   {
+    "start": 1.62,
+    "text": "8b8fcc9cbfce",
+    "unit": "summary"
+   },
+   {
+    "start": 18.86,
+    "text": "81dd3d3a42e9",
+    "unit": "overview.0"
+   },
+   {
+    "start": 34.05,
+    "text": "ae488d48528f",
+    "unit": "overview.1"
+   },
+   {
+    "start": 46.85,
+    "text": "dc6129ed16b3",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 60.16
+ },
  "companions/umar": {
   "audio": "da81979cbfb6",
   "file": "companions_umar.m4a",
@@ -334,6 +1374,112 @@
    }
   ],
   "seconds": 65.11
+ },
+ "companions/umm-habibah": {
+  "audio": "61099a93aa53",
+  "file": "companions_umm-habibah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "8c86580232c4",
+    "unit": "name"
+   },
+   {
+    "start": 1.58,
+    "text": "911e6f42ed1e",
+    "unit": "summary"
+   },
+   {
+    "start": 18.94,
+    "text": "0277f3499ad0",
+    "unit": "overview.0"
+   },
+   {
+    "start": 34.3,
+    "text": "2842902843a2",
+    "unit": "overview.1"
+   },
+   {
+    "start": 45.74,
+    "text": "ba8fb1f72306",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 59.18
+ },
+ "companions/umm-salamah": {
+  "audio": "091f7bc07b1e",
+  "file": "companions_umm-salamah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "a2a0ecd431df",
+    "unit": "name"
+   },
+   {
+    "start": 1.32,
+    "text": "b4c467377976",
+    "unit": "summary"
+   },
+   {
+    "start": 17.37,
+    "text": "3463100f2ed7",
+    "unit": "overview.0"
+   },
+   {
+    "start": 33.37,
+    "text": "e56517c898b5",
+    "unit": "overview.1"
+   },
+   {
+    "start": 52.48,
+    "text": "43a9513ccd05",
+    "unit": "overview.2"
+   },
+   {
+    "start": 71.85,
+    "text": "78cbb66cae57",
+    "unit": "overview.3"
+   },
+   {
+    "start": 76.84,
+    "text": "27ba21bf0cdc",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 87.04
+ },
+ "companions/usamah-ibn-zayd": {
+  "audio": "e38827e85968",
+  "file": "companions_usamah-ibn-zayd.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "ffa2dda60ddb",
+    "unit": "name"
+   },
+   {
+    "start": 1.75,
+    "text": "6915301dd827",
+    "unit": "summary"
+   },
+   {
+    "start": 20.91,
+    "text": "e2d553d0863a",
+    "unit": "overview.0"
+   },
+   {
+    "start": 36.22,
+    "text": "bbd8ae6a2366",
+    "unit": "overview.1"
+   },
+   {
+    "start": 69.5,
+    "text": "a18657aa2d08",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 83.75
  },
  "companions/uthman": {
   "audio": "62bca41936df",
@@ -377,6 +1523,144 @@
   ],
   "seconds": 70.23
  },
+ "companions/zayd-ibn-harithah": {
+  "audio": "cbccbd00e65c",
+  "file": "companions_zayd-ibn-harithah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "aabf21f33733",
+    "unit": "name"
+   },
+   {
+    "start": 2.01,
+    "text": "71e20aa2de5f",
+    "unit": "summary"
+   },
+   {
+    "start": 16.51,
+    "text": "ac3116010352",
+    "unit": "overview.0"
+   },
+   {
+    "start": 26.2,
+    "text": "7067b7da1bc5",
+    "unit": "overview.1"
+   },
+   {
+    "start": 31.91,
+    "text": "94133f872671",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 45.27
+ },
+ "companions/zayd-ibn-thabit": {
+  "audio": "6999fb7f2ef7",
+  "file": "companions_zayd-ibn-thabit.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "3efbdb2e3449",
+    "unit": "name"
+   },
+   {
+    "start": 1.88,
+    "text": "03440a41df1a",
+    "unit": "summary"
+   },
+   {
+    "start": 17.88,
+    "text": "e47497a5747a",
+    "unit": "overview.0"
+   },
+   {
+    "start": 32.51,
+    "text": "f761dba26910",
+    "unit": "overview.1"
+   },
+   {
+    "start": 46.93,
+    "text": "fabde99d3590",
+    "unit": "overview.2"
+   },
+   {
+    "start": 60.12,
+    "text": "7cc5abbb0601",
+    "unit": "overview.3"
+   },
+   {
+    "start": 71.98,
+    "text": "9836df534b41",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 86.02
+ },
+ "companions/zaynab-bint-jahsh": {
+  "audio": "eb27fcfd467a",
+  "file": "companions_zaynab-bint-jahsh.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "fe7cabd9da21",
+    "unit": "name"
+   },
+   {
+    "start": 2.26,
+    "text": "f5455515762a",
+    "unit": "summary"
+   },
+   {
+    "start": 19.58,
+    "text": "837946ca5283",
+    "unit": "overview.0"
+   },
+   {
+    "start": 35.16,
+    "text": "f39c347d5dae",
+    "unit": "overview.2"
+   },
+   {
+    "start": 44.5,
+    "text": "fa74f38a6cb1",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 50.52
+ },
+ "companions/zaynab-bint-khuzaymah": {
+  "audio": "75ca55af1814",
+  "file": "companions_zaynab-bint-khuzaymah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "d6efeee9fe2f",
+    "unit": "name"
+   },
+   {
+    "start": 2.22,
+    "text": "b370d7e46da7",
+    "unit": "summary"
+   },
+   {
+    "start": 15.45,
+    "text": "380cb7f8bf01",
+    "unit": "overview.0"
+   },
+   {
+    "start": 28.07,
+    "text": "cbcdd243bbb3",
+    "unit": "overview.1"
+   },
+   {
+    "start": 45.91,
+    "text": "d70d9dd2b8e5",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 53.16
+ },
  "companions/zubayr": {
   "audio": "c6b876943f68",
   "file": "companions_zubayr.m4a",
@@ -418,5 +1702,1840 @@
    }
   ],
   "seconds": 84.78
+ },
+ "seerah/beginning-of-revelation": {
+  "audio": "704d69c14768",
+  "file": "seerah_beginning-of-revelation.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "baa8109b85b3",
+    "unit": "title"
+   },
+   {
+    "start": 1.41,
+    "text": "6fb076f3d975",
+    "unit": "block.0"
+   },
+   {
+    "start": 15.91,
+    "text": "de11fdb733a6",
+    "unit": "block.1"
+   },
+   {
+    "start": 26.62,
+    "text": "111878821292",
+    "unit": "block.2"
+   },
+   {
+    "start": 43.99,
+    "text": "1d217eba2fec",
+    "unit": "block.4"
+   },
+   {
+    "start": 57.64,
+    "text": "dd9260d36f66",
+    "unit": "block.5.intro"
+   },
+   {
+    "start": 77.23,
+    "text": "494f18a52c52",
+    "unit": "block.5"
+   },
+   {
+    "start": 89.64,
+    "text": "b5a3775f12e8",
+    "unit": "block.6"
+   },
+   {
+    "start": 105.94,
+    "text": "0f72b60b2342",
+    "unit": "block.7"
+   },
+   {
+    "start": 114.09,
+    "text": "64f1ee78a313",
+    "unit": "block.9"
+   },
+   {
+    "start": 135.64,
+    "text": "9df25779bf75",
+    "unit": "block.11"
+   },
+   {
+    "start": 141.48,
+    "text": "6d39a7bababb",
+    "unit": "block.12"
+   },
+   {
+    "start": 155.22,
+    "text": "5363a29cc097",
+    "unit": "block.13"
+   },
+   {
+    "start": 164.69,
+    "text": "f664811ca8ab",
+    "unit": "block.14"
+   },
+   {
+    "start": 167.04,
+    "text": "1bc43bf1691f",
+    "unit": "block.15"
+   },
+   {
+    "start": 187.22,
+    "text": "2b9b62dcc849",
+    "unit": "block.16"
+   },
+   {
+    "start": 198.87,
+    "text": "c235969093af",
+    "unit": "block.17"
+   },
+   {
+    "start": 221.1,
+    "text": "03376ca51bf0",
+    "unit": "block.18"
+   },
+   {
+    "start": 235.65,
+    "text": "a874aabf62d1",
+    "unit": "block.19"
+   },
+   {
+    "start": 237.18,
+    "text": "7f39a70ae2f3",
+    "unit": "block.20"
+   },
+   {
+    "start": 251.61,
+    "text": "608fab439d58",
+    "unit": "block.21"
+   },
+   {
+    "start": 265.26,
+    "text": "d09f5862187e",
+    "unit": "block.22"
+   },
+   {
+    "start": 271.62,
+    "text": "3ea35d739542",
+    "unit": "block.23"
+   },
+   {
+    "start": 291.67,
+    "text": "b093e4535125",
+    "unit": "block.24"
+   },
+   {
+    "start": 313.13,
+    "text": "13eed4ad733a",
+    "unit": "block.25"
+   }
+  ],
+  "seconds": 326.49
+ },
+ "seerah/building-madinah": {
+  "audio": "ad022255ccf9",
+  "file": "seerah_building-madinah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "4ed99ee82861",
+    "unit": "title"
+   },
+   {
+    "start": 2.52,
+    "text": "c50df65d9bff",
+    "unit": "block.0"
+   },
+   {
+    "start": 27.43,
+    "text": "5641da32f0d8",
+    "unit": "block.1"
+   },
+   {
+    "start": 29.7,
+    "text": "32a11c529c56",
+    "unit": "block.2"
+   },
+   {
+    "start": 47.87,
+    "text": "228768c53026",
+    "unit": "block.3"
+   },
+   {
+    "start": 60.16,
+    "text": "dea618249cc1",
+    "unit": "block.4"
+   },
+   {
+    "start": 62.29,
+    "text": "63f0328ecc47",
+    "unit": "block.5"
+   },
+   {
+    "start": 80.85,
+    "text": "63f5b75610d3",
+    "unit": "block.6"
+   },
+   {
+    "start": 92.2,
+    "text": "a3a7ab16a656",
+    "unit": "block.7"
+   },
+   {
+    "start": 106.03,
+    "text": "9b7545a9c86f",
+    "unit": "block.8"
+   },
+   {
+    "start": 123.22,
+    "text": "150ada736fa4",
+    "unit": "block.9"
+   },
+   {
+    "start": 138.79,
+    "text": "7a0c542a1f08",
+    "unit": "block.10"
+   },
+   {
+    "start": 157.61,
+    "text": "e670bd8f3503",
+    "unit": "block.11"
+   },
+   {
+    "start": 170.2,
+    "text": "11bbae1b66f6",
+    "unit": "block.12"
+   },
+   {
+    "start": 179.97,
+    "text": "e670d06cbf0e",
+    "unit": "block.13"
+   },
+   {
+    "start": 192.38,
+    "text": "1553c56cb709",
+    "unit": "block.14"
+   },
+   {
+    "start": 201.39,
+    "text": "1e644f3444a6",
+    "unit": "block.15"
+   },
+   {
+    "start": 225.96,
+    "text": "5a093a7122c1",
+    "unit": "block.16"
+   },
+   {
+    "start": 238.98,
+    "text": "86adbf30b64c",
+    "unit": "block.17"
+   },
+   {
+    "start": 253.48,
+    "text": "b505112f18ff",
+    "unit": "block.18"
+   },
+   {
+    "start": 261.46,
+    "text": "5eede73f44d3",
+    "unit": "block.19"
+   },
+   {
+    "start": 273.37,
+    "text": "6f2183d49bb0",
+    "unit": "block.20"
+   },
+   {
+    "start": 285.7,
+    "text": "a84d285c58c2",
+    "unit": "block.21"
+   },
+   {
+    "start": 302.81,
+    "text": "077c44d796c0",
+    "unit": "block.22"
+   },
+   {
+    "start": 319.53,
+    "text": "d912738a2ce4",
+    "unit": "block.24"
+   }
+  ],
+  "seconds": 334.85
+ },
+ "seerah/childhood-youth": {
+  "audio": "6a1271759d68",
+  "file": "seerah_childhood-youth.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "4e82b9edc7a2",
+    "unit": "title"
+   },
+   {
+    "start": 1.83,
+    "text": "9be0d33fcbee",
+    "unit": "block.0"
+   },
+   {
+    "start": 17.66,
+    "text": "34a904d9fd13",
+    "unit": "block.1"
+   },
+   {
+    "start": 33.88,
+    "text": "4b2d90c1eb78",
+    "unit": "block.2"
+   },
+   {
+    "start": 48.94,
+    "text": "d64598c77a77",
+    "unit": "block.3.intro"
+   },
+   {
+    "start": 61.23,
+    "text": "9246a5af20df",
+    "unit": "block.3"
+   },
+   {
+    "start": 85.12,
+    "text": "54a9279b04c2",
+    "unit": "block.4"
+   },
+   {
+    "start": 102.78,
+    "text": "58da229ee1db",
+    "unit": "block.5"
+   },
+   {
+    "start": 113.71,
+    "text": "e2f4cda97181",
+    "unit": "block.6"
+   },
+   {
+    "start": 128.6,
+    "text": "ab9acc661ec2",
+    "unit": "block.7"
+   },
+   {
+    "start": 146.26,
+    "text": "ec33e11b6828",
+    "unit": "block.8.intro"
+   },
+   {
+    "start": 156.5,
+    "text": "fee67e705c1a",
+    "unit": "block.8"
+   },
+   {
+    "start": 167.85,
+    "text": "7da3d054c4ff",
+    "unit": "block.9"
+   },
+   {
+    "start": 178.94,
+    "text": "8ff73aee8be5",
+    "unit": "block.10"
+   },
+   {
+    "start": 193.58,
+    "text": "47360e25096e",
+    "unit": "block.11"
+   },
+   {
+    "start": 217.05,
+    "text": "7a0d678e2e35",
+    "unit": "block.12"
+   },
+   {
+    "start": 235.73,
+    "text": "55a183fd83d8",
+    "unit": "block.13"
+   },
+   {
+    "start": 251.01,
+    "text": "2ae5c933260b",
+    "unit": "block.14"
+   },
+   {
+    "start": 270.12,
+    "text": "c48478322a7c",
+    "unit": "block.15"
+   },
+   {
+    "start": 290.18,
+    "text": "905d193f6380",
+    "unit": "block.16"
+   },
+   {
+    "start": 306.39,
+    "text": "ce453c58732d",
+    "unit": "block.17"
+   },
+   {
+    "start": 316.93,
+    "text": "8ca3ef23348e",
+    "unit": "block.18"
+   },
+   {
+    "start": 330.79,
+    "text": "162702ac9eb7",
+    "unit": "block.19"
+   },
+   {
+    "start": 347.56,
+    "text": "a593090ad037",
+    "unit": "block.20"
+   }
+  ],
+  "seconds": 361.98
+ },
+ "seerah/dawah-in-makkah": {
+  "audio": "6ad99a61bc4a",
+  "file": "seerah_dawah-in-makkah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "c3db93418629",
+    "unit": "title"
+   },
+   {
+    "start": 1.83,
+    "text": "2d253e375a4a",
+    "unit": "block.0"
+   },
+   {
+    "start": 14.76,
+    "text": "bfbbb4a14dc8",
+    "unit": "block.1"
+   },
+   {
+    "start": 30.46,
+    "text": "b2339ca7f6ec",
+    "unit": "block.2"
+   },
+   {
+    "start": 44.71,
+    "text": "20d552caab87",
+    "unit": "block.3"
+   },
+   {
+    "start": 55.68,
+    "text": "4090a4adc7a0",
+    "unit": "block.4"
+   },
+   {
+    "start": 74.97,
+    "text": "7d8884e9d7e1",
+    "unit": "block.5"
+   },
+   {
+    "start": 87.3,
+    "text": "56bc50818bf5",
+    "unit": "block.6"
+   },
+   {
+    "start": 107.26,
+    "text": "edbb60c71655",
+    "unit": "block.8"
+   },
+   {
+    "start": 113.88,
+    "text": "3d844a6285b3",
+    "unit": "block.9"
+   },
+   {
+    "start": 115.67,
+    "text": "5f02b3620965",
+    "unit": "block.10"
+   },
+   {
+    "start": 138.41,
+    "text": "c93143437d17",
+    "unit": "block.11"
+   },
+   {
+    "start": 159.66,
+    "text": "9fea073c193e",
+    "unit": "block.12"
+   },
+   {
+    "start": 177.88,
+    "text": "d2b122a0024e",
+    "unit": "block.13"
+   },
+   {
+    "start": 192.68,
+    "text": "b312d0234fdd",
+    "unit": "block.14"
+   },
+   {
+    "start": 207.1,
+    "text": "0468ad47caad",
+    "unit": "block.15"
+   },
+   {
+    "start": 224.09,
+    "text": "ecc1e4935f69",
+    "unit": "block.16"
+   },
+   {
+    "start": 238.04,
+    "text": "f1cab293bbaf",
+    "unit": "block.17"
+   },
+   {
+    "start": 255.1,
+    "text": "f67acd2f661c",
+    "unit": "block.18"
+   },
+   {
+    "start": 272.13,
+    "text": "d654020d2c97",
+    "unit": "block.19"
+   },
+   {
+    "start": 288.77,
+    "text": "73088443de88",
+    "unit": "block.20"
+   },
+   {
+    "start": 302.85,
+    "text": "de7f6c7a1956",
+    "unit": "block.21"
+   }
+  ],
+  "seconds": 313.17
+ },
+ "seerah/family-before-prophethood": {
+  "audio": "fc175e1ca557",
+  "file": "seerah_family-before-prophethood.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "a1d64bb03331",
+    "unit": "title"
+   },
+   {
+    "start": 2.94,
+    "text": "7d59d3c3be11",
+    "unit": "block.0"
+   },
+   {
+    "start": 16.09,
+    "text": "a887f22dcce3",
+    "unit": "block.1"
+   },
+   {
+    "start": 31.02,
+    "text": "9b5971a4a4bc",
+    "unit": "block.2"
+   },
+   {
+    "start": 52.1,
+    "text": "7d29ad9f71f8",
+    "unit": "block.3"
+   },
+   {
+    "start": 62.55,
+    "text": "738fba42cea9",
+    "unit": "block.4"
+   },
+   {
+    "start": 79.32,
+    "text": "6dd28572ffed",
+    "unit": "block.5"
+   },
+   {
+    "start": 93.61,
+    "text": "43de4c78b5eb",
+    "unit": "block.6"
+   },
+   {
+    "start": 116.22,
+    "text": "bbfc9c596dd3",
+    "unit": "block.7"
+   },
+   {
+    "start": 132.05,
+    "text": "b2cfd2d02cbc",
+    "unit": "block.9"
+   },
+   {
+    "start": 143.91,
+    "text": "a1d4bc4fbcf6",
+    "unit": "block.11"
+   },
+   {
+    "start": 154.33,
+    "text": "51e395e509a1",
+    "unit": "block.12"
+   },
+   {
+    "start": 171.09,
+    "text": "bbcea0eee5a3",
+    "unit": "block.13.intro"
+   },
+   {
+    "start": 181.55,
+    "text": "88a16f995ded",
+    "unit": "block.13"
+   },
+   {
+    "start": 186.28,
+    "text": "5ff7e8ccff02",
+    "unit": "block.14"
+   },
+   {
+    "start": 203.22,
+    "text": "89b34085d858",
+    "unit": "block.15"
+   },
+   {
+    "start": 228.48,
+    "text": "9ef456ce04a5",
+    "unit": "block.16"
+   },
+   {
+    "start": 242.82,
+    "text": "3c186e977924",
+    "unit": "block.17"
+   },
+   {
+    "start": 255.87,
+    "text": "7d90b53bbc5d",
+    "unit": "block.19"
+   },
+   {
+    "start": 273.58,
+    "text": "d77368de6912",
+    "unit": "block.20"
+   },
+   {
+    "start": 282.75,
+    "text": "28ea36a24f90",
+    "unit": "block.21"
+   },
+   {
+    "start": 295.04,
+    "text": "3b6bdecad11d",
+    "unit": "block.22"
+   },
+   {
+    "start": 310.49,
+    "text": "556d41e4a712",
+    "unit": "block.23"
+   }
+  ],
+  "seconds": 320.0
+ },
+ "seerah/farewell-and-passing": {
+  "audio": "f8912d5d67b4",
+  "file": "seerah_farewell-and-passing.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "6e0aa533817b",
+    "unit": "title"
+   },
+   {
+    "start": 2.52,
+    "text": "976840227389",
+    "unit": "block.0"
+   },
+   {
+    "start": 17.37,
+    "text": "4e33dcc38963",
+    "unit": "block.1"
+   },
+   {
+    "start": 36.05,
+    "text": "2167df9550f9",
+    "unit": "block.2.intro"
+   },
+   {
+    "start": 52.35,
+    "text": "fd45b3607259",
+    "unit": "block.2"
+   },
+   {
+    "start": 88.11,
+    "text": "bf7e19c066d0",
+    "unit": "block.5"
+   },
+   {
+    "start": 106.2,
+    "text": "24b77a10e512",
+    "unit": "block.6"
+   },
+   {
+    "start": 122.75,
+    "text": "06f868fe0da6",
+    "unit": "block.7"
+   },
+   {
+    "start": 124.12,
+    "text": "44607f44e0ed",
+    "unit": "block.8"
+   },
+   {
+    "start": 135.38,
+    "text": "448feabf4b4d",
+    "unit": "block.9"
+   },
+   {
+    "start": 155.09,
+    "text": "d9ed47d70b6a",
+    "unit": "block.10"
+   },
+   {
+    "start": 171.9,
+    "text": "e4abed1215d6",
+    "unit": "block.11"
+   },
+   {
+    "start": 190.04,
+    "text": "628ff018b85c",
+    "unit": "block.12"
+   },
+   {
+    "start": 200.23,
+    "text": "5cc63b24df94",
+    "unit": "block.13"
+   },
+   {
+    "start": 217.94,
+    "text": "d150a227776b",
+    "unit": "block.14"
+   },
+   {
+    "start": 232.7,
+    "text": "d81e40ca6950",
+    "unit": "block.15"
+   },
+   {
+    "start": 233.94,
+    "text": "25641b50b743",
+    "unit": "block.16"
+   },
+   {
+    "start": 246.49,
+    "text": "f2d99ec4a344",
+    "unit": "block.18"
+   },
+   {
+    "start": 260.14,
+    "text": "2ab2d308b187",
+    "unit": "block.20"
+   },
+   {
+    "start": 273.92,
+    "text": "ed7e0ec8c291",
+    "unit": "block.21"
+   },
+   {
+    "start": 283.26,
+    "text": "9f78b70cf570",
+    "unit": "block.22"
+   },
+   {
+    "start": 298.97,
+    "text": "a1fde518f77e",
+    "unit": "block.23"
+   },
+   {
+    "start": 309.76,
+    "text": "02c2f92ac682",
+    "unit": "block.24"
+   },
+   {
+    "start": 319.4,
+    "text": "b62f6da2df1d",
+    "unit": "block.26"
+   },
+   {
+    "start": 335.4,
+    "text": "bc2d010f17b7",
+    "unit": "block.27"
+   }
+  ],
+  "seconds": 346.54
+ },
+ "seerah/hijrah-to-madinah": {
+  "audio": "a25d662a9ad8",
+  "file": "seerah_hijrah-to-madinah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "5f849628bde2",
+    "unit": "title"
+   },
+   {
+    "start": 2.26,
+    "text": "d2b4a5109a01",
+    "unit": "block.0"
+   },
+   {
+    "start": 5.72,
+    "text": "3e725a96ddf2",
+    "unit": "block.1"
+   },
+   {
+    "start": 22.4,
+    "text": "b8156cff91e3",
+    "unit": "block.2"
+   },
+   {
+    "start": 46.08,
+    "text": "614e3321b3cb",
+    "unit": "block.3"
+   },
+   {
+    "start": 47.87,
+    "text": "a4aafd54b430",
+    "unit": "block.4"
+   },
+   {
+    "start": 63.74,
+    "text": "642d834c2983",
+    "unit": "block.6"
+   },
+   {
+    "start": 65.15,
+    "text": "e750d1c26f1a",
+    "unit": "block.7"
+   },
+   {
+    "start": 80.73,
+    "text": "ad255082071a",
+    "unit": "block.8"
+   },
+   {
+    "start": 98.9,
+    "text": "bf821ad063fe",
+    "unit": "block.9"
+   },
+   {
+    "start": 112.3,
+    "text": "5a9fd9ffb3d8",
+    "unit": "block.10"
+   },
+   {
+    "start": 133.5,
+    "text": "c112624c33e4",
+    "unit": "block.11"
+   },
+   {
+    "start": 136.53,
+    "text": "fdb7d5baea90",
+    "unit": "block.12"
+   },
+   {
+    "start": 145.45,
+    "text": "0996ea714c7e",
+    "unit": "block.13"
+   },
+   {
+    "start": 173.78,
+    "text": "e8c4f4c6e9ac",
+    "unit": "block.14"
+   },
+   {
+    "start": 190.04,
+    "text": "077312edee9e",
+    "unit": "block.15.intro"
+   },
+   {
+    "start": 203.9,
+    "text": "6c4831eb2f76",
+    "unit": "block.15"
+   },
+   {
+    "start": 208.38,
+    "text": "c63516a92a4b",
+    "unit": "block.18"
+   },
+   {
+    "start": 209.75,
+    "text": "26cd84e2120b",
+    "unit": "block.19"
+   },
+   {
+    "start": 222.34,
+    "text": "ed211527c288",
+    "unit": "block.20"
+   },
+   {
+    "start": 262.44,
+    "text": "6ce07bc458ce",
+    "unit": "block.22"
+   },
+   {
+    "start": 263.55,
+    "text": "40d58b303d1f",
+    "unit": "block.23"
+   },
+   {
+    "start": 288.04,
+    "text": "f0f78cf55f9c",
+    "unit": "block.24"
+   },
+   {
+    "start": 298.88,
+    "text": "61a077226db6",
+    "unit": "block.27"
+   },
+   {
+    "start": 300.59,
+    "text": "78f45dbf2197",
+    "unit": "block.28"
+   },
+   {
+    "start": 323.75,
+    "text": "a485fb7ee4e6",
+    "unit": "block.29"
+   },
+   {
+    "start": 332.2,
+    "text": "c8434336df4f",
+    "unit": "block.30"
+   },
+   {
+    "start": 342.27,
+    "text": "a5136eea916d",
+    "unit": "block.31"
+   },
+   {
+    "start": 344.11,
+    "text": "26d8fb744827",
+    "unit": "block.32"
+   },
+   {
+    "start": 369.54,
+    "text": "517a026ff696",
+    "unit": "block.33"
+   },
+   {
+    "start": 388.57,
+    "text": "396a5f431875",
+    "unit": "block.34"
+   }
+  ],
+  "seconds": 403.37
+ },
+ "seerah/hudaybiyah-conquest-delegations": {
+  "audio": "3a508815e166",
+  "file": "seerah_hudaybiyah-conquest-delegations.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "f64345df4357",
+    "unit": "title"
+   },
+   {
+    "start": 3.63,
+    "text": "b8d072611506",
+    "unit": "block.0"
+   },
+   {
+    "start": 19.07,
+    "text": "dea5bcf017f5",
+    "unit": "block.2"
+   },
+   {
+    "start": 33.37,
+    "text": "dbf36d3cb447",
+    "unit": "block.3"
+   },
+   {
+    "start": 43.65,
+    "text": "104f50f0803d",
+    "unit": "block.4"
+   },
+   {
+    "start": 64.51,
+    "text": "c416205e2719",
+    "unit": "block.5"
+   },
+   {
+    "start": 75.52,
+    "text": "73accf575c41",
+    "unit": "block.6"
+   },
+   {
+    "start": 94.51,
+    "text": "6e76d701f281",
+    "unit": "block.7"
+   },
+   {
+    "start": 109.48,
+    "text": "2f9dba34bd24",
+    "unit": "block.8"
+   },
+   {
+    "start": 132.48,
+    "text": "6e42597acc1a",
+    "unit": "block.9"
+   },
+   {
+    "start": 133.89,
+    "text": "6670cc8f38f9",
+    "unit": "block.10"
+   },
+   {
+    "start": 153.69,
+    "text": "10f75fc71c19",
+    "unit": "block.11"
+   },
+   {
+    "start": 170.37,
+    "text": "0e79f8b267e0",
+    "unit": "block.12"
+   },
+   {
+    "start": 189.01,
+    "text": "00b595e133ad",
+    "unit": "block.13"
+   },
+   {
+    "start": 197.03,
+    "text": "4e9ad820d2d3",
+    "unit": "block.15"
+   },
+   {
+    "start": 198.74,
+    "text": "e85c7903d1b0",
+    "unit": "block.16"
+   },
+   {
+    "start": 202.2,
+    "text": "a3b418f3493c",
+    "unit": "block.17"
+   },
+   {
+    "start": 226.18,
+    "text": "6c47cc250140",
+    "unit": "block.18"
+   },
+   {
+    "start": 252.5,
+    "text": "0a5a276175f4",
+    "unit": "block.19"
+   },
+   {
+    "start": 272.3,
+    "text": "e325e2363294",
+    "unit": "block.20"
+   },
+   {
+    "start": 285.01,
+    "text": "e6c159aebb30",
+    "unit": "block.21"
+   },
+   {
+    "start": 304.81,
+    "text": "49fa5b64ab3f",
+    "unit": "block.23"
+   },
+   {
+    "start": 319.19,
+    "text": "80487f98b514",
+    "unit": "block.24"
+   }
+  ],
+  "seconds": 330.62
+ },
+ "seerah/madinan-events": {
+  "audio": "fd1d130b3414",
+  "file": "seerah_madinan-events.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "d1faa24bd401",
+    "unit": "title"
+   },
+   {
+    "start": 2.43,
+    "text": "2e9e9d1bb994",
+    "unit": "block.0"
+   },
+   {
+    "start": 18.43,
+    "text": "d09a5835dffc",
+    "unit": "block.1"
+   },
+   {
+    "start": 19.67,
+    "text": "cb73db5895a1",
+    "unit": "block.2"
+   },
+   {
+    "start": 38.1,
+    "text": "ce0b80a8e590",
+    "unit": "block.3"
+   },
+   {
+    "start": 49.96,
+    "text": "34aab67c5ec2",
+    "unit": "block.4"
+   },
+   {
+    "start": 62.46,
+    "text": "29c2a914d745",
+    "unit": "block.6"
+   },
+   {
+    "start": 63.57,
+    "text": "7519b70d1054",
+    "unit": "block.7"
+   },
+   {
+    "start": 84.44,
+    "text": "6ba7eab4bfb6",
+    "unit": "block.8"
+   },
+   {
+    "start": 100.14,
+    "text": "5afa635bc881",
+    "unit": "block.9"
+   },
+   {
+    "start": 118.44,
+    "text": "f3ccbcac5b77",
+    "unit": "block.10"
+   },
+   {
+    "start": 138.84,
+    "text": "ef0a4a055bbc",
+    "unit": "block.11"
+   },
+   {
+    "start": 140.76,
+    "text": "fa6b64557afa",
+    "unit": "block.12"
+   },
+   {
+    "start": 157.82,
+    "text": "af4ff15750eb",
+    "unit": "block.13"
+   },
+   {
+    "start": 168.62,
+    "text": "f43a2054877d",
+    "unit": "block.14"
+   },
+   {
+    "start": 170.03,
+    "text": "55a9679ee902",
+    "unit": "block.15"
+   },
+   {
+    "start": 188.76,
+    "text": "fc5be2801988",
+    "unit": "block.16"
+   },
+   {
+    "start": 199.3,
+    "text": "2cd70296b7cf",
+    "unit": "block.17"
+   },
+   {
+    "start": 219.05,
+    "text": "6173433ea810",
+    "unit": "block.18"
+   },
+   {
+    "start": 229.63,
+    "text": "cff3bee06e2f",
+    "unit": "block.19"
+   },
+   {
+    "start": 245.08,
+    "text": "5300c8e28b28",
+    "unit": "block.20"
+   },
+   {
+    "start": 264.23,
+    "text": "db322a4c2e76",
+    "unit": "block.21"
+   },
+   {
+    "start": 278.27,
+    "text": "30f2f8a9d4a1",
+    "unit": "block.23"
+   },
+   {
+    "start": 294.31,
+    "text": "4f93e7883787",
+    "unit": "block.25"
+   }
+  ],
+  "seconds": 307.93
+ },
+ "seerah/makkah-lineage-birth": {
+  "audio": "40aa53115348",
+  "file": "seerah_makkah-lineage-birth.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "ee04c5b65eb6",
+    "unit": "title"
+   },
+   {
+    "start": 2.43,
+    "text": "616211329c67",
+    "unit": "block.0"
+   },
+   {
+    "start": 5.16,
+    "text": "10ac163ceb2c",
+    "unit": "block.1"
+   },
+   {
+    "start": 23.21,
+    "text": "b1a319cc2b83",
+    "unit": "block.3"
+   },
+   {
+    "start": 36.1,
+    "text": "ec559cd74e80",
+    "unit": "block.4"
+   },
+   {
+    "start": 51.11,
+    "text": "3d41b74c94a9",
+    "unit": "block.5"
+   },
+   {
+    "start": 52.48,
+    "text": "a22f6b498db6",
+    "unit": "block.6"
+   },
+   {
+    "start": 71.89,
+    "text": "fe149b04eae4",
+    "unit": "block.7"
+   },
+   {
+    "start": 87.89,
+    "text": "6994e263d2c1",
+    "unit": "block.8"
+   },
+   {
+    "start": 97.37,
+    "text": "3a1103e08d6d",
+    "unit": "block.9"
+   },
+   {
+    "start": 98.73,
+    "text": "29d20943cc63",
+    "unit": "block.10"
+   },
+   {
+    "start": 114.39,
+    "text": "355d01d014b7",
+    "unit": "block.11.intro"
+   },
+   {
+    "start": 126.04,
+    "text": "d8e083efcc1a",
+    "unit": "block.11"
+   },
+   {
+    "start": 131.75,
+    "text": "01032fff6777",
+    "unit": "block.13"
+   },
+   {
+    "start": 139.35,
+    "text": "88fba81c761f",
+    "unit": "block.14"
+   },
+   {
+    "start": 157.23,
+    "text": "4909976bbcf7",
+    "unit": "block.15"
+   },
+   {
+    "start": 160.34,
+    "text": "894f4f2f0601",
+    "unit": "block.16"
+   },
+   {
+    "start": 178.52,
+    "text": "2a3b892119cc",
+    "unit": "block.17"
+   },
+   {
+    "start": 198.27,
+    "text": "057de3b6bdf4",
+    "unit": "block.18"
+   },
+   {
+    "start": 219.18,
+    "text": "b38fe7e7dc87",
+    "unit": "block.19"
+   },
+   {
+    "start": 241.88,
+    "text": "02189d35441e",
+    "unit": "block.20"
+   },
+   {
+    "start": 244.78,
+    "text": "a80bd1cc7911",
+    "unit": "block.21"
+   },
+   {
+    "start": 264.06,
+    "text": "acdf8a84a96f",
+    "unit": "block.22"
+   },
+   {
+    "start": 281.3,
+    "text": "b6f7de8b2666",
+    "unit": "block.23"
+   }
+  ],
+  "seconds": 296.53
+ },
+ "seerah/patience-and-trial": {
+  "audio": "e3b63573083b",
+  "file": "seerah_patience-and-trial.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "87128fe94de7",
+    "unit": "title"
+   },
+   {
+    "start": 1.83,
+    "text": "58834aa1abeb",
+    "unit": "block.0"
+   },
+   {
+    "start": 22.74,
+    "text": "cff7087b01ac",
+    "unit": "block.1"
+   },
+   {
+    "start": 48.09,
+    "text": "28f2640e69f1",
+    "unit": "block.2"
+   },
+   {
+    "start": 62.59,
+    "text": "a16c8d4a9161",
+    "unit": "block.3"
+   },
+   {
+    "start": 77.31,
+    "text": "d93b48054c24",
+    "unit": "block.4.intro"
+   },
+   {
+    "start": 91.39,
+    "text": "2a7df6e4091b",
+    "unit": "block.4"
+   },
+   {
+    "start": 107.14,
+    "text": "4418a95f7d32",
+    "unit": "block.5"
+   },
+   {
+    "start": 109.31,
+    "text": "4b484fc3f1dd",
+    "unit": "block.6"
+   },
+   {
+    "start": 128.0,
+    "text": "e7528794c005",
+    "unit": "block.7"
+   },
+   {
+    "start": 146.77,
+    "text": "7005e7bd9f17",
+    "unit": "block.8"
+   },
+   {
+    "start": 166.53,
+    "text": "2f1c460e7d26",
+    "unit": "block.9"
+   },
+   {
+    "start": 169.39,
+    "text": "6ece17f3b3b0",
+    "unit": "block.10"
+   },
+   {
+    "start": 185.0,
+    "text": "1695db24f306",
+    "unit": "block.11"
+   },
+   {
+    "start": 197.67,
+    "text": "a9c7c07b270d",
+    "unit": "block.12"
+   },
+   {
+    "start": 216.02,
+    "text": "7ec764f04e55",
+    "unit": "block.13"
+   },
+   {
+    "start": 239.45,
+    "text": "b6fcd63a3b59",
+    "unit": "block.14"
+   },
+   {
+    "start": 241.24,
+    "text": "40d1b8d4b574",
+    "unit": "block.15"
+   },
+   {
+    "start": 263.81,
+    "text": "88fb61bd2d9f",
+    "unit": "block.16"
+   },
+   {
+    "start": 284.67,
+    "text": "4021474288b1",
+    "unit": "block.17"
+   },
+   {
+    "start": 299.82,
+    "text": "b0008339e20a",
+    "unit": "block.19"
+   }
+  ],
+  "seconds": 315.99
+ },
+ "seerah/taif-to-aqabah": {
+  "audio": "242b662865ea",
+  "file": "seerah_taif-to-aqabah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "5e885c5596d6",
+    "unit": "title"
+   },
+   {
+    "start": 2.05,
+    "text": "77bc5c6741f7",
+    "unit": "block.0"
+   },
+   {
+    "start": 13.7,
+    "text": "b718c887430f",
+    "unit": "block.1"
+   },
+   {
+    "start": 35.97,
+    "text": "f0e2d1e508e1",
+    "unit": "block.2"
+   },
+   {
+    "start": 50.39,
+    "text": "18c1a9b22622",
+    "unit": "block.3.intro"
+   },
+   {
+    "start": 72.66,
+    "text": "b4a54e998dd0",
+    "unit": "block.3"
+   },
+   {
+    "start": 132.05,
+    "text": "fc1ec8b88063",
+    "unit": "block.4"
+   },
+   {
+    "start": 149.29,
+    "text": "6d16a18c35d3",
+    "unit": "block.5"
+   },
+   {
+    "start": 151.38,
+    "text": "ad84f3a4337a",
+    "unit": "block.6"
+   },
+   {
+    "start": 164.22,
+    "text": "3a9c938fba4a",
+    "unit": "block.7"
+   },
+   {
+    "start": 180.39,
+    "text": "1d6d5a7a8aba",
+    "unit": "block.8"
+   },
+   {
+    "start": 192.0,
+    "text": "3b535128ecbc",
+    "unit": "block.11"
+   },
+   {
+    "start": 194.6,
+    "text": "209fe7361e44",
+    "unit": "block.12"
+   },
+   {
+    "start": 211.07,
+    "text": "7df6ec27729e",
+    "unit": "block.13"
+   },
+   {
+    "start": 226.99,
+    "text": "7470939b0825",
+    "unit": "block.14"
+   },
+   {
+    "start": 244.31,
+    "text": "9f5019e5d4c6",
+    "unit": "block.15"
+   },
+   {
+    "start": 261.46,
+    "text": "6957cf1471d7",
+    "unit": "block.16"
+   },
+   {
+    "start": 277.59,
+    "text": "87b008878fb6",
+    "unit": "block.17"
+   },
+   {
+    "start": 294.1,
+    "text": "39b9cf65de3b",
+    "unit": "block.18"
+   },
+   {
+    "start": 316.46,
+    "text": "30389ca2fbda",
+    "unit": "block.19"
+   },
+   {
+    "start": 337.37,
+    "text": "e2e7b598cc39",
+    "unit": "block.20"
+   },
+   {
+    "start": 350.34,
+    "text": "8eb4e8b2cff6",
+    "unit": "block.21"
+   }
+  ],
+  "seconds": 365.14
+ },
+ "stories/asmas-belt.1": {
+  "audio": "131e2bab7694",
+  "file": "stories_asmas-belt.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "93228f93eab6",
+    "unit": "title"
+   },
+   {
+    "start": 1.92,
+    "text": "80c53787a8d9",
+    "unit": "block.0"
+   },
+   {
+    "start": 12.2,
+    "text": "0f7219290498",
+    "unit": "block.1"
+   },
+   {
+    "start": 26.97,
+    "text": "2676366dd839",
+    "unit": "block.2"
+   },
+   {
+    "start": 33.96,
+    "text": "0aeef913be39",
+    "unit": "block.3"
+   },
+   {
+    "start": 38.53,
+    "text": "3346b0ff3c23",
+    "unit": "block.4"
+   }
+  ],
+  "seconds": 41.77
+ },
+ "stories/bilals-steps.1": {
+  "audio": "cbedb841be28",
+  "file": "stories_bilals-steps.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "38a3c8169412",
+    "unit": "title"
+   },
+   {
+    "start": 1.92,
+    "text": "2f8d8856d242",
+    "unit": "block.0"
+   },
+   {
+    "start": 7.64,
+    "text": "4de1b30e6f1d",
+    "unit": "block.1"
+   },
+   {
+    "start": 24.58,
+    "text": "345cfb2b0b98",
+    "unit": "block.2"
+   },
+   {
+    "start": 33.88,
+    "text": "40534586a507",
+    "unit": "block.3"
+   }
+  ],
+  "seconds": 39.3
+ },
+ "stories/cup-of-milk.1": {
+  "audio": "7afe65e591eb",
+  "file": "stories_cup-of-milk.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "3e9666730727",
+    "unit": "title"
+   },
+   {
+    "start": 1.37,
+    "text": "fcd734e79411",
+    "unit": "block.0"
+   },
+   {
+    "start": 7.68,
+    "text": "e9f101fae355",
+    "unit": "block.1"
+   },
+   {
+    "start": 18.86,
+    "text": "28e96ff7397a",
+    "unit": "block.2"
+   },
+   {
+    "start": 33.79,
+    "text": "0c1b69bc84ea",
+    "unit": "block.3"
+   },
+   {
+    "start": 44.8,
+    "text": "3149433d855c",
+    "unit": "block.4"
+   },
+   {
+    "start": 65.28,
+    "text": "683655e125b1",
+    "unit": "block.5"
+   },
+   {
+    "start": 72.36,
+    "text": "7396cf74427b",
+    "unit": "block.6"
+   }
+  ],
+  "seconds": 77.23
+ },
+ "stories/in-the-cave.1": {
+  "audio": "314a7ad2d78f",
+  "file": "stories_in-the-cave.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "c57470f8d762",
+    "unit": "title"
+   },
+   {
+    "start": 1.15,
+    "text": "749ecef01d20",
+    "unit": "block.0"
+   },
+   {
+    "start": 10.62,
+    "text": "7f321c3d6d7e",
+    "unit": "block.1"
+   },
+   {
+    "start": 21.55,
+    "text": "85bee1e14a84",
+    "unit": "block.2"
+   },
+   {
+    "start": 27.86,
+    "text": "68e81e77a105",
+    "unit": "block.3"
+   },
+   {
+    "start": 36.69,
+    "text": "aa5213217e2c",
+    "unit": "block.4"
+   },
+   {
+    "start": 44.37,
+    "text": "eb310318632c",
+    "unit": "block.5"
+   }
+  ],
+  "seconds": 48.51
+ },
+ "stories/little-bird.1": {
+  "audio": "ec9a536448c2",
+  "file": "stories_little-bird.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "ab4feb5f2350",
+    "unit": "title"
+   },
+   {
+    "start": 1.88,
+    "text": "93a549d3a507",
+    "unit": "block.0"
+   },
+   {
+    "start": 7.3,
+    "text": "2f23168bf171",
+    "unit": "block.1"
+   },
+   {
+    "start": 13.01,
+    "text": "f640df8fb2cc",
+    "unit": "block.2"
+   },
+   {
+    "start": 26.24,
+    "text": "2f805b5abd61",
+    "unit": "block.3"
+   }
+  ],
+  "seconds": 30.63
+ },
+ "stories/show-me-the-market.1": {
+  "audio": "ff98d64039d4",
+  "file": "stories_show-me-the-market.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "8dd9a963025e",
+    "unit": "title"
+   },
+   {
+    "start": 2.09,
+    "text": "65e14092f988",
+    "unit": "block.0"
+   },
+   {
+    "start": 10.71,
+    "text": "c62f59d687b7",
+    "unit": "block.1"
+   },
+   {
+    "start": 17.41,
+    "text": "db62bcce78b3",
+    "unit": "block.2"
+   },
+   {
+    "start": 23.98,
+    "text": "bfbb1eb214f6",
+    "unit": "block.3"
+   },
+   {
+    "start": 33.54,
+    "text": "35fadfad04e2",
+    "unit": "block.4"
+   }
+  ],
+  "seconds": 40.58
+ },
+ "stories/the-errand.1": {
+  "audio": "d20419b804dd",
+  "file": "stories_the-errand.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "cbe537012f65",
+    "unit": "title"
+   },
+   {
+    "start": 2.22,
+    "text": "fa9c95c3980a",
+    "unit": "block.0"
+   },
+   {
+    "start": 8.11,
+    "text": "cb506b499a34",
+    "unit": "block.1"
+   },
+   {
+    "start": 18.09,
+    "text": "221a8f78213d",
+    "unit": "block.2"
+   },
+   {
+    "start": 31.57,
+    "text": "8c8acf61edd4",
+    "unit": "block.3"
+   },
+   {
+    "start": 39.68,
+    "text": "b5c4132907bc",
+    "unit": "block.4"
+   },
+   {
+    "start": 48.26,
+    "text": "dd3cafcacd63",
+    "unit": "block.5"
+   }
+  ],
+  "seconds": 52.69
+ },
+ "stories/umm-salamahs-advice.1": {
+  "audio": "539f0789ac9c",
+  "file": "stories_umm-salamahs-advice.1.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "25307991a632",
+    "unit": "title"
+   },
+   {
+    "start": 1.66,
+    "text": "caba8ce8d24e",
+    "unit": "block.0"
+   },
+   {
+    "start": 13.57,
+    "text": "3447b061170b",
+    "unit": "block.1"
+   },
+   {
+    "start": 26.24,
+    "text": "7cf32c6971a5",
+    "unit": "block.2"
+   },
+   {
+    "start": 37.03,
+    "text": "9dfb3b6453e1",
+    "unit": "block.3"
+   },
+   {
+    "start": 42.41,
+    "text": "a73cfa36601f",
+    "unit": "block.4"
+   }
+  ],
+  "seconds": 46.59
  }
 }
