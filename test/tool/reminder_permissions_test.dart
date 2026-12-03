@@ -36,6 +36,13 @@ void main() {
     },
   );
 
+  test('the release build keeps the icons found by name', () {
+    expect(
+      File('android/app/src/main/res/raw/keep.xml').readAsStringSync(),
+      allOf(contains('ic_stat_suhba'), contains('audio_service_*')),
+    );
+  });
+
   test('reminders are rescheduled after a reboot or an app update', () {
     final manifest = File(
       'android/app/src/main/AndroidManifest.xml',
