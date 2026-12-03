@@ -70,7 +70,7 @@ class ProfileFacts extends StatelessWidget {
             trackId: NarrationTrack.companionId(c.id),
             group: 'overview',
             index: index,
-            follow: !films.containsKey(NarrationTrack.companionId(c.id)),
+            underFilm: films.containsKey(NarrationTrack.companionId(c.id)),
             child: _OverviewLine(
               fact: f,
               provisional: provisional,

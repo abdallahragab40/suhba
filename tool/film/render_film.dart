@@ -55,8 +55,9 @@ void main() {
         // The story's name is read over the opening.
         if (shot.start > 0 || track.parts.first.unit != 'title')
           Shot(shot.start + _lead, shot.scene),
-      Shot(spoken + 0.2, home(says: 'حكاية جميلة يا جدّي!')),
-      Shot(spoken + _thanks, _ending),
+      if (!track.id.startsWith('seerah/'))
+        Shot(spoken + 0.2, home(says: 'حكاية جميلة يا جدّي!')),
+      Shot(spoken + _thanks, _ending(family: !track.id.startsWith('seerah/'))),
     ];
     final captions = <({double from, double to, String text})>[];
     for (final (i, part) in track.parts.indexed) {
@@ -128,17 +129,19 @@ void main() {
   });
 }
 
-void _ending(Canvas c, Moment m) {
+Scene _ending({required bool family}) => (c, m) {
   c.drawRect(Offset.zero & filmSize, Paint()..color = const Color(0xFF153D30));
   _text(c, 'صُحبة', 300, 110, const Color(0xFFE9CF95));
   _text(
     c,
-    'الصوت مولّد بالحاسوب، والجدّ وحفيداه من الخيال',
+    family
+        ? 'الصوت مولّد بالحاسوب، والجدّ وحفيداه من الخيال'
+        : 'الصوت مولّد بالحاسوب',
     420,
     28,
     const Color(0xFFCFDAD3),
   );
-}
+};
 
 TextPainter _words(String text, double size, Color color) => TextPainter(
   text: TextSpan(

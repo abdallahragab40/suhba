@@ -176,7 +176,7 @@ class _Chapter extends ConsumerWidget {
             trackId: narrationId,
             group: 'block',
             index: index,
-            follow: !films.containsKey(narrationId),
+            underFilm: films.containsKey(narrationId),
             child: block,
           ),
           textSize: ref.watch(readingTextSizeProvider),

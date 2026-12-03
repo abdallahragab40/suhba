@@ -8,12 +8,12 @@ Scene title(String name) => (c, m) {
   ]);
   _border(c, dark: true);
   final glow = 0.9 + 0.1 * sin(m.t * 5);
-  _lantern(c, const Offset(250, 220), glow, sin(m.t) * 0.04);
-  _lantern(c, const Offset(1030, 220), glow, sin(m.t + 1) * 0.04);
+  _lantern(c, const Offset(250, 160), glow, sin(m.t) * 0.04);
+  _lantern(c, const Offset(1030, 160), glow, sin(m.t + 1) * 0.04);
   _text(
     c,
     name,
-    const Offset(640, 350),
+    const Offset(640, 300),
     104,
     const Color(0xFFE9CF95),
     bold: true,
@@ -261,7 +261,26 @@ void makkah(Canvas c, Moment m) {
       );
     }
   }
-  // The Ka'bah, as a plain covered cube.
+  _kaabah(c);
+  // Birds.
+  for (var i = 0; i < 6; i++) {
+    final at = Offset(
+      250 + i * 46 + m.t * 42,
+      220 + 26 * sin(i * 2.0) - m.t * 5,
+    );
+    final wing = 9 * sin(m.t * 9 + i);
+    c.drawPath(
+      Path()
+        ..moveTo(at.dx - 16, at.dy - wing)
+        ..quadraticBezierTo(at.dx - 6, at.dy - 5, at.dx, at.dy)
+        ..quadraticBezierTo(at.dx + 6, at.dy - 5, at.dx + 16, at.dy - wing),
+      _line(const Color(0xFF3B2F33).withValues(alpha: 0.8 * day), 3),
+    );
+  }
+}
+
+/// The Ka'bah, as a plain covered cube.
+void _kaabah(Canvas c) {
   final side = Path()
     ..moveTo(700, 432)
     ..lineTo(742, 442)
@@ -283,21 +302,6 @@ void makkah(Canvas c, Moment m) {
       Offset(x, 440),
       Offset(x, 596),
       _line(const Color(0x14FFFFFF), 2),
-    );
-  }
-  // Birds.
-  for (var i = 0; i < 6; i++) {
-    final at = Offset(
-      250 + i * 46 + m.t * 42,
-      220 + 26 * sin(i * 2.0) - m.t * 5,
-    );
-    final wing = 9 * sin(m.t * 9 + i);
-    c.drawPath(
-      Path()
-        ..moveTo(at.dx - 16, at.dy - wing)
-        ..quadraticBezierTo(at.dx - 6, at.dy - 5, at.dx, at.dy)
-        ..quadraticBezierTo(at.dx + 6, at.dy - 5, at.dx + 16, at.dy - wing),
-      _line(const Color(0xFF3B2F33).withValues(alpha: 0.8 * day), 3),
     );
   }
 }

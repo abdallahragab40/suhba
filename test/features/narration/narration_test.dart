@@ -147,17 +147,18 @@ void main() {
       overrides: [narrationPlayerProvider.overrideWithValue(player)],
     ).pump(tester);
 
-    final listen = find.byIcon(Icons.headphones_outlined);
-    await tester.scrollUntilVisible(
-      listen,
-      200,
-      scrollable: find.byType(Scrollable).last,
-    );
-    expect(find.text('استمع (١:٠٠)'), findsOneWidget);
-    await tester.ensureVisible(listen);
+    // While the film moves there is always a next frame, so nothing settles.
+    Future<void> wait() async {
+      for (var i = 0; i < 10; i++) {
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+    }
+
+    final watch = find.bySemanticsLabel('شاهد الفيلم');
+    await tester.ensureVisible(watch);
     await tester.pumpAndSettle();
-    await tester.tap(listen);
-    await tester.pumpAndSettle();
+    await tester.tap(watch);
+    await wait();
     expect(player.calls.last, 'play');
 
     Color? mark(int line) =>
@@ -175,7 +176,7 @@ void main() {
             .color;
     expect(mark(0)!.a, 0);
     player.tell(PlayerStatus.playing, _ten);
-    await tester.pumpAndSettle();
+    await wait();
     expect(mark(0)!.a, 1);
 
     // The bar at the foot of the screen opens every control.

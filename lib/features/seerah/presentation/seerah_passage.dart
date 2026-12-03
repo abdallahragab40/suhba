@@ -7,6 +7,8 @@ import 'package:suhba/core/design_system/widgets/draft_badge.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/features/bookmarks/domain/bookmark.dart';
 import 'package:suhba/features/bookmarks/presentation/bookmark_providers.dart';
+import 'package:suhba/features/films/presentation/film.dart';
+import 'package:suhba/features/films/presentation/film_view.dart';
 import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/passage_contents.dart';
@@ -135,10 +137,14 @@ class SeerahPassageReader extends ConsumerWidget {
         const SizedBox(height: AppSpacing.xs),
         CoverageNote(review: review),
         if (narrationId != null)
-          NarrationButton(
+          WatchOrListen(
             trackId: narrationId,
             title: title,
             subtitle: appBarTitle,
+            lines: {
+              for (final (i, block) in blocks.indexed)
+                'block.$i': readableProse([block]).join(' '),
+            },
           ),
         const Divider(height: AppSpacing.xl),
         ReadingBody(
@@ -150,6 +156,7 @@ class SeerahPassageReader extends ConsumerWidget {
                   trackId: narrationId,
                   group: 'block',
                   index: index,
+                  underFilm: films.containsKey(narrationId),
                   child: block,
                 ),
           textSize: ref.watch(readingTextSizeProvider),

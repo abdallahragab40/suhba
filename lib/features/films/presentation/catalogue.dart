@@ -32,6 +32,7 @@ Scene _kin(String short, String forefather) =>
 
 /// The films in the app, by [NarrationTrack.id].
 final films = <String, Film>{
+  ..._seerah,
   'companions/abu-bakr': _summary('أبو بكر الصدّيق', [
     _kin('أبو بكر', 'مُرّة بن كعب'),
     makkah,
@@ -319,7 +320,7 @@ final films = <String, Film>{
     'block.1': lane(steps: 1),
     'block.2': market(steps: true),
     'block.3': lane(steps: 2),
-    'block.4': tenYears,
+    'block.4': moons(10),
     'block.5': home(grandfather: false),
   }),
   'stories/asmas-belt.1': _tale('نطاق أسماء', {

@@ -8,6 +8,8 @@ part 'catalogue.dart';
 part 'more_scenes.dart';
 part 'people.dart';
 part 'scenes.dart';
+part 'seerah_films.dart';
+part 'seerah_scenes.dart';
 part 'story_scenes.dart';
 part 'summary_scenes.dart';
 part 'things.dart';

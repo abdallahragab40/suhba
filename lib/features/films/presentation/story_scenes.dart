@@ -6,8 +6,14 @@ typedef Prop = void Function(Canvas c, Moment m);
 // ── Madinah ───────────────────────────────────────────────────────────────
 
 /// A lane between mud-brick houses. [steps] sets of footprints go up it;
-/// [joined] lights both doors and a path of light between them.
-Scene lane({int steps = 0, bool joined = false, bool noon = false}) => (c, m) {
+/// [joined] lights both doors and a path of light between them. In [makkah]
+/// there are mountains behind it and no palms.
+Scene lane({
+  int steps = 0,
+  bool joined = false,
+  bool noon = false,
+  bool makkah = false,
+}) => (c, m) {
   _sky(
     c,
     noon ? const Color(0xFF5FB0DA) : const Color(0xFF84BCD4),
@@ -17,8 +23,17 @@ Scene lane({int steps = 0, bool joined = false, bool noon = false}) => (c, m) {
     _glow(c, const Offset(640, 110), 230, const Color(0xFFFFF0B0), 0.9);
     c.drawCircle(const Offset(640, 110), 54, _fill(const Color(0xFFFFF4C6)));
   }
-  for (final (x, h) in const [(500.0, 250.0), (800.0, 290.0), (690.0, 190.0)]) {
-    _palm(c, Offset(x, 440), h, sin(m.t * 1.1 + x) * 0.04);
+  if (makkah) {
+    _hills(c, 440, 170, 0.4, const Color(0xFFB08A6C), m, 1);
+    _hills(c, 450, 80, 2.1, const Color(0xFF9A7458), m, 1);
+  } else {
+    for (final (x, h) in const [
+      (500.0, 250.0),
+      (800.0, 290.0),
+      (690.0, 190.0),
+    ]) {
+      _palm(c, Offset(x, 440), h, sin(m.t * 1.1 + x) * 0.04);
+    }
   }
   _gradient(c, const Rect.fromLTWH(0, 430, 1280, 290), const [
     Color(0xFFEACF9F),
@@ -998,18 +1013,19 @@ void _tent(
     ..restore();
 }
 
-/// Ten years: ten moons come up, one after another.
-void tenYears(Canvas c, Moment m) {
+/// [count] moons come up, one after another.
+Scene moons(int count) => (c, m) {
   _sky(c, const Color(0xFF14284A), const Color(0xFF5A6C93));
   _stars(c, const Rect.fromLTWH(0, 0, 1280, 460), m.t, 110);
-  for (var i = 0; i < 10; i++) {
-    final on = m.share(0.12 + i * 0.055, 0.2 + i * 0.055);
+  for (var i = 0; i < count; i++) {
+    final from = 0.12 + i * 0.55 / count;
+    final on = m.share(from, from + 0.08);
     if (on == 0) continue;
-    final angle = pi - pi * (i + 0.5) / 10;
+    final angle = pi - pi * (i + 0.5) / count;
     _crescent(
       c,
       Offset(640 + 500 * cos(angle), 470 - 350 * sin(angle)),
-      30 * on,
+      min(30, 420 / count) * on,
       alpha: on,
     );
   }
@@ -1018,7 +1034,7 @@ void tenYears(Canvas c, Moment m) {
     _palm(c, Offset(x, 540), h, sin(m.t + x) * 0.04);
   }
   _dune(c, 560, 12, 2, const Color(0xFF3B3856));
-}
+};
 
 // ── Small things ──────────────────────────────────────────────────────────
 
