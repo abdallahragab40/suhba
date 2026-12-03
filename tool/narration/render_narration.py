@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Renders Suhba's narration clips with Google's Gemini text-to-speech.
 
-What is read aloud is the app's own text. For each Companion there is a
-script, content/narration/companions/<id>.tsv, one line per unit:
+What is read aloud is the app's own text. For each Companion and each Seerah
+chapter there is a script, content/narration/{companions,seerah}/<id>.tsv, one
+line per unit:
 
     <unit>\t<the same words, fully marked for the voice>
 
-Units: `name`, `summary`, and `overview.N` for the N-th «في سطور» sentence.
+Companion units: `name`, `summary`, and `overview.N` for the N-th «في سطور»
+sentence. Chapter units: `title`, and `block.N` for the N-th block of text; a
+hadith's description is `block.N.intro` and is read before its wording.
+A `-` standing alone skips words: a whole line, or a stretch inside one. They
+stay on screen but are not read.
 The screen keeps the content's spelling; the script only adds marks and
 spells out the honorific. `--check` proves that: with marks and punctuation
 removed, a script line must have exactly the letters of the content text, so
@@ -15,6 +20,7 @@ a script can neither change a word nor outlive an edit to the content.
     python3 tool/narration/render_narration.py --check            # no network
     python3 tool/narration/render_narration.py --dry-run          # what a render would cost
     python3 tool/narration/render_narration.py --max 80           # render what is missing (paid)
+    python3 tool/narration/render_narration.py --max 300 --batch  # the same through the Batch API (half price)
     python3 tool/narration/render_narration.py --page the-ten --only abu-bakr,umar
 
 Rendering is paid: it needs GEMINI_API_KEY in the environment and `--max N`,
@@ -27,7 +33,8 @@ Output (build/narration/, not bundled until the owner has listened):
   clips.json         seconds and size of every clip
   <page>.html        a self-contained listening page
 
-The Qur'an is never rendered with this voice.
+The Qur'an is never rendered with this voice: a quoted verse must fall in a
+skipped stretch, and the check enforces it.
 """
 import argparse
 import array
@@ -36,6 +43,7 @@ import hashlib
 import html
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -45,8 +53,11 @@ import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-CONTENT = ROOT / 'content/companions'
-SCRIPTS = ROOT / 'content/narration/companions'
+CONTENT = {'companions': ROOT / 'content/companions', 'seerah': ROOT / 'content/seerah/chapters'}
+SCRIPTS = ROOT / 'content/narration'
+SILENT = '-'
+# Chapter blocks that are read; maps, verses (`quranQuote`) and notes on disputes are for the eye.
+SPOKEN_BLOCKS = {'heading', 'paragraph', 'hadithQuote', 'reportQuote', 'lesson'}
 OUT = ROOT / 'build/narration'
 CLIPS = OUT / 'clips'
 INDEX = OUT / 'clips.json'
@@ -62,17 +73,40 @@ SECONDS_PER_WORD = 0.55
 
 
 def letters(text):
-    """The Arabic letters of [text]: no marks, tatweel, punctuation or spaces."""
-    text = text.replace('ﷺ', f' {HONORIFIC} ')
-    return ''.join(c for c in text if 'ء' <= c <= 'ي' and c != 'ـ')
+    """The Arabic letters of [text]: no marks, tatweel, punctuation or spaces.
+
+    Hadith texts write a final yaa as ى (عَلَىَّ), so the two count as one letter."""
+    text = text.replace('ﷺ', f' {HONORIFIC} ').replace('ى', 'ي')
+    return ''.join(c for c in text if '\u0621' <= c <= '\u064A' and c != '\u0640')
 
 
-def content_units(companion_id):
-    """(unit, text as shown) for one Companion, in reading order."""
-    data = json.loads((CONTENT / f'{companion_id}.json').read_text(encoding='utf-8'))
-    units = [('name', data['name']['ar']), ('summary', data['summary']['ar'])]
-    units += [(f'overview.{i}', item['text']['ar']) for i, item in enumerate(data.get('overview', []))]
-    return units
+def follows(shown, spoken):
+    """Whether [spoken] has exactly the words of [shown], outside its skipped stretches.
+
+    Every quoted verse becomes a mark no script can contain, so only a skip gets past it."""
+    text = '#'.join(letters(part) for part in re.split('﴿[^﴾]*﴾', shown))
+    parts = re.split(r'(?:^|\s)-(?=\s|$)', spoken)
+    return re.fullmatch('.*'.join(re.escape(letters(part)) for part in parts), text) is not None
+
+
+def voiced(spoken):
+    """The text sent to the voice: the script without its skip marks."""
+    return re.sub(r'\s+', ' ', re.sub(r'(?:^|\s)-(?=\s|$)', ' ', spoken)).strip()
+
+
+def content_units(kind, item_id):
+    """(unit, text as shown) for one Companion or chapter, in reading order."""
+    data = json.loads((CONTENT[kind] / f'{item_id}.json').read_text(encoding='utf-8'))
+    if kind == 'seerah':
+        units = [('title', data['title']['ar'])]
+        for i, block in enumerate(data['blocks']):
+            if block['type'] in SPOKEN_BLOCKS and 'text' in block:
+                if 'summary' in block:
+                    units.append((f'block.{i}.intro', block['summary']['ar']))
+                units.append((f'block.{i}', block['text']['ar']))
+        return units
+    return [('name', data['name']['ar']), ('summary', data['summary']['ar'])] + [
+        (f'overview.{i}', item['text']['ar']) for i, item in enumerate(data.get('overview', []))]
 
 
 def read_script(path):
@@ -95,34 +129,38 @@ def first_difference(a, b):
 
 
 def load(only):
-    """[(companion, unit, shown, spoken)] for every scripted Companion, plus the problems found."""
+    """[(item, unit, shown, spoken)] for every scripted item, plus the problems found.
+
+    An item is `companions/<id>` or `seerah/<id>`; [only] may leave the folder out."""
     rows, problems = [], []
-    paths = sorted(SCRIPTS.glob('*.tsv'))
+    paths = sorted(SCRIPTS.glob('*/*.tsv'))
     if only:
-        missing = [i for i in only if not (SCRIPTS / f'{i}.tsv').exists()]
-        if missing:
-            raise SystemExit(f'no script for: {", ".join(missing)}')
-        paths = [SCRIPTS / f'{i}.tsv' for i in only]
+        unknown = [i for i in only if not any(i in (p.stem, f'{p.parent.name}/{p.stem}') for p in paths)]
+        if unknown:
+            raise SystemExit(f'no script for: {", ".join(unknown)}')
+        paths = [p for p in paths if p.stem in only or f'{p.parent.name}/{p.stem}' in only]
     for path in paths:
-        companion = path.stem
-        if not (CONTENT / f'{companion}.json').exists():
-            problems.append(f'{companion}: no such Companion in content/companions')
+        kind, item = path.parent.name, f'{path.parent.name}/{path.stem}'
+        if not (CONTENT[kind] / f'{path.stem}.json').exists():
+            problems.append(f'{item}: no such item in the content')
             continue
         script = read_script(path)
-        units = content_units(companion)
+        units = content_units(kind, path.stem)
         for unit in script.keys() - {u for u, _ in units}:
-            problems.append(f'{companion}.{unit}: not a unit of the content (removed or renumbered?)')
+            problems.append(f'{item}.{unit}: not a unit of the content (removed or renumbered?)')
         for unit, shown in units:
             spoken = script.get(unit)
             if spoken is None:
-                problems.append(f'{companion}.{unit}: no script line')
+                problems.append(f'{item}.{unit}: no script line')
+            elif spoken == SILENT:
+                continue
             elif 'ﷺ' in spoken:
-                problems.append(f'{companion}.{unit}: spell the honorific out for the voice')
-            elif letters(spoken) != letters(shown):
-                problems.append(f'{companion}.{unit}: the script does not match the content: '
+                problems.append(f'{item}.{unit}: spell the honorific out for the voice')
+            elif not follows(shown, spoken):
+                problems.append(f'{item}.{unit}: the script does not match the content: '
                                 + first_difference(letters(shown), letters(spoken)))
             else:
-                rows.append((companion, unit, shown, spoken))
+                rows.append((item, unit, shown, voiced(spoken)))
     return rows, problems
 
 
@@ -130,18 +168,27 @@ def clip_hash(spoken):
     return hashlib.sha1(f'{VOICE}|{MODEL}|{spoken}'.encode()).hexdigest()[:16]
 
 
-def synthesize(spoken, wav):
-    """Sends the text alone: the model reads any instruction in it aloud."""
-    body = {'contents': [{'parts': [{'text': spoken}]}],
+def voice_request(spoken):
+    """The text alone: the model reads any instruction in it aloud."""
+    return {'contents': [{'parts': [{'text': spoken}]}],
             'generationConfig': {'responseModalities': ['AUDIO'],
                                  'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': VOICE}}}}}
+
+
+def call(path, body=None):
     request = urllib.request.Request(
-        f'https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent',
-        data=json.dumps(body).encode(),
+        f'https://generativelanguage.googleapis.com/v1beta/{path}',
+        data=None if body is None else json.dumps(body).encode(),
         headers={'x-goog-api-key': os.environ['GEMINI_API_KEY'], 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(request, timeout=180) as response:
-        reply = json.load(response)
-    pcm = base64.b64decode(reply['candidates'][0]['content']['parts'][0]['inlineData']['data'])
+    with urllib.request.urlopen(request, timeout=300) as response:
+        return json.load(response)
+
+
+def audio_of(reply):
+    return base64.b64decode(reply['candidates'][0]['content']['parts'][0]['inlineData']['data'])
+
+
+def write_wav(pcm, wav):
     if pcm[:4] == b'RIFF':
         wav.write_bytes(pcm)
         return
@@ -150,6 +197,59 @@ def synthesize(spoken, wav):
         out.setsampwidth(2)
         out.setframerate(24000)
         out.writeframes(pcm)
+
+
+def synthesize(key, spoken):
+    for attempt in range(5):
+        try:
+            return audio_of(call(f'models/{MODEL}:generateContent', voice_request(spoken)))
+        except urllib.error.HTTPError as error:
+            detail = error.read().decode(errors='replace')[:200]
+            if error.code not in (429, 500, 503) or attempt == 4:
+                raise SystemExit(f'{key}: HTTP {error.code} {detail}')
+            time.sleep(20 * (attempt + 1))  # 429 is the rate limit: wait longer each time
+
+
+def synthesize_batch(missing, size=100):
+    """Yields (key, pcm) through the Batch API: half the price, and its own limits.
+
+    Job names are kept in jobs.json, so a run that is interrupted collects the
+    jobs it already paid for instead of sending them again."""
+    journal = OUT / 'jobs.json'
+    jobs = json.loads(journal.read_text()) if journal.exists() else {}
+    pending = {k for keys in jobs.values() for k in keys}
+    todo = [k for k in missing if k not in pending]
+    for start in range(0, len(todo), size):
+        keys = todo[start:start + size]
+        reply = call(f'models/{MODEL}:batchGenerateContent', {'batch': {
+            'display_name': f'suhba-narration-{start // size}',
+            'input_config': {'requests': {'requests': [
+                {'request': voice_request(missing[k]), 'metadata': {'key': k}} for k in keys]}}}})
+        jobs[reply['name']] = keys
+        journal.write_text(json.dumps(jobs, indent=1))
+        print(f'  sent {reply["name"]}: {len(keys)} clips', flush=True)
+    for name in list(jobs):
+        while True:
+            try:
+                job = call(name)
+            except (urllib.error.URLError, TimeoutError):  # the network drops now and then
+                time.sleep(30)
+                continue
+            state = job.get('metadata', {}).get('state', '')
+            if state.endswith(('SUCCEEDED', 'FAILED', 'CANCELLED', 'EXPIRED')):
+                break
+            time.sleep(30)
+        replies = job.get('response', {}).get('inlinedResponses', {})
+        replies = replies.get('inlinedResponses', []) if isinstance(replies, dict) else replies
+        print(f'  {name}: {state}, {len(replies)} replies', flush=True)
+        for reply in replies:
+            key = reply.get('metadata', {}).get('key')
+            try:
+                yield key, audio_of(reply['response'])
+            except (KeyError, IndexError):
+                print(f'  {key}: no audio ({str(reply.get("error"))[:120]})', flush=True)
+        del jobs[name]
+        journal.write_text(json.dumps(jobs, indent=1))
 
 
 def trim(source, target, lead_ms=60, tail_ms=140, threshold=600):
@@ -167,17 +267,9 @@ def trim(source, target, lead_ms=60, tail_ms=140, threshold=600):
     return len(pcm) / rate
 
 
-def render(spoken, key):
+def save(key, pcm):
     raw, cut, clip = CLIPS / f'{key}.raw.wav', CLIPS / f'{key}.wav', CLIPS / f'{key}.m4a'
-    for attempt in range(5):
-        try:
-            synthesize(spoken, raw)
-            break
-        except urllib.error.HTTPError as error:
-            detail = error.read().decode(errors='replace')[:200]
-            if error.code not in (429, 500, 503) or attempt == 4:
-                raise SystemExit(f'{key}: HTTP {error.code} {detail}')
-            time.sleep(20 * (attempt + 1))  # 429 is the rate limit: wait longer each time
+    write_wav(pcm, raw)
     seconds = trim(raw, cut)
     subprocess.run(['afconvert', '-f', 'm4af', '-d', 'aac', '-b', '32000', str(cut), str(clip)],
                    check=True, capture_output=True)
@@ -256,7 +348,8 @@ def main():
     parser.add_argument('--check', action='store_true', help='verify the scripts against the content and stop')
     parser.add_argument('--dry-run', action='store_true', help='say what a render would send and cost')
     parser.add_argument('--max', type=int, default=0, help='the most clips this run may render (cost guard)')
-    parser.add_argument('--only', default='', help='comma-separated Companion ids')
+    parser.add_argument('--only', default='', help='comma-separated Companion or chapter ids')
+    parser.add_argument('--batch', action='store_true', help='render through the Batch API: half price, slower')
     parser.add_argument('--page', default='', help='also write build/narration/<name>.html')
     args = parser.parse_args()
 
@@ -266,7 +359,7 @@ def main():
     if problems:
         raise SystemExit(f'{len(problems)} problem(s): fix the scripts before rendering')
     words = sum(len(shown.split()) for _, _, shown, _ in rows)
-    print(f'{len(rows)} lines of {len({r[0] for r in rows})} Companions match the content ({words} words)')
+    print(f'{len(rows)} lines of {len({r[0] for r in rows})} items match the content ({words} words)')
     if args.check:
         return
 
@@ -275,7 +368,7 @@ def main():
     missing = {k: s for k, s in wanted.items() if k not in index or not (CLIPS / f'{k}.m4a').exists()}
     seconds = sum(len(s.split()) for s in missing.values()) * SECONDS_PER_WORD
     print(f'{len(wanted)} distinct clips, {len(missing)} to render: about {seconds / 60:.1f} minutes, '
-          f'about ${seconds * USD_PER_SECOND:.2f}')
+          f'about ${seconds * USD_PER_SECOND / (2 if args.batch else 1):.2f}')
     if args.dry_run:
         return
     if missing:
@@ -284,13 +377,16 @@ def main():
         if 'GEMINI_API_KEY' not in os.environ:
             raise SystemExit('GEMINI_API_KEY is not set')
         CLIPS.mkdir(parents=True, exist_ok=True)
-        spent = 0.0
-        for n, (key, spoken) in enumerate(missing.items(), 1):
-            index[key] = render(spoken, key)
-            spent += index[key]['seconds']
+        spoken = synthesize_batch(missing) if args.batch else ((k, synthesize(k, t)) for k, t in missing.items())
+        done = 0
+        for done, (key, pcm) in enumerate(spoken, 1):
+            index[key] = save(key, pcm)
             INDEX.write_text(json.dumps(index, indent=1, sort_keys=True))  # a failed run keeps what it paid for
-            print(f'  {n}/{len(missing)} {key} {index[key]["seconds"]} s', flush=True)
-        print(f'rendered {len(missing)} clips, {spent / 60:.1f} minutes of audio')
+            print(f'  {done}/{len(missing)} {key} {index[key]["seconds"]} s', flush=True)
+        left = [k for k in missing if k not in index]
+        print(f'rendered {done} clips, {sum(index[k]["seconds"] for k in missing if k in index) / 60:.1f} minutes')
+        if left:
+            raise SystemExit(f'{len(left)} clips still missing: run again')
     if args.page:
         path, total = write_page(args.page, rows, index)
         print(f'{path} ({total / 60:.1f} minutes)')
