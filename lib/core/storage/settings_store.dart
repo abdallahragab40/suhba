@@ -52,7 +52,11 @@ abstract final class SettingsKeys {
   static const narrationSpeed = 'narrationSpeed';
   static const narrationPlaces = 'narrationPlaces';
 
+  /// '1' while a gift's payment may still need finishing with the store.
+  static const supportUnfinished = 'supportUnfinished';
+
   static const all = {
+    supportUnfinished,
     narrationSpeed,
     narrationPlaces,
     ratingKnown,

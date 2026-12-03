@@ -17,6 +17,7 @@ import 'package:suhba/features/settings/presentation/feedback_tile.dart';
 import 'package:suhba/features/settings/presentation/personal_data_section.dart';
 import 'package:suhba/features/settings/presentation/reading_settings.dart';
 import 'package:suhba/features/settings/presentation/theme_mode_controller.dart';
+import 'package:suhba/features/support/presentation/support_tile.dart';
 import 'package:suhba/shared/content/providers.dart';
 
 /// Settings (S12): appearance, reading, and about the content. Everything is
@@ -188,6 +189,7 @@ class SettingsPage extends ConsumerWidget {
           ),
           const FeedbackTile(),
           const RateAppTile(),
+          const SupportTile(),
         ],
       ),
     );

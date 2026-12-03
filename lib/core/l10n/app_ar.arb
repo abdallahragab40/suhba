@@ -960,6 +960,22 @@
   "@rateAppHintAppStore": {
     "description": "Subtitle of the rate-the-app tile on iOS and macOS."
   },
+  "supportTitle": "ادعم صُحبة",
+  "@supportTitle": {"description": "Settings tile, and title of its sheet: an optional gift to the developer."},
+  "supportHint": "هدية اختيارية تعين على استمراره",
+  "@supportHint": {"description": "Subtitle of the support tile."},
+  "supportIntro": "إن نفعك تطبيق صُحبة، فدعمك يعين على استمراره وتحسينه، وعلى أن يبقى مجانيًا بلا إعلانات. لا يفتح الدعم محتوًى ولا ميزة؛ فكل شيء متاح للجميع. وإن كنت صغيرًا فاستأذن أهلك أولًا.",
+  "@supportIntro": {"description": "Support sheet: what a gift is for; it unlocks nothing; children ask their parents first."},
+  "supportPayment": "يُدفع المبلغ مرّة واحدة عن طريق {store}، وليس اشتراكًا. للإيصال أو لاسترداد المبلغ افتح سجلّ مشترياتك في {store}.",
+  "@supportPayment": {"description": "Support sheet: how it is paid.", "placeholders": {"store": {"type": "String"}}},
+  "supportGive": "قدّم هدية",
+  "@supportGive": {"description": "Support sheet: opens the store's payment sheet."},
+  "supportThanks": "جزاك الله خيرًا! دعمك يعين على أن يبقى التطبيق مجانيًا للجميع.",
+  "@supportThanks": {"description": "Support sheet, after a gift is paid."},
+  "supportPending": "الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.",
+  "@supportPending": {"description": "Support sheet: the store has not confirmed the payment yet."},
+  "supportFailed": "لم يكتمل الدفع. حاول مرّة أخرى.",
+  "@supportFailed": {"description": "Support sheet: the payment failed."},
   "loadingApp": "جارٍ تجهيز صُحبة",
   "@loadingApp": {
     "description": "Accessibility label of the opening screen while the app loads."
@@ -1143,7 +1159,7 @@
   "@aboutPrivacyTitle": {
     "description": "About section."
   },
-  "aboutPrivacyBody": "لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.",
+  "aboutPrivacyBody": "لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.",
   "@aboutPrivacyBody": {
     "description": "About: privacy policy, in short. Must stay true to what the app does; keep in step with site/privacy.html."
   },

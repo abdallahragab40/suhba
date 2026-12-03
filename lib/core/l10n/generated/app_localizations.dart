@@ -1178,6 +1178,54 @@ abstract class AppLocalizations {
   /// **'في App Store؛ تقييمك يعين غيرك على الوصول إليه'**
   String get rateAppHintAppStore;
 
+  /// Settings tile, and title of its sheet: an optional gift to the developer.
+  ///
+  /// In ar, this message translates to:
+  /// **'ادعم صُحبة'**
+  String get supportTitle;
+
+  /// Subtitle of the support tile.
+  ///
+  /// In ar, this message translates to:
+  /// **'هدية اختيارية تعين على استمراره'**
+  String get supportHint;
+
+  /// Support sheet: what a gift is for; it unlocks nothing; children ask their parents first.
+  ///
+  /// In ar, this message translates to:
+  /// **'إن نفعك تطبيق صُحبة، فدعمك يعين على استمراره وتحسينه، وعلى أن يبقى مجانيًا بلا إعلانات. لا يفتح الدعم محتوًى ولا ميزة؛ فكل شيء متاح للجميع. وإن كنت صغيرًا فاستأذن أهلك أولًا.'**
+  String get supportIntro;
+
+  /// Support sheet: how it is paid.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُدفع المبلغ مرّة واحدة عن طريق {store}، وليس اشتراكًا. للإيصال أو لاسترداد المبلغ افتح سجلّ مشترياتك في {store}.'**
+  String supportPayment(String store);
+
+  /// Support sheet: opens the store's payment sheet.
+  ///
+  /// In ar, this message translates to:
+  /// **'قدّم هدية'**
+  String get supportGive;
+
+  /// Support sheet, after a gift is paid.
+  ///
+  /// In ar, this message translates to:
+  /// **'جزاك الله خيرًا! دعمك يعين على أن يبقى التطبيق مجانيًا للجميع.'**
+  String get supportThanks;
+
+  /// Support sheet: the store has not confirmed the payment yet.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.'**
+  String get supportPending;
+
+  /// Support sheet: the payment failed.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يكتمل الدفع. حاول مرّة أخرى.'**
+  String get supportFailed;
+
   /// Accessibility label of the opening screen while the app loads.
   ///
   /// In ar, this message translates to:
@@ -1391,7 +1439,7 @@ abstract class AppLocalizations {
   /// About: privacy policy, in short. Must stay true to what the app does; keep in step with site/privacy.html.
   ///
   /// In ar, this message translates to:
-  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.'**
+  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.'**
   String get aboutPrivacyBody;
 
   /// Source group.

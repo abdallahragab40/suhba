@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -11,6 +13,8 @@ import 'package:suhba/features/narration/data/device_narration_player.dart';
 import 'package:suhba/features/narration/presentation/narration_controller.dart';
 import 'package:suhba/features/reminders/data/flutter_reminder_service.dart';
 import 'package:suhba/features/reminders/presentation/reminder_providers.dart';
+import 'package:suhba/features/support/data/device_support_store.dart';
+import 'package:suhba/features/support/presentation/support_tile.dart';
 
 /// Starts the app: installs the global error handlers
 /// and runs [SuhbaApp] in a [ProviderScope].
@@ -25,6 +29,7 @@ Future<void> bootstrap({
   registerFontLicenses();
 
   final settings = await openSettingsStore(reporter: reporter);
+  final support = DeviceSupportStore(settings);
 
   runApp(
     ProviderScope(
@@ -33,10 +38,12 @@ Future<void> bootstrap({
         settingsStoreProvider.overrideWithValue(settings),
         reminderServiceProvider.overrideWithValue(FlutterReminderService()),
         narrationPlayerProvider.overrideWithValue(DeviceNarrationPlayer()),
+        supportStoreProvider.overrideWithValue(support),
       ],
       child: const SuhbaApp(),
     ),
   );
+  unawaited(support.resume());
 }
 
 /// The device's saved settings or, if they cannot be opened (storage
