@@ -239,7 +239,8 @@ ReadinessReport contentReadiness(
         '$words of ${c.seerah.minTopicWords} words',
       ],
       StoryDto()
-          when c.stories.minWords != null &&
+          when dto.family != true &&
+              c.stories.minWords != null &&
               (words ?? 0) < c.stories.minWords! =>
         ['$words of ${c.stories.minWords} words'],
       _ => const <String>[],
@@ -377,7 +378,10 @@ ReadinessReport contentReadiness(
     // Episodes, the event archive and the visuals: counted when ready.
     final readyStories = [
       for (final s in tree.stories)
-        if (ready(s.key) && s.review.coverage == Coverage.complete) s,
+        if (s.dto.family != true &&
+            ready(s.key) &&
+            s.review.coverage == Coverage.complete)
+          s,
     ];
     if (readyStories.length < checklist.stories.count) {
       problems.add(

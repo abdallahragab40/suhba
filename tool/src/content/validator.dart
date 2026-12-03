@@ -77,7 +77,10 @@ ValidationReport validateContent(
   checkCitedHadith(files, sink);
   final quiz = QuizContent(
     companions: [for (final c in tree.companions) c.dto.toDomain()],
-    stories: [for (final s in tree.stories) s.dto.toDomain()],
+    stories: [
+      for (final s in tree.stories)
+        if (s.dto.family != true) s.dto.toDomain(),
+    ],
     categories: const [],
     events: const [],
     places: const {},

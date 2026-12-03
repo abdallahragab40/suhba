@@ -33,9 +33,14 @@ void main() {
     for (final MapEntry(key: id, :value) in index.entries) {
       final [kind, name] = id.split('/');
       final folder = kind == 'seerah' ? 'seerah/chapters' : kind;
-      final content =
-          jsonDecode(File('content/$folder/$name.json').readAsStringSync())
-              as Map<String, dynamic>;
+      // A story's chapter `<story>.<n>` is in the story's own file.
+      final file = File('content/$folder/${name.split('.').first}.json');
+      var content = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+      if (kind == 'stories') {
+        content = (content['chapters'] as List<dynamic>)
+            .cast<Map<String, dynamic>>()
+            .firstWhere((c) => c['id'] == name);
+      }
       final parts = (value as Map<String, dynamic>)['parts'] as List<dynamic>;
       for (final part in parts.cast<Map<String, dynamic>>()) {
         final unit = part['unit'] as String;

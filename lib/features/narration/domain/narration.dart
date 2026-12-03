@@ -2,8 +2,8 @@ import 'dart:convert';
 
 import 'package:meta/meta.dart';
 
-/// One recorded track: a Companion's summary or a Seerah chapter, read
-/// aloud. It reads the text on the screen, line by line ([parts]).
+/// One recorded track: a Companion's summary, a Seerah chapter or a story's
+/// chapter, read aloud. It reads the text on the screen, line by line ([parts]).
 @immutable
 class NarrationTrack {
   const NarrationTrack({
@@ -15,8 +15,9 @@ class NarrationTrack {
 
   static String companionId(String id) => 'companions/$id';
   static String seerahId(String id) => 'seerah/$id';
+  static String chapterId(String id) => 'stories/$id';
 
-  /// `companions/<id>` or `seerah/<id>`.
+  /// `companions/<id>`, `seerah/<id>` or `stories/<chapter id>`.
   final String id;
   final String asset;
   final Duration duration;

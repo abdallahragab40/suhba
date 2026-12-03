@@ -753,6 +753,19 @@ void main() {
       expect(codes(report), {'V11'});
     });
 
+    test('a family story is built, but left out of the story index', () {
+      fx.files['stories/story-a.json']!['family'] = true;
+      final outputs = buildContent(
+        fx.toFiles(),
+        schemas,
+        channel: ContentChannel.draft,
+      ).outputs;
+      expect(outputs, contains('stories/story-a.json'));
+      final index =
+          jsonDecode(outputs['index/stories.json']!) as Map<String, dynamic>;
+      expect(index['stories'], isEmpty);
+    });
+
     test('a fully approved companion can be published', () {
       approveAll();
       final report = validate(channel: ContentChannel.published);

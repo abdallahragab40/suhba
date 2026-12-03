@@ -15,6 +15,8 @@ import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/result/failure.dart';
 import 'package:suhba/features/bookmarks/domain/bookmark.dart';
 import 'package:suhba/features/bookmarks/presentation/bookmark_providers.dart';
+import 'package:suhba/features/narration/domain/narration.dart';
+import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/passage_contents.dart';
 import 'package:suhba/features/reading_progress/presentation/progress_providers.dart';
@@ -99,6 +101,7 @@ class _Chapter extends ConsumerWidget {
     final previous = index > 0 ? s.chapters[index - 1] : null;
     final next = index < s.chapters.length - 1 ? s.chapters[index + 1] : null;
     final citations = [for (final b in chapter.blocks) ...b.allCitations];
+    final narrationId = NarrationTrack.chapterId(chapter.id);
 
     void open(StoryChapter c) => context.replace(AppRoutes.chapter(s.id, c.id));
 
@@ -138,13 +141,14 @@ class _Chapter extends ConsumerWidget {
           ),
           const SizedBox(height: AppSpacing.sm),
         ],
-        Text(
-          l10n.storyChapterOf(
-            format.integer(index + 1),
-            format.integer(s.chapters.length),
+        if (s.chapters.length > 1)
+          Text(
+            l10n.storyChapterOf(
+              format.integer(index + 1),
+              format.integer(s.chapters.length),
+            ),
+            style: SuhbaTextStyles.of(context).kicker,
           ),
-          style: SuhbaTextStyles.of(context).kicker,
-        ),
         Semantics(
           header: true,
           child: Text(
@@ -153,10 +157,21 @@ class _Chapter extends ConsumerWidget {
             style: Theme.of(context).textTheme.headlineMedium,
           ),
         ),
+        NarrationButton(
+          trackId: narrationId,
+          title: chapter.title.of(context),
+          subtitle: s.title.of(context),
+        ),
         const SizedBox(height: AppSpacing.lg),
         ReadingBody(
           blocks: chapter.blocks,
           provisional: provisional,
+          wrapBlock: (index, block) => NarrationHighlight(
+            trackId: narrationId,
+            group: 'block',
+            index: index,
+            child: block,
+          ),
           textSize: ref.watch(readingTextSizeProvider),
           onCitations: (cites, reliability, {passage}) => showCitationSheet(
             context,

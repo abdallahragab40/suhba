@@ -46,6 +46,7 @@ _StoryDto _$StoryDtoFromJson(Map<String, dynamic> json) =>
           'chapters',
           'review',
           'eventIds',
+          'family',
         ],
       );
       final val = _StoryDto(
@@ -86,6 +87,7 @@ _StoryDto _$StoryDtoFromJson(Map<String, dynamic> json) =>
               (v as List<dynamic>?)?.map((e) => e as String).toList() ??
               const <String>[],
         ),
+        family: $checkedConvert('family', (v) => v as bool?),
       );
       return val;
     });
@@ -100,6 +102,7 @@ Map<String, dynamic> _$StoryDtoToJson(_StoryDto instance) => <String, dynamic>{
   'chapters': instance.chapters.map((e) => e.toJson()).toList(),
   'review': instance.review.toJson(),
   'eventIds': instance.eventIds,
+  'family': ?instance.family,
 };
 
 _StorySummaryDto _$StorySummaryDtoFromJson(Map<String, dynamic> json) =>

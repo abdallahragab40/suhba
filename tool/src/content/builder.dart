@@ -79,7 +79,10 @@ BuildResult buildContent(
   outputs['index/stories.json'] = encode(
     StoryIndexDto(
       schemaVersion: outputSchemaVersion,
-      stories: [for (final s in stories) s.toSummary()],
+      stories: [
+        for (final s in stories)
+          if (s.family != true) s.toSummary(),
+      ],
     ).toJson(),
   );
   for (final c in companions) {
@@ -303,7 +306,7 @@ BuildResult buildContent(
       contentVersion: tree.meta!.contentVersion,
       channel: channel,
       companionCount: companions.length,
-      storyCount: stories.length,
+      storyCount: stories.where((s) => s.family != true).length,
       seerahChapterCount: seerahChapterCount,
       seerahTopicCount: seerahTopicCount,
       placeCount: places.length,

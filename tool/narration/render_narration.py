@@ -2,7 +2,7 @@
 """Renders Suhba's narration clips with Google's Gemini text-to-speech.
 
 What is read aloud is the app's own text. For each Companion and each Seerah
-chapter there is a script, content/narration/{companions,seerah}/<id>.tsv, one
+chapter there is a script, content/narration/{companions,seerah,stories}/<id>.tsv, one
 line per unit:
 
     <unit>\t<the same words, fully marked for the voice>
@@ -60,7 +60,8 @@ import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-CONTENT = {'companions': ROOT / 'content/companions', 'seerah': ROOT / 'content/seerah/chapters'}
+CONTENT = {'companions': ROOT / 'content/companions', 'seerah': ROOT / 'content/seerah/chapters',
+           'stories': ROOT / 'content/stories'}
 SCRIPTS = ROOT / 'content/narration'
 SILENT = '-'
 # Chapter blocks that are read; maps, verses (`quranQuote`) and notes on disputes are for the eye.
@@ -106,10 +107,17 @@ def voiced(spoken):
     return re.sub(r'\s+', ' ', re.sub(r'(?:^|\s)-(?=\s|$)', ' ', spoken)).strip()
 
 
+def content_file(kind, item_id):
+    """A story's chapter `<story>.<n>` is in the story's own file."""
+    return CONTENT[kind] / f'{item_id.split(".")[0]}.json'
+
+
 def content_units(kind, item_id):
     """(unit, text as shown) for one Companion or chapter, in reading order."""
-    data = json.loads((CONTENT[kind] / f'{item_id}.json').read_text(encoding='utf-8'))
-    if kind == 'seerah':
+    data = json.loads(content_file(kind, item_id).read_text(encoding='utf-8'))
+    if kind == 'stories':
+        data = next(c for c in data['chapters'] if c['id'] == item_id)
+    if kind != 'companions':
         units = [('title', data['title']['ar'])]
         for i, block in enumerate(data['blocks']):
             if block['type'] in SPOKEN_BLOCKS and 'text' in block:
@@ -143,7 +151,7 @@ def first_difference(a, b):
 def load(only):
     """[(item, unit, shown, spoken)] for every scripted item, plus the problems found.
 
-    An item is `companions/<id>` or `seerah/<id>`; [only] may leave the folder out."""
+    An item is `companions/<id>`, `seerah/<id>` or `stories/<chapter id>`; [only] may leave the folder out."""
     rows, problems = [], []
     paths = sorted(SCRIPTS.glob('*/*.tsv'))
     if only:
@@ -153,7 +161,7 @@ def load(only):
         paths = [p for p in paths if p.stem in only or f'{p.parent.name}/{p.stem}' in only]
     for path in paths:
         kind, item = path.parent.name, f'{path.parent.name}/{path.stem}'
-        if not (CONTENT[kind] / f'{path.stem}.json').exists():
+        if not content_file(kind, path.stem).exists():
             problems.append(f'{item}: no such item in the content')
             continue
         script = read_script(path)
