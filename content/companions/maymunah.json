@@ -268,6 +268,71 @@
       ]
     },
     {
+      "id": "maymunah.at-home",
+      "kind": "withProphet",
+      "title": {
+        "ar": "في بيت النبي ﷺ"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "بات ابن عباس ليلة عند خالته ميمونة، فقام النبي ﷺ يصلّي من الليل، فقام ابن عباس عن يساره، فأخذ بيده فأداره عن يمينه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "763"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأعتقت ميمونة جارية لها ثم أخبرت النبي ﷺ، فقال: أما إنك لو أعطيتها أخوالك كان أعظم لأجرك."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2592"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وشكّ الناس في صيام النبي ﷺ يوم عرفة، فأرسلت إليه ميمونة بلبن وهو واقف في الموقف، فشرب منه والناس ينظرون."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1989"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقُدّم للنبي ﷺ في بيتها ضبّ فرفع يده عنه، فسأله خالد بن الوليد: أحرام هو؟ فقال: لا، ولكن لم يكن بأرض قومي فأجدني أعافه. فأكله خالد."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "5391"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "maymunah.character",
       "kind": "character",
       "title": {
@@ -309,6 +374,35 @@
               "page": "244"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وعزمت امرأة شُفيت من مرضها أن تخرج فتصلّي في بيت المقدس، فقالت لها ميمونة: اجلسي وصلّي في مسجد الرسول ﷺ، وروت لها أن صلاة فيه أفضل من ألف صلاة فيما سواه إلا مسجد الكعبة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1396"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويُروى أنها أبصرت حبة رمان في الأرض فأخذتها وقالت: إن الله لا يحب الفساد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "110"
+            }
+          ]
         }
       ]
     },
@@ -345,6 +439,27 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "245"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونزل في قبرها ابن عباس ويزيد بن الأصم، وهما ابنا أختيها."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "245"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "239"
             }
           ]
         },
@@ -401,6 +516,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن توقير أمهات المؤمنين في حياتهن وبعد موتهن من الأدب الذي علّمه الصحابة."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن نفع الأقارب المحتاجين من أعظم ما يُتقرّب به إلى الله."
           }
         }
       ]
@@ -462,7 +583,8 @@
     "siyar",
     "bukhari",
     "muslim",
-    "quran"
+    "quran",
+    "tabaqat-ibn-sad"
   ],
   "review": {
     "status": "approved",

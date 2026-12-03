@@ -112,6 +112,53 @@
               "page": "397"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعثه النبي ﷺ في حاجة فأبطأ على أمه، فسألته عنها فقال إنها سرّ، فقالت: لا تحدّثنّ بسرّ رسول الله ﷺ أحدًا. فما أخبر به أحدًا بعده."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2482"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6289"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعت جدّته مليكة النبي ﷺ إلى طعام فأكل منه ثم صلّى بهم، فقام أنس إلى حصير قد اسودّ من طول ما استُعمل فنضحه بماء، وصفّ وراءه هو واليتيم، والعجوز من ورائهما."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "380"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومرّ أنس بعد ذلك على صبيان فسلّم عليهم، وقال: كان النبي ﷺ يفعله."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6247"
+            }
+          ]
         }
       ]
     },
@@ -174,6 +221,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ولما أراد أبو بكر أن يبعثه إلى البحرين استشار عمر، فقال: ابعثه، فإنه لبيب كاتب."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "401"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "استعمله أبو بكر على الصدقة، وشهد فتح تستر في خلافة عمر، ثم سكن البصرة، وصلّى بالناس فيها أربعين يومًا بعد موت يزيد بكتاب من ابن الزبير، على ما يذكر الذهبي."
           },
           "reliability": "reported",
@@ -227,6 +289,86 @@
               }
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وخرج جرير بن عبد الله مع أنس بن مالك في سفر فكان يخدمه وهو أكبر منه، لما رأى من صنيع الأنصار برسول الله ﷺ."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2513"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال أبو هريرة إنه ما رأى أحدًا أشبه بصلاة رسول الله ﷺ من أنس، على ما يرويه ثابت البناني."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "400"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان أنس يقول: ما من ليلة إلا وأنا أرى فيها حبيبي، يعني النبي ﷺ، ثم يبكي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "403"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكر أن قومًا يقولون لا يجتمع حبّ علي وعثمان في قلب، فقال: وقد جمع الله حبهما في قلوبنا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "405"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وآذاه الحجاج، فكتب إلى عبد الملك بن مروان يذكر خدمته رسول الله ﷺ، فأمر عبد الملك الحجاج أن يعتذر إليه، على ما يرويه الذهبي عن الأعمش."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "402"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "404"
+            }
+          ]
         }
       ]
     },
@@ -237,6 +379,35 @@
         "ar": "وفاته"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ضعف أنس عن الصوم، فصنع جفنة من ثريد ودعا ثلاثين مسكينًا فأطعمهم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "405"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت أم سليم قد جمعت من عرق النبي ﷺ وشعره في قارورة وجعلته في طيب، فأوصى أنس لما حضرته الوفاة أن يُجعل منه في حنوطه، فجُعل فيه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6281"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -271,6 +442,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن دعوة الصالحين بالبركة أثر يبقى في العمر والولد والمال."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن حفظ السرّ أمانة يُربّى عليها الصغير، كما ربّت أم سليم ابنها."
           }
         }
       ]
@@ -330,11 +507,14 @@
   "references": [
     "siyar",
     "bukhari",
-    "quran"
+    "quran",
+    "muslim"
   ],
   "review": {
     "status": "approved",
-    "editorialFlags": [],
+    "editorialFlags": [
+      "fitnaAdjacent"
+    ],
     "coverage": "sample",
     "authoredBy": "short-profiles-1"
   },

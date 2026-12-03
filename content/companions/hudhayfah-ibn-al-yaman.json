@@ -57,6 +57,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "كان والد حذيفة، واسمه حِسل بن جابر العبسي، قد أصاب دمًا في قومه فهرب إلى المدينة وحالف بني عبد الأشهل، فسمّاه قومه اليمان لحلفه اليمانية، وهم الأنصار، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "362"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "شهد حذيفة أحدًا مع أبيه اليمان، فالتبس اليمان على المسلمين في القتال فقتلوه خطأً، فجعل حذيفة ينادي: أي عباد الله، أبي أبي، فلم ينتهوا حتى قتلوه، فقال: يغفر الله لكم، فما زالت في حذيفة منه بقية خير حتى لقي الله."
           },
           "reliability": "established",
@@ -70,6 +85,21 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "3824"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وتصدّق حذيفة على المسلمين بدية أبيه، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "362"
             }
           ]
         },
@@ -100,6 +130,34 @@
           "type": "paragraph",
           "text": {
             "ar": "في ليلة شديدة البرد من ليالي الأحزاب سأل النبي ﷺ من يأتيه بخبر القوم، فلم يجبه أحد، فقال: قم يا حذيفة فأتنا بخبر القوم، فذهب حتى دخل معسكرهم، ثم رجع إليه بالخبر، كما يروي في صحيح مسلم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1788"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ورأى حذيفة في معسكرهم أبا سفيان يدفئ ظهره بالنار، فوضع سهمًا في قوسه، ثم ذكر أن النبي ﷺ نهاه أن يذعرهم عليه، فتركه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1788"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما رجع أصابه البرد، فألبسه النبي ﷺ من فضل عباءة كان يصلّي فيها، فنام حتى أصبح."
           },
           "reliability": "established",
           "citations": [
@@ -146,6 +204,86 @@
               "hadithNumber": "3743"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأل عمر أصحابه عن الفتن التي تموج موج البحر، فسكتوا وحدّثه حذيفة أن الفتن تُعرض على القلوب، فمن أُشربها نُكتت في قلبه نكتة سوداء، ومن أنكرها نُكتت فيه نكتة بيضاء."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "144"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وناشده عمر: أأنا من المنافقين؟ فقال: لا، ولا أزكّي أحدًا بعدك، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "364"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وصلّى مع النبي ﷺ ذات ليلة فقرأ البقرة والنساء وآل عمران، يقرأ مترسّلًا، إذا مرّ بآية فيها تسبيح سبّح، وإذا مرّ بسؤال سأل، وإذا مرّ بتعوّذ تعوّذ."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "772"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hudhayfah-ibn-al-yaman.the-mushafs",
+      "kind": "contributions",
+      "title": {
+        "ar": "نصيحته في أمر المصاحف"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قدم حذيفة على عثمان زمن فتح إرمينية وأذربيجان، وقد أفزعه اختلاف أهل الشام وأهل العراق في القراءة، فسأله أن يدرك هذه الأمة قبل أن يختلفوا في الكتاب كما اختلف اليهود والنصارى."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4987"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فأرسل عثمان إلى حفصة في الصحف التي عندها، وأمر زيد بن ثابت وثلاثة من قريش فنسخوها في المصاحف، وأرسل إلى كل أفق بمصحف."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4987"
+            }
+          ]
         }
       ]
     },
@@ -180,6 +318,35 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وبعد مدة كتب إليه عمر أن يقدم، وانتظره في الطريق، فلما رآه على الحال التي خرج عليها التزمه وقال: أنت أخي، وأنا أخوك."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "366"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واستسقى بالمدائن فجاءه دهقان بقدح فضة فرماه به، وذكر أنه كان قد نهاه فلم ينته، وأن النبي ﷺ نهى عن الشرب في آنية الذهب والفضة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "5632"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وبقي عليها إلى ما بعد مقتل عثمان، وتوفي بعده بأربعين ليلة، بالمدائن سنة ست وثلاثين."
           },
           "reliability": "reported",
@@ -195,6 +362,21 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "366"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان قد طلب كفنًا، فجاؤوه بحلّة ثمنها ثلاث مئة، فقال: لا، اشتروا لي ثوبين أبيضين."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "369"
             }
           ]
         }
@@ -223,6 +405,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الوفاء بالعهد خلق لازم حتى مع العدو."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن تنبيه ولي الأمر إلى ما يُخشى منه الاختلاف نصيحة تنفع الأمة."
           }
         }
       ]
@@ -307,7 +495,8 @@
   "review": {
     "status": "approved",
     "editorialFlags": [
-      "sensitive"
+      "sensitive",
+      "fitnaAdjacent"
     ],
     "coverage": "sample",
     "authoredBy": "short-profiles-1"

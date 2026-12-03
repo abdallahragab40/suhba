@@ -115,6 +115,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان عامر بن ربيعة رفيقه في الهجرتين إلى الحبشة، فقال إنه لم ير رجلًا قط كان أحسن خلقًا ولا أقلّ خلافًا منه، على ما يرويه ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "87"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ويروي ابن إسحاق عن سعد بن أبي وقاص أن مصعبًا لما أصابه ما أصاب المسلمين من الشدة بعد الهجرة لم يكن قد اعتادها، حتى رآه يتقشّر جلده، وكان أصحابه يحملونه أحيانًا على عواتقهم."
           },
           "reliability": "reported",
@@ -183,6 +198,66 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وجاءه أسيد بن حضير أول الأمر بحربته غاضبًا، فقال له مصعب: أوتجلس فتسمع، فإن رضيت أمرًا قبلته، وإن كرهته كُفّ عنك ما تكره؟ قال: أنصفت، وجلس إليه، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "436"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يأتي الأنصار في دورهم فيدعوهم ويقرأ عليهم القرآن، فيسلم الرجل والرجلان، حتى فشا الإسلام في دورهم إلا قليلًا، على ما يذكر ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "87"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وصلّى بهم الجمعة قبل الهجرة على ما يذكر ابن سعد، وروى قوم من الأنصار أن أول من جمع بهم أسعد بن زرارة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "88"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم رجع إلى مكة مع أهل العقبة الثانية، فبدأ بالنبي ﷺ قبل منزله، وأخبره بسرعة الأنصار إلى الإسلام فسُرّ بذلك. ودعا أمه إلى الإسلام فأبت، وقال لها: يا أمّه، إني لك ناصح، عليك شفيق، على ما يذكر ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "88"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان في ذلك تمهيد للهجرة، فلم يقدم النبي ﷺ المدينة إلا وقد فشا فيها الإسلام، ثم شهد مصعب بدرًا مع المسلمين."
           },
           "reliability": "reported",
@@ -198,6 +273,21 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "145"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويذكر ابن سعد أن لواء المهاجرين يوم بدر كان معه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "89"
             }
           ]
         }
@@ -222,6 +312,21 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "148"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي ابن سعد عن الواقدي أن يده اليمنى قُطعت فأخذ اللواء باليسرى، فقُطعت فضمّه بعضديه إلى صدره، حتى طُعن فوقع."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "89"
             }
           ]
         },
@@ -283,6 +388,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن من الصحابة من مضى قبل أن يرى ثمرة عمله في الدنيا، فأجره عند الله أوفى."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الداعية ينصف من يخالفه ويترك له أن يسمع ثم يختار، كما قال مصعب لأسيد."
           }
         }
       ]

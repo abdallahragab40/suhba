@@ -169,6 +169,27 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "بعد وفاة خديجة قالت خولة بنت حكيم للنبي ﷺ: كأني أراك قد دخلتك خلّة لفقد خديجة، فقال: أجل، كانت أم العيال وربّة البيت. فعرضت أن تخطب عليه، فخطبت عليه سودة، على ما يرويه ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "45"
+            },
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "46"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وهي أول من دخل بها النبي ﷺ بعد خديجة، وانفردت به نحوًا من ثلاث سنين أو أكثر حتى دخل بعائشة، على ما يذكر الذهبي."
           },
           "reliability": "reported",
@@ -285,6 +306,49 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكانت قد خشيت أن يطلّقها النبي ﷺ، فسألته أن يمسكها ويجعل يومها لعائشة ففعل، ونزل قوله تعالى: ﴿فلا جناح عليهما أن يصلحا بينهما صلحا والصلح خير﴾، فيما يرويه الترمذي عن ابن عباس ويصحّحه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3040"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 128
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويُروى أنها قالت له: لا حاجة لي في الرجال، ولكني أحب أن أُبعث في نسائك."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "267"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "268"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكانت امرأة ثقيلة ثبطة، فاستأذنت النبي ﷺ ليلة المزدلفة أن تدفع قبله وقبل حطمة الناس، فأذن لها، وكانت عائشة تتمنى بعد ذلك لو استأذنته كما استأذنته سودة."
           },
           "reliability": "established",
@@ -313,6 +377,70 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "269"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وخرجت لحاجتها بعد ما ضُرب الحجاب فعرفها عمر وكلّمها، فرجعت فذكرت ذلك للنبي ﷺ، فقال: إنه قد أُذن لكنّ أن تخرجن لحاجتكن."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4795"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت تُضحك النبي ﷺ أحيانًا بالشيء؛ قالت له مرة إنه أطال بها الركوع في صلاة الليل حتى أمسكت بأنفها مخافة أن يقطر الدم، فضحك، على ما يرويه إبراهيم النخعي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "268"
+            },
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "44"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وروت أن شاة لهم ماتت فدبغوا جلدها، ثم ما زالوا ينبذون فيه حتى صار قربة بالية."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6686"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي ابن سيرين أنها قالت: حججت واعتمرت، فأنا أقرّ في بيتي كما أمرني الله عز وجل."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "44"
             }
           ]
         }
@@ -364,6 +492,21 @@
               ]
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوصت ببيتها لعائشة، على ما يرويه الواقدي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "131"
+            }
+          ]
         }
       ]
     },
@@ -384,6 +527,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الرخصة لأهل الأعذار من سعة الشريعة، كما أذن النبي ﷺ لسودة أن تدفع من المزدلفة قبل الناس."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الكلمة الطيبة التي تُضحك الأهل من حسن العشرة."
           }
         }
       ]
@@ -480,7 +629,8 @@
     "al-bidaya",
     "bukhari",
     "muslim",
-    "quran"
+    "quran",
+    "tirmidhi"
   ],
   "review": {
     "status": "approved",

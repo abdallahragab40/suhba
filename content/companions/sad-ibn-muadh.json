@@ -96,6 +96,21 @@
               "page": "436"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسألهم سعد لما رجع إليهم عن أمره فيهم، فقالوا: سيدنا وأفضلنا رأيًا. فأقسم ألّا يكلّم رجالهم ولا نساءهم حتى يؤمنوا بالله ورسوله، فما أمسى في دار بني عبد الأشهل رجل ولا امرأة إلا مسلمًا ومسلمة، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "437"
+            }
+          ]
         }
       ]
     },
@@ -128,6 +143,36 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ولما استشار النبي ﷺ الناس قبل بدر قال سعد: فقد آمنا بك وصدّقناك، وشهدنا أن ما جئت به هو الحق، فامض يا رسول الله لما أردت فنحن معك، على ما يذكر ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "615"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأشار يومها أن يُبنى للنبي ﷺ عريش يكون فيه، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "620"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وشهد سعد بدرًا وأحدًا والخندق، على ما يذكر الزهري فيما ينقله الذهبي."
           },
           "reliability": "reported",
@@ -137,6 +182,34 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "281"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولقيه أنس بن النضر يوم أحد وقد انهزم الناس، فقال أنس: أين يا سعد؟ إني أجد ريح الجنة دون أحد، ثم مضى فقُتل."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4048"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما قام النبي ﷺ على المنبر يطلب من يعذره من عبد الله بن أبي، وقد بلغه أذاه في أهله في حديث الإفك، قام سعد فقال: يا رسول الله، أنا والله أعذرك منه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2661"
             }
           ]
         }
@@ -186,6 +259,40 @@
               "hadithNumber": "3043"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان بنو قريظة قد نقضوا عهدهم مع النبي ﷺ والأحزاب حول المدينة، على ما يذكر ابن إسحاق. وكان حكم سعد أن تُقتل المقاتلة منهم، وتُسبى النساء والذرية، وتُقسم الأموال."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "221"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4122"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعا سعد ربه إن كان قد بقي من حرب قريش شيء أن يبقيه له حتى يجاهدهم فيه، وإن كانت الحرب قد وُضعت أن يفجّر جرحه ويجعل موته فيه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4122"
+            }
+          ]
         }
       ]
     },
@@ -223,6 +330,20 @@
               "hadithNumber": "3802"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما حُملت جنازته قال المنافقون: ما أخفّ جنازته! فبلغ ذلك النبي ﷺ فقال: إن الملائكة كانت تحمله، فيما يرويه الترمذي ويصحّحه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3849"
+            }
+          ]
         }
       ]
     },
@@ -258,6 +379,48 @@
               "page": "290"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وحضره النبي ﷺ وأبو بكر وعمر وهو يموت في خيمته في المسجد، وتذكر عائشة أنها كانت تعرف بكاء أبي بكر من بكاء عمر وهي في حجرتها، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "285"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "286"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت تقول إنه ما كان أحد أشدّ فقدًا على المسلمين بعد النبي ﷺ وصاحبيه، أو أحدهما، من سعد بن معاذ."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "295"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "296"
+            }
+          ]
         }
       ]
     },
@@ -278,6 +441,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن العمر يُقاس بالعمل لا بالسنين، فقد مات سعد في نحو السابعة والثلاثين واهتزّ لموته العرش."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن صاحب المكانة يبذلها في نصرة الحق، كما فعل سعد مع قومه ثم يوم بدر."
           }
         }
       ]
@@ -357,7 +526,8 @@
   "references": [
     "siyar",
     "sirat-ibn-hisham",
-    "bukhari"
+    "bukhari",
+    "tirmidhi"
   ],
   "review": {
     "status": "approved",

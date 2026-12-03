@@ -182,6 +182,35 @@
               "hadithNumber": "3085"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان النبي ﷺ في الطريق إلى المدينة يجلس عند بعيره فيضع ركبته، فتضع صفية رجلها على ركبته حتى تركب."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2235"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي ابن المسيّب أنها قدمت وفي أذنيها شيء من ذهب، فوهبت منه لفاطمة ولنساء معها."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "237"
+            }
+          ]
         }
       ]
     },
@@ -192,6 +221,49 @@
         "ar": "حلمها ومكانتها"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "بلغ صفية أن حفصة قالت عنها: بنت يهودي، فبكت، فقال لها النبي ﷺ: إنك لابنة نبي، وإن عمّك لنبي، وإنك لتحت نبي، ففيم تفخر عليك؟ فيما يرويه الترمذي ويصحّحه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3894"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكرت عائشة للنبي ﷺ قِصَر صفية، فقال: لقد قلت كلمة لو مُزجت بماء البحر لمزجته، فيما يرويه أبو داود."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "abu-dawud",
+              "locatorStatus": "complete",
+              "hadithNumber": "4875"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبرك بها جملها في الحج فبكت، فجعل النبي ﷺ يمسح دموعها بيده، على ما يرويه ثابت البناني."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "233"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -239,6 +311,21 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "233"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما حُصر عثمان خرجت لتردّ عنه فرُدّت، فوضعت خشبًا من منزلها إلى منزله تنقل عليه الماء والطعام، على ما يرويه مولاها كنانة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "237"
             }
           ]
         }
@@ -299,6 +386,21 @@
               "page": "238"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوصت بثلث مالها لأخ لها يهودي، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "238"
+            }
+          ]
         }
       ]
     },
@@ -319,6 +421,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن صلة الرحم مع القرابة من غير المسلمين من البر الذي لا ينافي الإيمان."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن المسلم لا يُعيَّر بأهله ولا بخِلقته، ولو بكلمة."
           }
         }
       ]
@@ -379,12 +487,15 @@
     "istiab",
     "bukhari",
     "muslim",
-    "quran"
+    "quran",
+    "tirmidhi",
+    "abu-dawud"
   ],
   "review": {
     "status": "approved",
     "editorialFlags": [
-      "sensitive"
+      "sensitive",
+      "fitnaAdjacent"
     ],
     "coverage": "sample",
     "authoredBy": "ummahat-2"

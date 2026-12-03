@@ -161,6 +161,34 @@
               "hadithNumber": "6416"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ لحفصة: إن عبد الله رجل صالح."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3741"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عند النبي ﷺ فذكر شجرة مثلها كمثل المسلم، فأراد ابن عمر أن يقول هي النخلة، فإذا هو أصغر القوم فسكت، فقال النبي ﷺ: هي النخلة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "72"
+            }
+          ]
         }
       ]
     },
@@ -183,6 +211,44 @@
               "locatorStatus": "complete",
               "volume": 3,
               "page": "213"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يتتبّع كل مكان صلّى فيه النبي ﷺ، حتى إنه كان يصبّ الماء في أصل شجرة نزل تحتها لئلا تيبس، على ما يرويه نافع."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "213"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان إذا قرأ: ﴿ألم يأن للذين آمنوا أن تخشع قلوبهم لذكر الله﴾ بكى حتى يغلبه البكاء، على ما يرويه نافع."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "214"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 57,
+                "ayahFrom": 16
+              }
             }
           ]
         },
@@ -221,6 +287,118 @@
               "page": "214"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكتب إليه رجل أن يكتب له بالعلم كله، فكتب إليه إن العلم كثير، ولكن إن استطاع أن يلقى الله خفيف الظهر من دماء الناس، خميص البطن من أموالهم، كافّ اللسان عن أعراضهم، فليفعل."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "222"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-umar.generosity",
+      "kind": "character",
+      "title": {
+        "ar": "جوده"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "مرّ براعٍ مملوك فقال له: بعني شاة، وقل لسيدك أكلها الذئب. فقال الراعي: فأين الله؟ فبكى ابن عمر، ثم اشتراه وأعتقه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "216"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأعطى أعرابيًّا في طريق مكة حمارًا كان يركبه وعمامته، لأن أباه كان صديقًا لعمر، وذكر أن النبي ﷺ قال: إن من أبرّ البرّ صلة الرجل أهل ودّ أبيه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2552"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي نافع أن ابن عمر ما مات حتى أعتق ألف إنسان أو زاد، وأن معاوية بعث إليه بمئة ألف، فما حال عليه الحول وعنده منها شيء."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "218"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "219"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-umar.the-fitna",
+      "kind": "contributions",
+      "title": {
+        "ar": "اعتزاله القتال"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "أتاه رجلان في فتنة ابن الزبير فقالا: ما يمنعك أن تخرج؟ فقال: يمنعني أن الله حرّم دم أخي."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4514"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وعرض عليه مروان البيعة بعد موت يزيد، فكره أن يدين له الناس ويُقتل في سببه رجل واحد، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "216"
+            }
+          ]
         }
       ]
     },
@@ -231,6 +409,20 @@
         "ar": "وفاته"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "أصاب سنان رمح قدم ابن عمر بمنى، فجاء الحجاج يعوده وقال: لو نعلم من أصابك. فقال: أنت أصبتني، حملت السلاح في يوم لم يكن يُحمل فيه، وأدخلته الحرم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "966"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -277,6 +469,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن التثبّت في الرواية من الورع."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن من السلامة عند الاختلاف أن يكفّ المسلم يده ولسانه عن دماء الناس وأعراضهم."
           }
         }
       ]
@@ -334,11 +532,15 @@
   ],
   "references": [
     "siyar",
-    "bukhari"
+    "bukhari",
+    "quran",
+    "muslim"
   ],
   "review": {
     "status": "approved",
-    "editorialFlags": [],
+    "editorialFlags": [
+      "fitnaAdjacent"
+    ],
     "coverage": "sample",
     "authoredBy": "short-profiles-1"
   },

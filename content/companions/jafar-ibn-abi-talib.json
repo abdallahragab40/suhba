@@ -172,6 +172,48 @@
               "page": "337"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فأخذ النجاشي عودًا من الأرض وقال إن عيسى ما عدا ما قال جعفر هذا العود، وأمّنهم في أرضه وردّ هدايا قريش. قالت أم سلمة: وأقمنا عنده بخير دار، مع خير جار."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "337"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "338"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويُروى عن ابن مسعود أنه لما دخل على النجاشي لم يسجد له، فسُئل عن ذلك فقال: إنا لا نسجد إلا لله."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "206"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "207"
+            }
+          ]
         }
       ]
     },
@@ -193,6 +235,54 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "3136"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان بعض الناس يقولون لأهل السفينة: سبقناكم بالهجرة. فذكرت أسماء بنت عميس ذلك للنبي ﷺ، فأخبرها أن لأولئك هجرة واحدة، ولهم أهل السفينة هجرتين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4230"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4231"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الشعبي أن النبي ﷺ التزمه وقبّل بين عينيه، وقال إنه لا يدري بأيهما يفرح: بقدوم جعفر أم بفتح خيبر، وهو خبر مرسل."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "213"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واختصم جعفر وعلي وزيد بن حارثة في كفالة ابنة حمزة، فقال جعفر: ابنة عمي، وخالتها تحتي. فقضى بها النبي ﷺ لخالتها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4251"
             }
           ]
         },
@@ -228,6 +318,26 @@
               "hadithNumber": "5432"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان أبو هريرة يقول إنه ما ركب المطايا بعد رسول الله ﷺ أفضل من جعفر، فيما يرويه الترمذي ويصحّحه، ويفسّره الذهبي بالجود والكرم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3764"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "217"
+            }
+          ]
         }
       ]
     },
@@ -260,6 +370,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ويروي ابن إسحاق عمّن حضر أنه نزل عن فرس له شقراء وقاتل وهو يقول: يا حبّذا الجنة واقترابها. ويذكر ابن هشام أن يمينه قُطعت فأخذ اللواء بشماله، فقُطعت فاحتضنه بعضديه حتى قُتل، فأثابه الله بذلك جناحين في الجنة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "378"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان ذلك في جمادى الأولى سنة ثمان، وكان أسنّ من علي بعشر سنين، على ما يذكر ابن حجر."
           },
           "reliability": "reported",
@@ -285,6 +410,35 @@
               "hadithNumber": "3709"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاء النبي ﷺ إلى بيته فدعا بأبنائه فشمّهم وذرفت عيناه، فقالت أسماء: أبلغك عن جعفر شيء؟ قال: نعم، قُتل اليوم، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "211"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: اصنعوا لآل جعفر طعامًا، فإنه قد أتاهم أمر شغلهم، فيما يرويه أبو داود."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "abu-dawud",
+              "locatorStatus": "complete",
+              "hadithNumber": "3132"
+            }
+          ]
         }
       ]
     },
@@ -305,6 +459,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الإحسان إلى المساكين من أخصّ صفات من أشبه النبي ﷺ خلقًا."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن من السنة أن يُصنع الطعام لأهل الميت، ولا يُثقَل عليهم في مصيبتهم."
           }
         }
       ]
@@ -386,7 +546,9 @@
     "isabah",
     "sirat-ibn-hisham",
     "siyar",
-    "bukhari"
+    "bukhari",
+    "tirmidhi",
+    "abu-dawud"
   ],
   "review": {
     "status": "approved",

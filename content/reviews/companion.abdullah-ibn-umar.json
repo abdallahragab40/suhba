@@ -3,8 +3,8 @@
   "kind": "companion",
   "id": "abdullah-ibn-umar",
   "reviewerId": "suhba-editorial",
-  "approvedAt": "2026-11-23",
-  "contentHash": "4f3d088db5b48788c55d0278ca3f6974c77669406bbee01051ae19b9cd85251c",
+  "approvedAt": "2026-12-03",
+  "contentHash": "4fa49947572a096eedf93c7c2b12a16a9efe41aa9d63711b7d2a00b55d7eb06b",
   "checklist": {
     "sourcesMatch": true,
     "gradingsCorrect": true,
@@ -14,5 +14,5 @@
     "fitnaSignOff": true,
     "sensitiveSignOff": true
   },
-  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: death modelled as a disputed 73-74 range as the text states; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar."
+  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: death modelled as a disputed 73-74 range as the text states; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar. Re-approved 2026-12-03 after the profile was made longer: the earlier paragraphs are unchanged. Each new paragraph was written from, and compared with, the hadith text or the book page it cites (digital texts: hadith-api and OpenITI). Chains of transmission were not examined beyond the gradings the cited books state. Text written and checked by Claude, an AI model; read and approved by the app's owner. This is an editorial review, not the approval of a qualified scholar."
 }

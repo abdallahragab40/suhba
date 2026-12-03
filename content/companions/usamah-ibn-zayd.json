@@ -98,6 +98,40 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وأراد النبي ﷺ أن يمسح أنفه وهو صغير، فقالت عائشة: دعني حتى أكون أنا الذي أفعل. فقال: يا عائشة، أحبّيه فإني أحبّه، فيما يرويه الترمذي ويحسّنه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3818"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان أسامة شديد السواد وأبوه أبيض، فدخل رجل ممن يعرف الشبه، وهما مضطجعان، فنظر إلى أقدامهما فقال: إن هذه الأقدام بعضها من بعض، فسُرّ بذلك النبي ﷺ."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3731"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "498"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان النبي ﷺ يأخذه والحسن بن علي فيقول: اللهم أحبّهما فإني أحبّهما."
           },
           "reliability": "established",
@@ -120,6 +154,58 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "3475"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأردفه النبي ﷺ وراءه على حمار يعود سعد بن عبادة، وأردفه في حجته من عرفة إلى المزدلفة، ودخل معه الكعبة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4566"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1544"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "468"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واستشاره النبي ﷺ في أهله لما تأخّر الوحي في حديث الإفك، فقال: أهلك يا رسول الله، ولا نعلم والله إلا خيرًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2661"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأشار النبي ﷺ على فاطمة بنت قيس أن تنكحه فكرهته، ثم أشار به ثانية فنكحته، فجعل الله فيه خيرًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1480"
             }
           ]
         }
@@ -172,6 +258,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ولما اشتد المرض بالنبي ﷺ دخل عليه أسامة وهو لا يتكلم من شدة ما به، فجعل يضع يديه عليه ويرفعهما، قال أسامة: فأعرف أنه يدعو لي، فيما يرويه الترمذي ويحسّنه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3817"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ويذكر الذهبي وابن حجر أن النبي ﷺ أمّره على جيش لغزو الشام فيه كبار الصحابة، فلم يسر حتى توفي النبي ﷺ، فبادر أبو بكر بإنفاذه، وكان عمر يجلّه ويفضّله في العطاء على ابنه عبد الله."
           },
           "reliability": "reported",
@@ -189,6 +289,35 @@
               "page": "49"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأل ابن عمر أباه لم فضّل أسامة عليه في العطاء، فقال إن زيدًا كان أحبّ إلى رسول الله ﷺ من أبيك، وكان أسامة أحبّ إليه منك، فآثرت حبّ رسول الله ﷺ على حبّي، فيما يرويه الترمذي ويحسّنه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3813"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويُروى أن عمر لم يكن يلقاه إلا قال: السلام عليك أيها الأمير، توفي رسول الله ﷺ وأنت عليّ أمير."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "501"
+            }
+          ]
         }
       ]
     },
@@ -199,6 +328,56 @@
         "ar": "وفاته"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعث أسامة إلى علي يعتذر عن القتال معه، ويقول: لو كنت في شدق الأسد لأحببت أن أكون معك فيه، ولكن هذا أمر لم أره."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "7110"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويذكر الذهبي أنه انتفع بما قاله له النبي ﷺ في «لا إله إلا الله»، فكفّ يده ولزم منزله."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "500"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "501"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يصوم الاثنين والخميس في السفر وقد كبر، اقتداءً بالنبي ﷺ، على ما يرويه الذهبي عن مولاه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "506"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -245,6 +424,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الكفاءة تُقدَّم ولو مع صغر السن."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الموعظة تنفع صاحبها بعد سنين، فقد كفّ أسامة يده في الفتنة بما تعلّمه في شبابه."
           }
         }
       ]
@@ -310,11 +495,15 @@
     "siyar",
     "isabah",
     "istiab",
-    "bukhari"
+    "bukhari",
+    "tirmidhi",
+    "muslim"
   ],
   "review": {
     "status": "approved",
-    "editorialFlags": [],
+    "editorialFlags": [
+      "fitnaAdjacent"
+    ],
     "coverage": "sample",
     "authoredBy": "short-profiles-1"
   },
