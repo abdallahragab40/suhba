@@ -15,8 +15,11 @@ import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/result/failure.dart';
 import 'package:suhba/features/bookmarks/domain/bookmark.dart';
 import 'package:suhba/features/bookmarks/presentation/bookmark_providers.dart';
+import 'package:suhba/features/films/presentation/film.dart';
+import 'package:suhba/features/films/presentation/film_view.dart';
 import 'package:suhba/features/narration/domain/narration.dart';
 import 'package:suhba/features/narration/presentation/narration_button.dart';
+import 'package:suhba/features/narration/presentation/narration_controller.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/passage_contents.dart';
 import 'package:suhba/features/reading_progress/presentation/progress_providers.dart';
@@ -102,6 +105,8 @@ class _Chapter extends ConsumerWidget {
     final next = index < s.chapters.length - 1 ? s.chapters[index + 1] : null;
     final citations = [for (final b in chapter.blocks) ...b.allCitations];
     final narrationId = NarrationTrack.chapterId(chapter.id);
+    final track = ref.watch(narrationIndexProvider).value?[narrationId];
+    final film = films[narrationId];
 
     void open(StoryChapter c) => context.replace(AppRoutes.chapter(s.id, c.id));
 
@@ -157,11 +162,23 @@ class _Chapter extends ConsumerWidget {
             style: Theme.of(context).textTheme.headlineMedium,
           ),
         ),
-        NarrationButton(
-          trackId: narrationId,
-          title: chapter.title.of(context),
-          subtitle: s.title.of(context),
-        ),
+        if (track != null && film != null)
+          FilmView(
+            track: track,
+            film: film,
+            title: chapter.title.of(context),
+            subtitle: s.title.of(context),
+            lines: {
+              for (final (i, block) in chapter.blocks.indexed)
+                'block.$i': readableProse([block]).join(' '),
+            },
+          )
+        else
+          NarrationButton(
+            trackId: narrationId,
+            title: chapter.title.of(context),
+            subtitle: s.title.of(context),
+          ),
         const SizedBox(height: AppSpacing.lg),
         ReadingBody(
           blocks: chapter.blocks,
@@ -170,6 +187,7 @@ class _Chapter extends ConsumerWidget {
             trackId: narrationId,
             group: 'block',
             index: index,
+            follow: film == null,
             child: block,
           ),
           textSize: ref.watch(readingTextSizeProvider),

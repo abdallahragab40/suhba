@@ -824,5 +824,8 @@
   "narrationPosition": "Position",
   "narrationVoiceNote": "A recorded, generated voice; it does not read Qur'an verses",
   "aboutCreditVoiceTitle": "Voice",
-  "aboutCreditVoiceBody": "A generated voice, recorded in advance with Google Gemini and kept inside the app. It reads the app's own text, and never Qur'an verses."
+  "aboutCreditVoiceBody": "A generated voice, recorded in advance with Google Gemini and kept inside the app. It reads the app's own text, and never Qur'an verses.",
+  "filmWatch": "Watch the story",
+  "filmFullScreen": "Full screen",
+  "filmClose": "Leave full screen"
 }

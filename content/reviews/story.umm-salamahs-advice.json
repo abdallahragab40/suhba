@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "story",
+  "id": "umm-salamahs-advice",
+  "reviewerId": "suhba-editorial",
+  "approvedAt": "2026-12-03",
+  "contentHash": "188e1ab5fe0b8576faef67e67719e113badc265b11d449e495829cb9ad15d342",
+  "checklist": {
+    "sourcesMatch": true,
+    "gradingsCorrect": true,
+    "noEmbellishment": true,
+    "reliabilityCorrect": true,
+    "honorificsCorrect": true,
+    "fitnaSignOff": true,
+    "sensitiveSignOff": true
+  },
+  "notes": "Told for children aged about 7-12 with a parent, from the hadiths cited. Read and approved by the app's owner on 2026-12-03. Editorial review done by Claude, an AI model, for the app's editors: each sentence compared with the cited hadith text in content/hadith; nothing added to the report except short word explanations, the lesson and the question to talk about. This is not the approval of a qualified scholar."
+}

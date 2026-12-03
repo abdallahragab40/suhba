@@ -84,6 +84,7 @@ class NarrationHighlight extends ConsumerWidget {
     required this.group,
     required this.index,
     required this.child,
+    this.follow = true,
     super.key,
   });
 
@@ -91,6 +92,9 @@ class NarrationHighlight extends ConsumerWidget {
   final String group;
   final int index;
   final Widget child;
+
+  /// Whether the page scrolls along; not under a film, which it would hide.
+  final bool follow;
 
   /// Brings the line into view if it is just below what is on screen. A
   /// reader who has moved elsewhere in the text is left there.
@@ -120,7 +124,7 @@ class NarrationHighlight extends ConsumerWidget {
       (now) => now?.track.id == trackId && now!.part.reads(group, index),
     );
     ref.listen(reading, (_, now) {
-      if (now) _follow(context);
+      if (now && follow) _follow(context);
     });
     final color = SuhbaColors.of(context).verseSurface;
     return Stack(

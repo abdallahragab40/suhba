@@ -3223,5 +3223,11 @@
   "aboutCreditVoiceTitle": "القراءة الصوتية",
   "@aboutCreditVoiceTitle": {"description": "About, credits: heading for the recorded voice."},
   "aboutCreditVoiceBody": "صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.",
-  "@aboutCreditVoiceBody": {"description": "About, credits: what the recorded voice is, and that it does not read Qur'an verses."}
+  "@aboutCreditVoiceBody": {"description": "About, credits: what the recorded voice is, and that it does not read Qur'an verses."},
+  "filmWatch": "شاهد الحكاية",
+  "@filmWatch": {"description": "Plays the animated film of a story."},
+  "filmFullScreen": "ملء الشاشة",
+  "@filmFullScreen": {"description": "Opens the film on the whole screen."},
+  "filmClose": "أغلق ملء الشاشة",
+  "@filmClose": {"description": "Leaves the full screen film."}
 }

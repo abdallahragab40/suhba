@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "in-the-cave",
+  "family": true,
+  "title": {
+    "ar": "في الغار"
+  },
+  "synopsis": {
+    "ar": "ثلاث ليالٍ في غار ثور، وكلمة قالها النبي ﷺ لصاحبه."
+  },
+  "companionIds": [
+    "abu-bakr"
+  ],
+  "readingMinutes": 1,
+  "review": {
+    "status": "approved",
+    "authoredBy": "family-tales-1",
+    "coverage": "complete"
+  },
+  "chapters": [
+    {
+      "id": "in-the-cave.1",
+      "title": {
+        "ar": "في الغار"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "في الهجرة إلى المدينة أقام النبي ﷺ وأبو بكر ثلاث ليالٍ في غار في جبل ثور."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3905"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عبد الله بن أبي بكر شابًّا فطنًا، يسمع ما تقوله قريش في النهار، ثم يأتيهما بالخبر حين يُظلم الليل."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3905"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عامر بن فهيرة يرعى الغنم، ويأتيهما باللبن كل ليلة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3905"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وفي الغار قال أبو بكر للنبي ﷺ: لو أن أحدهم نظر تحت قدميه لأبصرنا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3653"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقال النبي ﷺ: «ما ظنّك يا أبا بكر باثنين الله ثالثهما؟»"
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3653"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "إذا خفت فتذكّر أن الله يراك ويسمعك."
+          },
+          "basedOn": [
+            "in-the-cave.1"
+          ]
+        }
+      ]
+    }
+  ]
+}

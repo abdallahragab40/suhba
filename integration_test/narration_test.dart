@@ -52,7 +52,11 @@ void main() {
       }
 
       final tracks = await container.read(narrationIndexProvider.future);
-      final kinds = {for (final id in tracks.keys) id.split('/').first: id};
+      final kinds = {
+        for (final id in tracks.keys)
+          // A story is played by its film instead.
+          if (!id.startsWith('stories/')) id.split('/').first: id,
+      };
       NarrationState? now() => container.read(narrationProvider);
 
       for (final MapEntry(key: kind, value: id) in kinds.entries) {

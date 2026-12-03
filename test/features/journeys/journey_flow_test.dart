@@ -191,6 +191,7 @@ void main() {
         'moments-and-lessons': 10,
         'seerah-in-thirty-steps': 30,
         'start-here': 5,
+        'family-tales': 8,
       },
     );
     final actions = app.container.read(journeyActionsProvider);
@@ -237,9 +238,9 @@ void main() {
     final repo = app.container.read(journeyRepositoryProvider);
     expect(
       (await repo.steps()).where((s) => s.completedAt != null),
-      hasLength(59),
+      hasLength(67),
     );
-    expect(await repo.enrollments(), hasLength(4));
+    expect(await repo.enrollments(), hasLength(5));
   });
 
   testApp(

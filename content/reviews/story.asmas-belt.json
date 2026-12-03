@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "story",
+  "id": "asmas-belt",
+  "reviewerId": "suhba-editorial",
+  "approvedAt": "2026-12-03",
+  "contentHash": "5a215cba6e7581d33a51b2b5b9bfc69271bb4d4c8fe44398ee140d8cea4ae909",
+  "checklist": {
+    "sourcesMatch": true,
+    "gradingsCorrect": true,
+    "noEmbellishment": true,
+    "reliabilityCorrect": true,
+    "honorificsCorrect": true,
+    "fitnaSignOff": true,
+    "sensitiveSignOff": true
+  },
+  "notes": "Told for children aged about 7-12 with a parent, from the hadiths cited. Read and approved by the app's owner on 2026-12-03. Editorial review done by Claude, an AI model, for the app's editors: each sentence compared with the cited hadith text in content/hadith; nothing added to the report except short word explanations, the lesson and the question to talk about. This is not the approval of a qualified scholar."
+}

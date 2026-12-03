@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "cup-of-milk",
+  "family": true,
+  "title": {
+    "ar": "قدح اللبن"
+  },
+  "synopsis": {
+    "ar": "قدح واحد من اللبن شرب منه الجميع."
+  },
+  "companionIds": [
+    "abu-hurayrah"
+  ],
+  "readingMinutes": 1,
+  "review": {
+    "status": "approved",
+    "authoredBy": "family-tales-1",
+    "coverage": "complete"
+  },
+  "chapters": [
+    {
+      "id": "cup-of-milk.1",
+      "title": {
+        "ar": "قدح اللبن"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "جاع أبو هريرة يومًا، فقعد على الطريق الذي يمرّ منه الناس."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6452"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فمرّ به النبي ﷺ، فتبسّم حين رآه، وعرف ما في نفسه، فقال له: «الحَقْ». فتبعه أبو هريرة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6452"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ووجد النبي ﷺ في بيته قدحًا من لبن أُهدي إليه، فأمر أبا هريرة أن يدعو أهل الصُّفّة. وهم أضياف الإسلام، لا أهل لهم يأوون إليهم ولا مال."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6452"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فجاؤوا وجلسوا. وأخذ أبو هريرة يعطي القدح للرجل فيشرب حتى يَروى، ثم يعطيه للذي بعده، حتى شربوا كلهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6452"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فتبسّم النبي ﷺ وقال لأبي هريرة: «بقيتُ أنا وأنت»، ثم قال: «اقعد فاشرب». فشرب، وما زال يقول له: «اشرب»، حتى قال: لا والذي بعثك بالحق، ما أجد له مسلكًا. أي إنه شبع."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6452"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم أخذ النبي ﷺ القدح، فحمد الله وسمّى، وشرب ما بقي."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6452"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "كان النبي ﷺ آخر من شرب."
+          },
+          "basedOn": [
+            "cup-of-milk.1"
+          ]
+        }
+      ]
+    }
+  ]
+}
