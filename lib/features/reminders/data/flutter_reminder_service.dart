@@ -6,14 +6,14 @@ import 'package:suhba/features/reminders/domain/reminder_time.dart';
 import 'package:timezone/data/latest.dart' as tz_data;
 import 'package:timezone/timezone.dart' as tz;
 
-/// Whether this platform has the daily reminder: Android only, by design
-/// while the iOS release is on hold. Where it has none, the reminder's
-/// entries are not shown at all.
+/// Whether this platform has the daily reminder: Android and iOS. Where it
+/// has none, the reminder's entries are not shown at all.
 bool get remindersOnThisPlatform =>
-    !kIsWeb && defaultTargetPlatform == TargetPlatform.android;
+    !kIsWeb &&
+    (defaultTargetPlatform == TargetPlatform.android ||
+        defaultTargetPlatform == TargetPlatform.iOS);
 
-/// Android only while the iOS release is on hold. Initialization never asks for
-/// permission. One stable ID replaces a previous time instead of adding alarms.
+/// Initialization never asks for permission. One stable ID replaces a previous time instead of adding alarms.
 class FlutterReminderService implements ReminderService {
   FlutterReminderService({
     FlutterLocalNotificationsPlugin? plugin,
@@ -42,6 +42,12 @@ class FlutterReminderService implements ReminderService {
         AndroidFlutterLocalNotificationsPlugin
       >()!;
 
+  /// Null on Android.
+  IOSFlutterLocalNotificationsPlugin? get _ios => _plugin
+      .resolvePlatformSpecificImplementation<
+        IOSFlutterLocalNotificationsPlugin
+      >();
+
   @override
   Future<void> initialize(void Function() onTap) async {
     _onTap = onTap;
@@ -49,12 +55,19 @@ class FlutterReminderService implements ReminderService {
     final initialized = await _plugin.initialize(
       settings: const InitializationSettings(
         android: AndroidInitializationSettings('ic_stat_suhba'),
+        iOS: DarwinInitializationSettings(
+          requestAlertPermission: false,
+          requestBadgePermission: false,
+          requestSoundPermission: false,
+        ),
       ),
       onDidReceiveNotificationResponse: (response) {
         if (response.payload == payload) _onTap?.call();
       },
     );
-    if (initialized != true) {
+    // On iOS the answer is whether permission was asked for and given here,
+    // and it never is.
+    if (_ios == null && initialized != true) {
       throw StateError('Could not initialize notifications');
     }
     _initialized = true;
@@ -67,9 +80,11 @@ class FlutterReminderService implements ReminderService {
 
   @override
   Future<bool> permissionGranted() async {
-    if (!supported || await _android.areNotificationsEnabled() != true) {
-      return false;
+    if (!supported) return false;
+    if (_ios case final ios?) {
+      return (await ios.checkPermissions())?.isEnabled ?? false;
     }
+    if (await _android.areNotificationsEnabled() != true) return false;
     final channels = await _android.getNotificationChannels();
     final channel = channels?.where((c) => c.id == channelId).firstOrNull;
     return channel == null || channel.importance != Importance.none;
@@ -78,13 +93,21 @@ class FlutterReminderService implements ReminderService {
   @override
   Future<bool> requestPermission() async {
     if (!supported) return false;
+    if (_ios case final ios?) {
+      // The system asks once; after a refusal this returns at once, refused.
+      return await ios.requestPermissions(alert: true, sound: true) ?? false;
+    }
     await _android.requestNotificationsPermission();
     return permissionGranted();
   }
 
   @override
   Future<void> openSettings() async {
-    if (await _android.openAppNotificationSettings() != true) {
+    final opened = await switch (_ios) {
+      final ios? => ios.openAppNotificationSettings(),
+      null => _android.openAppNotificationSettings(),
+    };
+    if (opened != true) {
       throw StateError('Could not open notification settings');
     }
   }
