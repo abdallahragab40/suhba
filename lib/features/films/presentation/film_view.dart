@@ -9,30 +9,45 @@ import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/features/films/presentation/film.dart';
 import 'package:suhba/features/narration/domain/narration.dart';
+import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/narration/presentation/narration_controller.dart';
 
-/// The film of a recording, played with it: the sound, the place and the
-/// speed are the player's own. Shown only for a track that has a film.
-class FilmView extends ConsumerWidget {
-  const FilmView({
-    required this.track,
-    required this.film,
+/// Plays a recording: as its film if it has one, else with the listen button.
+class WatchOrListen extends ConsumerWidget {
+  const WatchOrListen({
+    required this.trackId,
     required this.title,
     required this.subtitle,
     required this.lines,
     super.key,
   });
 
-  final NarrationTrack track;
-  final Film film;
+  final String trackId;
   final String title;
   final String subtitle;
 
-  /// The text of each line, by [NarrationPart.unit]: the captions.
+  /// The text of each line, by [NarrationPart.unit]: the film's captions.
   final Map<String, String> lines;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) => Padding(
+  Widget build(BuildContext context, WidgetRef ref) {
+    final track = ref.watch(narrationIndexProvider).value?[trackId];
+    final film = films[trackId];
+    return track == null || film == null
+        ? NarrationButton(trackId: trackId, title: title, subtitle: subtitle)
+        : _FilmView(this, track, film);
+  }
+}
+
+/// The film on its page. The sound, the place and the speed are the player's.
+class _FilmView extends StatelessWidget {
+  const _FilmView(this.of, this.track, this.film);
+  final WatchOrListen of;
+  final NarrationTrack track;
+  final Film film;
+
+  @override
+  Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.only(top: AppSpacing.sm),
     child: ClipRRect(
       borderRadius: const BorderRadius.all(AppRadii.md),
@@ -63,7 +78,7 @@ class FilmView extends ConsumerWidget {
 /// so it fills the phone even when its rotation is locked.
 class _FilmPage extends ConsumerStatefulWidget {
   const _FilmPage({required this.view});
-  final FilmView view;
+  final _FilmView view;
 
   @override
   ConsumerState<_FilmPage> createState() => _FilmPageState();
@@ -88,7 +103,7 @@ class _FilmPageState extends ConsumerState<_FilmPage> {
     final track = widget.view.track;
     if (now?.track.id != track.id) return null;
     final at = track.partAt(now!.position);
-    final text = widget.view.lines[track.parts[at].unit];
+    final text = widget.view.of.lines[track.parts[at].unit];
     if (text == null) return null;
     final from = track.parts[at].start;
     final to = at + 1 < track.parts.length
@@ -196,7 +211,7 @@ class _FilmButton extends StatelessWidget {
 /// The moving picture; a tap plays and pauses.
 class _FilmScreen extends ConsumerStatefulWidget {
   const _FilmScreen({required this.view, this.keepsAwake = false});
-  final FilmView view;
+  final _FilmView view;
 
   /// The film on the page does this; it outlives the full screen.
   final bool keepsAwake;
@@ -281,8 +296,8 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
     final failed = AppLocalizations.of(context).narrationFailed;
     final started = await controller.start(
       widget.view.track,
-      title: widget.view.title,
-      subtitle: widget.view.subtitle,
+      title: widget.view.of.title,
+      subtitle: widget.view.of.subtitle,
     );
     if (!started) messenger.showSnackBar(SnackBar(content: Text(failed)));
   }

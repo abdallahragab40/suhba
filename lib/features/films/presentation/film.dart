@@ -7,6 +7,7 @@ import 'package:suhba/features/narration/domain/narration.dart';
 part 'people.dart';
 part 'scenes.dart';
 part 'story_scenes.dart';
+part 'summary_scenes.dart';
 part 'things.dart';
 
 /// An animated film of a recorded track, drawn in code: a picture for each
@@ -127,23 +128,88 @@ Film _tale(String title, Map<String, Scene> scenes) => Film(
   },
 );
 
+/// A Companion's summary. [meets] is the forefather shared with the Prophet ﷺ.
+Film _summary(
+  String name, {
+  required String short,
+  required String meets,
+  required List<Scene> scenes,
+}) => Film(
+  opening: home(says: 'جدّي، احكِ لنا عن $name!'),
+  scenes: {
+    'name': title(name),
+    'summary': home(grandfather: false),
+    'overview.0': tree(root: meets, right: short, left: 'النبي ﷺ'),
+    for (final (i, scene) in scenes.indexed) 'overview.${i + 1}': scene,
+  },
+);
+
 /// The films in the app, by [NarrationTrack.id].
 final films = <String, Film>{
-  'companions/abu-bakr': Film(
-    opening: home(says: 'جدّي، احكِ لنا عن أبي بكر الصدّيق!'),
-    scenes: {
-      'name': title('أبو بكر الصدّيق'),
-      'summary': home(grandfather: false),
-      'overview.0': tree(
-        root: 'مُرّة بن كعب',
-        right: 'أبو بكر',
-        left: 'النبي ﷺ',
-      ),
-      'overview.1': makkah,
-      'overview.2': cave,
-      'overview.3': mosque,
-      'overview.4': quran,
-    },
+  'companions/abu-bakr': _summary(
+    'أبو بكر الصدّيق',
+    short: 'أبو بكر',
+    meets: 'مُرّة بن كعب',
+    scenes: [makkah, cave, mosque, quran],
+  ),
+  'companions/umar': _summary(
+    'عمر بن الخطاب',
+    short: 'عمر',
+    meets: 'كعب بن لؤي',
+    scenes: [makkah, road(), room(_sheets), drought],
+  ),
+  'companions/uthman': _summary(
+    'عثمان بن عفان',
+    short: 'عثمان',
+    meets: 'عبد مناف',
+    scenes: [makkah, room(_care, night: true), room(_washing), mosque],
+  ),
+  'companions/ali': _summary(
+    'علي بن أبي طالب',
+    short: 'علي',
+    meets: 'عبد المطلب',
+    scenes: [makkah, lane(joined: true), mosque, room(_patched)],
+  ),
+  'companions/talha': _summary(
+    'طلحة بن عبيد الله',
+    short: 'طلحة',
+    meets: 'مُرّة بن كعب',
+    scenes: [makkah, desert(_underArrows), tenLamps, room(_given)],
+  ),
+  'companions/zubayr': _summary(
+    'الزبير بن العوام',
+    short: 'الزبير',
+    meets: 'قُصيّ بن كلاب',
+    scenes: [makkah, desert(_yellowTurban), tenLamps, room(_shield)],
+  ),
+  'companions/abd-al-rahman-ibn-awf': _summary(
+    'عبد الرحمن بن عوف',
+    short: 'عبد الرحمن',
+    meets: 'كلاب بن مُرّة',
+    scenes: [
+      makkah,
+      room(_agreement),
+      desert(_rows, dawn: true),
+      room(_nothing, door: true),
+    ],
+  ),
+  'companions/sad-ibn-abi-waqqas': _summary(
+    'سعد بن أبي وقاص',
+    short: 'سعد',
+    meets: 'كلاب بن مُرّة',
+    scenes: [makkah, desert(_firstArrow), nightWatch, room(_bracelets)],
+  ),
+  'companions/said-ibn-zayd': _summary(
+    'سعيد بن زيد',
+    short: 'سعيد',
+    meets: 'كعب بن لؤي',
+    scenes: [makkah, desert(_shield), road(away: true), city],
+  ),
+  'companions/abu-ubaydah': _summary(
+    'أبو عبيدة بن الجراح',
+    short: 'أبو عبيدة',
+    meets: 'فِهر بن مالك',
+    scenes: [makkah, road(away: true), shelter, room(_given)],
   ),
   'stories/little-bird.1': _tale('طائر أبي عمير', {
     'block.0': lane(),

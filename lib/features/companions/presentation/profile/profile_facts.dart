@@ -9,6 +9,7 @@ import 'package:suhba/core/design_system/widgets/reliability_badge.dart';
 import 'package:suhba/core/domain/reliability.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/features/films/presentation/film.dart';
 import 'package:suhba/features/narration/domain/narration.dart';
 import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/sources/presentation/citation_sheet.dart';
@@ -69,6 +70,7 @@ class ProfileFacts extends StatelessWidget {
             trackId: NarrationTrack.companionId(c.id),
             group: 'overview',
             index: index,
+            follow: !films.containsKey(NarrationTrack.companionId(c.id)),
             child: _OverviewLine(
               fact: f,
               provisional: provisional,

@@ -15,8 +15,8 @@ import '../../helpers/content_bundle.dart';
 import '../../helpers/fake_narration_player.dart';
 
 final _index = jsonEncode({
-  'companions/abu-bakr': {
-    'file': 'companions_abu-bakr.m4a',
+  'companions/bilal': {
+    'file': 'companions_bilal.m4a',
     'seconds': 60,
     'parts': [
       {'unit': 'name', 'start': 0.0},
@@ -73,7 +73,7 @@ void main() {
     NarrationController controller() =>
         container.read(narrationProvider.notifier);
     Future<bool> start() =>
-        controller().start(track, title: 'أبو بكر', subtitle: 'في سطور');
+        controller().start(track, title: 'بلال', subtitle: 'في سطور');
 
     test('reopens a track where it was left', () async {
       await start();
@@ -82,7 +82,7 @@ void main() {
       expect(container.read(narrationProvider), isNull);
 
       await start();
-      expect(player.calls, contains('load companions/abu-bakr at 31'));
+      expect(player.calls, contains('load companions/bilal at 31'));
       expect(container.read(narrationProvider)?.playing, isTrue);
     });
 
@@ -95,8 +95,8 @@ void main() {
 
       await start();
       expect(player.calls.where((c) => c.startsWith('load')), [
-        'load companions/abu-bakr at 0',
-        'load companions/abu-bakr at 0',
+        'load companions/bilal at 0',
+        'load companions/bilal at 0',
       ]);
     });
 
@@ -107,7 +107,7 @@ void main() {
         ..tell(PlayerStatus.stopped, Duration.zero);
       expect(container.read(narrationProvider), isNull);
       await start();
-      expect(player.calls, contains('load companions/abu-bakr at 12'));
+      expect(player.calls, contains('load companions/bilal at 12'));
     });
 
     test('remembers the speed', () async {
@@ -136,7 +136,7 @@ void main() {
     final bundle = MemoryAssetBundle.builtContent();
     bundle.files['assets/narration/index.json'] = _index;
     await AppUnderTest(
-      location: AppRoutes.companion('abu-bakr'),
+      location: AppRoutes.companion('bilal'),
       bundle: bundle,
       overrides: [narrationPlayerProvider.overrideWithValue(player)],
     ).pump(tester);

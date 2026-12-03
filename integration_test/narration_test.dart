@@ -12,6 +12,7 @@ import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/database/app_database.dart';
 import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/storage/settings_store.dart';
+import 'package:suhba/features/films/presentation/film.dart';
 import 'package:suhba/features/narration/data/device_narration_player.dart';
 import 'package:suhba/features/narration/presentation/narration_controller.dart';
 import 'package:suhba/features/welcome/presentation/welcome_controller.dart';
@@ -52,24 +53,20 @@ void main() {
       }
 
       final tracks = await container.read(narrationIndexProvider.future);
-      final kinds = {
-        for (final id in tracks.keys)
-          // A story is played by its film instead.
-          if (!id.startsWith('stories/')) id.split('/').first: id,
-      };
+      final kinds = {for (final id in tracks.keys) id.split('/').first: id};
       NarrationState? now() => container.read(narrationProvider);
 
       for (final MapEntry(key: kind, value: id) in kinds.entries) {
         final name = id.split('/').last;
-        container
-            .read(appRouterProvider)
-            .go(
-              kind == 'seerah'
-                  ? AppRoutes.seerahChapter(name)
-                  : AppRoutes.companion(name),
-            );
+        container.read(appRouterProvider).go(switch (kind) {
+          'seerah' => AppRoutes.seerahChapter(name),
+          'stories' => AppRoutes.chapter(name.split('.').first, name),
+          _ => AppRoutes.companion(name),
+        });
         await tester.pumpAndSettle();
-        final listen = find.byIcon(Icons.headphones_outlined);
+        final listen = films.containsKey(id)
+            ? find.byIcon(Icons.play_arrow_rounded).first
+            : find.byIcon(Icons.headphones_outlined);
         await tester.ensureVisible(listen);
         await tester.pumpAndSettle();
         await tester.tap(listen);

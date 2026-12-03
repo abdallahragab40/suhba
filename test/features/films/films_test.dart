@@ -74,7 +74,7 @@ void main() {
     }
 
     expect(find.byIcon(Icons.headphones_outlined), findsNothing);
-    await tester.tap(find.bySemanticsLabel('شاهد الحكاية'));
+    await tester.tap(find.bySemanticsLabel('شاهد الفيلم'));
     await wait();
     expect(player.calls.last, 'play');
     expect(awake, [true]);
