@@ -1,6 +1,6 @@
-// Built only from the pinned 2.0 checkout (ae0f338) by
-// tool/check_android_upgrade.sh. Uses 2.0's own repositories to store what a
-// 2.0 closed tester can have, then snapshots the raw rows for the verifier.
+// Built only from a 2.x checkout by tool/check_android_upgrade.sh. Uses that
+// version's own repositories to store what a reader can have, then snapshots
+// the raw rows for the verifier.
 import 'dart:convert';
 import 'dart:io';
 
@@ -23,7 +23,7 @@ import 'package:suhba/features/review/data/drift_review_repository.dart';
 import 'package:suhba/features/review/domain/review_item.dart';
 
 /// Every user table and its key order, as 2.0 (schema 5) defines them.
-const _tables = {
+final _tables = {
   'bookmarks': 'target_type, target_id',
   'reading_progress_entries': 'target_type, target_id',
   'review_items': 'question_key',
@@ -41,11 +41,13 @@ void main() {
       expect(info.packageName, 'com.abdallahragab.suhba.integration_test');
       expect(info.version, const String.fromEnvironment('SUHBA_UPGRADE_FROM'));
       final db = AppDatabase.open();
-      expect(db.schemaVersion, 5);
+      final schema = db.schemaVersion;
+      expect(schema, greaterThanOrEqualTo(5));
       final storedVersion = await db
           .customSelect('PRAGMA user_version')
           .getSingle();
-      expect(storedVersion.data.values.single, 5);
+      expect(storedVersion.data.values.single, schema);
+      if (schema >= 6) _tables['reading_plans'] = 'id';
       for (final table in _tables.keys) {
         final rows = await db.customSelect('SELECT * FROM $table').get();
         expect(rows, isEmpty, reason: '$table must start empty');
@@ -165,6 +167,16 @@ void main() {
         ),
       );
 
+      if (schema >= 6) {
+        // In SQL: 2.0, which this must also compile in, has no such table.
+        await db.customStatement(
+          'INSERT INTO reading_plans '
+          '(id, pace, started_on, baseline, updated_at) '
+          'VALUES (1, 2, ?1, 3, ?1)',
+          [DateTime.utc(2026, 11, 12).millisecondsSinceEpoch ~/ 1000],
+        );
+      }
+
       final settings = await PrefsSettingsStore.open();
       // An explicit choice, unlike 2.1's new light default; the reminder is
       // stored but off, so the verifier never schedules a notification.
@@ -221,7 +233,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.runAsync(db.close);
       debugPrintSynchronously(
-        'UPGRADE_SEEDED ${info.version} schema 5: '
+        'UPGRADE_SEEDED ${info.version} schema $schema: '
         '${[for (final t in tables.entries) '${t.value.length} ${t.key}'].join(', ')}',
       );
     },
