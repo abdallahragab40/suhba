@@ -10,12 +10,18 @@ minVersionCode: 6
 # Google Play's minimum target API level for new apps and updates.
 minTargetSdk: 35
 
-# The only permissions the merged manifest may request. `{package}` is the
+# The only permissions the merged manifest may request. The last three let a
+# recorded reading go on with the screen off (2.4); Play asks for a declaration
+# of the media playback service.
+# `{package}` is the
 # application ID; AndroidX core adds that signature-level permission to
 # protect its non-exported dynamic receivers. INTERNET is never allowed.
 allowedPermissions:
   - android.permission.POST_NOTIFICATIONS
   - android.permission.RECEIVE_BOOT_COMPLETED
+  - android.permission.WAKE_LOCK
+  - android.permission.FOREGROUND_SERVICE
+  - android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
   - "{package}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 
 # Components (activities, services, receivers, providers) whose class names

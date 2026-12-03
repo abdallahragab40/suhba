@@ -22,6 +22,7 @@ a script can neither change a word nor outlive an edit to the content.
     python3 tool/narration/render_narration.py --max 80           # render what is missing (paid)
     python3 tool/narration/render_narration.py --max 300 --batch  # the same through the Batch API (half price)
     python3 tool/narration/render_narration.py --page the-ten --only abu-bakr,umar
+    python3 tool/narration/render_narration.py --bundle --only abu-bakr,umar   # put approved items in the app
 
 Rendering is paid: it needs GEMINI_API_KEY in the environment and `--max N`,
 and it stops before sending anything if more than N clips are missing. Say
@@ -32,6 +33,11 @@ Output (build/narration/, not bundled until the owner has listened):
                      so a clip is rendered once and identical lines share it
   clips.json         seconds and size of every clip
   <page>.html        a self-contained listening page
+
+`--bundle` is for items the owner has approved. It joins each one's clips into
+a single track, assets/narration/<kind>_<id>.m4a, without encoding them again,
+and records in assets/narration/index.json when each line starts and a hash of
+the text it reads, so a test can tell when the content has moved on.
 
 The Qur'an is never rendered with this voice: a quoted verse must fall in a
 skipped stretch, and the check enforces it.
@@ -46,6 +52,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -61,6 +68,11 @@ SPOKEN_BLOCKS = {'heading', 'paragraph', 'hadithQuote', 'reportQuote', 'lesson'}
 OUT = ROOT / 'build/narration'
 CLIPS = OUT / 'clips'
 INDEX = OUT / 'clips.json'
+BUNDLE = ROOT / 'assets/narration'
+# An AAC frame is 1024 samples, and the clips are 24 kHz.
+SECONDS_PER_FRAME = 1024 / 24000
+# About 0.3 s of rest between lines, besides the little each clip keeps.
+PAUSE_FRAMES = 7
 
 # The owner chose this voice by ear on 2026-12-03 (Modern Standard Arabic).
 VOICE = 'ar-001-advisor-10'
@@ -278,6 +290,53 @@ def save(key, pcm):
     return {'seconds': round(seconds, 2), 'bytes': clip.stat().st_size, 'voice': VOICE, 'model': MODEL}
 
 
+def aac_frames(audio):
+    """The raw AAC frames (ADTS) of an audio file; an m4a is unpacked, not encoded again."""
+    with tempfile.TemporaryDirectory() as folder:
+        adts = Path(folder) / 'a.aac'
+        encoding = ['-d', '0'] if audio.suffix == '.m4a' else ['-d', 'aac', '-b', '32000']
+        subprocess.run(['afconvert', '-f', 'adts', *encoding, str(audio), str(adts)], check=True, capture_output=True)
+        data = adts.read_bytes()
+    frames, at = [], 0
+    while at < len(data):
+        size = (data[at + 3] & 3) << 11 | data[at + 4] << 3 | data[at + 5] >> 5
+        frames.append(data[at:at + size])
+        at += size
+    return frames
+
+
+def bundle(rows):
+    """Writes one track per item into the app's assets, and their index."""
+    BUNDLE.mkdir(parents=True, exist_ok=True)
+    path = BUNDLE / 'index.json'
+    tracks = json.loads(path.read_text()) if path.exists() else {}
+    with tempfile.TemporaryDirectory() as folder:
+        silence = Path(folder) / 'silence.wav'
+        write_wav(bytes(2 * 24000), silence)
+        pause = aac_frames(silence)[4:4 + PAUSE_FRAMES]
+        items = {}
+        for item, unit, shown, spoken in rows:
+            items.setdefault(item, []).append((unit, shown, spoken))
+        for item, units in items.items():
+            frames, parts = [], []
+            for unit, shown, spoken in units:
+                if frames:
+                    frames += pause
+                # Two frames early, so a jump to the line never clips its first sound.
+                parts.append({'unit': unit, 'start': round(max(0, len(frames) - 2) * SECONDS_PER_FRAME, 2),
+                              'text': hashlib.sha1(shown.encode()).hexdigest()[:12]})
+                frames += aac_frames(CLIPS / f'{clip_hash(spoken)}.m4a')
+            joined = Path(folder) / 'joined.aac'
+            joined.write_bytes(b''.join(frames))
+            name = f'{item.replace("/", "_")}.m4a'
+            subprocess.run(['afconvert', '-f', 'm4af', '-d', '0', str(joined), str(BUNDLE / name)],
+                           check=True, capture_output=True)
+            tracks[item] = {'file': name, 'seconds': round(len(frames) * SECONDS_PER_FRAME, 2), 'parts': parts}
+    path.write_text(json.dumps(tracks, indent=1, sort_keys=True) + '\n')
+    size = sum(f.stat().st_size for f in BUNDLE.glob('*.m4a'))
+    print(f'{len(items)} tracks written; {len(tracks)} in the app, {size / 1e6:.1f} MB')
+
+
 def write_page(name, rows, index):
     sections, companion_now, parts = [], None, []
 
@@ -350,6 +409,7 @@ def main():
     parser.add_argument('--max', type=int, default=0, help='the most clips this run may render (cost guard)')
     parser.add_argument('--only', default='', help='comma-separated Companion or chapter ids')
     parser.add_argument('--batch', action='store_true', help='render through the Batch API: half price, slower')
+    parser.add_argument('--bundle', action='store_true', help='put these items (approved ones) in the app')
     parser.add_argument('--page', default='', help='also write build/narration/<name>.html')
     args = parser.parse_args()
 
@@ -390,6 +450,8 @@ def main():
     if args.page:
         path, total = write_page(args.page, rows, index)
         print(f'{path} ({total / 60:.1f} minutes)')
+    if args.bundle:
+        bundle(rows)
 
 
 if __name__ == '__main__':

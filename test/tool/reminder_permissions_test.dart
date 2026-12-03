@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test(
-    'only notification and boot permissions: no location, exact alarms or vibration',
+    'only reminder and playback permissions: no location, exact alarms or vibration',
     () {
       final manifest = File(
         'android/app/src/main/AndroidManifest.xml',
@@ -21,6 +21,10 @@ void main() {
       expect(names, {
         'android.permission.POST_NOTIFICATIONS',
         'android.permission.RECEIVE_BOOT_COMPLETED',
+        // Listening goes on with the screen off.
+        'android.permission.WAKE_LOCK',
+        'android.permission.FOREGROUND_SERVICE',
+        'android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK',
       });
       expect(manifest, isNot(contains('EXACT_ALARM')));
       expect(

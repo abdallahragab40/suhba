@@ -1,0 +1,412 @@
+{
+ "companions/abd-al-rahman-ibn-awf": {
+  "file": "companions_abd-al-rahman-ibn-awf.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "b44051232e76",
+    "unit": "name"
+   },
+   {
+    "start": 2.26,
+    "text": "992253f3efdd",
+    "unit": "summary"
+   },
+   {
+    "start": 6.78,
+    "text": "817e72ab289e",
+    "unit": "overview.0"
+   },
+   {
+    "start": 30.04,
+    "text": "f4a1d46d3025",
+    "unit": "overview.1"
+   },
+   {
+    "start": 45.57,
+    "text": "904521ae934c",
+    "unit": "overview.2"
+   },
+   {
+    "start": 56.7,
+    "text": "c579e620221a",
+    "unit": "overview.3"
+   },
+   {
+    "start": 71.38,
+    "text": "5c4682784580",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 84.35
+ },
+ "companions/abu-bakr": {
+  "file": "companions_abu-bakr.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "7cc836c3bd65",
+    "unit": "name"
+   },
+   {
+    "start": 1.88,
+    "text": "a10a922f34e4",
+    "unit": "summary"
+   },
+   {
+    "start": 8.75,
+    "text": "7f8179b3557e",
+    "unit": "overview.0"
+   },
+   {
+    "start": 20.69,
+    "text": "5fd4e244e9ff",
+    "unit": "overview.1"
+   },
+   {
+    "start": 28.89,
+    "text": "9eda6505837b",
+    "unit": "overview.2"
+   },
+   {
+    "start": 40.87,
+    "text": "78fd6b86cb90",
+    "unit": "overview.3"
+   },
+   {
+    "start": 48.47,
+    "text": "4ffaf7c34e9a",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 62.38
+ },
+ "companions/abu-ubaydah": {
+  "file": "companions_abu-ubaydah.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "0483f670b6dd",
+    "unit": "name"
+   },
+   {
+    "start": 2.3,
+    "text": "992253f3efdd",
+    "unit": "summary"
+   },
+   {
+    "start": 6.83,
+    "text": "066dbc275ef2",
+    "unit": "overview.0"
+   },
+   {
+    "start": 24.23,
+    "text": "c4b8771f619c",
+    "unit": "overview.1"
+   },
+   {
+    "start": 35.84,
+    "text": "50d757ea5305",
+    "unit": "overview.2"
+   },
+   {
+    "start": 52.35,
+    "text": "ad5e1cf271bf",
+    "unit": "overview.3"
+   },
+   {
+    "start": 67.93,
+    "text": "1bbb8f0390f9",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 81.83
+ },
+ "companions/ali": {
+  "file": "companions_ali.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "e7e77bf4fc62",
+    "unit": "name"
+   },
+   {
+    "start": 2.39,
+    "text": "4fd5f764041d",
+    "unit": "summary"
+   },
+   {
+    "start": 9.43,
+    "text": "4ccd4559743a",
+    "unit": "overview.0"
+   },
+   {
+    "start": 23.42,
+    "text": "b3c34d9b2c9e",
+    "unit": "overview.1"
+   },
+   {
+    "start": 39.17,
+    "text": "4642ca1c7e3c",
+    "unit": "overview.2"
+   },
+   {
+    "start": 53.67,
+    "text": "7f9c769cc641",
+    "unit": "overview.3"
+   },
+   {
+    "start": 65.75,
+    "text": "f7a0533da44c",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 75.65
+ },
+ "companions/sad-ibn-abi-waqqas": {
+  "file": "companions_sad-ibn-abi-waqqas.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "ef3a4cd6d053",
+    "unit": "name"
+   },
+   {
+    "start": 2.56,
+    "text": "992253f3efdd",
+    "unit": "summary"
+   },
+   {
+    "start": 7.08,
+    "text": "e88cd00b0477",
+    "unit": "overview.0"
+   },
+   {
+    "start": 21.76,
+    "text": "a0502eaf6cc7",
+    "unit": "overview.1"
+   },
+   {
+    "start": 27.73,
+    "text": "5f66f34edcbe",
+    "unit": "overview.2"
+   },
+   {
+    "start": 43.18,
+    "text": "f7533ec75dc3",
+    "unit": "overview.3"
+   },
+   {
+    "start": 62.29,
+    "text": "2dd7a57962e6",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 77.82
+ },
+ "companions/said-ibn-zayd": {
+  "file": "companions_said-ibn-zayd.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "5e381379ed9b",
+    "unit": "name"
+   },
+   {
+    "start": 1.71,
+    "text": "992253f3efdd",
+    "unit": "summary"
+   },
+   {
+    "start": 6.23,
+    "text": "a1d6d99af5ea",
+    "unit": "overview.0"
+   },
+   {
+    "start": 22.7,
+    "text": "7f9066c90870",
+    "unit": "overview.1"
+   },
+   {
+    "start": 37.38,
+    "text": "1a00b1eb92e4",
+    "unit": "overview.2"
+   },
+   {
+    "start": 50.77,
+    "text": "6d6ef96ad13d",
+    "unit": "overview.3"
+   },
+   {
+    "start": 66.39,
+    "text": "52dffd0f1340",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 76.71
+ },
+ "companions/talha": {
+  "file": "companions_talha.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "5fc40f8eaada",
+    "unit": "name"
+   },
+   {
+    "start": 2.43,
+    "text": "992253f3efdd",
+    "unit": "summary"
+   },
+   {
+    "start": 6.95,
+    "text": "9bc165e81eb4",
+    "unit": "overview.0"
+   },
+   {
+    "start": 23.85,
+    "text": "82eedd1d91cf",
+    "unit": "overview.1"
+   },
+   {
+    "start": 37.67,
+    "text": "742fe99b6312",
+    "unit": "overview.2"
+   },
+   {
+    "start": 58.15,
+    "text": "95f8f98b43bf",
+    "unit": "overview.3"
+   },
+   {
+    "start": 75.48,
+    "text": "582c07d75b51",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 87.08
+ },
+ "companions/umar": {
+  "file": "companions_umar.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "4c35d8ebd9ff",
+    "unit": "name"
+   },
+   {
+    "start": 2.05,
+    "text": "9dba0488f08f",
+    "unit": "summary"
+   },
+   {
+    "start": 9.43,
+    "text": "7f7f4adedc8c",
+    "unit": "overview.0"
+   },
+   {
+    "start": 23.68,
+    "text": "ebbddc8b19dc",
+    "unit": "overview.1"
+   },
+   {
+    "start": 29.27,
+    "text": "39c390af8cba",
+    "unit": "overview.2"
+   },
+   {
+    "start": 39.51,
+    "text": "f3eaa9c1814b",
+    "unit": "overview.3"
+   },
+   {
+    "start": 53.08,
+    "text": "d244edad1bce",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 65.11
+ },
+ "companions/uthman": {
+  "file": "companions_uthman.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "a7e194ebd351",
+    "unit": "name"
+   },
+   {
+    "start": 2.01,
+    "text": "758804330bfd",
+    "unit": "summary"
+   },
+   {
+    "start": 9.0,
+    "text": "5496e70c8e03",
+    "unit": "overview.0"
+   },
+   {
+    "start": 25.3,
+    "text": "16976d84eeb8",
+    "unit": "overview.1"
+   },
+   {
+    "start": 32.3,
+    "text": "cf67eeee0aa9",
+    "unit": "overview.2"
+   },
+   {
+    "start": 47.36,
+    "text": "e03b62f5b0eb",
+    "unit": "overview.3"
+   },
+   {
+    "start": 63.15,
+    "text": "afb310ec6105",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 70.23
+ },
+ "companions/zubayr": {
+  "file": "companions_zubayr.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "188928e1ee62",
+    "unit": "name"
+   },
+   {
+    "start": 2.09,
+    "text": "992253f3efdd",
+    "unit": "summary"
+   },
+   {
+    "start": 6.61,
+    "text": "5244774804d4",
+    "unit": "overview.0"
+   },
+   {
+    "start": 27.78,
+    "text": "ccdd483a3a28",
+    "unit": "overview.1"
+   },
+   {
+    "start": 37.59,
+    "text": "a5a10ffa045f",
+    "unit": "overview.2"
+   },
+   {
+    "start": 54.57,
+    "text": "9ba3c598e597",
+    "unit": "overview.3"
+   },
+   {
+    "start": 69.76,
+    "text": "3a1d111e7426",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 84.78
+ }
+}

@@ -22,6 +22,7 @@ class ReaderScaffold extends StatefulWidget {
     this.actions = const [],
     this.initialPosition,
     this.onProgress,
+    this.bottomBar,
     super.key,
   });
 
@@ -36,6 +37,9 @@ class ReaderScaffold extends StatefulWidget {
 
   /// Called with the position as the user scrolls.
   final ValueChanged<PassagePosition>? onProgress;
+
+  /// Stays at the foot of the screen, below the text.
+  final Widget? bottomBar;
 
   @override
   State<ReaderScaffold> createState() => ReaderScaffoldState();
@@ -201,6 +205,7 @@ class ReaderScaffoldState extends State<ReaderScaffold> {
           child: ReadingProgressBar(controller: _controller),
         ),
       ),
+      bottomNavigationBar: widget.bottomBar,
       body: NotificationListener<ScrollMetricsNotification>(
         onNotification: _onMetrics,
         child: NotificationListener<ScrollNotification>(

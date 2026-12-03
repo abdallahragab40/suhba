@@ -4206,6 +4206,66 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تراخيص البرمجيات مفتوحة المصدر'**
   String get aboutLicenses;
+
+  /// Starts the recorded reading of a text.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع'**
+  String get narrationListen;
+
+  /// Resumes the recorded reading where it was left.
+  ///
+  /// In ar, this message translates to:
+  /// **'تابع الاستماع'**
+  String get narrationResume;
+
+  /// Pauses the recorded reading.
+  ///
+  /// In ar, this message translates to:
+  /// **'أوقف الاستماع مؤقتًا'**
+  String get narrationPause;
+
+  /// Closes the player.
+  ///
+  /// In ar, this message translates to:
+  /// **'أغلق الاستماع'**
+  String get narrationClose;
+
+  /// Player: previous line of the text.
+  ///
+  /// In ar, this message translates to:
+  /// **'الفقرة السابقة'**
+  String get narrationPrevious;
+
+  /// Player: next line of the text.
+  ///
+  /// In ar, this message translates to:
+  /// **'الفقرة التالية'**
+  String get narrationNext;
+
+  /// Player: playback speed.
+  ///
+  /// In ar, this message translates to:
+  /// **'سرعة القراءة'**
+  String get narrationSpeed;
+
+  /// The recording could not be played.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تشغيل الصوت'**
+  String get narrationFailed;
+
+  /// Player: label of the position slider.
+  ///
+  /// In ar, this message translates to:
+  /// **'موضع الاستماع'**
+  String get narrationPosition;
+
+  /// Player: the voice is generated, and Qur'an verses are not read by it.
+  ///
+  /// In ar, this message translates to:
+  /// **'قراءة آلية مسجّلة، ولا تُقرأ الآيات بها'**
+  String get narrationVoiceNote;
 }
 
 class _AppLocalizationsDelegate

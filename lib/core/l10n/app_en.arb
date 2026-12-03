@@ -812,5 +812,15 @@
   "homeTileStart": "Start reading",
   "welcomeStartHereTour": "A short tour",
   "aboutVersion": "App version: {version}",
-  "aboutLicenses": "Open-source licences"
+  "aboutLicenses": "Open-source licences",
+  "narrationListen": "Listen",
+  "narrationResume": "Continue listening",
+  "narrationPause": "Pause listening",
+  "narrationClose": "Close the player",
+  "narrationPrevious": "Previous paragraph",
+  "narrationNext": "Next paragraph",
+  "narrationSpeed": "Reading speed",
+  "narrationFailed": "The recording could not be played",
+  "narrationPosition": "Position",
+  "narrationVoiceNote": "A recorded, generated voice; it does not read Qur'an verses"
 }

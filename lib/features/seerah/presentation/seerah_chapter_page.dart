@@ -10,6 +10,7 @@ import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/result/failure.dart';
 import 'package:suhba/features/bookmarks/domain/bookmark.dart';
+import 'package:suhba/features/narration/domain/narration.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/seerah/presentation/seerah_passage.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
@@ -83,6 +84,7 @@ class _Chapter extends StatelessWidget {
       target: ProgressTarget.seerahChapter,
       bookmarkTarget: BookmarkTarget.seerahChapter,
       id: c.id,
+      narrationId: NarrationTrack.seerahId(c.id),
       revision: c.revision,
       appBarTitle: index.collection.subtitle.of(context),
       kicker: l10n.seerahChapterOf(

@@ -43,6 +43,7 @@ class ReadingBody extends StatelessWidget {
     this.textSize,
     this.passageTitles = const {},
     this.onOpenPassage,
+    this.wrapBlock,
     super.key,
   });
 
@@ -59,6 +60,9 @@ class ReadingBody extends StatelessWidget {
   /// link is shown only for passages named here and with [onOpenPassage].
   final Map<String, String> passageTitles;
   final ValueChanged<String>? onOpenPassage;
+
+  /// Wraps block [index], e.g. to mark the one being read aloud.
+  final Widget Function(int index, Widget block)? wrapBlock;
 
   /// Space after [block] when [next] follows (review §2.7, spacing rule 2):
   /// 16 between paragraphs, 32 before a heading, 12 under a heading, 24
@@ -113,7 +117,9 @@ class ReadingBody extends StatelessWidget {
                   index + 1 < blocks.length ? blocks[index + 1] : null,
                 ),
               ),
-              child: _block(context, block, terms[index]),
+              child: switch (_block(context, block, terms[index])) {
+                final child => wrapBlock?.call(index, child) ?? child,
+              },
             ),
           ),
       ],

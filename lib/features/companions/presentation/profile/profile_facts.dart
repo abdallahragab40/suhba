@@ -9,6 +9,8 @@ import 'package:suhba/core/design_system/widgets/reliability_badge.dart';
 import 'package:suhba/core/domain/reliability.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/features/narration/domain/narration.dart';
+import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/sources/presentation/citation_sheet.dart';
 import 'package:suhba/shared/content/domain/citation.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
@@ -62,11 +64,16 @@ class ProfileFacts extends StatelessWidget {
       children: [
         // Layer 1 (E2): key sentences from the biography, each opening
         // the section it comes from, with that section's own sources.
-        for (final f in c.overview)
-          _OverviewLine(
-            fact: f,
-            provisional: provisional,
-            onOpen: () => context.push(AppRoutes.section(c.id, f.sectionId)),
+        for (final (index, f) in c.overview.indexed)
+          NarrationHighlight(
+            trackId: NarrationTrack.companionId(c.id),
+            group: 'overview',
+            index: index,
+            child: _OverviewLine(
+              fact: f,
+              provisional: provisional,
+              onOpen: () => context.push(AppRoutes.section(c.id, f.sectionId)),
+            ),
           ),
         if (c.overview.isNotEmpty) const SizedBox(height: AppSpacing.sm),
         if (c.birth case final b?)

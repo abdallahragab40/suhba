@@ -2567,4 +2567,34 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutLicenses => 'تراخيص البرمجيات مفتوحة المصدر';
+
+  @override
+  String get narrationListen => 'استمع';
+
+  @override
+  String get narrationResume => 'تابع الاستماع';
+
+  @override
+  String get narrationPause => 'أوقف الاستماع مؤقتًا';
+
+  @override
+  String get narrationClose => 'أغلق الاستماع';
+
+  @override
+  String get narrationPrevious => 'الفقرة السابقة';
+
+  @override
+  String get narrationNext => 'الفقرة التالية';
+
+  @override
+  String get narrationSpeed => 'سرعة القراءة';
+
+  @override
+  String get narrationFailed => 'تعذّر تشغيل الصوت';
+
+  @override
+  String get narrationPosition => 'موضع الاستماع';
+
+  @override
+  String get narrationVoiceNote => 'قراءة آلية مسجّلة، ولا تُقرأ الآيات بها';
 }

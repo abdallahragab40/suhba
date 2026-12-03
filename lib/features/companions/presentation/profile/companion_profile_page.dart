@@ -17,6 +17,8 @@ import 'package:suhba/features/companions/presentation/profile/profile_connectio
 import 'package:suhba/features/companions/presentation/profile/profile_facts.dart';
 import 'package:suhba/features/companions/presentation/profile/profile_header.dart';
 import 'package:suhba/features/companions/presentation/profile/profile_sections.dart';
+import 'package:suhba/features/narration/domain/narration.dart';
+import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/presentation/content_text.dart';
 import 'package:suhba/shared/content/providers.dart';
@@ -107,6 +109,11 @@ class _Profile extends ConsumerWidget {
             const SizedBox(height: AppSpacing.md),
             BiographyEntry(companion: c),
             header(l10n.profileAtAGlanceKicker, l10n.profileAtAGlance),
+            NarrationButton(
+              trackId: NarrationTrack.companionId(c.id),
+              title: c.name.of(context),
+              subtitle: l10n.profileAtAGlance,
+            ),
             ProfileFacts(companion: c, provisional: provisional),
             if (c.sections.isNotEmpty) ...[
               header(

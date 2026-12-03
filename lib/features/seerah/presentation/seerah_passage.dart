@@ -7,6 +7,7 @@ import 'package:suhba/core/design_system/widgets/draft_badge.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/features/bookmarks/domain/bookmark.dart';
 import 'package:suhba/features/bookmarks/presentation/bookmark_providers.dart';
+import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/passage_contents.dart';
 import 'package:suhba/features/reading_progress/presentation/progress_providers.dart';
@@ -44,6 +45,7 @@ class SeerahPassageReader extends ConsumerWidget {
     this.related = const [],
     this.previous,
     this.next,
+    this.narrationId,
     super.key,
   });
 
@@ -65,6 +67,9 @@ class SeerahPassageReader extends ConsumerWidget {
   final PassageLink? previous;
   final PassageLink? next;
 
+  /// The recording that reads this text aloud, if there is one.
+  final String? narrationId;
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
@@ -73,6 +78,7 @@ class SeerahPassageReader extends ConsumerWidget {
     final citations = [for (final b in blocks) ...b.allCitations];
     final previous = this.previous;
     final next = this.next;
+    final narrationId = this.narrationId;
 
     return TrackedReaderScaffold(
       target: target,
@@ -128,10 +134,24 @@ class SeerahPassageReader extends ConsumerWidget {
         ),
         const SizedBox(height: AppSpacing.xs),
         CoverageNote(review: review),
+        if (narrationId != null)
+          NarrationButton(
+            trackId: narrationId,
+            title: title,
+            subtitle: appBarTitle,
+          ),
         const Divider(height: AppSpacing.xl),
         ReadingBody(
           blocks: blocks,
           provisional: provisional,
+          wrapBlock: narrationId == null
+              ? null
+              : (index, block) => NarrationHighlight(
+                  trackId: narrationId,
+                  group: 'block',
+                  index: index,
+                  child: block,
+                ),
           textSize: ref.watch(readingTextSizeProvider),
           onCitations: (cites, reliability, {passage}) => showCitationSheet(
             context,

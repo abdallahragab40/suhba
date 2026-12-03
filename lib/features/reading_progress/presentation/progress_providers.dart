@@ -4,6 +4,7 @@ import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/features/narration/presentation/narration_bar.dart';
 import 'package:suhba/features/reading_progress/data/drift_reading_progress_repository.dart';
 import 'package:suhba/features/reading_progress/domain/continue_items.dart';
 import 'package:suhba/features/reading_progress/domain/progress_recorder.dart';
@@ -276,6 +277,7 @@ class _TrackedReaderScaffoldState extends ConsumerState<TrackedReaderScaffold>
           actions: widget.actions,
           initialPosition: initial,
           onProgress: _recorder.report,
+          bottomBar: const NarrationBar(atScreenEdge: true),
           children: widget.children,
         ),
       ),

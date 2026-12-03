@@ -7,6 +7,8 @@ import 'package:suhba/app/provider_retry.dart';
 import 'package:suhba/core/error/app_error_widget.dart';
 import 'package:suhba/core/error/error_reporter.dart';
 import 'package:suhba/core/storage/settings_store.dart';
+import 'package:suhba/features/narration/data/device_narration_player.dart';
+import 'package:suhba/features/narration/presentation/narration_controller.dart';
 import 'package:suhba/features/reminders/data/flutter_reminder_service.dart';
 import 'package:suhba/features/reminders/presentation/reminder_providers.dart';
 
@@ -30,6 +32,7 @@ Future<void> bootstrap({
       overrides: [
         settingsStoreProvider.overrideWithValue(settings),
         reminderServiceProvider.overrideWithValue(FlutterReminderService()),
+        narrationPlayerProvider.overrideWithValue(DeviceNarrationPlayer()),
       ],
       child: const SuhbaApp(),
     ),

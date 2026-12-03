@@ -2527,4 +2527,35 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutLicenses => 'Open-source licences';
+
+  @override
+  String get narrationListen => 'Listen';
+
+  @override
+  String get narrationResume => 'Continue listening';
+
+  @override
+  String get narrationPause => 'Pause listening';
+
+  @override
+  String get narrationClose => 'Close the player';
+
+  @override
+  String get narrationPrevious => 'Previous paragraph';
+
+  @override
+  String get narrationNext => 'Next paragraph';
+
+  @override
+  String get narrationSpeed => 'Reading speed';
+
+  @override
+  String get narrationFailed => 'The recording could not be played';
+
+  @override
+  String get narrationPosition => 'Position';
+
+  @override
+  String get narrationVoiceNote =>
+      'A recorded, generated voice; it does not read Qur\'an verses';
 }

@@ -2,9 +2,11 @@ package com.abdallahragab.suhba
 
 import android.os.Build
 import android.os.Bundle
-import io.flutter.embedding.android.FlutterActivity
+import com.ryanheise.audioservice.AudioServiceActivity
 
-class MainActivity : FlutterActivity() {
+// The activity shares its engine with the audio service, so a reading goes on
+// with the screen off.
+class MainActivity : AudioServiceActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // Android 12+ fades its launch screen out over the app's first frame.

@@ -48,7 +48,13 @@ abstract final class SettingsKeys {
   static const ratingAsked = 'ratingAsked';
   static const ratingLastAsked = 'ratingLastAsked';
 
+  /// Listening: the speed, and where each track was left (JSON, seconds).
+  static const narrationSpeed = 'narrationSpeed';
+  static const narrationPlaces = 'narrationPlaces';
+
   static const all = {
+    narrationSpeed,
+    narrationPlaces,
     ratingKnown,
     ratingAsked,
     ratingLastAsked,
