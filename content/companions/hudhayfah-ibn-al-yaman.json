@@ -344,7 +344,7 @@
     },
     {
       "text": {
-        "ar": "وبقي عليها إلى ما بعد مقتل عثمان، وتوفي بعده بأربعين ليلة، بالمدائن سنة ست وثلاثين."
+        "ar": "ولّاه عمر المدائن، وكتب في عهده إليهم أن يسمعوا له ويطيعوا، فخرج إليها على حمار عليه زاده، فلما قدم استقبله الدهاقين وبيده رغيف وعَرْق من لحم، على ما يرويه الذهبي."
       },
       "reliability": "reported",
       "citations": [
@@ -352,13 +352,7 @@
           "sourceId": "siyar",
           "locatorStatus": "complete",
           "volume": 2,
-          "page": "364"
-        },
-        {
-          "sourceId": "siyar",
-          "locatorStatus": "complete",
-          "volume": 2,
-          "page": "366"
+          "page": "363"
         }
       ],
       "sectionId": "hudhayfah-ibn-al-yaman.madain"

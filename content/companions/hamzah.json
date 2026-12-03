@@ -124,15 +124,14 @@
     },
     {
       "text": {
-        "ar": "ويذكر اختلافًا في أول راية عُقدت: أكانت لعبيدة بن الحارث أم لحمزة."
+        "ar": "كان يوم بدر أحد الثلاثة الذين برزوا لعتبة وشيبة ابني ربيعة والوليد بن عتبة، هو وعلي بن أبي طالب وعبيدة بن الحارث."
       },
-      "reliability": "reported",
+      "reliability": "established",
       "citations": [
         {
-          "sourceId": "sirat-ibn-hisham",
+          "sourceId": "bukhari",
           "locatorStatus": "complete",
-          "volume": 1,
-          "page": "595"
+          "hadithNumber": "3969"
         }
       ],
       "sectionId": "hamzah.badr"
