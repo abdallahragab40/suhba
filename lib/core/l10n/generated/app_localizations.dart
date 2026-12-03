@@ -4267,6 +4267,18 @@ abstract class AppLocalizations {
   /// **'قراءة آلية مسجّلة، ولا تُقرأ الآيات بها'**
   String get narrationVoiceNote;
 
+  /// Player: opens the feedback sheet about the recording.
+  ///
+  /// In ar, this message translates to:
+  /// **'أبلغ عن خطأ في القراءة'**
+  String get narrationReport;
+
+  /// Feedback: the place in a recording that is reported.
+  ///
+  /// In ar, this message translates to:
+  /// **'التسجيل الصوتي، عند {time}'**
+  String narrationReportPlace(String time);
+
   /// About, credits: heading for the recorded voice.
   ///
   /// In ar, this message translates to:
@@ -4278,6 +4290,30 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.'**
   String get aboutCreditVoiceBody;
+
+  /// Plays an animated film.
+  ///
+  /// In ar, this message translates to:
+  /// **'شاهد الفيلم'**
+  String get filmWatch;
+
+  /// Opens the film on the whole screen.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملء الشاشة'**
+  String get filmFullScreen;
+
+  /// Leaves the full screen film.
+  ///
+  /// In ar, this message translates to:
+  /// **'أغلق ملء الشاشة'**
+  String get filmClose;
+
+  /// On a profile: says the name aloud.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى الاسم'**
+  String get narrationSayName;
 }
 
 class _AppLocalizationsDelegate

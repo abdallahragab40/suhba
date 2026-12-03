@@ -7,8 +7,10 @@ import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/narration/domain/narration.dart';
 import 'package:suhba/features/narration/domain/narration_player.dart';
+import 'package:suhba/features/narration/presentation/narration_bar.dart';
 import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/narration/presentation/narration_controller.dart';
+import 'package:suhba/features/settings/presentation/feedback_tile.dart';
 
 import '../../helpers/app_harness.dart';
 import '../../helpers/content_bundle.dart';
@@ -185,6 +187,71 @@ void main() {
     expect(player.calls.last, 'stop');
     expect(find.byTooltip('أغلق الاستماع'), findsNothing);
   });
+
+  testApp('a mistake in the reading is reported with its place', (
+    tester,
+  ) async {
+    final player = FakeNarrationPlayer();
+    Uri? mail;
+    await AppUnderTest(
+      location: AppRoutes.companion('bilal'),
+      overrides: [
+        narrationPlayerProvider.overrideWithValue(player),
+        mailLauncherProvider.overrideWithValue((uri) async {
+          mail = uri;
+          return true;
+        }),
+      ],
+    ).pump(tester);
+    final container = ProviderScope.containerOf(
+      tester.element(find.byType(NarrationBar).first),
+    );
+    await container
+        .read(narrationProvider.notifier)
+        .start(track, title: 'بدء الوحي', subtitle: 'السيرة');
+    player.tell(PlayerStatus.playing, const Duration(seconds: 31));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('بدء الوحي').hitTestable());
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('أبلغ عن خطأ في القراءة'));
+    await tester.tap(find.text('أبلغ عن خطأ في القراءة'));
+    await tester.pumpAndSettle();
+    expect(player.calls.last, 'pause');
+
+    // The track closing leaves the message being written alone.
+    player.tell(PlayerStatus.stopped, Duration.zero);
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'كلمة غير صحيحة');
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('اكتب الرسالة في البريد'));
+    await tester.tap(find.text('اكتب الرسالة في البريد'));
+    await tester.pumpAndSettle();
+    expect(
+      mail?.queryParameters['body'],
+      allOf(
+        contains('كلمة غير صحيحة'),
+        contains('بدء الوحي'),
+        contains('التسجيل الصوتي، عند ٠:٣١'),
+      ),
+    );
+  });
+
+  // The way back if listening ever goes wrong: ship an empty index.
+  for (final location in [
+    AppRoutes.home,
+    AppRoutes.companion('bilal'),
+    AppRoutes.seerahChapter('beginning-of-revelation'),
+  ]) {
+    testApp('without recordings $location offers none', (tester) async {
+      final bundle = MemoryAssetBundle.builtContent();
+      bundle.files['assets/narration/index.json'] = '{}';
+      await AppUnderTest(location: location, bundle: bundle).pump(tester);
+      expect(find.byIcon(Icons.headphones_outlined), findsNothing);
+      expect(find.byTooltip('استمع إلى الاسم'), findsNothing);
+      expect(find.bySemanticsLabel('شاهد الفيلم'), findsNothing);
+    });
+  }
 
   testApp("a Companion's name is said on its own", (tester) async {
     final player = FakeNarrationPlayer();

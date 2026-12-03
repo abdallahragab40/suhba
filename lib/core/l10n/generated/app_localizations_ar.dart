@@ -2599,9 +2599,29 @@ class AppLocalizationsAr extends AppLocalizations {
   String get narrationVoiceNote => 'قراءة آلية مسجّلة، ولا تُقرأ الآيات بها';
 
   @override
+  String get narrationReport => 'أبلغ عن خطأ في القراءة';
+
+  @override
+  String narrationReportPlace(String time) {
+    return 'التسجيل الصوتي، عند $time';
+  }
+
+  @override
   String get aboutCreditVoiceTitle => 'القراءة الصوتية';
 
   @override
   String get aboutCreditVoiceBody =>
       'صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.';
+
+  @override
+  String get filmWatch => 'شاهد الفيلم';
+
+  @override
+  String get filmFullScreen => 'ملء الشاشة';
+
+  @override
+  String get filmClose => 'أغلق ملء الشاشة';
+
+  @override
+  String get narrationSayName => 'استمع إلى الاسم';
 }

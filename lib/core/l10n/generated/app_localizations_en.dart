@@ -2560,9 +2560,29 @@ class AppLocalizationsEn extends AppLocalizations {
       'A recorded, generated voice; it does not read Qur\'an verses';
 
   @override
+  String get narrationReport => 'Report a mistake in the reading';
+
+  @override
+  String narrationReportPlace(String time) {
+    return 'Recording, at $time';
+  }
+
+  @override
   String get aboutCreditVoiceTitle => 'Voice';
 
   @override
   String get aboutCreditVoiceBody =>
       'A generated voice, recorded in advance with Google Gemini and kept inside the app. It reads the app\'s own text, and never Qur\'an verses.';
+
+  @override
+  String get filmWatch => 'Watch the film';
+
+  @override
+  String get filmFullScreen => 'Full screen';
+
+  @override
+  String get filmClose => 'Leave full screen';
+
+  @override
+  String get narrationSayName => 'Hear the name';
 }

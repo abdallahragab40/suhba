@@ -3220,6 +3220,13 @@
   "@narrationPosition": {"description": "Player: label of the position slider."},
   "narrationVoiceNote": "قراءة آلية مسجّلة، ولا تُقرأ الآيات بها",
   "@narrationVoiceNote": {"description": "Player: the voice is generated, and Qur'an verses are not read by it."},
+  "narrationReport": "أبلغ عن خطأ في القراءة",
+  "@narrationReport": {"description": "Player: opens the feedback sheet about the recording."},
+  "narrationReportPlace": "التسجيل الصوتي، عند {time}",
+  "@narrationReportPlace": {
+    "description": "Feedback: the place in a recording that is reported.",
+    "placeholders": {"time": {"type": "String"}}
+  },
   "aboutCreditVoiceTitle": "القراءة الصوتية",
   "@aboutCreditVoiceTitle": {"description": "About, credits: heading for the recorded voice."},
   "aboutCreditVoiceBody": "صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.",
