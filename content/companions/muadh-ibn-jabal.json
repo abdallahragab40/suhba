@@ -95,6 +95,21 @@
               "page": "444"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويصفه من رآه بأنه كان شابًّا جميلًا سمحًا من خير شباب قومه، لا يُسأل شيئًا إلا أعطاه، حتى أغلق الدين ماله، فباع النبي ﷺ ماله وقسمه بين غرمائه، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "453"
+            }
+          ]
         }
       ]
     },
@@ -116,6 +131,53 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "7373"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبشّره النبي ﷺ أن من شهد أن لا إله إلا الله وأن محمدًا رسول الله صدقًا من قلبه حرّمه الله على النار، فسأله: أفلا أخبر به الناس فيستبشروا؟ قال: إذًا يتّكلوا. فأخبر بها معاذ عند موته خشية الإثم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "128"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يصلي مع النبي ﷺ ثم يرجع فيؤمّ قومه، فأطال بهم ليلة حتى انصرف رجل وشكاه، فقال له النبي ﷺ: أفتّان أنت؟ ثلاثًا، وأمره بقصار من السور، لأنه يصلي وراءه الكبير والضعيف وذو الحاجة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "700"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "705"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأله معاذ عن عمل يدخله الجنة ويباعده من النار، فدلّه على أركان الإسلام وأبواب الخير، ثم أخذ بلسانه وقال: كُفّ عليك هذا، فيما يرويه الترمذي ويصحّحه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "2616"
             }
           ]
         },
@@ -164,6 +226,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "لما فتح النبي ﷺ مكة خلّف معاذًا بها يُقرئ أهلها ويفقّههم، على ما يرويه ابن سعد عن مجاهد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "447"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "بعثه النبي ﷺ إلى اليمن، وأوصاه أن يدعو أهل الكتاب أولًا إلى شهادة أن لا إله إلا الله، فإن أجابوا علّمهم الصلاة، ثم الزكاة تؤخذ من أغنيائهم فتُردّ على فقرائهم، وأن يتّقي دعوة المظلوم."
           },
           "reliability": "established",
@@ -177,6 +254,40 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "7372"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعث معه أبا موسى الأشعري، وقال لهما: يسّرا ولا تعسّرا، وبشّرا ولا تنفّرا، وتطاوعا. فكانا يتزاوران هناك، وقال معاذ في قيامه الليل: أنام وأقوم، فأحتسب نومتي كما أحتسب قومتي."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4344"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4341"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الذهبي أن النبي ﷺ خرج يوصيه، ومعاذ راكب والنبي ﷺ يمشي تحت راحلته، ثم قال له إنه عسى ألّا يلقاه بعد عامه هذا، فبكى معاذ لفراقه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "448"
             }
           ]
         },
@@ -217,6 +328,51 @@
               "hadithNumber": "3791"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عبد الله بن مسعود يشبّهه بإبراهيم عليه السلام، ويقول: إن معاذًا كان أمة قانتًا لله حنيفًا، ويفسّر الأمة بمعلّم الخير."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "451"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وخطب عمر الناس بالجابية فقال: من أراد الفقه فليأت معاذ بن جبل، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "452"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوصى رجلًا فقال: ابدأ بنصيبك من الآخرة، فإنه سيمرّ بك على نصيبك من الدنيا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "455"
+            }
+          ]
         }
       ]
     },
@@ -239,6 +395,32 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "458"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان قد رأى في مرضه رجلًا يبكي، فقال الرجل: أبكي على العلم الذي كنت أصيبه منك، فقال: لا تبكه، وأوصاه أن يطلب العلم عند أربعة: عبد الله بن مسعود وسلمان الفارسي وعبد الله بن سلام وأبي الدرداء."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "458"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "459"
+            },
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3804"
             }
           ]
         },
@@ -282,6 +464,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن من حُبّ النبي ﷺ لأصحابه أن يوصيهم بما ينفعهم في دينهم."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الإمام يراعي من خلفه، فالتيسير على الناس من الفقه."
           }
         }
       ]

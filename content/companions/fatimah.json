@@ -124,6 +124,47 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ووضع أحد المشركين سلى جزور بين كتفي النبي ﷺ وهو ساجد عند الكعبة، فانطلق منطلق إلى فاطمة وهي جويرية، فأقبلت تسعى حتى ألقته عنه، ثم أقبلت عليهم تسبّهم، كما يروي ابن مسعود."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "520"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "240"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما نزل قوله تعالى: ﴿وأنذر عشيرتك الأقربين﴾ نادى النبي ﷺ قومه، وسمّى فيهم عمه العباس وعمته صفية وابنته فاطمة، وقال لها: سليني ما شئت من مالي، لا أغني عنك من الله شيئًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2753"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 214
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وتزوّجها علي بن أبي طالب في السنة الثانية بعد بدر، فولدت له الحسن والحسين، وأم كلثوم وزينب، على ما يذكر الذهبي."
           },
           "reliability": "reported",
@@ -139,6 +180,42 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "119"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولم يكن عند علي شيء يصدقها إياه، فأمره النبي ﷺ أن يعطيها درعه، على ما يرويه ابن سعد عن عكرمة. وكان في جهازها وسادة من أدم حشوها ليف ورحيان وسقاء وجرّتان، على ما يرويه عن علي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "18"
+            },
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "21"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأحبّ النبي ﷺ أن تسكن قريبًا منه، فلما بلغ ذلك حارثة بن النعمان تحوّل عن بيته لها، على ما يرويه ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "19"
             }
           ]
         },
@@ -177,6 +254,71 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "5361"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fatimah.with-her-father",
+      "kind": "withProphet",
+      "title": {
+        "ar": "في رعاية أبيها"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "كان النبي ﷺ يتعهّد فاطمة وعليًّا في بيتهما، فأتاهما ليلة يحثّهما على الصلاة، فقال: ألا تصلّيان؟"
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1127"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأتى بيتها يومًا فلم يدخل، وذكر لعلي أنه رأى على بابها سترًا موشيًّا، وقال: ما لي وللدنيا. فقالت فاطمة: ليأمرني فيه بما شاء. فأمر أن ترسل به إلى أهل بيت بهم حاجة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2613"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاء يومًا فلم يجد عليًّا، وكان بينه وبينها شيء فخرج، فوجده النبي ﷺ راقدًا في المسجد قد أصابه تراب، فجعل يمسحه عنه ويقول: قم أبا تراب."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "441"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت معه بمكة عام الفتح، فجاءته أم هانئ بنت أبي طالب وهو يغتسل، وفاطمة تستره."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "357"
             }
           ]
         }
@@ -225,6 +367,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ويروي الترمذي عن عائشة أنها ما رأت أحدًا أشبه سمتًا وهديًا برسول الله ﷺ من فاطمة، وأنها كانت إذا دخلت عليه قام إليها فقبّلها وأجلسها في مجلسه، وكانت هي تصنع به مثل ذلك إذا دخل عليها، ويصحّحه الترمذي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3872"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وتروي عائشة أن النبي ﷺ أدخل عليًّا وفاطمة والحسن والحسين تحت مرط له، ثم تلا قوله تعالى: ﴿إنما يريد الله ليذهب عنكم الرجس أهل البيت ويطهركم تطهيرًا﴾."
           },
           "reliability": "established",
@@ -241,6 +397,20 @@
                 "surah": 33,
                 "ayahFrom": 33
               }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الترمذي عن أنس، ويصحّحه، أن النبي ﷺ ذكر من نساء العالمين أربعًا: مريم ابنة عمران، وخديجة بنت خويلد، وفاطمة، وآسية امرأة فرعون."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3878"
             }
           ]
         },
@@ -276,6 +446,27 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "كانت فاطمة تستقبح الثوب يُطرح على المرأة إذا ماتت فيصفها، فصنعت لها أسماء بنت عميس نعشًا مستورًا كانت قد رأت مثله بالحبشة، فاستحسنته. ويذكر ابن عبد البر أنها أول من غُطّي نعشها في الإسلام على تلك الصفة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "128"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "129"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "عاشت فاطمة بعد النبي ﷺ ستة أشهر، ثم توفيت، فدفنها علي ليلًا وصلّى عليها، كما تروي عائشة في صحيح البخاري، فكانت أول أهله لحوقًا به كما أخبرها."
           },
           "reliability": "established",
@@ -284,6 +475,27 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "4240"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويرجّح الذهبي أنها عاشت أربعًا أو خمسًا وعشرين سنة، وقيل أكثر من ذلك، ويذكر أن نسب النبي ﷺ انقطع إلا من جهتها."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "121"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "122"
             }
           ]
         }
@@ -306,6 +518,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن برّ الوالدين والقرب منهما من أعظم ما تُحفظ به المحبة."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن القرابة لا تُغني عن العمل، فقد قال لها أبوها ﷺ: لا أغني عنك من الله شيئًا."
           }
         }
       ]
@@ -364,7 +582,8 @@
     "al-bidaya",
     "bukhari",
     "muslim",
-    "quran"
+    "quran",
+    "tirmidhi"
   ],
   "review": {
     "status": "approved",

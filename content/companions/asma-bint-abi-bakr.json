@@ -141,6 +141,36 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ويروي ابن إسحاق فيما بلغه عنها أن نفرًا من قريش فيهم أبو جهل وقفوا بباب أبي بكر بعد خروجه، فسألوها: أين أبوك؟ فقالت: لا أدري والله أين أبي، فلطم أبو جهل خدها لطمة طرح منها قرطها."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "487"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان أبو بكر قد احتمل ماله كله معه، فدخل عليها جدها أبو قحافة وقد ذهب بصره يخشى أن يكون قد فجعهم بماله، فوضعت أحجارًا في الكوة التي كان أبوها يضع فيها ماله، وغطّتها بثوب، ووضعت يده عليها فسكن. قالت: والله ما ترك لنا شيئًا، ولكني أردت أن أسكّن الشيخ بذلك."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "488"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ويذكر الذهبي أنها كانت أسنّ من عائشة ببضع عشرة سنة، وأنها هاجرت حاملًا بعبد الله بن الزبير."
           },
           "reliability": "reported",
@@ -193,6 +223,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ولقيها النبي ﷺ يومًا والنوى على رأسها ومعه نفر من الأنصار، فأناخ ليحملها خلفه، فاستحيت أن تسير مع الرجال وذكرت غيرة الزبير، فعرف ذلك فمضى."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "5224"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وقدمت عليها أمها وهي مشركة في عهد قريش، فاستفتت النبي ﷺ أتصلها، فقال: نعم، صِلي أمك."
           },
           "reliability": "established",
@@ -201,6 +245,128 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "2620"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوصاها النبي ﷺ بالصدقة، فقال: لا توعي فيوعي الله عليك، ارضخي ما استطعت."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1434"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان ابنها عبد الله يقول إنه ما رأى امرأة أجود من عائشة وأسماء، فأما عائشة فكانت تجمع الشيء إلى الشيء ثم تضعه مواضعه، وأما أسماء فكانت لا تدّخر شيئًا لغد، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "292"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asma-bint-abi-bakr.later-years",
+      "kind": "character",
+      "title": {
+        "ar": "علمها وثباتها"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "روت أسماء عن النبي ﷺ أحاديث، منها خطبته في صلاة الكسوف، وروى عنها ابناها عبد الله وعروة وحفيدتها فاطمة بنت المنذر وغيرهم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "86"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "288"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "289"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت عندها جبّة للنبي ﷺ أخذتها بعد وفاة عائشة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2069"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويذكر الذهبي أنها شهدت اليرموك مع زوجها الزبير."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "288"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما قتل الحجاجُ ابنَها عبد الله بن الزبير أرسل إليها فأبت أن تأتيه، فجاءها فقال: كيف رأيتِني صنعت؟ فقالت: رأيتك أفسدت عليه دنياه، وأفسد عليك آخرتك. ثم حدّثته بما سمعت من النبي ﷺ في ثقيف، فقام عنها ولم يراجعها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2545"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم أُتيت بابنها بعد ذلك فحنّطته بيدها وكفّنته وقد ذهب بصرها، على ما يرويه الذهبي عن ابن أبي مليكة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "295"
             }
           ]
         }
@@ -260,6 +426,12 @@
           "text": {
             "ar": "وأن برّ الوالدين باقٍ ولو اختلف الدين."
           }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن كلمة الحق عند الجائر لا يمنع منها كبر السن ولا شدّة المصاب."
+          }
         }
       ]
     }
@@ -314,11 +486,15 @@
   ],
   "references": [
     "siyar",
-    "bukhari"
+    "bukhari",
+    "sirat-ibn-hisham",
+    "muslim"
   ],
   "review": {
     "status": "approved",
-    "editorialFlags": [],
+    "editorialFlags": [
+      "fitnaAdjacent"
+    ],
     "coverage": "sample",
     "authoredBy": "short-profiles-1"
   },

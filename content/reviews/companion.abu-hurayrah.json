@@ -3,8 +3,8 @@
   "kind": "companion",
   "id": "abu-hurayrah",
   "reviewerId": "suhba-editorial",
-  "approvedAt": "2026-11-23",
-  "contentHash": "9fa6327a100f3e65aa98ea0683810a8448879053de4230ef395c5d6d02212a1a",
+  "approvedAt": "2026-12-03",
+  "contentHash": "68746de15ab1f71d08bc81db549c57807d474551c399947f5717a32d0ca731b4",
   "checklist": {
     "sourcesMatch": true,
     "gradingsCorrect": true,
@@ -14,5 +14,5 @@
     "fitnaSignOff": true,
     "sensitiveSignOff": true
   },
-  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: companionship corrected from \"about four years\" to \"about three years or more\" with his own words in Bukhari 3591 (summary and narration); death modelled as a disputed 57-59 range; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar."
+  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: companionship corrected from \"about four years\" to \"about three years or more\" with his own words in Bukhari 3591 (summary and narration); death modelled as a disputed 57-59 range; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar. Re-approved 2026-12-03 after the profile was made longer: the earlier paragraphs are unchanged. Each new paragraph was written from, and compared with, the hadith text or the book page it cites (digital texts: hadith-api and OpenITI). Chains of transmission were not examined beyond the gradings the cited books state. Text written and checked by Claude, an AI model; read and approved by the app's owner. This is an editorial review, not the approval of a qualified scholar."
 }

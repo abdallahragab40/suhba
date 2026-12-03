@@ -120,6 +120,33 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "زيد من بني كلب، أخذته خيل أغارت على قومه وهو غلام، ثم قدم به حكيم بن حزام من الشام في رقيق، فاختارته خديجة، وهي عمة حكيم، على ما يذكر الذهبي وابن هشام."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "223"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "247"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "248"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "كان زيد مملوكًا لخديجة، فوهبته للنبي ﷺ فأعتقه، على ما يذكر ابن إسحاق والذهبي."
           },
           "reliability": "reported",
@@ -135,6 +162,35 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "248"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجزع عليه أبوه حارثة جزعًا شديدًا وقال فيه شعرًا يبكيه، ثم قدم على النبي ﷺ، فخيّر النبي ﷺ زيدًا بين أن يقيم عنده وأن ينطلق مع أبيه، فقال: بل أقيم عندك. وكان ذلك قبل البعثة، على ما يذكر ابن هشام."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "248"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الترمذي، ويحسّنه، أن أخاه جبلة جاء يسأل النبي ﷺ أن يبعثه معه، فقال زيد: والله لا أختار عليك أحدًا، فقال جبلة: فرأيت رأي أخي أفضل من رأيي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3815"
             }
           ]
         },
@@ -184,6 +240,86 @@
       ]
     },
     {
+      "id": "zayd-ibn-harithah.with-the-prophet",
+      "kind": "withProphet",
+      "title": {
+        "ar": "مع النبي ﷺ"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "كان زيد مع النبي ﷺ لما خرج إلى الطائف سنة عشر من المبعث، فلما رماه سفهاؤها بالحجارة جعل زيد يقيه بنفسه حتى شُجّ في رأسه، ثم دخل معه مكة في جوار المطعم بن عدي، على ما يذكر ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "165"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وآخى النبي ﷺ بينه وبين عمه حمزة، وزوّجه أم أيمن حاضنته فولدت له أسامة، على ما يذكر ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "32"
+            },
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "33"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وشهد بدرًا، ثم بعثه النبي ﷺ بشيرًا بالفتح إلى أهل السافلة من المدينة، على ما يذكر ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "642"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان النبي ﷺ يؤمّره على السرايا، فيذكر سلمة بن الأكوع أنه غزا معه أميرًا عليهم، ويذكر الواقدي أنه خرج أميرًا في سبع سرايا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4272"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "226"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "zayd-ibn-harithah.virtues",
       "kind": "virtues",
       "title": {
@@ -204,6 +340,25 @@
                 "surah": 33,
                 "ayahFrom": 37
               }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما جاء زيد يشكو زوجه زينب بنت جحش جعل النبي ﷺ يقول له: اتق الله وأمسك عليك زوجك. ثم طلّقها زيد، فلما انقضت عدّتها أرسله النبي ﷺ إليها يذكرها له، فذهب إليها بذلك، ونزل القرآن بزواجه ﷺ منها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "7420"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1428"
             }
           ]
         },
@@ -233,6 +388,34 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "220"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال له النبي ﷺ: أنت أخونا ومولانا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2699"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونظر قائف إلى أقدام زيد وابنه أسامة وهما مضطجعان فقال: إن هذه الأقدام بعضها من بعض، فسُرّ بذلك النبي ﷺ وأعجبه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3731"
             }
           ]
         }
@@ -279,6 +462,41 @@
               "page": "229"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما جاء النبي ﷺ قتل زيد وجعفر وابن رواحة جلس يُعرف فيه الحزن، كما تروي عائشة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1299"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الذهبي أن بنت زيد لقيت النبي ﷺ بعد ذلك فأجهشت بالبكاء في وجهه، فبكى حتى انتحب، وقال: شوق الحبيب إلى الحبيب."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "229"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "230"
+            }
+          ]
         }
       ]
     },
@@ -299,6 +517,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الحقّ في النسب أن يُدعى المرء لأبيه، مع بقاء المحبة والولاء."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن حسن الخلق يأسر القلوب، فقد اختار زيد النبي ﷺ على أبيه وقومه قبل أن يُبعث."
           }
         }
       ]
@@ -333,7 +557,10 @@
     "siyar",
     "sirat-ibn-hisham",
     "bukhari",
-    "quran"
+    "quran",
+    "tirmidhi",
+    "tabaqat-ibn-sad",
+    "muslim"
   ],
   "review": {
     "status": "approved",

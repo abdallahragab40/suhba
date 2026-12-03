@@ -91,6 +91,47 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان قبل إسلامه على ميمنة خيل المشركين يوم أحد، على ما يذكر ابن إسحاق، وعلى طليعة خيل قريش عام الحديبية."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "66"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2731"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي ابن إسحاق عن عمرو بن العاص أنه لقيه مقبلًا من مكة فسأله: إلى أين؟ فقال خالد: إن الرجل لنبي، أذهب والله فأُسلم، فحتى متى؟ فقدما المدينة معًا، وتقدّم خالد فأسلم وبايع."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "277"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "278"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ويروي الذهبي عن عمرو بن العاص أن النبي ﷺ ما عدل به وبخالد أحدًا في حربه منذ أسلما."
           },
           "reliability": "reported",
@@ -134,6 +175,40 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ولم يكن خالد من الأمراء الذين سمّاهم النبي ﷺ لذلك الجيش، فأخذ الراية من غير إمرة ففُتح له. ويذكر خالد أن تسعة أسياف انقطعت في يده يومئذ، فما بقي في يده إلا صفيحة يمانية."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1246"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4265"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويذكر ابن إسحاق أنه دافع القوم ثم انحاز بالمسلمين حتى انصرف بهم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "380"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وشهد بعد ذلك الفتح وحنينًا، وتأمّر في أيام النبي ﷺ، على ما يذكر الذهبي."
           },
           "reliability": "reported",
@@ -143,6 +218,108 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "366"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-ibn-al-walid.commander",
+      "kind": "withProphet",
+      "title": {
+        "ar": "في سرايا النبي ﷺ"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "أمّره النبي ﷺ يوم الفتح على خيل دخلت مكة، وقُتل من خيله يومئذ رجلان."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4280"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعثه إلى العزّى، وكانت من أصنام العرب، فمشى إليها وكسر أنفها بالفأس، على ما يرويه الذهبي عن قتادة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "369"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعثه إلى بني جذيمة يدعوهم إلى الإسلام، فلم يحسنوا أن يقولوا: أسلمنا، فجعلوا يقولون: صبأنا، فجعل خالد يقتل منهم ويأسر. فلما ذُكر ذلك للنبي ﷺ رفع يده وقال: اللهم إني أبرأ إليك مما صنع خالد، مرتين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4339"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويذكر ابن إسحاق أن النبي ﷺ أرسل عليًّا إليهم بمال فأدّى دية قتلاهم وما أصيب من أموالهم، ويعدّ الذهبي ما صنعه خالد اجتهادًا منه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "430"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "371"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان بين خالد وعبد الرحمن بن عوف شيء فسبّه خالد، فقال النبي ﷺ: لا تسبّوا أحدًا من أصحابي، فإن أحدكم لو أنفق مثل أحد ذهبًا ما أدرك مدّ أحدهم ولا نصيفه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2541"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجُرح خالد يوم حنين، فجعل النبي ﷺ يتخلّل الناس يسأل عن رحله حتى دُلّ عليه، فنظر إلى جرحه، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "370"
             }
           ]
         }
@@ -181,6 +358,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "عقد أبو بكر لخالد على قتال أهل الردة، وذكر أنه سمع النبي ﷺ يسمّيه سيفًا من سيوف الله، على ما يرويه الذهبي من مسند أحمد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "372"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "حارب خالد في خلافة أبي بكر أهل الردة ومسيلمة، ثم غزا العراق، ثم قطع المفازة من حدّ العراق إلى أول الشام في خمس ليال بعسكر معه، وشهد حروب الشام، وحاصر دمشق ففتحها هو وأبو عبيدة، على ما يذكر الذهبي."
           },
           "reliability": "reported",
@@ -196,6 +388,27 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "367"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما ولي عمر بن الخطاب عزله وولّى أبا عبيدة على الشام، وقال: لأنزعنّ خالدًا حتى يُعلم أن الله إنما ينصر دينه. فلم يزل خالد مع أبي عبيدة حتى توفي أبو عبيدة، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "378"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "382"
             }
           ]
         },
@@ -237,6 +450,36 @@
               "page": "367"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويُروى أنه قال لما حضرته الوفاة: لقد طلبت القتل في مظانّه، فلم يُقدَّر لي إلا أن أموت على فراشي. وأوصى أن يُجعل سلاحه وفرسه عدّة في سبيل الله."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "381"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولم يدع إلا فرسه وسلاحه وغلامه، فقال عمر لما بلغه ذلك: رحم الله أبا سليمان، كان على ما ظننّاه به."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "383"
+            }
+          ]
         }
       ]
     },
@@ -257,6 +500,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن المواهب تُوظَّف في نصرة الحق، فقد قدّم النبي ﷺ خالدًا لما رأى من خبرته."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الجهاد لله لا للإمارة، فقد عُزل خالد عن القيادة وبقي مع أبي عبيدة مجاهدًا."
           }
         }
       ]
@@ -335,7 +584,9 @@
   ],
   "references": [
     "siyar",
-    "bukhari"
+    "bukhari",
+    "sirat-ibn-hisham",
+    "muslim"
   ],
   "review": {
     "status": "approved",
