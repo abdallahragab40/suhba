@@ -230,7 +230,7 @@ void main() {
       location: '/settings',
     ).pump(tester);
     // In the reader's digits.
-    expect(find.text('إصدار المحتوى: ٠.٤.٠'), findsOneWidget);
+    expect(find.text('إصدار المحتوى: ٠.٥.٠'), findsOneWidget);
     expect(find.text('محتوى تجريبي (مسودة)'), findsOneWidget);
   });
 
