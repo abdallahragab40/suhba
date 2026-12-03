@@ -13,6 +13,7 @@ class DeviceNarrationPlayer implements NarrationPlayer {
   // ignore: close_sinks
   final _updates = StreamController<PlayerUpdate>.broadcast();
   Future<_NarrationHandler>? _starting;
+  AudioPlayer? _voice;
 
   @override
   Stream<PlayerUpdate> get updates => _updates.stream;
@@ -62,6 +63,17 @@ class DeviceNarrationPlayer implements NarrationPlayer {
 
   @override
   Future<void> stop() async => (await _handler()).stop();
+
+  @override
+  Future<void> say(NarrationTrack track, Duration from, Duration to) async {
+    final session = await AudioSession.instance;
+    await session.configure(const AudioSessionConfiguration.speech());
+    final voice = _voice ??= AudioPlayer();
+    await voice.setAsset(track.asset);
+    await voice.setClip(start: from, end: to);
+    await voice.play();
+    await voice.stop();
+  }
 }
 
 class _NarrationHandler extends BaseAudioHandler {

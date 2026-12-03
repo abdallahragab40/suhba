@@ -130,6 +130,22 @@ class NarrationController extends Notifier<NarrationState?> {
     unawaited(now.playing ? _player.pause() : _player.play());
   }
 
+  /// Says the first line of [track]: a Companion's name.
+  Future<void> sayName(NarrationTrack track) async {
+    if (state?.playing ?? false) await _player.pause();
+    try {
+      await _player.say(track, Duration.zero, track.parts[1].start);
+    } on Object catch (error, stackTrace) {
+      FlutterError.reportError(
+        FlutterErrorDetails(
+          exception: error,
+          stack: stackTrace,
+          library: 'narration',
+        ),
+      );
+    }
+  }
+
   void seek(Duration position) {
     final now = state;
     if (now == null) return;

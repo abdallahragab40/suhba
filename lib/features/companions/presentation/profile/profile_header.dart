@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -8,7 +10,10 @@ import 'package:suhba/core/design_system/widgets/companion_card.dart';
 import 'package:suhba/core/design_system/widgets/draft_badge.dart';
 import 'package:suhba/core/design_system/widgets/landscape_hero.dart';
 import 'package:suhba/core/format/display_formatter.dart';
+import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/features/companions/presentation/directory/directory_page.dart';
+import 'package:suhba/features/narration/domain/narration.dart';
+import 'package:suhba/features/narration/presentation/narration_controller.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/presentation/content_text.dart';
 import 'package:suhba/shared/content/providers.dart';
@@ -27,6 +32,9 @@ class ProfileHeader extends ConsumerWidget {
     final categories = ref.watch(categoriesProvider).value ?? const [];
     final names = {for (final cat in categories) cat.id: cat.name.of(context)};
     final death = c.death?.date;
+    final track = ref
+        .watch(narrationIndexProvider)
+        .value?[NarrationTrack.companionId(c.id)];
 
     final subtitle = [
       if (c.kunya case final k?) k.of(context),
@@ -51,18 +59,34 @@ class ProfileHeader extends ConsumerWidget {
                     const SizedBox(height: AppSpacing.sm),
                   ],
                   const SizedBox(height: AppSpacing.xl),
-                  Hero(
-                    tag: DirectoryPage.heroTag(c.id),
-                    child: Material(
-                      type: MaterialType.transparency,
-                      child: Semantics(
-                        header: true,
-                        child: Text(
-                          c.name.of(context),
-                          style: CompanionCard.nameStyle(context),
+                  Row(
+                    children: [
+                      Flexible(
+                        child: Hero(
+                          tag: DirectoryPage.heroTag(c.id),
+                          child: Material(
+                            type: MaterialType.transparency,
+                            child: Semantics(
+                              header: true,
+                              child: Text(
+                                c.name.of(context),
+                                style: CompanionCard.nameStyle(context),
+                              ),
+                            ),
+                          ),
                         ),
                       ),
-                    ),
+                      if (track != null)
+                        IconButton(
+                          tooltip: AppLocalizations.of(
+                            context,
+                          ).narrationSayName,
+                          onPressed: () => unawaited(
+                            ref.read(narrationProvider.notifier).sayName(track),
+                          ),
+                          icon: const Icon(Icons.volume_up_outlined),
+                        ),
+                    ],
                   ),
                   const SizedBox(height: CompanionCard.nameGap),
                   Text(

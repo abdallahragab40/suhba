@@ -827,5 +827,6 @@
   "aboutCreditVoiceBody": "A generated voice, recorded in advance with Google Gemini and kept inside the app. It reads the app's own text, and never Qur'an verses.",
   "filmWatch": "Watch the film",
   "filmFullScreen": "Full screen",
-  "filmClose": "Leave full screen"
+  "filmClose": "Leave full screen",
+  "narrationSayName": "Hear the name"
 }

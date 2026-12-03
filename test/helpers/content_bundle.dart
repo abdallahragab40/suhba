@@ -9,8 +9,12 @@ import 'package:flutter/services.dart';
 class MemoryAssetBundle extends CachingAssetBundle {
   MemoryAssetBundle(this.files);
 
-  /// The committed draft build in assets/content/, read from disk once.
+  /// The committed build in assets/content/ and the list of recordings, read
+  /// from disk once.
   factory MemoryAssetBundle.builtContent() => MemoryAssetBundle({
+    'assets/narration/index.json': File(
+      'assets/narration/index.json',
+    ).readAsStringSync(),
     for (final f
         in Directory('assets/content')
             .listSync(recursive: true)

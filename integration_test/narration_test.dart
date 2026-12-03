@@ -101,6 +101,15 @@ void main() {
         container.read(narrationProvider.notifier).close();
         await wait(1);
       }
+
+      // A name is said to its end.
+      final bilal = tracks['companions/bilal']!;
+      final said = Stopwatch()..start();
+      await container
+          .read(narrationPlayerProvider)
+          .say(bilal, Duration.zero, bilal.parts[1].start);
+      expect(said.elapsed, greaterThan(bilal.parts[1].start * 0.8));
+      expect(said.elapsed, lessThan(const Duration(seconds: 8)));
     },
     timeout: const Timeout(Duration(minutes: 5)),
   );

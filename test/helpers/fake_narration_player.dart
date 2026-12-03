@@ -59,4 +59,8 @@ class FakeNarrationPlayer implements NarrationPlayer {
     await null;
     tell(PlayerStatus.stopped, Duration.zero);
   }
+
+  @override
+  Future<void> say(NarrationTrack track, Duration from, Duration to) async =>
+      calls.add('say ${track.id} to ${to.inMilliseconds}');
 }

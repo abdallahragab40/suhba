@@ -31,4 +31,7 @@ abstract interface class NarrationPlayer {
   Future<void> seek(Duration position);
   Future<void> setSpeed(double speed);
   Future<void> stop();
+
+  /// Plays one piece of [track] by itself, without controls or [updates].
+  Future<void> say(NarrationTrack track, Duration from, Duration to);
 }

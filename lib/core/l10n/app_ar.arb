@@ -3229,5 +3229,7 @@
   "filmFullScreen": "ملء الشاشة",
   "@filmFullScreen": {"description": "Opens the film on the whole screen."},
   "filmClose": "أغلق ملء الشاشة",
-  "@filmClose": {"description": "Leaves the full screen film."}
+  "@filmClose": {"description": "Leaves the full screen film."},
+  "narrationSayName": "استمع إلى الاسم",
+  "@narrationSayName": {"description": "On a profile: says the name aloud."}
 }

@@ -184,4 +184,15 @@ void main() {
     expect(player.calls.last, 'stop');
     expect(find.byTooltip('أغلق الاستماع'), findsNothing);
   });
+
+  testApp("a Companion's name is said on its own", (tester) async {
+    final player = FakeNarrationPlayer();
+    await AppUnderTest(
+      location: AppRoutes.companion('bilal'),
+      overrides: [narrationPlayerProvider.overrideWithValue(player)],
+    ).pump(tester);
+    await tester.tap(find.byTooltip('استمع إلى الاسم'));
+    await tester.pumpAndSettle();
+    expect(player.calls, ['say companions/bilal to 1790']);
+  });
 }
