@@ -15,13 +15,13 @@ import '../../helpers/content_bundle.dart';
 import '../../helpers/fake_narration_player.dart';
 
 final _index = jsonEncode({
-  'companions/bilal': {
-    'file': 'companions_bilal.m4a',
+  'seerah/beginning-of-revelation': {
+    'file': 'seerah_beginning-of-revelation.m4a',
     'seconds': 60,
     'parts': [
       {'unit': 'name', 'start': 0.0},
-      {'unit': 'overview.0', 'start': 10.0},
-      {'unit': 'overview.1', 'start': 25.5},
+      {'unit': 'block.0', 'start': 10.0},
+      {'unit': 'block.1', 'start': 25.5},
     ],
   },
 });
@@ -36,9 +36,9 @@ void main() {
       expect(track.partAt(Duration.zero), 0);
       expect(track.partAt(_ten), 1);
       expect(track.partAt(const Duration(seconds: 59)), 2);
-      expect(track.parts[1].reads('overview', 0), isTrue);
-      expect(track.parts[1].reads('overview', 1), isFalse);
-      expect(track.parts[0].reads('overview', 0), isFalse);
+      expect(track.parts[1].reads('block', 0), isTrue);
+      expect(track.parts[1].reads('block', 1), isFalse);
+      expect(track.parts[0].reads('block', 0), isFalse);
     });
 
     test('moves by lines, and first back to the start of this one', () {
@@ -73,7 +73,7 @@ void main() {
     NarrationController controller() =>
         container.read(narrationProvider.notifier);
     Future<bool> start() =>
-        controller().start(track, title: 'بلال', subtitle: 'في سطور');
+        controller().start(track, title: 'بدء الوحي', subtitle: 'السيرة');
 
     test('reopens a track where it was left', () async {
       await start();
@@ -82,7 +82,10 @@ void main() {
       expect(container.read(narrationProvider), isNull);
 
       await start();
-      expect(player.calls, contains('load companions/bilal at 31'));
+      expect(
+        player.calls,
+        contains('load seerah/beginning-of-revelation at 31'),
+      );
       expect(container.read(narrationProvider)?.playing, isTrue);
     });
 
@@ -95,8 +98,8 @@ void main() {
 
       await start();
       expect(player.calls.where((c) => c.startsWith('load')), [
-        'load companions/bilal at 0',
-        'load companions/bilal at 0',
+        'load seerah/beginning-of-revelation at 0',
+        'load seerah/beginning-of-revelation at 0',
       ]);
     });
 
@@ -107,7 +110,10 @@ void main() {
         ..tell(PlayerStatus.stopped, Duration.zero);
       expect(container.read(narrationProvider), isNull);
       await start();
-      expect(player.calls, contains('load companions/bilal at 12'));
+      expect(
+        player.calls,
+        contains('load seerah/beginning-of-revelation at 12'),
+      );
     });
 
     test('remembers the speed', () async {
@@ -131,12 +137,12 @@ void main() {
     });
   });
 
-  testApp('a profile is listened to, marked line by line', (tester) async {
+  testApp('a chapter is listened to, marked line by line', (tester) async {
     final player = FakeNarrationPlayer();
     final bundle = MemoryAssetBundle.builtContent();
     bundle.files['assets/narration/index.json'] = _index;
     await AppUnderTest(
-      location: AppRoutes.companion('bilal'),
+      location: AppRoutes.seerahChapter('beginning-of-revelation'),
       bundle: bundle,
       overrides: [narrationPlayerProvider.overrideWithValue(player)],
     ).pump(tester);

@@ -143,10 +143,12 @@ void drought(Canvas c, Moment m) {
   }
 }
 
-/// A town behind its wall among orchards, with a river by it.
-void city(Canvas c, Moment m) {
+/// A town behind its wall among orchards, with a river by it: in Syria under
+/// mountains, in Iraq on the plain.
+Scene city({bool plain = false}) => (c, m) {
   _sky(c, const Color(0xFF7FB8D6), const Color(0xFFFBE6C0));
-  _hills(c, 360, 130, 0.9, const Color(0xFF9D8E86), m, 1);
+  if (!plain) _hills(c, 360, 130, 0.9, const Color(0xFF9D8E86), m, 1);
+  _dune(c, 372, 6, 1, const Color(0xFFCFC08E));
   final random = Random(9);
   for (var x = 250.0; x < 1020; x += 58) {
     final h = 60.0 + random.nextInt(80);
@@ -220,7 +222,7 @@ void city(Canvas c, Moment m) {
         _fill(const Color(0xFF6E9B50)),
       );
   }
-}
+};
 
 /// The shelter of Bani Sa'idah: a roof on posts, with mats under it.
 void shelter(Canvas c, Moment m) {
@@ -314,38 +316,6 @@ void nightWatch(Canvas c, Moment m) {
   _spear(c, const Offset(26, 0), 320);
   _shield(c, m);
   c.restore();
-}
-
-/// Ten lamps, lit one after another.
-void tenLamps(Canvas c, Moment m) {
-  _gradient(c, Offset.zero & filmSize, const [
-    Color(0xFF1B4A3A),
-    Color(0xFF0E2A22),
-  ]);
-  _border(c, dark: true);
-  for (var i = 0; i < 10; i++) {
-    // From the right, as it is read.
-    final at = Offset(1120 - (i % 5) * 240, i < 5 ? 240 : 480);
-    final on = m.share(0.05 + i * 0.06, 0.13 + i * 0.06);
-    c
-      ..save()
-      ..translate(at.dx, at.dy);
-    _lantern(c, Offset.zero, on * (0.92 + 0.08 * sin(m.t * 5 + i)), 0);
-    if (on < 1) {
-      c.drawPath(
-        Path()
-          ..moveTo(-20, -34)
-          ..lineTo(20, -34)
-          ..lineTo(32, 6)
-          ..lineTo(20, 40)
-          ..lineTo(-20, 40)
-          ..lineTo(-32, 6)
-          ..close(),
-        _fill(const Color(0xFF2A4A3C).withValues(alpha: 0.85 * (1 - on))),
-      );
-    }
-    c.restore();
-  }
 }
 
 // ── Things to look at ─────────────────────────────────────────────────────
