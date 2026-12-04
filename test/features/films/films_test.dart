@@ -49,6 +49,13 @@ void main() {
     }
   });
 
+  test('every Companion has a picture for the list', () {
+    for (final file in Directory('content/companions').listSync()) {
+      final id = file.uri.pathSegments.last.split('.').first;
+      expect(films['companions/$id']?.cover, isNotNull, reason: id);
+    }
+  });
+
   testApp('a story is watched, on its page and on the whole screen', (
     tester,
   ) async {
@@ -91,6 +98,23 @@ void main() {
         // ignore: avoid_dynamic_calls
         words['chapters'][0]['blocks'][0]['text']['ar'] as String;
     expect(find.text(captionsOf(text).first.text), findsOneWidget);
+
+    await tester.tap(find.byTooltip('الكلام مكتوبًا على الشاشة'));
+    await wait();
+    expect(find.text(captionsOf(text).first.text), findsNothing);
+    await tester.tap(find.byTooltip('سرعة القراءة').last);
+    await wait();
+    expect(player.calls.last, 'speed 1.25');
+    expect(find.text('١٫٢٥×'), findsOneWidget);
+    await tester.tapAt(tester.getCenter(find.byType(Slider).last));
+    await wait();
+    expect(player.position.inSeconds, closeTo(30, 1));
+
+    // A moving film is left alone.
+    for (var i = 0; i < 4; i++) {
+      await wait();
+    }
+    expect(find.byType(Slider), findsNothing);
 
     await tester.tap(find.byTooltip('أغلق ملء الشاشة'));
     await wait();

@@ -633,6 +633,10 @@ class AppLocalizationsAr extends AppLocalizations {
       'اهتزازات خفيفة عند التنقّل والحفظ وإجابات الاختبار';
 
   @override
+  String get settingsHapticsPhoneOff =>
+      'اهتزاز اللمس مُطفأ في إعدادات هاتفك، فشغّله منها ليعمل هنا';
+
+  @override
   String get settingsReading => 'القراءة';
 
   @override
@@ -1765,7 +1769,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get welcome3Body =>
-      'العشرة المبشّرون بالجنة بسير كاملة، ونخبة من الصحابة والصحابيات بملفات مختصرة، وقصص من السيرة تُقرأ في جلسة.';
+      'سِيَر العشرة المبشّرين بالجنة، ونخبة من الصحابة والصحابيات: تقرؤها، أو تستمع إليها، أو تشاهدها في أفلام قصيرة. ومعها قصص من السيرة، وحكايات للصغار.';
 
   @override
   String get welcomeJourneysKicker => 'رحلتك';
@@ -2514,9 +2518,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'تدل هذه العلامة على ما لم يعتمده المراجع المختص بعد. تفاصيل المنهج في «عن التطبيق».';
 
   @override
-  String get depthFull => 'سيرة كاملة';
-
-  @override
   String get depthBrief => 'تعريف موجز';
 
   @override
@@ -2652,5 +2653,32 @@ class AppLocalizationsAr extends AppLocalizations {
   String get filmClose => 'أغلق ملء الشاشة';
 
   @override
+  String get filmCaptions => 'الكلام مكتوبًا على الشاشة';
+
+  @override
   String get narrationSayName => 'استمع إلى الاسم';
+
+  @override
+  String get overviewFilmTitle => 'جولة في صُحبة';
+
+  @override
+  String get overviewFilmHide => 'أخفِ الفيلم';
+
+  @override
+  String get seerahFilmTitle => 'جولة في السيرة';
+
+  @override
+  String get seerahFilm =>
+      'السيرة النبوية: حياة النبي محمد ﷺ من مولده إلى وفاته.\nوُلد في مكة، وعرفه قومه بالصدق والأمانة.\nوفي غار حراء نزل عليه الوحي، فدعا إلى الله وصبر على الأذى.\nثم هاجر إلى المدينة، فبنى المسجد وآخى بين المهاجرين والأنصار.\nثم فتح مكة، وحجّ بالناس حجة الوداع.\nاقرأ فصولها بالترتيب، أو ابدأ بما تشاء.';
+
+  @override
+  String get companionsFilmTitle => 'جولة مع الصحابة';
+
+  @override
+  String get companionsFilm =>
+      'الصحابة: من لقي النبي ﷺ مؤمنًا به ومات على الإسلام.\nمنهم المهاجرون الذين تركوا ديارهم، والأنصار الذين آووا ونصروا.\nومنهم الخلفاء الراشدون، والعشرة المبشرون بالجنة، وأمهات المؤمنين.\nحفظوا القرآن، ورووا الحديث، وحملوا الدين إلى الناس.\nاختر اسمًا لتعرف سيرته: اقرأ، أو استمع، أو شاهد.';
+
+  @override
+  String get overviewFilm =>
+      'صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد.\nاقرأ السيرة فصلًا فصلًا، من مكة إلى المدينة.\nوتعرّف على حياة الصحابة والصحابيات.\nاقرأ، أو استمع، أو شاهد فيلمًا قصيرًا.\nومع أهلك حكايات تجتمعون عليها.\nمجانًا، بلا إعلانات، وبلا حاجة إلى الإنترنت.\nأهلًا بك في صُحبة.';
 }

@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test(
-    'only reminder and playback permissions: no location, exact alarms or vibration',
+    'only reminder, playback and touch permissions: no location or exact alarms',
     () {
       final manifest = File(
         'android/app/src/main/AndroidManifest.xml',
@@ -25,6 +25,8 @@ void main() {
         'android.permission.WAKE_LOCK',
         'android.permission.FOREGROUND_SERVICE',
         'android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK',
+        // Touch feedback.
+        'android.permission.VIBRATE',
       });
       expect(manifest, isNot(contains('EXACT_ALARM')));
       expect(

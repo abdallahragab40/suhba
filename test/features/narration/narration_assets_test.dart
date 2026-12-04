@@ -34,7 +34,11 @@ void main() {
       final [kind, name] = id.split('/');
       final folder = kind == 'seerah' ? 'seerah/chapters' : kind;
       // A story's chapter `<story>.<n>` is in the story's own file.
-      final file = File('content/$folder/${name.split('.').first}.json');
+      final file = File(
+        kind == 'app'
+            ? 'lib/core/l10n/app_ar.arb'
+            : 'content/$folder/${name.split('.').first}.json',
+      );
       var content = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
       if (kind == 'stories') {
         content = (content['chapters'] as List<dynamic>)
@@ -44,7 +48,11 @@ void main() {
       final parts = (value as Map<String, dynamic>)['parts'] as List<dynamic>;
       for (final part in parts.cast<Map<String, dynamic>>()) {
         final unit = part['unit'] as String;
-        final text = _textOf(content, unit.split('.'));
+        final text = kind == 'app'
+            ? (content['${name}Film'] as String)
+                  .split('\n')
+                  .elementAtOrNull(int.parse(unit.split('.').last))
+            : _textOf(content, unit.split('.'));
         final hash = text == null
             ? null
             : '${sha1.convert(utf8.encode(text))}'.substring(0, 12);

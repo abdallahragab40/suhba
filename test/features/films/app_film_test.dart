@@ -1,0 +1,84 @@
+import 'dart:convert';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:suhba/app/router/routes.dart';
+import 'package:suhba/core/storage/settings_store.dart';
+import 'package:suhba/features/narration/domain/narration_player.dart';
+import 'package:suhba/features/narration/presentation/narration_controller.dart';
+
+import '../../helpers/app_harness.dart';
+import '../../helpers/content_bundle.dart';
+import '../../helpers/fake_narration_player.dart';
+
+void main() {
+  final title = find.text('جولة في صُحبة');
+  Finder film() => find.bySemanticsLabel('شاهد الفيلم');
+
+  AppUnderTest app(
+    SettingsStore settings, {
+    FakeNarrationPlayer? player,
+    String location = AppRoutes.home,
+  }) => AppUnderTest(
+    location: location,
+    settings: settings,
+    bundle: MemoryAssetBundle.builtContent()
+      ..files['assets/narration/index.json'] = jsonEncode({
+        'app/overview': {
+          'file': 'app_overview.m4a',
+          'seconds': 30,
+          'parts': [
+            {'unit': 'line.0', 'start': 0.0},
+            {'unit': 'line.5', 'start': 25.0},
+          ],
+        },
+      }),
+    overrides: [
+      if (player != null) narrationPlayerProvider.overrideWithValue(player),
+    ],
+  );
+
+  testApp('Home shows the film about the app until it is hidden', (
+    tester,
+  ) async {
+    final settings = MemorySettingsStore();
+    await app(settings).pump(tester);
+    expect(title, findsOneWidget);
+    await tester.tap(find.byTooltip('أخفِ الفيلم'));
+    await tester.pumpAndSettle();
+    expect(title, findsNothing);
+
+    await app(settings).pump(tester);
+    expect(title, findsNothing);
+    await app(settings, location: AppRoutes.about).pump(tester);
+    expect(film(), findsOneWidget);
+  });
+
+  testApp('it stays after it has been watched', (tester) async {
+    final settings = MemorySettingsStore();
+    final player = FakeNarrationPlayer();
+    await app(settings, player: player).pump(tester);
+    await tester.tap(film());
+    await tester.pump(const Duration(milliseconds: 100));
+    player
+      ..tell(PlayerStatus.playing, const Duration(seconds: 29))
+      ..tell(PlayerStatus.ended, Duration.zero);
+    await tester.pumpAndSettle();
+    await app(settings).pump(tester);
+    expect(title, findsOneWidget);
+  });
+
+  testApp('left at its very end, it starts again', (tester) async {
+    final player = FakeNarrationPlayer();
+    final settings = MemorySettingsStore();
+    await settings.setString(
+      SettingsKeys.narrationPlaces,
+      jsonEncode({'app/overview': 29}),
+    );
+    await app(settings, player: player).pump(tester);
+    await tester.tap(film());
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(player.calls.first, 'load app/overview at 0');
+    await player.pause();
+    await tester.pumpAndSettle();
+  });
+}

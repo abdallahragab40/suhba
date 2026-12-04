@@ -16,6 +16,8 @@ import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/features/companions/domain/directory_filter.dart';
 import 'package:suhba/features/companions/presentation/directory/category_filter_bar.dart';
+import 'package:suhba/features/films/presentation/app_film.dart';
+import 'package:suhba/features/films/presentation/film_view.dart';
 import 'package:suhba/shared/content/domain/catalog.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/presentation/content_text.dart';
@@ -90,6 +92,13 @@ class _DirectoryList extends StatelessWidget {
         constraints: const BoxConstraints(maxWidth: 720),
         child: CustomScrollView(
           slivers: [
+            if (selected == null)
+              const SliverPadding(
+                padding: EdgeInsets.symmetric(horizontal: AppSpacing.gutter),
+                sliver: SliverToBoxAdapter(
+                  child: AppFilmCard(AppFilm.companions),
+                ),
+              ),
             SliverToBoxAdapter(
               child: CategoryFilterBar(
                 categories: categories,
@@ -158,11 +167,10 @@ class _DirectoryList extends StatelessWidget {
                       itemCount: members.length,
                       separatorBuilder: (_, _) => const Divider(
                         height: 1,
-                        indent: AppSpacing.md + 40 + AppSpacing.sm,
+                        indent: AppSpacing.sm * 2 + 80,
                       ),
                       itemBuilder: (context, i) {
                         final c = members[i];
-                        final depth = BiographyDepth.of(c);
                         return CompanionRow(
                           key: ValueKey(c.id),
                           name: c.name.of(context),
@@ -171,12 +179,10 @@ class _DirectoryList extends StatelessWidget {
                             if (c.kunya case final k?) k.of(context),
                             for (final t in c.titles) t.of(context),
                           ].join(DisplayFormatter.separator),
-                          depth: switch (depth) {
-                            BiographyDepth.full => l10n.depthFull,
-                            BiographyDepth.brief => l10n.depthBrief,
-                            null => null,
-                          },
-                          isFull: depth == BiographyDepth.full,
+                          picture: FilmCover('companions/${c.id}'),
+                          depth: BiographyDepth.of(c) == BiographyDepth.brief
+                              ? l10n.depthBrief
+                              : null,
                           isDraft: !c.review.isApproved,
                           isPreliminary: c.review.isPreliminary,
                           heroTag: DirectoryPage.heroTag(c.id),

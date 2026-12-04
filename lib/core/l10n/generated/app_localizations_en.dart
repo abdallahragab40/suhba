@@ -615,6 +615,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Light vibrations when moving around, saving and answering quiz questions';
 
   @override
+  String get settingsHapticsPhoneOff =>
+      'Touch vibration is off in your phone\'s settings; turn it on there to feel it here';
+
+  @override
   String get settingsReading => 'Reading';
 
   @override
@@ -1733,7 +1737,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get welcome3Body =>
-      'The Ten promised Paradise in full biographies, many other Companions in short profiles, and stories from the Seerah to read in one sitting.';
+      'The lives of the Ten promised Paradise and of other Companions, men and women: read them, listen to them, or watch them in short films. With them, stories from the Seerah and tales for children.';
 
   @override
   String get welcomeJourneysKicker => 'Your journey';
@@ -2473,9 +2477,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'This mark is on items a qualified reviewer has not yet approved. See About for the method.';
 
   @override
-  String get depthFull => 'Full biography';
-
-  @override
   String get depthBrief => 'Short introduction';
 
   @override
@@ -2613,5 +2614,32 @@ class AppLocalizationsEn extends AppLocalizations {
   String get filmClose => 'Leave full screen';
 
   @override
+  String get filmCaptions => 'Captions';
+
+  @override
   String get narrationSayName => 'Hear the name';
+
+  @override
+  String get overviewFilmTitle => 'A tour of Suhba';
+
+  @override
+  String get overviewFilmHide => 'Hide the film from Home';
+
+  @override
+  String get seerahFilmTitle => 'A look at the Seerah';
+
+  @override
+  String get seerahFilm =>
+      'The Seerah: the life of the Prophet Muhammad ﷺ from his birth to his death.\nHe was born in Makkah, and his people knew him for his honesty and trustworthiness.\nIn the cave of Hira the revelation came to him; he called to Allah and was patient under harm.\nThen he emigrated to Madinah, built the mosque, and made the Muhajirun and the Ansar brothers.\nThen he opened Makkah, and led the people in the Farewell Hajj.\nRead its chapters in order, or start wherever you like.';
+
+  @override
+  String get companionsFilmTitle => 'A look at the Companions';
+
+  @override
+  String get companionsFilm =>
+      'The Companions: those who met the Prophet ﷺ believing in him, and died as Muslims.\nAmong them are the Muhajirun, who left their homes, and the Ansar, who gave shelter and support.\nAnd the rightly guided caliphs, the ten promised Paradise, and the Mothers of the Believers.\nThey memorised the Qur\'an, passed on the hadith, and carried the religion to people.\nChoose a name to know its story: read, listen or watch.';
+
+  @override
+  String get overviewFilm =>
+      'Suhba: the Seerah and the lives of the Companions in one app.\nRead the Seerah chapter by chapter, from Makkah to Madinah.\nMeet the Companions, men and women.\nRead, listen, or watch a short film.\nWith your family, stories to share.\nFree, without ads, and without the internet.\nWelcome to Suhba.';
 }

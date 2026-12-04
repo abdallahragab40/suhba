@@ -52,10 +52,18 @@ abstract final class SettingsKeys {
   static const narrationSpeed = 'narrationSpeed';
   static const narrationPlaces = 'narrationPlaces';
 
+  /// Set once the film at the top of a page is hidden.
+  static const overviewHidden = 'overviewHidden';
+  static const seerahFilmHidden = 'seerahFilmHidden';
+  static const companionsFilmHidden = 'companionsFilmHidden';
+
   /// '1' while a gift's payment may still need finishing with the store.
   static const supportUnfinished = 'supportUnfinished';
 
   static const all = {
+    overviewHidden,
+    seerahFilmHidden,
+    companionsFilmHidden,
     supportUnfinished,
     narrationSpeed,
     narrationPlaces,

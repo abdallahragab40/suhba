@@ -98,7 +98,11 @@ class SettingsPage extends ConsumerWidget {
             contentPadding: EdgeInsets.zero,
             secondary: const Icon(Icons.vibration),
             title: Text(l10n.settingsHaptics),
-            subtitle: Text(l10n.settingsHapticsHint),
+            subtitle: Text(
+              haptics && !(ref.watch(phoneAllowsHapticsProvider).value ?? true)
+                  ? l10n.settingsHapticsPhoneOff
+                  : l10n.settingsHapticsHint,
+            ),
             value: haptics,
             onChanged: (on) {
               ref.read(hapticsEnabledProvider.notifier).select(on);

@@ -1,7 +1,12 @@
 package com.abdallahragab.suhba
 
+import android.content.Context
 import android.os.Build
 import android.os.Bundle
+import android.os.VibrationEffect
+import android.os.Vibrator
+import android.os.VibratorManager
+import android.provider.Settings
 import android.view.WindowManager
 import com.ryanheise.audioservice.AudioServiceActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -21,14 +26,77 @@ class MainActivity : AudioServiceActivity() {
         }
     }
 
-    // The screen stays on while a film plays (lib/features/films).
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        // The screen stays on while a film plays (lib/features/films).
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "suhba/screen")
             .setMethodCallHandler { call, result ->
                 val flag = WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
                 if (call.arguments == true) window.addFlags(flag) else window.clearFlags(flag)
                 result.success(null)
             }
+        // Touch feedback (lib/core/feedback/haptics.dart).
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "suhba/haptics")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "play" -> result.success(vibrate(call.arguments as? String))
+                    "phoneAllows" -> result.success(phoneAllowsTouchFeedback())
+                    else -> result.notImplemented()
+                }
+            }
     }
+
+    private fun vibrator(): Vibrator? {
+        val vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            (getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as? VibratorManager)?.defaultVibrator
+        } else {
+            @Suppress("DEPRECATION")
+            getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
+        }
+        return vibrator?.takeIf { it.hasVibrator() }
+    }
+
+    /** Plays one short effect; false when the phone cannot. */
+    private fun vibrate(kind: String?): Boolean {
+        val vibrator = vibrator() ?: return false
+        return try {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                val effect = when (kind) {
+                    "selection" -> VibrationEffect.EFFECT_TICK
+                    "heavy" -> VibrationEffect.EFFECT_HEAVY_CLICK
+                    else -> VibrationEffect.EFFECT_CLICK
+                }
+                // A phone without this effect would stand in one of its own,
+                // often too short for its motor to be felt.
+                val missing = Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
+                    vibrator.areAllEffectsSupported(effect) == Vibrator.VIBRATION_EFFECT_SUPPORT_NO
+                if (!missing) {
+                    vibrator.vibrate(VibrationEffect.createPredefined(effect))
+                    return true
+                }
+            }
+            val length = when (kind) {
+                "selection" -> 20L
+                "heavy" -> 45L
+                else -> 30L
+            }
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                vibrator.vibrate(
+                    VibrationEffect.createOneShot(length, VibrationEffect.DEFAULT_AMPLITUDE)
+                )
+            } else {
+                @Suppress("DEPRECATION")
+                vibrator.vibrate(length)
+            }
+            true
+        } catch (e: RuntimeException) {
+            false
+        }
+    }
+
+    /** Android drops short vibrations while the phone's own touch feedback is off. */
+    private fun phoneAllowsTouchFeedback(): Boolean =
+        vibrator() != null &&
+            Settings.System.getInt(contentResolver, "haptic_feedback_enabled", 1) != 0 &&
+            Settings.System.getInt(contentResolver, "vibrate_on", 1) != 0
 }

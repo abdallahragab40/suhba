@@ -6,6 +6,7 @@ import 'package:suhba/features/narration/domain/narration.dart';
 
 part 'catalogue.dart';
 part 'more_scenes.dart';
+part 'app_films.dart';
 part 'people.dart';
 part 'scenes.dart';
 part 'seerah_films.dart';
@@ -23,7 +24,7 @@ part 'things.dart';
 /// so the grandfather is off the screen while the story is told.
 @immutable
 class Film {
-  const Film({required this.opening, required this.scenes});
+  const Film({required this.opening, required this.scenes, this.cover});
 
   /// Shown before the film starts.
   final Scene opening;
@@ -31,6 +32,9 @@ class Film {
   /// By the line it starts with ([NarrationPart.unit]); a line without its
   /// own keeps the one before.
   final Map<String, Scene> scenes;
+
+  /// The picture that stands for the film in a list.
+  final Scene? cover;
 
   /// The pictures of [track], in order.
   List<Shot> shots(NarrationTrack track) => [

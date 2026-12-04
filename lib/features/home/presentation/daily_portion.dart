@@ -238,7 +238,7 @@ class DailyPortionCard extends ConsumerWidget {
             ],
             const SizedBox(height: AppSpacing.sm),
             Wrap(
-              spacing: AppSpacing.sm,
+              spacing: AppSpacing.xs,
               runSpacing: AppSpacing.xs,
               children: [
                 FilledButton.icon(
@@ -246,20 +246,21 @@ class DailyPortionCard extends ConsumerWidget {
                   icon: const Icon(Icons.menu_book_outlined),
                   label: Text(l10n.dailyPortionRead),
                 ),
-                if (portion case SeerahPortion(:final chapter))
+                if (portion case SeerahPortion(:final chapter)) ...[
+                  NarrationButton(
+                    trackId: NarrationTrack.seerahId(chapter.id),
+                    title: title,
+                    subtitle: l10n.seerahSectionName,
+                    compact: true,
+                  ),
                   OutlinedButton.icon(
                     onPressed: () => _markRead(context, ref, chapter, title),
                     icon: const Icon(Icons.check),
                     label: Text(l10n.dailyPortionDone),
                   ),
+                ],
               ],
             ),
-            if (portion case SeerahPortion(:final chapter))
-              NarrationButton(
-                trackId: NarrationTrack.seerahId(chapter.id),
-                title: title,
-                subtitle: l10n.seerahSectionName,
-              ),
           ],
         ),
       ),

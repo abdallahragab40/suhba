@@ -4,8 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
-import 'package:suhba/core/format/digits.dart';
-import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/narration/presentation/narration_controller.dart';
@@ -101,7 +99,6 @@ class NarrationSheet extends ConsumerWidget {
     if (now == null) return const SizedBox.shrink();
     final l10n = AppLocalizations.of(context);
     final colors = SuhbaColors.of(context);
-    final format = DisplayFormatter.of(context);
     final controller = ref.read(narrationProvider.notifier);
     final length = now.track.duration;
     final position = now.position > length ? length : now.position;
@@ -185,15 +182,7 @@ class NarrationSheet extends ConsumerWidget {
             children: [
               for (final speed in NarrationController.speeds)
                 ChoiceChip(
-                  label: Text(
-                    format.digits(
-                      speed == speed.roundToDouble()
-                          ? '${speed.round()}×'
-                          : format.digitStyle == DigitStyle.arabicIndic
-                          ? '${'$speed'.replaceAll('.', '٫')}×'
-                          : '$speed×',
-                    ),
-                  ),
+                  label: Text(narrationSpeedLabel(context, speed)),
                   selected: now.speed == speed,
                   onSelected: (_) => controller.setSpeed(speed),
                 ),

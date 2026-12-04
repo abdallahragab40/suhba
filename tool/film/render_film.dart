@@ -49,19 +49,21 @@ void main() {
     final film = films[track.id]!;
     final spoken = _lead + track.duration.inMilliseconds / 1000;
     final length = spoken + _thanks + _credits;
+    // A tale is asked for and thanked for at home.
+    final tale =
+        !track.id.startsWith('seerah/') && !track.id.startsWith('app/');
     final shots = [
       Shot(0, film.opening),
       for (final shot in film.shots(track))
         // The story's name is read over the opening.
         if (shot.start > 0 || track.parts.first.unit != 'title')
           Shot(shot.start + _lead, shot.scene),
-      if (!track.id.startsWith('seerah/'))
-        Shot(spoken + 0.2, home(says: 'حكاية جميلة يا جدّي!')),
-      Shot(spoken + _thanks, _ending(family: !track.id.startsWith('seerah/'))),
+      if (tale) Shot(spoken + 0.2, home(says: 'حكاية جميلة يا جدّي!')),
+      Shot(spoken + _thanks, _ending),
     ];
     final captions = <({double from, double to, String text})>[];
     for (final (i, part) in track.parts.indexed) {
-      if (i == 0) continue; // The name.
+      if (i == 0 && !track.id.startsWith('app/')) continue; // The name.
       final from = _lead + part.start.inMilliseconds / 1000;
       final to = i + 1 < track.parts.length
           ? _lead + track.parts[i + 1].start.inMilliseconds / 1000
@@ -129,19 +131,11 @@ void main() {
   });
 }
 
-Scene _ending({required bool family}) => (c, m) {
+void _ending(Canvas c, Moment m) {
   c.drawRect(Offset.zero & filmSize, Paint()..color = const Color(0xFF153D30));
   _text(c, 'صُحبة', 300, 110, const Color(0xFFE9CF95));
-  _text(
-    c,
-    family
-        ? 'الصوت مولّد بالحاسوب، والجدّ وحفيداه من الخيال'
-        : 'الصوت مولّد بالحاسوب',
-    420,
-    28,
-    const Color(0xFFCFDAD3),
-  );
-};
+  _text(c, 'جميع الحقوق محفوظة', 420, 28, const Color(0xFFCFDAD3));
+}
 
 TextPainter _words(String text, double size, Color color) => TextPainter(
   text: TextSpan(

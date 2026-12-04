@@ -107,6 +107,13 @@ class AppUnderTest {
 
 final _live = <AppUnderTest>[];
 
+/// A reader who has hidden the film at the top of the Companions page.
+SettingsStore companionsFilmHidden() {
+  final store = MemorySettingsStore();
+  unawaited(store.setString(SettingsKeys.companionsFilmHidden, 'true'));
+  return store;
+}
+
 /// Tests choose light or dark through the platform brightness, so under
 /// test the app follows the system unless a test saved a theme itself.
 /// (The app on a device opens in the light theme; see

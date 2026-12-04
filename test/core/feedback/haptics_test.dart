@@ -18,12 +18,20 @@ void main() {
         return null;
       },
     );
-    addTearDown(
-      () => tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
-        SystemChannels.platform,
-        null,
-      ),
+    // A phone that leaves the feedback to the system.
+    const own = MethodChannel('suhba/haptics');
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      own,
+      (_) async => null,
     );
+    addTearDown(() {
+      for (final channel in [SystemChannels.platform, own]) {
+        tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+          channel,
+          null,
+        );
+      }
+    });
     return calls;
   }
 
@@ -66,4 +74,30 @@ void main() {
     await tester.pumpAndSettle();
     expect(calls, isEmpty);
   });
+
+  testApp(
+    'on Android the app vibrates itself, and says if the phone will not',
+    (tester) async {
+      tester.view
+        ..devicePixelRatio = 1
+        ..physicalSize = const Size(800, 2400);
+      addTearDown(tester.view.reset);
+      final system = recordHaptics(tester);
+      final played = <Object?>[];
+      const channel = MethodChannel('suhba/haptics');
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(channel, (
+        call,
+      ) async {
+        if (call.method == 'phoneAllows') return false;
+        played.add(call.arguments);
+        return true;
+      });
+      await AppUnderTest(location: '/settings').pump(tester);
+      expect(find.textContaining('مُطفأ في إعدادات هاتفك'), findsOneWidget);
+      await tester.tap(find.text('داكن'));
+      await tester.pumpAndSettle();
+      expect(played, ['selection']);
+      expect(system, isEmpty);
+    },
+  );
 }

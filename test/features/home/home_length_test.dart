@@ -33,4 +33,16 @@ void main() {
     print('Home: ${screens.toStringAsFixed(1)} screens at 393 dp');
     expect(screens, lessThanOrEqualTo(6));
   });
+
+  testApp("the day's buttons share a row on a small phone", (tester) async {
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(360, 800);
+    addTearDown(tester.view.reset);
+    await AppUnderTest().pump(tester);
+    expect({
+      for (final label in ['اقرأ', 'استمع', 'قرأتُه'])
+        tester.getCenter(find.text(label)).dy,
+    }, hasLength(1));
+  });
 }

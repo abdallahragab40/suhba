@@ -18,6 +18,7 @@ import 'package:suhba/core/design_system/widgets/section_header.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/result/failure.dart';
+import 'package:suhba/features/films/presentation/app_film.dart';
 import 'package:suhba/features/reading_progress/domain/reading_entry.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/passage_contents.dart';
@@ -140,6 +141,7 @@ class _Hub extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          paper([const AppFilmCard(AppFilm.seerah)]),
           SeerahOpening(index: index, progress: progress),
           paper([
             const SizedBox(height: AppSpacing.md),

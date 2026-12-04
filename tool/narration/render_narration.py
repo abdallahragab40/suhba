@@ -10,6 +10,8 @@ line per unit:
 Companion units: `name`, `summary`, and `overview.N` for the N-th «في سطور»
 sentence. Chapter units: `title`, and `block.N` for the N-th block of text; a
 hadith's description is `block.N.intro` and is read before its wording.
+A film about the app, `app/<name>`, reads `<name>Film` of the Arabic texts, its
+rows as `line.N`.
 A `-` standing alone skips words: a whole line, or a stretch inside one. They
 stay on screen but are not read.
 The screen keeps the content's spelling; the script only adds marks and
@@ -109,12 +111,16 @@ def voiced(spoken):
 
 def content_file(kind, item_id):
     """A story's chapter `<story>.<n>` is in the story's own file."""
+    if kind == 'app':
+        return ROOT / 'lib/core/l10n/app_ar.arb'
     return CONTENT[kind] / f'{item_id.split(".")[0]}.json'
 
 
 def content_units(kind, item_id):
     """(unit, text as shown) for one Companion or chapter, in reading order."""
     data = json.loads(content_file(kind, item_id).read_text(encoding='utf-8'))
+    if kind == 'app':
+        return [(f'line.{i}', line) for i, line in enumerate(data[f'{item_id}Film'].split('\n'))]
     if kind == 'stories':
         data = next(c for c in data['chapters'] if c['id'] == item_id)
     if kind != 'companions':

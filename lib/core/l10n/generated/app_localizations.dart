@@ -1094,6 +1094,12 @@ abstract class AppLocalizations {
   /// **'اهتزازات خفيفة عند التنقّل والحفظ وإجابات الاختبار'**
   String get settingsHapticsHint;
 
+  /// Under the touch feedback switch when it is on here but off in the phone's own settings.
+  ///
+  /// In ar, this message translates to:
+  /// **'اهتزاز اللمس مُطفأ في إعدادات هاتفك، فشغّله منها ليعمل هنا'**
+  String get settingsHapticsPhoneOff;
+
   /// Settings group.
   ///
   /// In ar, this message translates to:
@@ -3005,7 +3011,7 @@ abstract class AppLocalizations {
   /// No description provided for @welcome3Body.
   ///
   /// In ar, this message translates to:
-  /// **'العشرة المبشّرون بالجنة بسير كاملة، ونخبة من الصحابة والصحابيات بملفات مختصرة، وقصص من السيرة تُقرأ في جلسة.'**
+  /// **'سِيَر العشرة المبشّرين بالجنة، ونخبة من الصحابة والصحابيات: تقرؤها، أو تستمع إليها، أو تشاهدها في أفلام قصيرة. ومعها قصص من السيرة، وحكايات للصغار.'**
   String get welcome3Body;
 
   /// No description provided for @welcomeJourneysKicker.
@@ -4105,12 +4111,6 @@ abstract class AppLocalizations {
   /// **'تدل هذه العلامة على ما لم يعتمده المراجع المختص بعد. تفاصيل المنهج في «عن التطبيق».'**
   String get listStatusNote;
 
-  /// Directory row: the biography is at standard depth (review F07, C1).
-  ///
-  /// In ar, this message translates to:
-  /// **'سيرة كاملة'**
-  String get depthFull;
-
   /// Directory row: the biography is a short introduction, to be deepened (review F07, C1).
   ///
   /// In ar, this message translates to:
@@ -4357,11 +4357,59 @@ abstract class AppLocalizations {
   /// **'أغلق ملء الشاشة'**
   String get filmClose;
 
+  /// Turns the film's captions on or off.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكلام مكتوبًا على الشاشة'**
+  String get filmCaptions;
+
   /// On a profile: says the name aloud.
   ///
   /// In ar, this message translates to:
   /// **'استمع إلى الاسم'**
   String get narrationSayName;
+
+  /// Home and About: heading of the film about the app.
+  ///
+  /// In ar, this message translates to:
+  /// **'جولة في صُحبة'**
+  String get overviewFilmTitle;
+
+  /// Takes the film at the top of a page away.
+  ///
+  /// In ar, this message translates to:
+  /// **'أخفِ الفيلم'**
+  String get overviewFilmHide;
+
+  /// Seerah page: heading of the film about the Seerah.
+  ///
+  /// In ar, this message translates to:
+  /// **'جولة في السيرة'**
+  String get seerahFilmTitle;
+
+  /// As overviewFilm, for the Seerah.
+  ///
+  /// In ar, this message translates to:
+  /// **'السيرة النبوية: حياة النبي محمد ﷺ من مولده إلى وفاته.\nوُلد في مكة، وعرفه قومه بالصدق والأمانة.\nوفي غار حراء نزل عليه الوحي، فدعا إلى الله وصبر على الأذى.\nثم هاجر إلى المدينة، فبنى المسجد وآخى بين المهاجرين والأنصار.\nثم فتح مكة، وحجّ بالناس حجة الوداع.\nاقرأ فصولها بالترتيب، أو ابدأ بما تشاء.'**
+  String get seerahFilm;
+
+  /// Companions page: heading of the film about the Companions.
+  ///
+  /// In ar, this message translates to:
+  /// **'جولة مع الصحابة'**
+  String get companionsFilmTitle;
+
+  /// As overviewFilm, for the Companions.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصحابة: من لقي النبي ﷺ مؤمنًا به ومات على الإسلام.\nمنهم المهاجرون الذين تركوا ديارهم، والأنصار الذين آووا ونصروا.\nومنهم الخلفاء الراشدون، والعشرة المبشرون بالجنة، وأمهات المؤمنين.\nحفظوا القرآن، ورووا الحديث، وحملوا الدين إلى الناس.\nاختر اسمًا لتعرف سيرته: اقرأ، أو استمع، أو شاهد.'**
+  String get companionsFilm;
+
+  /// What the film about the app says, a line for each picture. It is recorded: see tool/narration/render_narration.py.
+  ///
+  /// In ar, this message translates to:
+  /// **'صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد.\nاقرأ السيرة فصلًا فصلًا، من مكة إلى المدينة.\nوتعرّف على حياة الصحابة والصحابيات.\nاقرأ، أو استمع، أو شاهد فيلمًا قصيرًا.\nومع أهلك حكايات تجتمعون عليها.\nمجانًا، بلا إعلانات، وبلا حاجة إلى الإنترنت.\nأهلًا بك في صُحبة.'**
+  String get overviewFilm;
 }
 
 class _AppLocalizationsDelegate

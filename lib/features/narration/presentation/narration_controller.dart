@@ -89,7 +89,11 @@ class NarrationController extends Notifier<NarrationState?> {
   }) async {
     _savePlace();
     await _stopping;
-    final from = _places()[track.id] ?? Duration.zero;
+    var from = _places()[track.id] ?? Duration.zero;
+    // Left at its very end, it was heard.
+    if (track.duration - from < const Duration(seconds: 3)) {
+      from = Duration.zero;
+    }
     final speed = _settings.getDouble(SettingsKeys.narrationSpeed) ?? 1;
     try {
       _updates ??= _player.updates.listen(_onUpdate);

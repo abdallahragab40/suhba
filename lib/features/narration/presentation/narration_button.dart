@@ -6,6 +6,7 @@ import 'package:suhba/core/design_system/tokens/motion.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
+import 'package:suhba/core/format/digits.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/features/narration/domain/narration.dart';
@@ -17,16 +18,32 @@ String narrationTime(BuildContext context, Duration time) =>
       context,
     ).digits('${time.inMinutes}:${'${time.inSeconds % 60}'.padLeft(2, '0')}');
 
+/// `1.25×`, in the reader's digits.
+String narrationSpeedLabel(BuildContext context, double speed) {
+  final format = DisplayFormatter.of(context);
+  return format.digits(
+    speed == speed.roundToDouble()
+        ? '${speed.round()}×'
+        : format.digitStyle == DigitStyle.arabicIndic
+        ? '${'$speed'.replaceAll('.', '٫')}×'
+        : '$speed×',
+  );
+}
+
 /// "Listen" beside a text that has a recording; nothing when it has none.
 class NarrationButton extends ConsumerWidget {
   const NarrationButton({
     required this.trackId,
     required this.title,
     required this.subtitle,
+    this.compact = false,
     super.key,
   });
 
   final String trackId;
+
+  /// One word, to stand in a row with other buttons.
+  final bool compact;
 
   /// What the player and the lock screen call the track.
   final String title;
@@ -57,21 +74,22 @@ class NarrationButton extends ConsumerWidget {
       }
     }
 
-    return Align(
-      alignment: AlignmentDirectional.centerStart,
-      child: OutlinedButton.icon(
-        onPressed: playing == null
-            ? () => unawaited(start())
-            : controller.toggle,
-        icon: Icon(playing ?? false ? Icons.pause : Icons.headphones_outlined),
-        label: Text(switch (playing) {
-          null =>
-            '${l10n.narrationListen} (${narrationTime(context, track.duration)})',
-          true => l10n.narrationPause,
-          false => l10n.narrationResume,
-        }),
-      ),
+    final label = switch (playing) {
+      null =>
+        '${l10n.narrationListen} (${narrationTime(context, track.duration)})',
+      true => l10n.narrationPause,
+      false => l10n.narrationResume,
+    };
+    final button = OutlinedButton.icon(
+      onPressed: playing == null ? () => unawaited(start()) : controller.toggle,
+      icon: Icon(playing ?? false ? Icons.pause : Icons.headphones_outlined),
+      label: compact
+          ? Text(l10n.narrationListen, semanticsLabel: label)
+          : Text(label),
     );
+    return compact
+        ? button
+        : Align(alignment: AlignmentDirectional.centerStart, child: button);
   }
 }
 
