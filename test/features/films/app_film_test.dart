@@ -71,11 +71,11 @@ void main() {
   testApp('on its page it shows its captions, which can be turned off', (
     tester,
   ) async {
-    // A small phone held upright, with large text.
+    // A small phone held upright, with the largest text.
     tester.view
       ..devicePixelRatio = 1
       ..physicalSize = const Size(360, 740);
-    tester.platformDispatcher.textScaleFactorTestValue = 1.3;
+    tester.platformDispatcher.textScaleFactorTestValue = 2;
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     final caption = find.text(
@@ -93,6 +93,14 @@ void main() {
     await tester.tap(find.byTooltip('الكلام مكتوبًا على الشاشة'));
     await tester.pump();
     expect(caption, findsNothing);
+
+    // The whole screen has its own captions, on until they are turned off.
+    await tester.tap(find.byTooltip('ملء الشاشة'));
+    await tester.pumpAndSettle();
+    expect(caption, findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.byTooltip('أغلق ملء الشاشة'));
+    await tester.pumpAndSettle();
     await player.stop();
     await tester.pumpAndSettle();
   });
