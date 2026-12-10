@@ -105,6 +105,50 @@
               "hadithNumber": "2053"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت قد انكسرت لأبي أيوب وامرأته أم أيوب جرّة ماء وهما في العلو، فقاما بقطيفة ليس لهما لحاف غيرها ينشّفان الماء، خوفًا أن يقطر على النبي ﷺ منه شيء، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "499"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يصنع للنبي ﷺ طعامًا، فإذا رُدّ إليه تتبّع موضع أصابعه. فصنع له يومًا طعامًا فيه ثوم فلم يأكل منه، ففزع أبو أيوب وصعد إليه فقال: أحرام هو؟ قال: لا، ولكني أكرهه. قال: فإني أكره ما تكره."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2053"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما خاض الناس في حديث الإفك سأل أبو أيوب امرأته: أكنتِ فاعلة ذلك؟ قالت: لا والله. قال: فعائشة والله خير منك، على ما يرويه ابن إسحاق عن بعض رجال بني النجار."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "302"
+            }
+          ]
         }
       ]
     },
@@ -174,6 +218,83 @@
       ]
     },
     {
+      "id": "abu-ayyub-al-ansari.sunnah",
+      "kind": "character",
+      "title": {
+        "ar": "علمه واتّباعه السنة"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "روى أبو أيوب النهي عن استقبال القبلة عند قضاء الحاجة، ثم قدموا الشام فوجدوا مراحيض بُنيت قِبل القبلة، فكانوا ينحرفون ويستغفرون الله."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "394"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واختلف ابن عباس والمسور بن مخرمة: أيغسل المحرم رأسه؟ فأرسلوا إليه، فوجده الرسول يغتسل، فحرّك رأسه بيديه وقال: هكذا رأيته ﷺ يفعل."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1840"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومما رواه: من صام رمضان ثم أتبعه ستًّا من شوال كان كصيام الدهر، وأنه لا يحلّ لمسلم أن يهجر أخاه فوق ثلاث، وخيرهما الذي يبدأ بالسلام."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1164"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6237"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ووفد على ابن عباس وهو أمير على البصرة فبالغ في إكرامه، جزاءً على إنزاله النبي ﷺ عنده، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "404"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "410"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "abu-ayyub-al-ansari.death",
       "kind": "death",
       "title": {
@@ -192,6 +313,48 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "405"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وحدّثهم في مرضه بحديث سمعه من النبي ﷺ: من مات لا يشرك بالله شيئًا دخل الجنة، وإسناده قوي عند الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "411"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "412"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت وفاته سنة اثنتين وخمسين على قول الواقدي، وقيل سنة خمسين، ودُفن بأصل حصن القسطنطينية."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "412"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "413"
             }
           ]
         }
@@ -220,6 +383,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الثبات على العمل الصالح إلى آخر العمر من علامات الصدق."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن من حسن الظن بالمؤمنين أن يقيس المرء إخوانه على نفسه، كما فعل أبو أيوب وأم أيوب في حديث الإفك."
           }
         }
       ]
@@ -303,7 +472,8 @@
     "muslim",
     "abu-dawud",
     "tirmidhi",
-    "quran"
+    "quran",
+    "sirat-ibn-hisham"
   ],
   "review": {
     "status": "approved",

@@ -1,2 +1,5 @@
+<!-- Found by name at run time, so the release build must not strip them: the
+     notification icon, and the player's buttons, without which listening
+     stops when the app leaves the screen. -->
 <resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@drawable/ic_stat_suhba" />
+    tools:keep="@drawable/ic_stat_suhba,@drawable/audio_service_*" />

@@ -189,6 +189,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ولما سأل عمرو بن عبسة النبي ﷺ بمكة عمّن معه على هذا الأمر قال: حرّ وعبد، ومعه يومئذ أبو بكر وبلال."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "832"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان عمر بن الخطاب يذكر بعد ذلك أن أبا بكر سيّدهم وأنه أعتق سيّدهم، يعني بلالًا، كما في صحيح البخاري."
           },
           "reliability": "established",
@@ -276,6 +290,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ووعد أصحابه في سفر أن يوقظهم للصلاة، فغلبته عيناه حتى طلعت الشمس، فقال النبي ﷺ: إن الله قبض أرواحكم حين شاء، وردّها عليكم حين شاء، يا بلال قم فأذّن بالناس بالصلاة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "595"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان بلال يؤذّن بليل، فأخبر النبي ﷺ أصحابه أن أذانه لا يمنعهم من السحور، وأن يأكلوا ويشربوا حتى يؤذّن ابن أم مكتوم، فكان للفجر مؤذّنان."
           },
           "reliability": "established",
@@ -303,6 +331,34 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "397"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يلي نفقة النبي ﷺ، فإذا جاءه مسلم لا كسوة له أمره فاستقرض واشترى له ما يكسوه ويطعمه، فيما يرويه أبو داود."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "abu-dawud",
+              "locatorStatus": "complete",
+              "hadithNumber": "3055"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاءه يومًا بتمر جيد اشترى الصاع منه بصاعين من تمر رديء، فنهاه عن ذلك، وأمره أن يبيع تمره ثم يشتري بثمنه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2312"
             }
           ]
         },
@@ -348,6 +404,20 @@
               "hadithNumber": "2458"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومرّ أبو سفيان بسلمان وصهيب وبلال فقالوا فيه كلامًا شديدًا، فأنكر عليهم أبو بكر، فقال له النبي ﷺ: لئن كنت أغضبتهم لقد أغضبت ربك. فأتاهم أبو بكر يسترضيهم، فقالوا: لا، يغفر الله لك يا أخي."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2504"
+            }
+          ]
         }
       ]
     },
@@ -376,6 +446,35 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان قد قال لأبي بكر: إن كنت إنما اشتريتني لله فدعني وعمل الله."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3755"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما قدم عمر الشام سأله المسلمون أن يطلب من بلال أن يؤذّن لهم، فأذّن يومًا، فلم يُر يوم أكثر باكيًا منه، ذكرًا منهم للنبي ﷺ، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "357"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ويذكر أهل السير أنه توفي بدمشق سنة عشرين وهو ابن بضع وستين سنة، وقيل سنة إحدى وعشرين، وقيل غير ذلك في موضعه، على ما يذكر الذهبي."
           },
           "reliability": "reported",
@@ -386,6 +485,21 @@
               "volume": 1,
               "page": "356"
             },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "359"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويُروى أنه قال لما حضرته الوفاة: غدًا نلقى الأحبّة، محمدًا وحزبه."
+          },
+          "reliability": "reported",
+          "citations": [
             {
               "sourceId": "siyar",
               "locatorStatus": "complete",
@@ -479,7 +593,8 @@
     "tabaqat-ibn-sad",
     "bukhari",
     "muslim",
-    "quran"
+    "quran",
+    "abu-dawud"
   ],
   "review": {
     "status": "approved",

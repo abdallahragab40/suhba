@@ -14,6 +14,8 @@ import 'package:suhba/features/home/domain/next_step.dart';
 import 'package:suhba/features/home/presentation/next_step_card.dart';
 import 'package:suhba/features/journeys/domain/journey.dart';
 import 'package:suhba/features/journeys/presentation/journey_providers.dart';
+import 'package:suhba/features/narration/domain/narration.dart';
+import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/reading_plan/domain/reading_plan.dart';
 import 'package:suhba/features/reading_plan/presentation/reading_plan_providers.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
@@ -236,7 +238,7 @@ class DailyPortionCard extends ConsumerWidget {
             ],
             const SizedBox(height: AppSpacing.sm),
             Wrap(
-              spacing: AppSpacing.sm,
+              spacing: AppSpacing.xs,
               runSpacing: AppSpacing.xs,
               children: [
                 FilledButton.icon(
@@ -244,12 +246,19 @@ class DailyPortionCard extends ConsumerWidget {
                   icon: const Icon(Icons.menu_book_outlined),
                   label: Text(l10n.dailyPortionRead),
                 ),
-                if (portion case SeerahPortion(:final chapter))
+                if (portion case SeerahPortion(:final chapter)) ...[
+                  NarrationButton(
+                    trackId: NarrationTrack.seerahId(chapter.id),
+                    title: title,
+                    subtitle: l10n.seerahSectionName,
+                    compact: true,
+                  ),
                   OutlinedButton.icon(
                     onPressed: () => _markRead(context, ref, chapter, title),
                     icon: const Icon(Icons.check),
                     label: Text(l10n.dailyPortionDone),
                   ),
+                ],
               ],
             ),
           ],

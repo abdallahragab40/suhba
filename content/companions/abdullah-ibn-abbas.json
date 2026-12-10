@@ -98,6 +98,26 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وُلد ابن عباس بمكة في شعب بني هاشم قبل الهجرة بثلاث سنين، على ما يذكر الذهبي، وكان يقول إنه كان هو وأمه من المستضعفين، هو من الولدان وأمه من النساء."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "332"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1357"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "كان عبد الله بن عباس ابن عم النبي ﷺ، وبات ليلة عند خالته ميمونة أم المؤمنين، فقام النبي ﷺ من الليل يصلّي، فقام عن يساره، فأخذ برأسه فجعله عن يمينه، كما يروي في صحيح البخاري."
           },
           "reliability": "established",
@@ -111,6 +131,20 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "859"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الترمذي عنه، ويصحّحه، أنه كان خلف النبي ﷺ يومًا فقال له: يا غلام، إني أعلّمك كلمات: احفظ الله يحفظك، احفظ الله تجده تجاهك، إذا سألت فاسأل الله، وإذا استعنت فاستعن بالله."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "2516"
             }
           ]
         },
@@ -220,6 +254,36 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان يقول إنه كان يسأل عن الأمر الواحد ثلاثين من أصحاب النبي ﷺ، ويصحّح الذهبي إسناده."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "344"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عمر إذا ذكره قال: ذلك فتى الكهول، له لسان سؤول وقلب عقول، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "345"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان عبد الله بن مسعود يقول: نِعم ترجمان القرآن ابن عباس."
           },
           "reliability": "reported",
@@ -250,12 +314,147 @@
       ]
     },
     {
+      "id": "abdullah-ibn-abbas.teacher",
+      "kind": "contributions",
+      "title": {
+        "ar": "معلّم الناس"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "كانت مجالسه للعلم كله، فيحدّث جلساءه العشية كلها في المغازي، والعشية كلها في النسب، والعشية كلها في الشعر، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "350"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وخطب الناس وهو أمير على الموسم، فافتتح سورة النور، فجعل يقرأ ويفسّر، فقال أبو وائل: ما رأيت ولا سمعت كلام رجل مثل هذا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "351"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واستخلفه علي بن أبي طالب على البصرة، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "353"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونزل عليه أبو أيوب الأنصاري بالبصرة وعليه دين، ففرّغ له بيته وقال: لأصنعنّ بك كما صنعت برسول الله ﷺ، وأعطاه ضعف دينه وكل ما في البيت، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "352"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdullah-ibn-abbas.worship",
+      "kind": "character",
+      "title": {
+        "ar": "عبادته"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "صحبه ابن أبي مليكة من مكة إلى المدينة، فكان إذا نزل قام شطر الليل، يرتّل القرآن حرفًا حرفًا ويكثر من البكاء، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "342"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "352"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يصوم الاثنين والخميس، ويقول إن الأعمال تُرفع فيهما، فيحبّ أن يُرفع عمله وهو صائم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "352"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "abdullah-ibn-abbas.death",
       "kind": "death",
       "title": {
         "ar": "وفاته"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "كُفّ بصر ابن عباس في آخر عمره، فكان الناس يأتونه بكتب من علمه فيقرؤونها عليه، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "354"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "355"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -274,6 +473,21 @@
               "locatorStatus": "complete",
               "volume": 3,
               "page": "359"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما دُفن قال محمد بن الحنفية: اليوم مات ربّانيّ هذه الأمة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "357"
             }
           ]
         }
@@ -296,6 +510,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الفهم في القرآن عطاء من الله، قد يُعطاه الشاب فيقدّمه أهل الفضل."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن من حفظ أمر الله في صغره حفظه الله في كبره، كما أوصاه النبي ﷺ وهو غلام."
           }
         }
       ]
@@ -331,7 +551,8 @@
   "references": [
     "siyar",
     "bukhari",
-    "quran"
+    "quran",
+    "tirmidhi"
   ],
   "review": {
     "status": "approved",

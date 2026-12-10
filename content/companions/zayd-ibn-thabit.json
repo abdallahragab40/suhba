@@ -111,6 +111,27 @@
               "page": "429"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويُروى عنه أن النبي ﷺ أجازه في القتال يوم الخندق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "432"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "433"
+            }
+          ]
         }
       ]
     },
@@ -148,6 +169,42 @@
               "hadithNumber": "3810"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يكتب يومًا ما يمليه عليه النبي ﷺ في فضل المجاهدين على القاعدين، فجاء ابن أم مكتوم وكان أعمى، فقال: لو أستطيع الجهاد لجاهدت. فنزل الوحي وفخذ النبي ﷺ على فخذ زيد، فثقلت عليه حتى خاف أن تُرضّ، ثم نزل: ﴿غير أولي الضرر﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2832"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 95
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وتسحّر زيد مع النبي ﷺ ثم قام إلى الصلاة، فسُئل كم كان بينهما، فقال: قدر خمسين آية."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1921"
+            }
+          ]
         }
       ]
     },
@@ -175,6 +232,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ووجد آخر سورة التوبة مع أبي خزيمة الأنصاري لم يجدها مع أحد غيره. وكانت الصحف عند أبي بكر حتى توفي، ثم عند عمر، ثم عند حفصة بنت عمر."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4986"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ثم كان في خلافة عثمان فيمن أمرهم بنسخ المصاحف من صحف حفصة، مع عبد الله بن الزبير وسعيد بن العاص وعبد الرحمن بن الحارث بن هشام."
           },
           "reliability": "established",
@@ -183,6 +254,48 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "4987"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وفقد حين نسخوها آية من سورة الأحزاب كان يسمع النبي ﷺ يقرأ بها، فلم يجدها إلا مع خزيمة بن ثابت الأنصاري: ﴿من المؤمنين رجال صدقوا ما عاهدوا الله عليه﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2807"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 33,
+                "ayahFrom": 23
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأرسل عثمان إلى كل أفق بمصحف مما نسخوا، ويذكر الذهبي أن المصحف الذي بأيدي الأمة هو ذاك."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4987"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "441"
             }
           ]
         }
@@ -222,6 +335,90 @@
               "volume": 2,
               "page": "434"
             },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "439"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zayd-ibn-thabit.character",
+      "kind": "character",
+      "title": {
+        "ar": "حكمته وأدبه"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "لما تكلّم خطباء الأنصار بعد وفاة النبي ﷺ قام زيد فقال إن رسول الله ﷺ كان من المهاجرين، وإنما يكون الإمام من المهاجرين، ونحن أنصاره كما كنا أنصاره. فجزاهم أبو بكر خيرًا، وإسناده صحيح عند الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "433"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأخذ ابن عباس يومًا بركاب زيد، فقال له: تنحّ يا ابن عمّ رسول الله ﷺ. فقال: إنا هكذا نفعل بعلمائنا وكبرائنا، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "437"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان إذا سُئل عن أمر قال: أكان هذا؟ فإن قالوا: لم يكن، قال: فذروه حتى يكون."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "438"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وتحاكم إليه عمر وأُبَيّ بن كعب في نخل، فسأل أبيًّا بيّنته فلم تكن له بيّنة، فطلب منه أن يعفي أمير المؤمنين من اليمين، فقال عمر: لا تعف أمير المؤمنين من اليمين إن رأيتها عليه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "435"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ووُصف بأنه كان من أفكه الناس في أهله، وأوقرهم عند القوم."
+          },
+          "reliability": "reported",
+          "citations": [
             {
               "sourceId": "siyar",
               "locatorStatus": "complete",
@@ -273,6 +470,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الأمانة والضبط أهّلا شابًّا لأعظم مهمة في تاريخ الأمة: جمع القرآن."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن العالم يقف عند ما يعلم، فكان زيد لا يفتي إلا في أمر قد وقع."
           }
         }
       ]
@@ -352,7 +555,8 @@
   "references": [
     "siyar",
     "bukhari",
-    "tirmidhi"
+    "tirmidhi",
+    "quran"
   ],
   "review": {
     "status": "approved",

@@ -121,6 +121,35 @@
               "page": "220"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وثبتت أم حبيبة على دينها وهجرتها، على ما يذكر ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "77"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكرت هي وأم سلمة للنبي ﷺ كنيسة رأينها بالحبشة فيها تصاوير، فأخبر أن أولئك إذا مات فيهم الرجل الصالح بنوا على قبره مسجدًا وصوّروا فيه تلك الصور، وذمّ فعلهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "427"
+            }
+          ]
         }
       ]
     },
@@ -199,6 +228,21 @@
               "page": "219"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الواقدي أن أبا سفيان لما بلغه زواج النبي ﷺ من ابنته قال: ذاك الفحل لا يُقرع أنفه. وهو مثل يُضرب للكفء الكريم الذي لا يُردّ."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "222"
+            }
+          ]
         }
       ]
     },
@@ -237,6 +281,34 @@
               "hadithNumber": "1280"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وعرضت على النبي ﷺ أن يتزوج أختها، وقالت: أحبّ من شاركني في خير أختي، فقال: إن ذلك لا يحلّ لي."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "5101"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعت الله أن يمتّعها بزوجها رسول الله ﷺ وبأبيها وبأخيها معاوية، فقال لها النبي ﷺ إنها سألت الله لآجال مضروبة وأرزاق مقسومة، ولو سألته أن يعافيها من عذاب في النار وعذاب في القبر لكان خيرًا لها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2663"
+            }
+          ]
         }
       ]
     },
@@ -258,6 +330,34 @@
               "sourceId": "muslim",
               "locatorStatus": "complete",
               "hadithNumber": "728"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وروت عن النبي ﷺ: من حافظ على أربع ركعات قبل الظهر وأربع بعدها حرّمه الله على النار، فيما يرويه الترمذي ويصحّحه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "428"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وروت أنهم كانوا على عهد النبي ﷺ يخرجون من مزدلفة إلى منى بغلس، أي في ظلمة آخر الليل."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1292"
             }
           ]
         }
@@ -354,6 +454,12 @@
           "text": {
             "ar": "وأن المداومة على العمل بعد سماع فضله من هدي الصحابة."
           }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن العافية من العذاب خير ما يسأله المسلم ربه."
+          }
         }
       ]
     }
@@ -438,7 +544,9 @@
     "bukhari",
     "muslim",
     "abu-dawud",
-    "quran"
+    "quran",
+    "tabaqat-ibn-sad",
+    "tirmidhi"
   ],
   "review": {
     "status": "approved",

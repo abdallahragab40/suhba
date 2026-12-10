@@ -1094,6 +1094,12 @@ abstract class AppLocalizations {
   /// **'اهتزازات خفيفة عند التنقّل والحفظ وإجابات الاختبار'**
   String get settingsHapticsHint;
 
+  /// Under the touch feedback switch when it is on here but off in the phone's own settings.
+  ///
+  /// In ar, this message translates to:
+  /// **'اهتزاز اللمس مُطفأ في إعدادات هاتفك، فشغّله منها ليعمل هنا'**
+  String get settingsHapticsPhoneOff;
+
   /// Settings group.
   ///
   /// In ar, this message translates to:
@@ -1177,6 +1183,54 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'في App Store؛ تقييمك يعين غيرك على الوصول إليه'**
   String get rateAppHintAppStore;
+
+  /// Settings tile, and title of its sheet: an optional gift to the developer.
+  ///
+  /// In ar, this message translates to:
+  /// **'ادعم صُحبة'**
+  String get supportTitle;
+
+  /// Subtitle of the support tile.
+  ///
+  /// In ar, this message translates to:
+  /// **'هدية اختيارية تعين على استمراره'**
+  String get supportHint;
+
+  /// Support sheet: what a gift is for; it unlocks nothing; children ask their parents first.
+  ///
+  /// In ar, this message translates to:
+  /// **'إن نفعك تطبيق صُحبة، فدعمك يعين على استمراره وتحسينه، وعلى أن يبقى مجانيًا بلا إعلانات. لا يفتح الدعم محتوًى ولا ميزة؛ فكل شيء متاح للجميع. وإن كنت صغيرًا فاستأذن أهلك أولًا.'**
+  String get supportIntro;
+
+  /// Support sheet: how it is paid.
+  ///
+  /// In ar, this message translates to:
+  /// **'يُدفع المبلغ مرّة واحدة عن طريق {store}، وليس اشتراكًا. للإيصال أو لاسترداد المبلغ افتح سجلّ مشترياتك في {store}.'**
+  String supportPayment(String store);
+
+  /// Support sheet: opens the store's payment sheet.
+  ///
+  /// In ar, this message translates to:
+  /// **'قدّم هدية'**
+  String get supportGive;
+
+  /// Support sheet, after a gift is paid.
+  ///
+  /// In ar, this message translates to:
+  /// **'جزاك الله خيرًا! دعمك يعين على أن يبقى التطبيق مجانيًا للجميع.'**
+  String get supportThanks;
+
+  /// Support sheet: the store has not confirmed the payment yet.
+  ///
+  /// In ar, this message translates to:
+  /// **'الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.'**
+  String get supportPending;
+
+  /// Support sheet: the payment failed.
+  ///
+  /// In ar, this message translates to:
+  /// **'لم يكتمل الدفع. حاول مرّة أخرى.'**
+  String get supportFailed;
 
   /// Accessibility label of the opening screen while the app loads.
   ///
@@ -1391,7 +1445,7 @@ abstract class AppLocalizations {
   /// About: privacy policy, in short. Must stay true to what the app does; keep in step with site/privacy.html.
   ///
   /// In ar, this message translates to:
-  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.'**
+  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.'**
   String get aboutPrivacyBody;
 
   /// Source group.
@@ -2957,7 +3011,7 @@ abstract class AppLocalizations {
   /// No description provided for @welcome3Body.
   ///
   /// In ar, this message translates to:
-  /// **'العشرة المبشّرون بالجنة بسير كاملة، ونخبة من الصحابة والصحابيات بملفات مختصرة، وقصص من السيرة تُقرأ في جلسة.'**
+  /// **'سِيَر العشرة المبشّرين بالجنة، ونخبة من الصحابة والصحابيات: تقرؤها، أو تستمع إليها، أو تشاهدها في أفلام قصيرة. ومعها قصص من السيرة، وحكايات للصغار.'**
   String get welcome3Body;
 
   /// No description provided for @welcomeJourneysKicker.
@@ -3766,7 +3820,7 @@ abstract class AppLocalizations {
   /// Optional reading reminder: reminderUnsupported
   ///
   /// In ar, this message translates to:
-  /// **'التذكير متاح على أندرويد في هذا الإصدار.'**
+  /// **'التذكير غير متاح على هذا الجهاز.'**
   String get reminderUnsupported;
 
   /// Optional reading reminder: reminderTimingNote
@@ -4057,12 +4111,6 @@ abstract class AppLocalizations {
   /// **'تدل هذه العلامة على ما لم يعتمده المراجع المختص بعد. تفاصيل المنهج في «عن التطبيق».'**
   String get listStatusNote;
 
-  /// Directory row: the biography is at standard depth (review F07, C1).
-  ///
-  /// In ar, this message translates to:
-  /// **'سيرة كاملة'**
-  String get depthFull;
-
   /// Directory row: the biography is a short introduction, to be deepened (review F07, C1).
   ///
   /// In ar, this message translates to:
@@ -4206,6 +4254,162 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تراخيص البرمجيات مفتوحة المصدر'**
   String get aboutLicenses;
+
+  /// Starts the recorded reading of a text.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع'**
+  String get narrationListen;
+
+  /// Resumes the recorded reading where it was left.
+  ///
+  /// In ar, this message translates to:
+  /// **'تابع الاستماع'**
+  String get narrationResume;
+
+  /// Pauses the recorded reading.
+  ///
+  /// In ar, this message translates to:
+  /// **'أوقف الاستماع مؤقتًا'**
+  String get narrationPause;
+
+  /// Closes the player.
+  ///
+  /// In ar, this message translates to:
+  /// **'أغلق الاستماع'**
+  String get narrationClose;
+
+  /// Player: previous line of the text.
+  ///
+  /// In ar, this message translates to:
+  /// **'الفقرة السابقة'**
+  String get narrationPrevious;
+
+  /// Player: next line of the text.
+  ///
+  /// In ar, this message translates to:
+  /// **'الفقرة التالية'**
+  String get narrationNext;
+
+  /// Player: playback speed.
+  ///
+  /// In ar, this message translates to:
+  /// **'سرعة القراءة'**
+  String get narrationSpeed;
+
+  /// The recording could not be played.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر تشغيل الصوت'**
+  String get narrationFailed;
+
+  /// Player: label of the position slider.
+  ///
+  /// In ar, this message translates to:
+  /// **'موضع الاستماع'**
+  String get narrationPosition;
+
+  /// Player: the voice is generated, and Qur'an verses are not read by it.
+  ///
+  /// In ar, this message translates to:
+  /// **'قراءة آلية مسجّلة، ولا تُقرأ الآيات بها'**
+  String get narrationVoiceNote;
+
+  /// Player: opens the feedback sheet about the recording.
+  ///
+  /// In ar, this message translates to:
+  /// **'أبلغ عن خطأ في القراءة'**
+  String get narrationReport;
+
+  /// Feedback: the place in a recording that is reported.
+  ///
+  /// In ar, this message translates to:
+  /// **'التسجيل الصوتي، عند {time}'**
+  String narrationReportPlace(String time);
+
+  /// About, credits: heading for the recorded voice.
+  ///
+  /// In ar, this message translates to:
+  /// **'القراءة الصوتية'**
+  String get aboutCreditVoiceTitle;
+
+  /// About, credits: what the recorded voice is, and that it does not read Qur'an verses.
+  ///
+  /// In ar, this message translates to:
+  /// **'صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.'**
+  String get aboutCreditVoiceBody;
+
+  /// Plays an animated film.
+  ///
+  /// In ar, this message translates to:
+  /// **'شاهد الفيلم'**
+  String get filmWatch;
+
+  /// Opens the film on the whole screen.
+  ///
+  /// In ar, this message translates to:
+  /// **'ملء الشاشة'**
+  String get filmFullScreen;
+
+  /// Leaves the full screen film.
+  ///
+  /// In ar, this message translates to:
+  /// **'أغلق ملء الشاشة'**
+  String get filmClose;
+
+  /// Turns the film's captions on or off.
+  ///
+  /// In ar, this message translates to:
+  /// **'الكلام مكتوبًا على الشاشة'**
+  String get filmCaptions;
+
+  /// On a profile: says the name aloud.
+  ///
+  /// In ar, this message translates to:
+  /// **'استمع إلى الاسم'**
+  String get narrationSayName;
+
+  /// Home and About: heading of the film about the app.
+  ///
+  /// In ar, this message translates to:
+  /// **'جولة في صُحبة'**
+  String get overviewFilmTitle;
+
+  /// Takes the film at the top of a page away.
+  ///
+  /// In ar, this message translates to:
+  /// **'أخفِ الفيلم'**
+  String get overviewFilmHide;
+
+  /// Seerah page: heading of the film about the Seerah.
+  ///
+  /// In ar, this message translates to:
+  /// **'جولة في السيرة'**
+  String get seerahFilmTitle;
+
+  /// As overviewFilm, for the Seerah.
+  ///
+  /// In ar, this message translates to:
+  /// **'السيرة النبوية: حياة النبي محمد ﷺ من مولده إلى وفاته.\nوُلد في مكة، وعرفه قومه بالصدق والأمانة.\nوفي غار حراء نزل عليه الوحي، فدعا إلى الله وصبر على الأذى.\nثم هاجر إلى المدينة، فبنى المسجد وآخى بين المهاجرين والأنصار.\nثم فتح مكة، وحجّ بالناس حجة الوداع.\nاقرأ فصولها بالترتيب، أو ابدأ بما تشاء.'**
+  String get seerahFilm;
+
+  /// Companions page: heading of the film about the Companions.
+  ///
+  /// In ar, this message translates to:
+  /// **'جولة مع الصحابة'**
+  String get companionsFilmTitle;
+
+  /// As overviewFilm, for the Companions.
+  ///
+  /// In ar, this message translates to:
+  /// **'الصحابة: من لقي النبي ﷺ مؤمنًا به ومات على الإسلام.\nمنهم المهاجرون الذين تركوا ديارهم، والأنصار الذين آووا ونصروا.\nومنهم الخلفاء الراشدون، والعشرة المبشرون بالجنة، وأمهات المؤمنين.\nحفظوا القرآن، ورووا الحديث، وحملوا الدين إلى الناس.\nاختر اسمًا لتعرف سيرته: اقرأ، أو استمع، أو شاهد.'**
+  String get companionsFilm;
+
+  /// What the film about the app says, a line for each picture. It is recorded: see tool/narration/render_narration.py.
+  ///
+  /// In ar, this message translates to:
+  /// **'صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد.\nاقرأ السيرة فصلًا فصلًا، من مكة إلى المدينة.\nوتعرّف على حياة الصحابة والصحابيات.\nاقرأ، أو استمع، أو شاهد فيلمًا قصيرًا.\nومع أهلك حكايات تجتمعون عليها.\nمجانًا، بلا إعلانات، وبلا حاجة إلى الإنترنت.\nأهلًا بك في صُحبة.'**
+  String get overviewFilm;
 }
 
 class _AppLocalizationsDelegate

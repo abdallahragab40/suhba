@@ -615,6 +615,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Light vibrations when moving around, saving and answering quiz questions';
 
   @override
+  String get settingsHapticsPhoneOff =>
+      'Touch vibration is off in your phone\'s settings; turn it on there to feel it here';
+
+  @override
   String get settingsReading => 'Reading';
 
   @override
@@ -659,6 +663,35 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get rateAppHintAppStore =>
       'On the App Store; your rating helps others find it';
+
+  @override
+  String get supportTitle => 'Support Suhba';
+
+  @override
+  String get supportHint => 'An optional gift that helps it continue';
+
+  @override
+  String get supportIntro =>
+      'If Suhba has helped you, a gift helps it continue, improve and stay free without ads. It unlocks nothing: everything is open to everyone. If you are young, ask your family first.';
+
+  @override
+  String supportPayment(String store) {
+    return 'Paid once through $store; it is not a subscription. For a receipt or a refund, open your purchase history in $store.';
+  }
+
+  @override
+  String get supportGive => 'Give a gift';
+
+  @override
+  String get supportThanks =>
+      'Thank you! Your gift helps Suhba stay free for everyone.';
+
+  @override
+  String get supportPending =>
+      'The store has not confirmed the payment yet. There is nothing else to do.';
+
+  @override
+  String get supportFailed => 'The payment was not completed. Try again.';
 
   @override
   String get loadingApp => 'Getting Suhba ready';
@@ -790,7 +823,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutPrivacyBody =>
-      'The app collects no data about you and sends nothing anywhere: it has no account, no ads, no tracking or analytics, and it does not connect to the internet.\n\nSaved items, reading positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.';
+      'The app collects no data about you and sends nothing anywhere: it has no account, no ads, no tracking or analytics, and it does not connect to the internet.\n\nSaved items, reading and listening positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.\n\nWhen you open Settings, the app asks your device\'s store for the “Support Suhba” amounts. If you choose to pay, you pay in the store\'s own window; the app never sees your card or account.';
 
   @override
   String get sourceTypeQuran => 'The Qur\'an';
@@ -1704,7 +1737,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get welcome3Body =>
-      'The Ten promised Paradise in full biographies, many other Companions in short profiles, and stories from the Seerah to read in one sitting.';
+      'The lives of the Ten promised Paradise and of other Companions, men and women: read them, listen to them, or watch them in short films. With them, stories from the Seerah and tales for children.';
 
   @override
   String get welcomeJourneysKicker => 'Your journey';
@@ -2242,7 +2275,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get reminderUnsupported =>
-      'Reminders are available on Android in this edition.';
+      'Reminders are not available on this device.';
 
   @override
   String get reminderTimingNote =>
@@ -2444,9 +2477,6 @@ class AppLocalizationsEn extends AppLocalizations {
       'This mark is on items a qualified reviewer has not yet approved. See About for the method.';
 
   @override
-  String get depthFull => 'Full biography';
-
-  @override
   String get depthBrief => 'Short introduction';
 
   @override
@@ -2527,4 +2557,89 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutLicenses => 'Open-source licences';
+
+  @override
+  String get narrationListen => 'Listen';
+
+  @override
+  String get narrationResume => 'Continue listening';
+
+  @override
+  String get narrationPause => 'Pause listening';
+
+  @override
+  String get narrationClose => 'Close the player';
+
+  @override
+  String get narrationPrevious => 'Previous paragraph';
+
+  @override
+  String get narrationNext => 'Next paragraph';
+
+  @override
+  String get narrationSpeed => 'Reading speed';
+
+  @override
+  String get narrationFailed => 'The recording could not be played';
+
+  @override
+  String get narrationPosition => 'Position';
+
+  @override
+  String get narrationVoiceNote =>
+      'A recorded, generated voice; it does not read Qur\'an verses';
+
+  @override
+  String get narrationReport => 'Report a mistake in the reading';
+
+  @override
+  String narrationReportPlace(String time) {
+    return 'Recording, at $time';
+  }
+
+  @override
+  String get aboutCreditVoiceTitle => 'Voice';
+
+  @override
+  String get aboutCreditVoiceBody =>
+      'A generated voice, recorded in advance with Google Gemini and kept inside the app. It reads the app\'s own text, and never Qur\'an verses.';
+
+  @override
+  String get filmWatch => 'Watch the film';
+
+  @override
+  String get filmFullScreen => 'Full screen';
+
+  @override
+  String get filmClose => 'Leave full screen';
+
+  @override
+  String get filmCaptions => 'Captions';
+
+  @override
+  String get narrationSayName => 'Hear the name';
+
+  @override
+  String get overviewFilmTitle => 'A tour of Suhba';
+
+  @override
+  String get overviewFilmHide => 'Hide the film from Home';
+
+  @override
+  String get seerahFilmTitle => 'A look at the Seerah';
+
+  @override
+  String get seerahFilm =>
+      'The Seerah: the life of the Prophet Muhammad ﷺ from his birth to his death.\nHe was born in Makkah, and his people knew him for his honesty and trustworthiness.\nIn the cave of Hira the revelation came to him; he called to Allah and was patient under harm.\nThen he emigrated to Madinah, built the mosque, and made the Muhajirun and the Ansar brothers.\nThen he opened Makkah, and led the people in the Farewell Hajj.\nRead its chapters in order, or start wherever you like.';
+
+  @override
+  String get companionsFilmTitle => 'A look at the Companions';
+
+  @override
+  String get companionsFilm =>
+      'The Companions: those who met the Prophet ﷺ believing in him, and died as Muslims.\nAmong them are the Muhajirun, who left their homes, and the Ansar, who gave shelter and support.\nAnd the rightly guided caliphs, the ten promised Paradise, and the Mothers of the Believers.\nThey memorised the Qur\'an, passed on the hadith, and carried the religion to people.\nChoose a name to know its story: read, listen or watch.';
+
+  @override
+  String get overviewFilm =>
+      'Suhba: the Seerah and the lives of the Companions in one app.\nRead the Seerah chapter by chapter, from Makkah to Madinah.\nMeet the Companions, men and women.\nRead, listen, or watch a short film.\nWith your family, stories to share.\nFree, without ads, and without the internet.\nWelcome to Suhba.';
 }

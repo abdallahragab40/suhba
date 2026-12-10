@@ -308,7 +308,9 @@ $LocalizedTextDtoCopyWith<$Res> get title {
 /// @nodoc
 mixin _$StoryDto {
 
- int get schemaVersion; String get id; LocalizedTextDto get title; LocalizedTextDto get synopsis; List<String> get companionIds; int get readingMinutes; List<StoryChapterDto> get chapters; ReviewDto get review; List<String> get eventIds;
+ int get schemaVersion; String get id; LocalizedTextDto get title; LocalizedTextDto get synopsis; List<String> get companionIds; int get readingMinutes; List<StoryChapterDto> get chapters; ReviewDto get review; List<String> get eventIds;/// Told for children. Only its journey leads to it: the story index,
+/// and so the lists, search and quizzes, leave it out.
+ bool? get family;
 /// Create a copy of StoryDto
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -321,16 +323,16 @@ $StoryDtoCopyWith<StoryDto> get copyWith => _$StoryDtoCopyWithImpl<StoryDto>(thi
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is StoryDto&&(identical(other.schemaVersion, schemaVersion) || other.schemaVersion == schemaVersion)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.synopsis, synopsis) || other.synopsis == synopsis)&&const DeepCollectionEquality().equals(other.companionIds, companionIds)&&(identical(other.readingMinutes, readingMinutes) || other.readingMinutes == readingMinutes)&&const DeepCollectionEquality().equals(other.chapters, chapters)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other.eventIds, eventIds));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StoryDto&&(identical(other.schemaVersion, schemaVersion) || other.schemaVersion == schemaVersion)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.synopsis, synopsis) || other.synopsis == synopsis)&&const DeepCollectionEquality().equals(other.companionIds, companionIds)&&(identical(other.readingMinutes, readingMinutes) || other.readingMinutes == readingMinutes)&&const DeepCollectionEquality().equals(other.chapters, chapters)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other.eventIds, eventIds)&&(identical(other.family, family) || other.family == family));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,schemaVersion,id,title,synopsis,const DeepCollectionEquality().hash(companionIds),readingMinutes,const DeepCollectionEquality().hash(chapters),review,const DeepCollectionEquality().hash(eventIds));
+int get hashCode => Object.hash(runtimeType,schemaVersion,id,title,synopsis,const DeepCollectionEquality().hash(companionIds),readingMinutes,const DeepCollectionEquality().hash(chapters),review,const DeepCollectionEquality().hash(eventIds),family);
 
 @override
 String toString() {
-  return 'StoryDto(schemaVersion: $schemaVersion, id: $id, title: $title, synopsis: $synopsis, companionIds: $companionIds, readingMinutes: $readingMinutes, chapters: $chapters, review: $review, eventIds: $eventIds)';
+  return 'StoryDto(schemaVersion: $schemaVersion, id: $id, title: $title, synopsis: $synopsis, companionIds: $companionIds, readingMinutes: $readingMinutes, chapters: $chapters, review: $review, eventIds: $eventIds, family: $family)';
 }
 
 
@@ -341,7 +343,7 @@ abstract mixin class $StoryDtoCopyWith<$Res>  {
   factory $StoryDtoCopyWith(StoryDto value, $Res Function(StoryDto) _then) = _$StoryDtoCopyWithImpl;
 @useResult
 $Res call({
- int schemaVersion, String id, LocalizedTextDto title, LocalizedTextDto synopsis, List<String> companionIds, int readingMinutes, List<StoryChapterDto> chapters, ReviewDto review, List<String> eventIds
+ int schemaVersion, String id, LocalizedTextDto title, LocalizedTextDto synopsis, List<String> companionIds, int readingMinutes, List<StoryChapterDto> chapters, ReviewDto review, List<String> eventIds, bool? family
 });
 
 
@@ -358,7 +360,7 @@ class _$StoryDtoCopyWithImpl<$Res>
 
 /// Create a copy of StoryDto
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? schemaVersion = null,Object? id = null,Object? title = null,Object? synopsis = null,Object? companionIds = null,Object? readingMinutes = null,Object? chapters = null,Object? review = null,Object? eventIds = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? schemaVersion = null,Object? id = null,Object? title = null,Object? synopsis = null,Object? companionIds = null,Object? readingMinutes = null,Object? chapters = null,Object? review = null,Object? eventIds = null,Object? family = freezed,}) {
   return _then(_self.copyWith(
 schemaVersion: null == schemaVersion ? _self.schemaVersion : schemaVersion // ignore: cast_nullable_to_non_nullable
 as int,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -369,7 +371,8 @@ as List<String>,readingMinutes: null == readingMinutes ? _self.readingMinutes : 
 as int,chapters: null == chapters ? _self.chapters : chapters // ignore: cast_nullable_to_non_nullable
 as List<StoryChapterDto>,review: null == review ? _self.review : review // ignore: cast_nullable_to_non_nullable
 as ReviewDto,eventIds: null == eventIds ? _self.eventIds : eventIds // ignore: cast_nullable_to_non_nullable
-as List<String>,
+as List<String>,family: freezed == family ? _self.family : family // ignore: cast_nullable_to_non_nullable
+as bool?,
   ));
 }
 /// Create a copy of StoryDto
@@ -481,10 +484,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int schemaVersion,  String id,  LocalizedTextDto title,  LocalizedTextDto synopsis,  List<String> companionIds,  int readingMinutes,  List<StoryChapterDto> chapters,  ReviewDto review,  List<String> eventIds)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int schemaVersion,  String id,  LocalizedTextDto title,  LocalizedTextDto synopsis,  List<String> companionIds,  int readingMinutes,  List<StoryChapterDto> chapters,  ReviewDto review,  List<String> eventIds,  bool? family)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _StoryDto() when $default != null:
-return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.companionIds,_that.readingMinutes,_that.chapters,_that.review,_that.eventIds);case _:
+return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.companionIds,_that.readingMinutes,_that.chapters,_that.review,_that.eventIds,_that.family);case _:
   return orElse();
 
 }
@@ -502,10 +505,10 @@ return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.co
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int schemaVersion,  String id,  LocalizedTextDto title,  LocalizedTextDto synopsis,  List<String> companionIds,  int readingMinutes,  List<StoryChapterDto> chapters,  ReviewDto review,  List<String> eventIds)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int schemaVersion,  String id,  LocalizedTextDto title,  LocalizedTextDto synopsis,  List<String> companionIds,  int readingMinutes,  List<StoryChapterDto> chapters,  ReviewDto review,  List<String> eventIds,  bool? family)  $default,) {final _that = this;
 switch (_that) {
 case _StoryDto():
-return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.companionIds,_that.readingMinutes,_that.chapters,_that.review,_that.eventIds);case _:
+return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.companionIds,_that.readingMinutes,_that.chapters,_that.review,_that.eventIds,_that.family);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -522,10 +525,10 @@ return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.co
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int schemaVersion,  String id,  LocalizedTextDto title,  LocalizedTextDto synopsis,  List<String> companionIds,  int readingMinutes,  List<StoryChapterDto> chapters,  ReviewDto review,  List<String> eventIds)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int schemaVersion,  String id,  LocalizedTextDto title,  LocalizedTextDto synopsis,  List<String> companionIds,  int readingMinutes,  List<StoryChapterDto> chapters,  ReviewDto review,  List<String> eventIds,  bool? family)?  $default,) {final _that = this;
 switch (_that) {
 case _StoryDto() when $default != null:
-return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.companionIds,_that.readingMinutes,_that.chapters,_that.review,_that.eventIds);case _:
+return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.companionIds,_that.readingMinutes,_that.chapters,_that.review,_that.eventIds,_that.family);case _:
   return null;
 
 }
@@ -537,7 +540,7 @@ return $default(_that.schemaVersion,_that.id,_that.title,_that.synopsis,_that.co
 @JsonSerializable()
 
 class _StoryDto implements StoryDto {
-  const _StoryDto({required this.schemaVersion, required this.id, required this.title, required this.synopsis, required final  List<String> companionIds, required this.readingMinutes, required final  List<StoryChapterDto> chapters, required this.review, final  List<String> eventIds = const <String>[]}): _companionIds = companionIds,_chapters = chapters,_eventIds = eventIds;
+  const _StoryDto({required this.schemaVersion, required this.id, required this.title, required this.synopsis, required final  List<String> companionIds, required this.readingMinutes, required final  List<StoryChapterDto> chapters, required this.review, final  List<String> eventIds = const <String>[], this.family}): _companionIds = companionIds,_chapters = chapters,_eventIds = eventIds;
   factory _StoryDto.fromJson(Map<String, dynamic> json) => _$StoryDtoFromJson(json);
 
 @override final  int schemaVersion;
@@ -567,6 +570,9 @@ class _StoryDto implements StoryDto {
   return EqualUnmodifiableListView(_eventIds);
 }
 
+/// Told for children. Only its journey leads to it: the story index,
+/// and so the lists, search and quizzes, leave it out.
+@override final  bool? family;
 
 /// Create a copy of StoryDto
 /// with the given fields replaced by the non-null parameter values.
@@ -581,16 +587,16 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StoryDto&&(identical(other.schemaVersion, schemaVersion) || other.schemaVersion == schemaVersion)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.synopsis, synopsis) || other.synopsis == synopsis)&&const DeepCollectionEquality().equals(other._companionIds, _companionIds)&&(identical(other.readingMinutes, readingMinutes) || other.readingMinutes == readingMinutes)&&const DeepCollectionEquality().equals(other._chapters, _chapters)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other._eventIds, _eventIds));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StoryDto&&(identical(other.schemaVersion, schemaVersion) || other.schemaVersion == schemaVersion)&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.synopsis, synopsis) || other.synopsis == synopsis)&&const DeepCollectionEquality().equals(other._companionIds, _companionIds)&&(identical(other.readingMinutes, readingMinutes) || other.readingMinutes == readingMinutes)&&const DeepCollectionEquality().equals(other._chapters, _chapters)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other._eventIds, _eventIds)&&(identical(other.family, family) || other.family == family));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,schemaVersion,id,title,synopsis,const DeepCollectionEquality().hash(_companionIds),readingMinutes,const DeepCollectionEquality().hash(_chapters),review,const DeepCollectionEquality().hash(_eventIds));
+int get hashCode => Object.hash(runtimeType,schemaVersion,id,title,synopsis,const DeepCollectionEquality().hash(_companionIds),readingMinutes,const DeepCollectionEquality().hash(_chapters),review,const DeepCollectionEquality().hash(_eventIds),family);
 
 @override
 String toString() {
-  return 'StoryDto(schemaVersion: $schemaVersion, id: $id, title: $title, synopsis: $synopsis, companionIds: $companionIds, readingMinutes: $readingMinutes, chapters: $chapters, review: $review, eventIds: $eventIds)';
+  return 'StoryDto(schemaVersion: $schemaVersion, id: $id, title: $title, synopsis: $synopsis, companionIds: $companionIds, readingMinutes: $readingMinutes, chapters: $chapters, review: $review, eventIds: $eventIds, family: $family)';
 }
 
 
@@ -601,7 +607,7 @@ abstract mixin class _$StoryDtoCopyWith<$Res> implements $StoryDtoCopyWith<$Res>
   factory _$StoryDtoCopyWith(_StoryDto value, $Res Function(_StoryDto) _then) = __$StoryDtoCopyWithImpl;
 @override @useResult
 $Res call({
- int schemaVersion, String id, LocalizedTextDto title, LocalizedTextDto synopsis, List<String> companionIds, int readingMinutes, List<StoryChapterDto> chapters, ReviewDto review, List<String> eventIds
+ int schemaVersion, String id, LocalizedTextDto title, LocalizedTextDto synopsis, List<String> companionIds, int readingMinutes, List<StoryChapterDto> chapters, ReviewDto review, List<String> eventIds, bool? family
 });
 
 
@@ -618,7 +624,7 @@ class __$StoryDtoCopyWithImpl<$Res>
 
 /// Create a copy of StoryDto
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? schemaVersion = null,Object? id = null,Object? title = null,Object? synopsis = null,Object? companionIds = null,Object? readingMinutes = null,Object? chapters = null,Object? review = null,Object? eventIds = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? schemaVersion = null,Object? id = null,Object? title = null,Object? synopsis = null,Object? companionIds = null,Object? readingMinutes = null,Object? chapters = null,Object? review = null,Object? eventIds = null,Object? family = freezed,}) {
   return _then(_StoryDto(
 schemaVersion: null == schemaVersion ? _self.schemaVersion : schemaVersion // ignore: cast_nullable_to_non_nullable
 as int,id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -629,7 +635,8 @@ as List<String>,readingMinutes: null == readingMinutes ? _self.readingMinutes : 
 as int,chapters: null == chapters ? _self._chapters : chapters // ignore: cast_nullable_to_non_nullable
 as List<StoryChapterDto>,review: null == review ? _self.review : review // ignore: cast_nullable_to_non_nullable
 as ReviewDto,eventIds: null == eventIds ? _self._eventIds : eventIds // ignore: cast_nullable_to_non_nullable
-as List<String>,
+as List<String>,family: freezed == family ? _self.family : family // ignore: cast_nullable_to_non_nullable
+as bool?,
   ));
 }
 

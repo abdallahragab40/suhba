@@ -232,6 +232,50 @@
               "hadithNumber": "1968"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومرّ أبو سفيان بسلمان وصهيب وبلال فقالوا فيه كلامًا شديدًا، فأنكر عليهم أبو بكر، فقال له النبي ﷺ: لئن كنت أغضبتهم لقد أغضبت ربك. فأتاهم أبو بكر يسترضيهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2504"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسُئل علي بن أبي طالب عن سلمان فقال: أدرك العلم الأول والعلم الآخر، بحر لا يُدرك قعره، وهو منا أهل البيت، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "541"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وطُلب من سلمان أن ينتسب فقال إنه لا يعرف له أبًا في الإسلام، ولكنه سلمان ابن الإسلام. فبلغ ذلك عمر فقال: وأنا عمر ابن الإسلام، أخو سلمان ابن الإسلام، على ما يرويه الذهبي عن قتادة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "544"
+            }
+          ]
         }
       ]
     },
@@ -254,6 +298,72 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "535"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يشتري الخوص بدرهم ويبيع ما يعمله بثلاثة: درهم يعيده فيه، ودرهم لعياله، ودرهم يتصدّق به. وكان عطاؤه خمسة آلاف، فإذا خرج أمضاه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "547"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ورآه رجل في السوق لا يعرفه فحمّله علفًا اشتراه، فلما أُخبر أنه سلمان صاحب رسول الله ﷺ سأله أن يضعه، فأبى حتى أتى به المنزل."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "546"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعاه أبو الدرداء إلى الأرض المقدسة، فكتب إليه: إن الأرض لا تقدّس أحدًا، وإنما يقدّس المرءَ عملُه، على ما يرويه مالك فيما ينقله الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "549"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودخل عليه سعد وابن مسعود عند الموت فبكى، وذكر أن النبي ﷺ عهد إليهم أن يكون بلاغ أحدهم من الدنيا كزاد الراكب. قال ثابت البناني: فبلغني أنه ما ترك إلا بضعة وعشرين درهمًا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "552"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "553"
             }
           ]
         },
@@ -309,6 +419,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن التوازن بين العبادة وحقوق النفس والأهل من هدي النبي ﷺ."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الولاية لا تمنع صاحبها من التواضع والأكل من عمل يده."
           }
         }
       ]
@@ -376,7 +492,8 @@
     "sirat-ibn-hisham",
     "istiab",
     "bukhari",
-    "quran"
+    "quran",
+    "muslim"
   ],
   "review": {
     "status": "approved",

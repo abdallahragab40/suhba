@@ -75,6 +75,27 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "كان خبّاب من بني تميم، وأصابه سباء فبيع بمكة، فاشترته امرأة من خزاعة يقال لها أم أنمار، على ما يذكر ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "121"
+            },
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "122"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "أسلم خبّاب في أول الدعوة، ويذكر مجاهد أنه من أول من أظهر إسلامه، ويذكر ابن إسحاق أنه أسلم بعد تسعة عشر إنسانًا فكان تمام العشرين."
           },
           "reliability": "reported",
@@ -128,6 +149,48 @@
               "hadithNumber": "3612"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي ابن سعد عن الشعبي أنه كشف لعمر عن ظهره، وأخبره أن المشركين أوقدوا له نارًا ثم ألقوه فيها، ووضع رجل رجله على صدره."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "123"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يختلف إلى فاطمة بنت الخطاب وزوجها سعيد بن زيد يقرئهما القرآن، فدخل عليهما عمر وخبّاب في البيت فتوارى، فلما قرأ عمر صدرًا من سورة طه واستحسنه خرج إليه ودلّه على مكان النبي ﷺ، على ما يذكر ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "343"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "344"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "345"
+            }
+          ]
         }
       ]
     },
@@ -164,6 +227,20 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "323"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسُئل: أكان النبي ﷺ يقرأ في الظهر والعصر؟ فقال: نعم. قيل: بم كنتم تعرفون ذلك؟ قال: باضطراب لحيته."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "746"
             }
           ]
         }
@@ -207,6 +284,36 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وأُتي بكفنه فبكى، وذكر حمزة وأنه كُفّن في بردة إذا مُدّت على قدميه قصرت عن رأسه، على ما يرويه ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "123"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقيل له: أبشر، إخوانك تقدم عليهم غدًا. فبكى وقال إنه ليس به جزع، ولكنهم ذكّروه أقوامًا مضوا بأجورهم كما هي، على ما يرويه ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "124"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ويذكر الذهبي أن من قال إنه مات في خلافة عمر لم يُصب، وأنه مات بالكوفة سنة سبع وثلاثين، وصلّى عليه علي بن أبي طالب، وقيل عاش ثلاثًا وسبعين سنة."
           },
           "reliability": "reported",
@@ -231,6 +338,21 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "421"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوصى ابنه أن يدفنه بظاهر الكوفة، وكان الناس يدفنون موتاهم في أحيائهم، فدُفن به ثم دفن الناس، على ما يرويه ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "124"
             }
           ]
         }
@@ -259,6 +381,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن المسلم لا يتمنى الموت لضرّ نزل به، امتثالًا لنهي النبي ﷺ."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن تعليم القرآن سرًّا في بيت واحد كان سببًا في إسلام عمر."
           }
         }
       ]
@@ -316,7 +444,9 @@
   "references": [
     "siyar",
     "bukhari",
-    "quran"
+    "quran",
+    "tabaqat-ibn-sad",
+    "sirat-ibn-hisham"
   ],
   "review": {
     "status": "approved",

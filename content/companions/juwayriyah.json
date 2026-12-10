@@ -114,6 +114,27 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان زوجها مسافع بن صفوان، وهو ابن عمها، وقد قُتل يوم المريسيع، على ما يذكر ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "92"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "262"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وتروي عائشة أنها وقعت في سهم ثابت بن قيس بن شماس أو ابن عم له، فكاتبته على نفسها، ثم جاءت النبي ﷺ تستعينه في كتابتها، فقال: فهل لك إلى ما هو خير منه؟ أؤدي عنك كتابتك وأتزوجك. قالت: قد فعلت. فلما تسامع الناس أن رسول الله ﷺ تزوجها أرسلوا ما في أيديهم من السبي فأعتقوهم، وقالوا: أصهار رسول الله ﷺ. قالت عائشة: فما رأينا امرأة كانت أعظم بركة على قومها منها، أُعتق في سببها مائة أهل بيت من بني المصطلق."
           },
           "reliability": "reported",
@@ -128,6 +149,62 @@
               "locatorStatus": "complete",
               "volume": 2,
               "page": "265"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاء أبوها فذكر أن ابنته لا يُسبى مثلها، فقال له النبي ﷺ: أرأيت إن خيّرناها؟ فأتاها أبوها، فقالت: قد اخترت رسول الله ﷺ، على ما يرويه أبو قلابة."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "263"
+            },
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "93"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقدم أبوها الحارث على النبي ﷺ فأسلم، على ما يذكر الذهبي. وأخوها عمرو بن الحارث هو الذي روى أن النبي ﷺ ما ترك عند موته درهمًا ولا دينارًا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "263"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2739"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي مجاهد أنها ذكرت للنبي ﷺ أن نساءه يفخرن عليها، فقال: ألم أعظم صداقك؟ ألم أعتق أربعين من قومك؟"
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "93"
             }
           ]
         },
@@ -196,6 +273,20 @@
               "hadithNumber": "1986"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسألها النبي ﷺ يومًا: هل من طعام؟ فلم يكن عندها إلا عظم شاة أُعطيته مولاتها من الصدقة، فقال: قرّبيه، فقد بلغت محلّها. أي إنها صدقة على المولاة، ثم هدية منها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1073"
+            }
+          ]
         }
       ]
     },
@@ -239,6 +330,21 @@
               ]
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وصلّى عليها مروان بن الحكم، وهو يومئذ والي المدينة، على ما يرويه الواقدي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "95"
+            }
+          ]
         }
       ]
     },
@@ -259,6 +365,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الذكر الجامع القليل قد يرجح بالكثير، كما علّم النبي ﷺ جويرية."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن المرأة يُسمع رأيها ويُمضى اختيارها، كما خُيّرت جويرية."
           }
         }
       ]
@@ -319,7 +431,8 @@
     "bukhari",
     "muslim",
     "abu-dawud",
-    "quran"
+    "quran",
+    "tabaqat-ibn-sad"
   ],
   "review": {
     "status": "approved",
@@ -368,7 +481,7 @@
     },
     {
       "text": {
-        "ar": "خرج النبي ﷺ من عندها بكرة حين صلى الصبح وهي في مسجدها، ثم رجع بعد أن أضحى وهي جالسة، فقال: ما زلت على الحال التي فارقتك عليها؟"
+        "ar": "خرج النبي ﷺ من عندها بكرة حين صلى الصبح وهي في مسجدها، ثم رجع بعد أن أضحى وهي جالسة، فقال: ما زلت على الحال التي فارقتك عليها؟ قالت: نعم. فقال: لقد قلت بعدك أربع كلمات ثلاث مرات، لو وُزنت بما قلت منذ اليوم لوزنتهن: سبحان الله وبحمده، عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته."
       },
       "reliability": "established",
       "citations": [

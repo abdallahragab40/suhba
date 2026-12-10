@@ -633,6 +633,10 @@ class AppLocalizationsAr extends AppLocalizations {
       'اهتزازات خفيفة عند التنقّل والحفظ وإجابات الاختبار';
 
   @override
+  String get settingsHapticsPhoneOff =>
+      'اهتزاز اللمس مُطفأ في إعدادات هاتفك، فشغّله منها ليعمل هنا';
+
+  @override
   String get settingsReading => 'القراءة';
 
   @override
@@ -677,6 +681,35 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get rateAppHintAppStore =>
       'في App Store؛ تقييمك يعين غيرك على الوصول إليه';
+
+  @override
+  String get supportTitle => 'ادعم صُحبة';
+
+  @override
+  String get supportHint => 'هدية اختيارية تعين على استمراره';
+
+  @override
+  String get supportIntro =>
+      'إن نفعك تطبيق صُحبة، فدعمك يعين على استمراره وتحسينه، وعلى أن يبقى مجانيًا بلا إعلانات. لا يفتح الدعم محتوًى ولا ميزة؛ فكل شيء متاح للجميع. وإن كنت صغيرًا فاستأذن أهلك أولًا.';
+
+  @override
+  String supportPayment(String store) {
+    return 'يُدفع المبلغ مرّة واحدة عن طريق $store، وليس اشتراكًا. للإيصال أو لاسترداد المبلغ افتح سجلّ مشترياتك في $store.';
+  }
+
+  @override
+  String get supportGive => 'قدّم هدية';
+
+  @override
+  String get supportThanks =>
+      'جزاك الله خيرًا! دعمك يعين على أن يبقى التطبيق مجانيًا للجميع.';
+
+  @override
+  String get supportPending =>
+      'الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.';
+
+  @override
+  String get supportFailed => 'لم يكتمل الدفع. حاول مرّة أخرى.';
 
   @override
   String get loadingApp => 'جارٍ تجهيز صُحبة';
@@ -808,7 +841,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutPrivacyBody =>
-      'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.';
+      'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.';
 
   @override
   String get sourceTypeQuran => 'القرآن الكريم';
@@ -1736,7 +1769,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get welcome3Body =>
-      'العشرة المبشّرون بالجنة بسير كاملة، ونخبة من الصحابة والصحابيات بملفات مختصرة، وقصص من السيرة تُقرأ في جلسة.';
+      'سِيَر العشرة المبشّرين بالجنة، ونخبة من الصحابة والصحابيات: تقرؤها، أو تستمع إليها، أو تشاهدها في أفلام قصيرة. ومعها قصص من السيرة، وحكايات للصغار.';
 
   @override
   String get welcomeJourneysKicker => 'رحلتك';
@@ -2277,7 +2310,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get reminderSystemSettings => 'إعدادات الإشعارات';
 
   @override
-  String get reminderUnsupported => 'التذكير متاح على أندرويد في هذا الإصدار.';
+  String get reminderUnsupported => 'التذكير غير متاح على هذا الجهاز.';
 
   @override
   String get reminderTimingNote =>
@@ -2485,9 +2518,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'تدل هذه العلامة على ما لم يعتمده المراجع المختص بعد. تفاصيل المنهج في «عن التطبيق».';
 
   @override
-  String get depthFull => 'سيرة كاملة';
-
-  @override
   String get depthBrief => 'تعريف موجز';
 
   @override
@@ -2567,4 +2597,88 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutLicenses => 'تراخيص البرمجيات مفتوحة المصدر';
+
+  @override
+  String get narrationListen => 'استمع';
+
+  @override
+  String get narrationResume => 'تابع الاستماع';
+
+  @override
+  String get narrationPause => 'أوقف الاستماع مؤقتًا';
+
+  @override
+  String get narrationClose => 'أغلق الاستماع';
+
+  @override
+  String get narrationPrevious => 'الفقرة السابقة';
+
+  @override
+  String get narrationNext => 'الفقرة التالية';
+
+  @override
+  String get narrationSpeed => 'سرعة القراءة';
+
+  @override
+  String get narrationFailed => 'تعذّر تشغيل الصوت';
+
+  @override
+  String get narrationPosition => 'موضع الاستماع';
+
+  @override
+  String get narrationVoiceNote => 'قراءة آلية مسجّلة، ولا تُقرأ الآيات بها';
+
+  @override
+  String get narrationReport => 'أبلغ عن خطأ في القراءة';
+
+  @override
+  String narrationReportPlace(String time) {
+    return 'التسجيل الصوتي، عند $time';
+  }
+
+  @override
+  String get aboutCreditVoiceTitle => 'القراءة الصوتية';
+
+  @override
+  String get aboutCreditVoiceBody =>
+      'صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.';
+
+  @override
+  String get filmWatch => 'شاهد الفيلم';
+
+  @override
+  String get filmFullScreen => 'ملء الشاشة';
+
+  @override
+  String get filmClose => 'أغلق ملء الشاشة';
+
+  @override
+  String get filmCaptions => 'الكلام مكتوبًا على الشاشة';
+
+  @override
+  String get narrationSayName => 'استمع إلى الاسم';
+
+  @override
+  String get overviewFilmTitle => 'جولة في صُحبة';
+
+  @override
+  String get overviewFilmHide => 'أخفِ الفيلم';
+
+  @override
+  String get seerahFilmTitle => 'جولة في السيرة';
+
+  @override
+  String get seerahFilm =>
+      'السيرة النبوية: حياة النبي محمد ﷺ من مولده إلى وفاته.\nوُلد في مكة، وعرفه قومه بالصدق والأمانة.\nوفي غار حراء نزل عليه الوحي، فدعا إلى الله وصبر على الأذى.\nثم هاجر إلى المدينة، فبنى المسجد وآخى بين المهاجرين والأنصار.\nثم فتح مكة، وحجّ بالناس حجة الوداع.\nاقرأ فصولها بالترتيب، أو ابدأ بما تشاء.';
+
+  @override
+  String get companionsFilmTitle => 'جولة مع الصحابة';
+
+  @override
+  String get companionsFilm =>
+      'الصحابة: من لقي النبي ﷺ مؤمنًا به ومات على الإسلام.\nمنهم المهاجرون الذين تركوا ديارهم، والأنصار الذين آووا ونصروا.\nومنهم الخلفاء الراشدون، والعشرة المبشرون بالجنة، وأمهات المؤمنين.\nحفظوا القرآن، ورووا الحديث، وحملوا الدين إلى الناس.\nاختر اسمًا لتعرف سيرته: اقرأ، أو استمع، أو شاهد.';
+
+  @override
+  String get overviewFilm =>
+      'صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد.\nاقرأ السيرة فصلًا فصلًا، من مكة إلى المدينة.\nوتعرّف على حياة الصحابة والصحابيات.\nاقرأ، أو استمع، أو شاهد فيلمًا قصيرًا.\nومع أهلك حكايات تجتمعون عليها.\nمجانًا، بلا إعلانات، وبلا حاجة إلى الإنترنت.\nأهلًا بك في صُحبة.';
 }

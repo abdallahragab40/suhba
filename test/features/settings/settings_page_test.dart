@@ -230,7 +230,7 @@ void main() {
       location: '/settings',
     ).pump(tester);
     // In the reader's digits.
-    expect(find.text('إصدار المحتوى: ٠.٤.٠'), findsOneWidget);
+    expect(find.text('إصدار المحتوى: ٠.٥.٠'), findsOneWidget);
     expect(find.text('محتوى تجريبي (مسودة)'), findsOneWidget);
   });
 
@@ -358,11 +358,11 @@ void main() {
     }
   });
 
-  testApp('no daily reminder entry where the platform has none (iOS)', (
+  testApp('no daily reminder entry where the platform has none', (
     tester,
   ) async {
     tall(tester);
-    debugDefaultTargetPlatformOverride = TargetPlatform.iOS;
+    debugDefaultTargetPlatformOverride = TargetPlatform.linux;
     try {
       await AppUnderTest(
         bundle: MemoryAssetBundle.draftContent(),
@@ -376,12 +376,21 @@ void main() {
     }
   });
 
-  testApp('the daily reminder entry is there on Android', (tester) async {
-    tall(tester);
-    await AppUnderTest(
-      bundle: MemoryAssetBundle.draftContent(),
-      location: '/settings',
-    ).pump(tester);
-    expect(find.text('تذكير يومي'), findsOneWidget);
-  });
+  for (final platform in [TargetPlatform.android, TargetPlatform.iOS]) {
+    testApp('the daily reminder entry is there on ${platform.name}', (
+      tester,
+    ) async {
+      tall(tester);
+      debugDefaultTargetPlatformOverride = platform;
+      try {
+        await AppUnderTest(
+          bundle: MemoryAssetBundle.draftContent(),
+          location: '/settings',
+        ).pump(tester);
+        expect(find.text('تذكير يومي'), findsOneWidget);
+      } finally {
+        debugDefaultTargetPlatformOverride = null;
+      }
+    });
+  }
 }

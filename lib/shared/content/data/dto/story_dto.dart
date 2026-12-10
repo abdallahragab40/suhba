@@ -30,6 +30,10 @@ abstract class StoryDto with _$StoryDto {
     required List<StoryChapterDto> chapters,
     required ReviewDto review,
     @Default(<String>[]) List<String> eventIds,
+
+    /// Told for children. Only its journey leads to it: the story index,
+    /// and so the lists, search and quizzes, leave it out.
+    bool? family,
   }) = _StoryDto;
 
   factory StoryDto.fromJson(Map<String, dynamic> json) =>

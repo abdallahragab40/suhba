@@ -5,17 +5,27 @@
 # The lowest acceptable versionCode. Google Play rejects a code it has seen,
 # so after uploading code N, raise this to N + 1.
 # 2.0 = code 2 (Alpha, 2026-11-11); 2.3.0 = code 5 (uploaded 2026-11-25, track "Fresh test 2.3").
-minVersionCode: 6
+# 2.4.0 = code 8 (uploaded 2026-12-04).
+minVersionCode: 9
 
 # Google Play's minimum target API level for new apps and updates.
 minTargetSdk: 35
 
-# The only permissions the merged manifest may request. `{package}` is the
+# The only permissions the merged manifest may request. WAKE_LOCK and the two
+# after it let a recorded reading go on with the screen off (2.4); Play asks for
+# a declaration of the media playback service. BILLING is for optional gifts,
+# which the Play Store app carries out. VIBRATE is for touch feedback.
+# `{package}` is the
 # application ID; AndroidX core adds that signature-level permission to
 # protect its non-exported dynamic receivers. INTERNET is never allowed.
 allowedPermissions:
   - android.permission.POST_NOTIFICATIONS
   - android.permission.RECEIVE_BOOT_COMPLETED
+  - android.permission.WAKE_LOCK
+  - android.permission.FOREGROUND_SERVICE
+  - android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+  - com.android.vending.BILLING
+  - android.permission.VIBRATE
   - "{package}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 
 # Components (activities, services, receivers, providers) whose class names

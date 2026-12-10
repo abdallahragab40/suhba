@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "bilals-steps",
+  "family": true,
+  "title": {
+    "ar": "خطوات بلال"
+  },
+  "synopsis": {
+    "ar": "سأل النبي ﷺ بلالًا عن عمل يرجو ثوابه، فماذا قال؟"
+  },
+  "companionIds": [
+    "bilal"
+  ],
+  "readingMinutes": 1,
+  "review": {
+    "status": "approved",
+    "authoredBy": "family-tales-1",
+    "coverage": "complete"
+  },
+  "chapters": [
+    {
+      "id": "bilals-steps.1",
+      "title": {
+        "ar": "خطوات بلال"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "أمر النبي ﷺ بلال بن رباح أن ينادي بالصلاة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "604"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وعند صلاة الفجر قال له النبي ﷺ: «يا بلال، حدّثني بأرجى عمل عملته في الإسلام، فإني سمعت دَفّ نعليك بين يديّ في الجنة». ودَفّ النعلين صوت حركتهما."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1149"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فأجاب بلال أنه لم يتطهّر في ساعة من ليل أو نهار إلا صلّى بذلك الطهور ما كُتب له أن يصلي."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1149"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "عمل صغير تداوم عليه قد يكون كبيرًا عند الله."
+          },
+          "basedOn": [
+            "bilals-steps.1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -48,6 +48,9 @@ abstract final class HadithDataset {
     // Buraydah on the commander's instructions (Sufyan's chain); between
     // 1730.02 and 1731.03, which refers back to it. 4522 duplicates it.
     4521: '1731',
+    // Anas sent on an errand (Abu Ma'n's chain); between 2309.04 and
+    // 2310.02. 6016 duplicates it.
+    6015: '2310',
   };
 
   static String editionUrl(String edition) =>

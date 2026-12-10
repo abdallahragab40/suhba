@@ -18,6 +18,7 @@ void main() {
       ..physicalSize = const Size(393, 852);
     addTearDown(tester.view.reset);
     await AppUnderTest(
+      settings: companionsFilmHidden(),
       bundle: MemoryAssetBundle.draftContent(),
       location: '/companions',
     ).pump(tester);
@@ -34,9 +35,7 @@ void main() {
     expect(visible, greaterThanOrEqualTo(5));
   });
 
-  testApp('every row states its depth; the long biographies are full', (
-    tester,
-  ) async {
+  testApp('the short introductions say so', (tester) async {
     await open(tester);
     final scrollable = find.byType(Scrollable).first;
     final seen = <String, String?>{};
@@ -51,11 +50,10 @@ void main() {
     expect(seen, hasLength(47));
     // The Ten plus Khadijah, Aisha, Umm Salamah and Hafsa (2.3), each at
     // or above BiographyDepth.fullFromWords.
-    expect(seen.values.where((d) => d == 'سيرة كاملة'), hasLength(14));
+    expect(seen.values.where((d) => d == null), hasLength(14));
     expect(seen.values.where((d) => d == 'تعريف موجز'), hasLength(33));
-    expect(seen['عائشة بنت أبي بكر'], 'سيرة كاملة');
-    expect(seen['حفصة بنت عمر'], 'سيرة كاملة');
-    expect(seen['أبو بكر الصديق'], 'سيرة كاملة');
+    expect(seen['عائشة بنت أبي بكر'], isNull);
+    expect(seen['أبو بكر الصديق'], isNull);
   });
 
   testApp('one status note for the list, a compact mark per row', (

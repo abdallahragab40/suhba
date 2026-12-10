@@ -144,6 +144,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "خطب النبي ﷺ زينب على مولاه زيد بن حارثة، فلم ترضه لنفسها أول الأمر، فقال: فإني قد رضيته لك، فتزوجها زيد، على ما يرويه الواقدي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "80"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "كانت زينب عند زيد بن حارثة مولى النبي ﷺ، وفي شأنها وشأن زيد نزل قوله تعالى في سورة الأحزاب، فلما قضى زيد منها وطرًا زوّجها الله نبيه ﷺ."
           },
           "reliability": "established",
@@ -193,6 +208,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان النبي ﷺ قد أرسل إليها زيدًا بعد انقضاء عدّتها يذكرها له، فقالت: ما أنا بصانعة شيئًا حتى أؤامر ربي. فقامت إلى مسجدها، ونزل القرآن."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1428"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وأولم رسول الله ﷺ حين بنى بها، فأشبع الناس خبزًا ولحمًا، فيما يرويه أنس."
           },
           "reliability": "established",
@@ -207,10 +236,44 @@
         {
           "type": "paragraph",
           "text": {
-            "ar": "ويذكر الذهبي قولًا أن النبي ﷺ تزوجها في ذي القعدة سنة خمس، وهي يومئذ بنت خمس وثلاثين سنة."
+            "ar": "وبعثت أم سليم يومئذ بحيس في إناء، فدعا النبي ﷺ إليه زهاء ثلاث مئة، فأكلوا حتى شبعوا. قال أنس: فما أدري حين وضعت كان أكثر أم حين رفعت."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1428"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبقي رهط يتحدثون في البيت بعد الطعام، وكان النبي ﷺ شديد الحياء، فلما خرجوا أرخى الستر، ونزلت آية الحجاب."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4793"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي ابن سعد أن النبي ﷺ تزوجها لهلال ذي القعدة سنة خمس، وهي يومئذ بنت خمس وثلاثين سنة، وينقل الذهبي قولًا أنها كانت بنت خمس وعشرين."
           },
           "reliability": "reported",
           "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "90"
+            },
             {
               "sourceId": "siyar",
               "locatorStatus": "complete",
@@ -284,6 +347,42 @@
               "page": "212"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان النبي ﷺ يمكث عندها ويشرب عندها عسلًا، فتواصت عائشة وحفصة أن تقولا له إن منه ريح مغافير، وهو صمغ كريه الرائحة، فقال إنه لن يعود إلى العسل، فنزل أول سورة التحريم، كما تروي عائشة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "5267"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 66,
+                "ayahFrom": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودخل عليها النبي ﷺ فزعًا وهو يقول: ويل للعرب من شر قد اقترب. فقالت: يا رسول الله، أنهلك وفينا الصالحون؟ قال: نعم، إذا كثر الخبث."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3346"
+            }
+          ]
         }
       ]
     },
@@ -294,6 +393,21 @@
         "ar": "وفاتها"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "لما حضرت زينب الوفاة ذكرت أنها أعدّت كفنها، وأوصت إن بعث إليها عمر بكفن أن يُتصدّق بأحدهما، على ما يرويه الواقدي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "217"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -329,6 +443,21 @@
               "page": "213"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي الواقدي أن عائشة قالت: ذهبت حميدة فقيدة، مفزع اليتامى والأرامل."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "87"
+            }
+          ]
         }
       ]
     },
@@ -349,6 +478,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن الورع يحفظ صاحبه في الخصومات، كما شهدت زينب لعائشة بالخير وكانت تساميها."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن المؤمن يرجع إلى ربه قبل أن يقطع في أمره، كما فعلت زينب لما خُطبت."
           }
         }
       ]
@@ -406,7 +541,8 @@
     "siyar",
     "bukhari",
     "muslim",
-    "quran"
+    "quran",
+    "tabaqat-ibn-sad"
   ],
   "review": {
     "status": "approved",

@@ -37,6 +37,7 @@ void main() {
       inCard(find.text('السيرة النبوية، الفصل ١ من ١٢، ٥ دقائق قراءة')),
       findsOneWidget,
     );
+    expect(inCard(find.textContaining('استمع')), findsOneWidget);
   });
 
   testApp('«قرأتُه» marks it read and moves on; undo puts it back', (

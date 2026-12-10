@@ -11,6 +11,7 @@ import 'package:suhba/core/design_system/widgets/wordmark.dart';
 import 'package:suhba/core/domain/reliability.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/features/films/presentation/app_film.dart';
 import 'package:suhba/features/settings/presentation/feedback_tile.dart';
 import 'package:suhba/shared/content/providers.dart';
 
@@ -72,6 +73,7 @@ class AboutPage extends ConsumerWidget {
               ),
             ),
           Text(l10n.aboutIntro, style: textTheme.bodyLarge),
+          const AppFilmView(AppFilm.overview),
           section(
             l10n.aboutReviewTitle,
             Container(
@@ -130,6 +132,9 @@ class AboutPage extends ConsumerWidget {
                   label: Text(l10n.aboutCreditSources),
                   onPressed: () => context.push(AppRoutes.sourcesDirectory),
                 ),
+                const SizedBox(height: AppSpacing.xs),
+                Text(l10n.aboutCreditVoiceTitle, style: textTheme.titleSmall),
+                Text(l10n.aboutCreditVoiceBody, style: textTheme.bodyMedium),
                 const SizedBox(height: AppSpacing.xs),
                 Text(l10n.aboutCreditFontsTitle, style: textTheme.titleSmall),
                 Text(l10n.aboutCreditAmiri, style: textTheme.bodyMedium),

@@ -67,6 +67,27 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "اختُلف في اسمه على أقوال كثيرة، ويرجّح الذهبي أنه عبد الرحمن بن صخر، وهو من دوس. ويُروى عنه أنه كان يرعى غنمًا لأهله، وكانت له هرّة صغيرة يلعب بها، فكنّوه بها."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "578"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "588"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "قدم أبو هريرة المدينة مهاجرًا والنبي ﷺ بخيبر، وكان مقدمه وإسلامه في أول سنة سبع عام خيبر على ما يذكر الذهبي، فلحق بالنبي ﷺ بعد فتحها."
           },
           "reliability": "reported",
@@ -87,7 +108,40 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان معه في هجرته غلام له، فضلّ كل منهما من صاحبه في الطريق، فلما بايع النبي ﷺ وجلس عنده طلع الغلام، فقال له النبي ﷺ: هذا غلامك، فأعتقه أبو هريرة لوجه الله."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2530"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2531"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان يدعو أمه إلى الإسلام فتأبى، فأسمعته يومًا في النبي ﷺ ما يكره، فجاءه يبكي يسأله أن يدعو لها، فدعا لها، فرجع فوجدها قد اغتسلت وأسلمت، كما يروي في صحيح مسلم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2491"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم سأل النبي ﷺ أن يدعو الله أن يحبّبه هو وأمه إلى المؤمنين ويحبّب المؤمنين إليهما، فدعا لهما."
           },
           "reliability": "established",
           "citations": [
@@ -124,6 +178,27 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ويروي الذهبي أن النبي ﷺ أعطاه يومًا تمرتين في نفر من أصحابه أخرجهم الجوع، فأكل واحدة وخبّأ الأخرى لأمه، فقال له: كلها، فسنعطيك لها تمرتين."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "592"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "593"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان الناس يقولون أكثر أبو هريرة، فذكر أن إخوانه من المهاجرين كان يشغلهم الصفق بالأسواق، والأنصار يشغلهم العمل في أموالهم، وكان هو يلزم النبي ﷺ بشبع بطنه، فيحضر ما لا يحضرون ويحفظ ما لا يحفظون."
           },
           "reliability": "established",
@@ -146,6 +221,48 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "119"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأله يومًا: من أسعد الناس بشفاعتك يوم القيامة؟ فذكر النبي ﷺ أنه ظنّ ألّا يسأله عن ذلك أحد قبله، لما رأى من حرصه على الحديث، ثم أخبره أنه من قال: لا إله إلا الله، خالصًا من قلبه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "99"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ووكّله بحفظ زكاة رمضان، فجاءه آت يحثو من الطعام ثلاث ليال، وفي الثالثة علّمه أن يقرأ آية الكرسي إذا أوى إلى فراشه، فأخبر النبي ﷺ بذلك فقال: أما إنه قد صدقك وهو كذوب، وأخبره أنه شيطان."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2311"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوصاه بثلاث: صيام ثلاثة أيام من كل شهر، وركعتي الضحى، وأن يوتر قبل أن ينام."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1981"
             }
           ]
         }
@@ -183,6 +300,129 @@
               "hadithNumber": "3591"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يقول إنه ما من أصحاب النبي ﷺ أحد أكثر حديثًا عنه منه، إلا عبد الله بن عمرو، فإنه كان يكتب ولا يكتب هو."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "113"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال له ابن عمر: كنت ألزمنا لرسول الله ﷺ وأعلمنا بحديثه. ويذكر الذهبي أن رواته ثقات."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "616"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "617"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكتب كاتب لمروان بن الحكم حديثه وهو لا يعلم، ثم سأله مروان عنه بعد حول، فما زاد ولا نقص، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "598"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abu-hurayrah.character",
+      "kind": "character",
+      "title": {
+        "ar": "عبادته وتواضعه"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "نزل أبو عثمان النهدي ضيفًا على أبي هريرة سبعًا، فكان هو وامرأته وخادمه يقتسمون الليل أثلاثًا، يصلي هذا ثم يوقظ هذا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "5441"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ورُئي وعليه ثوبان من كتان، فذكر أيام كان يخرّ مغشيًّا عليه فيما بين المنبر وحجرة عائشة، يظنّه الناس مجنونًا، وما به إلا الجوع."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "7324"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وولي البحرين لعمر بن الخطاب، ثم دعاه عمر بعد ذلك ليولّيه فأبى، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "612"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "619"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان مروان يستخلفه على المدينة، فأقبل يومًا في السوق وهو أميرها يحمل حزمة حطب ويقول: أوسع الطريق للأمير، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "614"
+            }
+          ]
         }
       ]
     },
@@ -193,6 +433,21 @@
         "ar": "وفاته"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "بكى أبو هريرة في مرضه، فقيل له: ما يبكيك؟ فقال: ما أبكي على دنياكم هذه، ولكن على بعد سفري وقلّة زادي، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "625"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -227,6 +482,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن برّ الوالدين يكون بالحرص على هدايتهما والدعاء لهما."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن من ذاق الشدّة ثم وُسّع عليه فحقّه أن يذكر نعمة الله ولا يتكبّر، كما كان أبو هريرة."
           }
         }
       ]

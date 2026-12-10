@@ -9,7 +9,14 @@ void main() {
     final manifest = File(
       'android/app/src/main/AndroidManifest.xml',
     ).readAsStringSync();
-    expect(manifest, isNot(contains('android.permission.INTERNET')));
+    // The billing library asks for it, so it must be taken out by name.
+    expect(
+      [
+        for (final tag in RegExp('<uses-permission[^>]*>').allMatches(manifest))
+          if (tag[0]!.contains('android.permission.INTERNET')) tag[0],
+      ],
+      [contains('tools:node="remove"')],
+    );
   });
 
   // The feedback tile hands a mailto link to the user's mail app; the app

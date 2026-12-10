@@ -73,6 +73,7 @@ void main() {
 
   testApp('everyone is listed, beyond the Ten', (tester) async {
     await AppUnderTest(
+      settings: companionsFilmHidden(),
       bundle: MemoryAssetBundle.draftContent(),
       location: '/companions',
     ).pump(tester);
@@ -93,6 +94,7 @@ void main() {
       ..physicalSize = const Size(800, 6000);
     addTearDown(tester.view.reset);
     final app = AppUnderTest(
+      settings: companionsFilmHidden(),
       bundle: MemoryAssetBundle.draftContent(),
       location: '/companions',
     );
@@ -116,6 +118,7 @@ void main() {
 
   testApp('an unknown category in the URL shows everyone', (tester) async {
     await AppUnderTest(
+      settings: companionsFilmHidden(),
       bundle: MemoryAssetBundle.draftContent(),
       location: '/companions?category=nope',
     ).pump(tester);
@@ -149,7 +152,11 @@ void main() {
   ) async {
     final bundle = MemoryAssetBundle.draftContent();
     final index = bundle.files.remove('assets/content/index/companions.json')!;
-    await AppUnderTest(location: '/companions', bundle: bundle).pump(tester);
+    await AppUnderTest(
+      location: '/companions',
+      bundle: bundle,
+      settings: companionsFilmHidden(),
+    ).pump(tester);
     expect(find.byType(ErrorView), findsOneWidget);
 
     bundle.files['assets/content/index/companions.json'] = index;
@@ -187,6 +194,7 @@ void main() {
     tester.platformDispatcher.textScaleFactorTestValue = 2;
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await AppUnderTest(
+      settings: companionsFilmHidden(),
       bundle: MemoryAssetBundle.draftContent(),
       location: '/companions',
     ).pump(tester);
@@ -197,6 +205,7 @@ void main() {
   testApp('meets tap-target and labelling guidelines', (tester) async {
     final handle = tester.ensureSemantics();
     await AppUnderTest(
+      settings: companionsFilmHidden(),
       bundle: MemoryAssetBundle.draftContent(),
       location: '/companions',
     ).pump(tester);

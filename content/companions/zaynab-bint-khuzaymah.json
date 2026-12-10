@@ -142,6 +142,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ويذكر ابن هشام أنها سُمّيت بذلك لرحمتها إياهم ورقّتها عليهم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "647"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وهي أخت أم المؤمنين ميمونة بنت الحارث لأمها، على ما يذكر الذهبي."
           },
           "reliability": "reported",
@@ -211,6 +226,21 @@
               "page": "91"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويذكر ابن هشام أن الذي زوّجها قبيصة بن عمرو الهلالي، وأن صداقها كان أربع مئة درهم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "647"
+            }
+          ]
         }
       ]
     },
@@ -247,6 +277,51 @@
               "page": "218"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونزل في قبرها ثلاثة إخوة لها، على ما يرويه الواقدي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "92"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولم يمت من أزواج النبي ﷺ في حياته غيرها وغير خديجة، على ما يذكر ابن عبد البر."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "istiab",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "45"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعد وفاتها تزوج النبي ﷺ أم سلمة فأسكنها بيت زينب، فوجدت فيه جرّة فيها شيء من شعير ورحى وقدرًا، فطحنت الشعير وصنعت منه طعامًا، على ما يرويه ابن سعد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 8,
+              "page": "73"
+            }
+          ]
         }
       ]
     },
@@ -261,6 +336,12 @@
           "type": "lesson",
           "text": {
             "ar": "أن المعروف والإحسان إلى المساكين يرفع ذكر صاحبه حتى يُعرف به."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن قصر الصحبة لا يمنع أن يبقى للإنسان ذكر حسن."
           }
         }
       ]
@@ -324,7 +405,9 @@
   "references": [
     "siyar",
     "tabaqat-ibn-sad",
-    "quran"
+    "quran",
+    "sirat-ibn-hisham",
+    "istiab"
   ],
   "review": {
     "status": "approved",

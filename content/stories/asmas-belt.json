@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "asmas-belt",
+  "family": true,
+  "title": {
+    "ar": "نطاق أسماء"
+  },
+  "synopsis": {
+    "ar": "كيف ساعدت أسماء بنت أبي بكر في الاستعداد للهجرة."
+  },
+  "companionIds": [
+    "asma-bint-abi-bakr",
+    "abu-bakr"
+  ],
+  "readingMinutes": 1,
+  "review": {
+    "status": "approved",
+    "authoredBy": "family-tales-1",
+    "coverage": "complete"
+  },
+  "chapters": [
+    {
+      "id": "asmas-belt.1",
+      "title": {
+        "ar": "نطاق أسماء"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "أراد النبي ﷺ أن يهاجر إلى المدينة، فصنعت أسماء بنت أبي بكر طعام السفر في بيت أبيها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2979"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولم يجدوا ما يربطون به الطعام ولا سقاء الماء. فقالت أسماء لأبيها: والله ما أجد شيئًا أربط به إلا نطاقي. والنطاق ما تشدّ به المرأة وسطها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2979"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قال أبو بكر: شقّيه باثنين، فاربطي بواحد السقاء، وبالآخر الطعام."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2979"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ففعلت، ولذلك سُمّيت ذات النطاقين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2979"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "قد تساعد غيرك بشيء صغير عندك."
+          },
+          "basedOn": [
+            "asmas-belt.1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test(
-    'only notification and boot permissions: no location, exact alarms or vibration',
+    'only reminder, playback and touch permissions: no location or exact alarms',
     () {
       final manifest = File(
         'android/app/src/main/AndroidManifest.xml',
@@ -21,6 +21,12 @@ void main() {
       expect(names, {
         'android.permission.POST_NOTIFICATIONS',
         'android.permission.RECEIVE_BOOT_COMPLETED',
+        // Listening goes on with the screen off.
+        'android.permission.WAKE_LOCK',
+        'android.permission.FOREGROUND_SERVICE',
+        'android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK',
+        // Touch feedback.
+        'android.permission.VIBRATE',
       });
       expect(manifest, isNot(contains('EXACT_ALARM')));
       expect(
@@ -31,6 +37,13 @@ void main() {
       );
     },
   );
+
+  test('the release build keeps the icons found by name', () {
+    expect(
+      File('android/app/src/main/res/raw/keep.xml').readAsStringSync(),
+      allOf(contains('ic_stat_suhba'), contains('audio_service_*')),
+    );
+  });
 
   test('reminders are rescheduled after a reboot or an app update', () {
     final manifest = File(

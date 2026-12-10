@@ -3,8 +3,8 @@
   "kind": "companion",
   "id": "muadh-ibn-jabal",
   "reviewerId": "suhba-editorial",
-  "approvedAt": "2026-11-23",
-  "contentHash": "d51f31a8b9028343583ee33318516ebb6714030cb8495d4e4d273b01a31d4703",
+  "approvedAt": "2026-12-03",
+  "contentHash": "7609ddf74d3d7d0560240aee95028cfe7323079c9bcc51ed2ec4b5909ebdc8cd",
   "checklist": {
     "sourcesMatch": true,
     "gradingsCorrect": true,
@@ -14,5 +14,5 @@
     "fitnaSignOff": true,
     "sensitiveSignOff": true
   },
-  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: death modelled as a disputed 17-18 range as the text states; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar."
+  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: death modelled as a disputed 17-18 range as the text states; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar. Re-approved 2026-12-03 on the owner's instruction: one «في سطور» sentence that made no sense on its own was replaced by a complete passage copied word for word from the same, already approved section; no new claim. Done by Claude, an AI model, for the app's editors. This is not the approval of a qualified scholar. Re-approved 2026-12-03 after the profile was made longer: the earlier paragraphs are unchanged. Each new paragraph was written from, and compared with, the hadith text or the book page it cites (digital texts: hadith-api and OpenITI). Chains of transmission were not examined beyond the gradings the cited books state. Text written and checked by Claude, an AI model; read and approved by the app's owner. This is an editorial review, not the approval of a qualified scholar."
 }

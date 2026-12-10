@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "umm-salamahs-advice",
+  "family": true,
+  "title": {
+    "ar": "رأي أم سلمة"
+  },
+  "synopsis": {
+    "ar": "يوم الحديبية أشارت أم سلمة برأي، فعمل به النبي ﷺ."
+  },
+  "companionIds": [
+    "umm-salamah"
+  ],
+  "readingMinutes": 1,
+  "review": {
+    "status": "approved",
+    "authoredBy": "family-tales-1",
+    "coverage": "complete"
+  },
+  "chapters": [
+    {
+      "id": "umm-salamahs-advice.1",
+      "title": {
+        "ar": "رأي أم سلمة"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "خرج النبي ﷺ وأصحابه يريدون العمرة، فمنعتهم قريش من دخول مكة، ثم كُتب بينهم صلح في الحديبية."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2731"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعد كتابة الصلح أمر النبي ﷺ أصحابه أن يذبحوا هديهم ويحلقوا رؤوسهم. قال ذلك ثلاث مرات، فلم يقم منهم أحد."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2731"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فدخل على زوجته أم سلمة، فذكر لها ما لقي من الناس. فأشارت عليه أن يخرج ولا يكلّم أحدًا حتى يبدأ بنفسه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2731"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فخرج وفعل ذلك. فلما رأوه قاموا ففعلوا مثله."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2731"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "إذا أردت أن يفعل غيرك الخير، فابدأ أنت."
+          },
+          "basedOn": [
+            "umm-salamahs-advice.1"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -3,8 +3,8 @@
   "kind": "companion",
   "id": "zayd-ibn-thabit",
   "reviewerId": "suhba-editorial",
-  "approvedAt": "2026-11-23",
-  "contentHash": "6f94fa2f10741c96e962727c5ad4928161100944f308406973ccc0bd427bcbc1",
+  "approvedAt": "2026-12-03",
+  "contentHash": "b2b22aa5b4f5c1529a020088cbb3e03f17c56557879e5152bac55284cb41ec4c",
   "checklist": {
     "sourcesMatch": true,
     "gradingsCorrect": true,
@@ -14,5 +14,5 @@
     "fitnaSignOff": true,
     "sensitiveSignOff": true
   },
-  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: youth paragraph split: age eleven and the memorised surahs from Siyar 2/428 (reported), the Jewish script in half a month from Tirmidhi 2715 (established); overview line updated; death a disputed 45-51 range; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar."
+  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: youth paragraph split: age eleven and the memorised surahs from Siyar 2/428 (reported), the Jewish script in half a month from Tirmidhi 2715 (established); overview line updated; death a disputed 45-51 range; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar. Re-approved 2026-12-03 after the profile was made longer: the earlier paragraphs are unchanged. Each new paragraph was written from, and compared with, the hadith text or the book page it cites (digital texts: hadith-api and OpenITI). Chains of transmission were not examined beyond the gradings the cited books state. Text written and checked by Claude, an AI model; read and approved by the app's owner. This is an editorial review, not the approval of a qualified scholar."
 }

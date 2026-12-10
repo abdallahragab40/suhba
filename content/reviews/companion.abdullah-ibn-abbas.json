@@ -3,8 +3,8 @@
   "kind": "companion",
   "id": "abdullah-ibn-abbas",
   "reviewerId": "suhba-editorial",
-  "approvedAt": "2026-11-23",
-  "contentHash": "7bdfef0bb545af45f9afed84389f2c4cc595683fd367af460399c22e1cf8e2eb",
+  "approvedAt": "2026-12-03",
+  "contentHash": "c75a28b6bf81d6d285515b77a91a00de78814ea2528eb70d0fb5f32c257d04b6",
   "checklist": {
     "sourcesMatch": true,
     "gradingsCorrect": true,
@@ -14,5 +14,5 @@
     "fitnaSignOff": true,
     "sensitiveSignOff": true
   },
-  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: childhood: added that another report (Bukhari 6299, 76) indicates he was near puberty when the Prophet died; death modelled as a disputed 67-68 range as the text states; reverse relation to Maymunah added; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar."
+  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors. Checked: the full text read for accuracy, embellishment, honorifics and the stated reliability; every hadith citation compared with the cited text in content/hadith; Qur'an quotations checked by the validator against the Tanzil text. Not checked: book page locators against the printed editions, and chains of transmission. This is not the approval of a qualified scholar. Re-approved 2026-11-23 as an editorial correction after source checking in the pre-launch audit: childhood: added that another report (Bukhari 6299, 76) indicates he was near puberty when the Prophet died; death modelled as a disputed 67-68 range as the text states; reverse relation to Maymunah added; work-level references now list every source cited. Content checked against the cited hadith texts in content/hadith and, for book locators, against the OpenITI digital texts of the editions that match (Siyar, Ibn Sa'd, al-Istiab, al-Bidaya). Done by Claude, an AI model, for the app's editors. This is an editorial review, not the approval of a qualified scholar. Re-approved 2026-12-03 after the profile was made longer: the earlier paragraphs are unchanged. Each new paragraph was written from, and compared with, the hadith text or the book page it cites (digital texts: hadith-api and OpenITI). Chains of transmission were not examined beyond the gradings the cited books state. Text written and checked by Claude, an AI model; read and approved by the app's owner. This is an editorial review, not the approval of a qualified scholar."
 }

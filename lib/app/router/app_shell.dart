@@ -4,6 +4,7 @@ import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/design_system/tokens/app_icons.dart';
 import 'package:suhba/core/feedback/haptics.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/features/narration/presentation/narration_bar.dart';
 
 /// The navigation shell: a bottom bar on phones and a rail on wide screens.
 /// In RTL the first destination (home) sits on the right (or the top of the
@@ -98,26 +99,39 @@ class AppShell extends StatelessWidget {
                     ),
                   ),
                   const VerticalDivider(width: 1),
-                  Expanded(child: navigationShell),
+                  Expanded(
+                    child: Column(
+                      children: [
+                        Expanded(child: navigationShell),
+                        const NarrationBar(atScreenEdge: true),
+                      ],
+                    ),
+                  ),
                 ],
               ),
             )
           : Scaffold(
               body: navigationShell,
-              bottomNavigationBar: MediaQuery.withClampedTextScaling(
-                maxScaleFactor: maxLabelScale,
-                child: NavigationBar(
-                  selectedIndex: navigationShell.currentIndex,
-                  onDestinationSelected: (i) => _select(context, i),
-                  destinations: [
-                    for (final (icon, selected, label) in destinations)
-                      NavigationDestination(
-                        icon: Icon(icon),
-                        selectedIcon: Icon(selected),
-                        label: label,
-                      ),
-                  ],
-                ),
+              bottomNavigationBar: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const NarrationBar(),
+                  MediaQuery.withClampedTextScaling(
+                    maxScaleFactor: maxLabelScale,
+                    child: NavigationBar(
+                      selectedIndex: navigationShell.currentIndex,
+                      onDestinationSelected: (i) => _select(context, i),
+                      destinations: [
+                        for (final (icon, selected, label) in destinations)
+                          NavigationDestination(
+                            icon: Icon(icon),
+                            selectedIcon: Icon(selected),
+                            label: label,
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
               ),
             ),
     );

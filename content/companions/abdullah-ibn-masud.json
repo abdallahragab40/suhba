@@ -81,6 +81,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "كان ابن مسعود يرعى غنمًا لعقبة بن أبي معيط، فمرّ به النبي ﷺ وأبو بكر فسألاه لبنًا، فقال: إني مؤتمن. فأتاه بشاة لم يقربها الفحل، فمسح النبي ﷺ ضرعها فنزل اللبن. ثم سأله ابن مسعود أن يعلّمه، فمسح رأسه وقال: إنك غُليّم معلَّم، على ما يرويه الذهبي ويصحّح إسناده."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "465"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "أسلم عبد الله بن مسعود قديمًا، وكان يذكر أنه رأى نفسه سادس ستة وما على ظهر الأرض مسلم غيرهم، على ما يرويه الذهبي."
           },
           "reliability": "reported",
@@ -90,6 +105,27 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "464"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويروي ابن إسحاق أنه كان أول من جهر بالقرآن بمكة بعد رسول الله ﷺ، فقام عند المقام وقريش في أنديتها فقرأ سورة الرحمن، فجعلوا يضربون في وجهه وهو يقرأ، ثم رجع إلى أصحابه وقال: لئن شئتم لأغادينّهم بمثلها غدًا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "314"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "315"
             }
           ]
         },
@@ -140,6 +176,39 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان النبي ﷺ قد جعل إذنه عليه أن يُرفع الحجاب، حتى ظنّ أبو موسى الأشعري لما قدم من اليمن أنه من أهل بيت النبي ﷺ، لكثرة دخوله ودخول أمه عليه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2169"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3763"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأله ابن مسعود: أي العمل أحب إلى الله؟ فقال: الصلاة على وقتها، ثم برّ الوالدين، ثم الجهاد في سبيل الله. قال: ولو استزدته لزادني."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "527"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وطلب منه النبي ﷺ يومًا أن يقرأ عليه القرآن، فقال: أقرأ عليك وعليك أُنزل؟ فذكر أنه يحب أن يسمعه من غيره، فقرأ عليه من سورة النساء حتى بلغ قوله تعالى: ﴿فكيف إذا جئنا من كل أمة بشهيد﴾، فقال: حسبك، فإذا عيناه تذرفان."
           },
           "reliability": "established",
@@ -170,6 +239,47 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "3963"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وصعد يومًا شجرة، فضحك أصحاب النبي ﷺ من دقّة ساقيه، فأخبرهم النبي ﷺ أنهما أثقل في الميزان من أُحد، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "477"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "478"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "480"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسُئل حذيفة عن رجل قريب السمت والهدي من النبي ﷺ ليأخذوا عنه، فقال: ما أعرف أحدًا أقرب سمتًا وهديًا ودلًّا بالنبي ﷺ من ابن أم عبد، يعني ابن مسعود."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3762"
             }
           ]
         }
@@ -209,6 +319,36 @@
               "hadithNumber": "5000"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومرّ به النبي ﷺ وهو يصلي ويقرأ سورة النساء، فقال: من أحبّ أن يقرأ القرآن غضًّا كما أُنزل فليقرأ قراءة ابن أم عبد، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "475"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يقول إنهم كانوا إذا تعلّموا من النبي ﷺ عشر آيات لم يتعلّموا العشر التي بعدها حتى يعلموا ما فيها."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "490"
+            }
+          ]
         }
       ]
     },
@@ -231,6 +371,50 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "422"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يذكّر الناس كل خميس، فقال له رجل: وددت أنك ذكّرتنا كل يوم، فقال: إني أكره أن أُملّكم، وإني أتخوّلكم بالموعظة كما كان النبي ﷺ يتخوّلنا بها، مخافة السآمة علينا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "70"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عمر يقول فيه: كُنيف مُلئ علمًا، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "491"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومن كلامه: ارض بما قسم الله تكن من أغنى الناس، واجتنب المحارم تكن من أورع الناس، وأدّ ما افتُرض عليك تكن من أعبد الناس، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "497"
             }
           ]
         }
@@ -263,6 +447,36 @@
               "page": "468"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عثمان بن عفان قد عاده في مرضه، فقال له: ما تشتكي؟ قال: ذنوبي. قال: فما تشتهي؟ قال: رحمة ربي، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "498"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودُفن بالبقيع."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "499"
+            }
+          ]
         }
       ]
     },
@@ -289,6 +503,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن العالم الصادق يعرف قدر علمه دون أن يزكّي نفسه بالخيرية."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الناس لا يُوزنون بأجسامهم، فقد أخبر النبي ﷺ أن ساقيه أثقل في الميزان من أُحد."
           }
         }
       ]
@@ -345,7 +565,9 @@
   "references": [
     "siyar",
     "bukhari",
-    "quran"
+    "quran",
+    "sirat-ibn-hisham",
+    "muslim"
   ],
   "review": {
     "status": "approved",

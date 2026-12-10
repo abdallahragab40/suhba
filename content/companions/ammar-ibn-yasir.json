@@ -89,6 +89,27 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وكان أبوه ياسر قد قدم من اليمن وحالف بني مخزوم، وأمه سمية مولاة لهم، على ما يذكر ابن سعد فيما ينقله الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "406"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "407"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وأسلم أبواه ياسر وسمية، فعذّبهم المشركون بمكة، ويُروى أن النبي ﷺ مرّ بهم فأمرهم بالصبر وبشّرهم بالجنة، وأن أبا جهل طعن سمية فقتلها، فكانت أول شهيد في الإسلام، على ما يذكر ابن سعد والذهبي."
           },
           "reliability": "reported",
@@ -201,6 +222,20 @@
               "page": "406"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعثه النبي ﷺ في حاجة فأصابته جنابة ولم يجد ماء، فتمرّغ في التراب، فلما ذكر ذلك له علّمه التيمّم، وقال: إنما كان يكفيك أن تصنع هكذا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "347"
+            }
+          ]
         }
       ]
     },
@@ -270,6 +305,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ويروي الواقدي أن عمارًا وقف يوم اليمامة على صخرة يصيح: يا معشر المسلمين، أمن الجنة تفرّون؟ وقد قُطعت أذنه وهو يقاتل."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "422"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ولّاه عمر بن الخطاب الكوفة بعد سعد بن أبي وقاص، كما يروي جابر بن سمرة."
           },
           "reliability": "established",
@@ -308,6 +358,64 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "421"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ورُئي وهو أمير الكوفة قد اشترى علفًا بدرهم وحمله على ظهره. ولما عزله عمر سأله: أساءك عزلنا إياك؟ فقال: لئن قلت ذاك، لقد ساءني حين استعملتني، وساءني حين عزلتني، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "423"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وخطب فأوجز، فلما سُئل روى عن النبي ﷺ أن طول صلاة الرجل وقصر خطبته علامة على فقهه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "869"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يقول إن ثلاثًا من كمال الإيمان: الإنفاق من الإقتار، والإنصاف من النفس، وبذل السلام للعالم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "427"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعثه علي إلى الكوفة في الفتنة، فخطب الناس وذكر عائشة فقال: إني لأعلم أنها زوجته في الدنيا والآخرة، ولكن الله ابتلاكم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3772"
             }
           ]
         },
@@ -438,7 +546,8 @@
     "tabaqat-ibn-sad",
     "bukhari",
     "tirmidhi",
-    "quran"
+    "quran",
+    "muslim"
   ],
   "review": {
     "status": "approved",

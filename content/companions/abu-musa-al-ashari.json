@@ -163,6 +163,34 @@
               "hadithNumber": "4323"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عند النبي ﷺ بالجعرانة ومعه بلال، فجاء أعرابي يطلب ما وُعد به، فقيل له: أبشر، فلم يقبل، فقال النبي ﷺ لهما: ردّ البشرى، فاقبلا أنتما. قالا: قبلنا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4328"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال له النبي ﷺ في سفر: ألا أدلّك على كلمة من كنز الجنة؟ قال: بلى. قال: لا حول ولا قوة إلا بالله."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6409"
+            }
+          ]
         }
       ]
     },
@@ -195,6 +223,20 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وسأله معاذ هناك: كيف تقرأ القرآن؟ فقال: أتفوّقه تفوّقًا، أي شيئًا بعد شيء في الليل والنهار."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4341"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وولي البصرة لعمر وعثمان، وولي الكوفة، ويذكر ابن منده أنه افتتح أصبهان زمن عمر، على ما ينقل الذهبي."
           },
           "reliability": "reported",
@@ -212,6 +254,116 @@
               "page": "383"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما اختلف علي ومعاوية كان أحد الحكمين مع عمرو بن العاص، فأشار بابن عمر، فما انتظم من ذلك حال، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "394"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abu-musa-al-ashari.with-the-quran",
+      "kind": "character",
+      "title": {
+        "ar": "مع القرآن والناس"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "كان أبو موسى بالبصرة إذا صلّى الصبح استقبل الصفوف رجلًا رجلًا يقرئهم. وقال الحسن البصري: ما قدمها راكب خير لأهلها من أبي موسى."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "389"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عمر إذا رآه قال: ذكّرنا يا أبا موسى، فيقرأ عنده."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "391"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "398"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقام ليلة يصلّي، فسمع أزواج النبي ﷺ صوته فقمن يستمعن. فلما أُخبر بذلك قال إنه لو علم لزاد في تحسين صوته، على ما يرويه ابن سعد فيما ينقله الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "398"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واستأذن على عمر ثلاثًا فلم يؤذن له فرجع، وذكر أن النبي ﷺ أمر بذلك. فطلب منه عمر من يشهد معه، فشهد له أبو سعيد الخدري."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "6245"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبلغه أن ناسًا يمنعهم من الجمعة أن ليس لهم ثياب، فخرج على الناس في عباءة. ولما خرج من البصرة لم يكن معه إلا ست مئة درهم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "390"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "391"
+            }
+          ]
         }
       ]
     },
@@ -222,6 +374,21 @@
         "ar": "وفاته"
       },
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "اجتهد أبو موسى قبل موته اجتهادًا شديدًا، فقيل له: لو رفقت بنفسك. فقال إن الخيل إذا قاربت رأس مجراها أخرجت جميع ما عندها، وإن ما بقي من أجله أقلّ من ذلك، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "393"
+            }
+          ]
+        },
         {
           "type": "paragraph",
           "text": {
@@ -268,6 +435,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن التكافل عند الشدة من علامات الجماعة المؤمنة."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن من خير ما يقدّمه الوالي لأهل بلده أن يعلّمهم كتاب ربهم."
           }
         }
       ]
@@ -335,7 +508,9 @@
   ],
   "review": {
     "status": "approved",
-    "editorialFlags": [],
+    "editorialFlags": [
+      "fitnaAdjacent"
+    ],
     "coverage": "sample",
     "authoredBy": "short-profiles-1"
   },

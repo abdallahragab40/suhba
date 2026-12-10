@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "story",
+  "id": "cup-of-milk",
+  "reviewerId": "suhba-editorial",
+  "approvedAt": "2026-12-03",
+  "contentHash": "bd0e7b66766f5774614594684407330308b30315d79189387813001fbe789de8",
+  "checklist": {
+    "sourcesMatch": true,
+    "gradingsCorrect": true,
+    "noEmbellishment": true,
+    "reliabilityCorrect": true,
+    "honorificsCorrect": true,
+    "fitnaSignOff": true,
+    "sensitiveSignOff": true
+  },
+  "notes": "Told for children aged about 7-12 with a parent, from the hadiths cited. Read and approved by the app's owner on 2026-12-03. Editorial review done by Claude, an AI model, for the app's editors: each sentence compared with the cited hadith text in content/hadith; nothing added to the report except short word explanations, the lesson and the question to talk about. This is not the approval of a qualified scholar."
+}

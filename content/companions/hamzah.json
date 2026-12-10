@@ -124,15 +124,14 @@
     },
     {
       "text": {
-        "ar": "ويذكر اختلافًا في أول راية عُقدت: أكانت لعبيدة بن الحارث أم لحمزة."
+        "ar": "كان يوم بدر أحد الثلاثة الذين برزوا لعتبة وشيبة ابني ربيعة والوليد بن عتبة، هو وعلي بن أبي طالب وعبيدة بن الحارث."
       },
-      "reliability": "reported",
+      "reliability": "established",
       "citations": [
         {
-          "sourceId": "sirat-ibn-hisham",
+          "sourceId": "bukhari",
           "locatorStatus": "complete",
-          "volume": 1,
-          "page": "595"
+          "hadithNumber": "3969"
         }
       ],
       "sectionId": "hamzah.badr"
@@ -217,6 +216,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وقال لأبي جهل لما ضربه: أتشتمه وأنا على دينه أقول ما يقول؟ فقام رجال من بني مخزوم لينصروا أبا جهل، فقال أبو جهل: دعوا أبا عمارة، فإني والله قد سببت ابن أخيه سبًّا قبيحًا، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "292"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "وكان حمزة معروفًا في قومه بالشدة والفروسية، ويلقّبه أهل التراجم بأسد الله، ويُكنى أبا عمارة."
           },
           "reliability": "reported",
@@ -241,6 +255,21 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "172"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان مع النبي ﷺ في بيت عند الصفا لما جاءهم عمر بن الخطاب متوشّحًا سيفه، فقال حمزة: ائذن له، فإن كان يريد خيرًا بذلناه له، وإن كان يريد شرًّا قتلناه بسيفه. فدخل عمر فأسلم، على ما يذكر ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "346"
             }
           ]
         }
@@ -272,6 +301,35 @@
                 "surah": 22,
                 "ayahFrom": 19
               }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وطلب عتبة ومن معه يومئذ أكفاءهم من بني عمّهم، فقال النبي ﷺ: قم يا حمزة، قم يا علي، قم يا عبيدة بن الحارث، فيما يرويه أبو داود عن علي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "abu-dawud",
+              "locatorStatus": "complete",
+              "hadithNumber": "2665"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان حمزة يوم بدر معلَّمًا بريشة نعامة في صدره، فسأل عنه أمية بن خلف وهو أسير، فقيل له: حمزة، فقال: ذاك الذي فعل بنا الأفاعيل، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "632"
             }
           ]
         },
@@ -316,6 +374,21 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "ويُروى عن سعد بن أبي وقاص أن حمزة كان يقاتل يوم أحد بين يدي النبي ﷺ بسيفين ويقول: أنا أسد الله."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "177"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "خرج حمزة يوم أحد يقاتل، فكمن له وحشي خلف صخرة، ثم رماه بحربته فقتله. وأسلم وحشي بعد ذلك، فسأله النبي ﷺ عن قتله، ثم طلب منه أن يغيّب وجهه عنه، فخرج وحشي بعدُ إلى قتال مسيلمة يرجو أن يكافئ بقتله ما كان من قتل حمزة."
           },
           "reliability": "established",
@@ -339,6 +412,49 @@
               "locatorStatus": "complete",
               "volume": 1,
               "page": "177"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقالت الأنصار لما رأوا ما فُعل بالقتلى: لئن أصبنا منهم يومًا مثل هذا لنُربينّ عليهم. فلما كان فتح مكة نزل قوله تعالى: ﴿وإن عاقبتم فعاقبوا بمثل ما عوقبتم به ولئن صبرتم لهو خير للصابرين﴾، فأمر النبي ﷺ بالكفّ عن القوم إلا أربعة، فيما يرويه الترمذي ويحسّنه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3129"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 16,
+                "ayahFrom": 126
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويذكر ابن سعد أنه كان ابن تسع وخمسين سنة، وأنه دُفن مع ابن أخته عبد الله بن جحش في قبر واحد."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "6"
+            },
+            {
+              "sourceId": "tabaqat-ibn-sad",
+              "locatorStatus": "complete",
+              "volume": 3,
+              "page": "7"
             }
           ]
         },
@@ -375,6 +491,20 @@
               "page": "172"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وترك بنتًا بمكة، فتبعت النبي ﷺ لما خرج منها بعد عمرته، فاختصم فيها علي وجعفر وزيد بن حارثة، كلهم يريد كفالتها، فقضى بها لخالتها امرأة جعفر، وقال: الخالة بمنزلة الأم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4251"
+            }
+          ]
         }
       ]
     },
@@ -401,6 +531,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن التوبة تجبّ ما قبلها، فقد قبل النبي ﷺ إسلام قاتل عمّه، وإن طلب ألّا يرى وجهه."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الصبر مع القدرة على الانتقام خير، كما نزل به القرآن بعد ما أصاب حمزة."
           }
         }
       ]
@@ -458,7 +594,10 @@
     "siyar",
     "sirat-ibn-hisham",
     "bukhari",
-    "quran"
+    "quran",
+    "abu-dawud",
+    "tirmidhi",
+    "tabaqat-ibn-sad"
   ],
   "review": {
     "status": "approved",

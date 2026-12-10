@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "family-tales",
+  "order": 5,
+  "title": {
+    "ar": "حكايات للصغار"
+  },
+  "description": {
+    "ar": "ثماني حكايات قصيرة من الحديث الصحيح، يقرؤها الصغير مع أهله، وبعد كل حكاية سؤال تتحدّثون فيه معًا."
+  },
+  "review": {
+    "status": "approved",
+    "coverage": "complete",
+    "authoredBy": "family-tales-1"
+  },
+  "steps": [
+    {
+      "id": "family-tales.little-bird",
+      "title": {
+        "ar": "طائر أبي عمير"
+      },
+      "framing": {
+        "ar": "زيارة لبيت فيه صغير وطائر."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "little-bird.1",
+          "parentId": "little-bird"
+        }
+      ],
+      "reflection": {
+        "ar": "ما الشيء الذي تحبّ أن يسألك عنه من يزورك؟"
+      }
+    },
+    {
+      "id": "family-tales.the-errand",
+      "title": {
+        "ar": "أنس والحاجة"
+      },
+      "framing": {
+        "ar": "مهمّة صغيرة، وصبيان يلعبون في الطريق."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "the-errand.1",
+          "parentId": "the-errand"
+        }
+      ],
+      "reflection": {
+        "ar": "متى نسيت شيئًا طُلب منك؟ وكيف تحبّ أن يذكّرك به أهلك؟"
+      }
+    },
+    {
+      "id": "family-tales.asmas-belt",
+      "title": {
+        "ar": "نطاق أسماء"
+      },
+      "framing": {
+        "ar": "سفر طويل يبدأ، والطعام يحتاج إلى رباط."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "asmas-belt.1",
+          "parentId": "asmas-belt"
+        }
+      ],
+      "reflection": {
+        "ar": "ما الشيء الصغير الذي تستطيع أن تساعد به في البيت اليوم؟"
+      }
+    },
+    {
+      "id": "family-tales.in-the-cave",
+      "title": {
+        "ar": "في الغار"
+      },
+      "framing": {
+        "ar": "جبل عالٍ، وغار، وصاحبان."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "in-the-cave.1",
+          "parentId": "in-the-cave"
+        }
+      ],
+      "reflection": {
+        "ar": "ماذا تقول لصاحبك إذا رأيته خائفًا؟"
+      }
+    },
+    {
+      "id": "family-tales.show-me-the-market",
+      "title": {
+        "ar": "دلّوني على السوق"
+      },
+      "framing": {
+        "ar": "رجل وصل إلى مدينة جديدة، وأخ يفتح له بيته."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "show-me-the-market.1",
+          "parentId": "show-me-the-market"
+        }
+      ],
+      "reflection": {
+        "ar": "لو جاء إلى فصلك طالب جديد، فماذا تفعل له؟"
+      }
+    },
+    {
+      "id": "family-tales.cup-of-milk",
+      "title": {
+        "ar": "قدح اللبن"
+      },
+      "framing": {
+        "ar": "رجل جائع، وقدح واحد، وضيوف كثيرون."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "cup-of-milk.1",
+          "parentId": "cup-of-milk"
+        }
+      ],
+      "reflection": {
+        "ar": "عندك طعام تحبّه وجاءك ضيف: كيف تقسمه؟"
+      }
+    },
+    {
+      "id": "family-tales.bilals-steps",
+      "title": {
+        "ar": "خطوات بلال"
+      },
+      "framing": {
+        "ar": "سؤال عند صلاة الفجر."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "bilals-steps.1",
+          "parentId": "bilals-steps"
+        }
+      ],
+      "reflection": {
+        "ar": "ما العمل الصغير الذي تستطيع أن تفعله كل يوم؟"
+      }
+    },
+    {
+      "id": "family-tales.umm-salamahs-advice",
+      "title": {
+        "ar": "رأي أم سلمة"
+      },
+      "framing": {
+        "ar": "أصحاب محزونون، ورأي حكيم."
+      },
+      "readings": [
+        {
+          "type": "storyChapter",
+          "targetId": "umm-salamahs-advice.1",
+          "parentId": "umm-salamahs-advice"
+        }
+      ],
+      "reflection": {
+        "ar": "متى سمعت رأيًا نفعك؟ وممّن سمعته؟"
+      }
+    }
+  ]
+}

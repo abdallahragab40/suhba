@@ -899,6 +899,10 @@
   "@settingsHapticsHint": {
     "description": "Subtitle under the touch feedback switch."
   },
+  "settingsHapticsPhoneOff": "اهتزاز اللمس مُطفأ في إعدادات هاتفك، فشغّله منها ليعمل هنا",
+  "@settingsHapticsPhoneOff": {
+    "description": "Under the touch feedback switch when it is on here but off in the phone's own settings."
+  },
   "settingsReading": "القراءة",
   "@settingsReading": {
     "description": "Settings group."
@@ -960,6 +964,22 @@
   "@rateAppHintAppStore": {
     "description": "Subtitle of the rate-the-app tile on iOS and macOS."
   },
+  "supportTitle": "ادعم صُحبة",
+  "@supportTitle": {"description": "Settings tile, and title of its sheet: an optional gift to the developer."},
+  "supportHint": "هدية اختيارية تعين على استمراره",
+  "@supportHint": {"description": "Subtitle of the support tile."},
+  "supportIntro": "إن نفعك تطبيق صُحبة، فدعمك يعين على استمراره وتحسينه، وعلى أن يبقى مجانيًا بلا إعلانات. لا يفتح الدعم محتوًى ولا ميزة؛ فكل شيء متاح للجميع. وإن كنت صغيرًا فاستأذن أهلك أولًا.",
+  "@supportIntro": {"description": "Support sheet: what a gift is for; it unlocks nothing; children ask their parents first."},
+  "supportPayment": "يُدفع المبلغ مرّة واحدة عن طريق {store}، وليس اشتراكًا. للإيصال أو لاسترداد المبلغ افتح سجلّ مشترياتك في {store}.",
+  "@supportPayment": {"description": "Support sheet: how it is paid.", "placeholders": {"store": {"type": "String"}}},
+  "supportGive": "قدّم هدية",
+  "@supportGive": {"description": "Support sheet: opens the store's payment sheet."},
+  "supportThanks": "جزاك الله خيرًا! دعمك يعين على أن يبقى التطبيق مجانيًا للجميع.",
+  "@supportThanks": {"description": "Support sheet, after a gift is paid."},
+  "supportPending": "الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.",
+  "@supportPending": {"description": "Support sheet: the store has not confirmed the payment yet."},
+  "supportFailed": "لم يكتمل الدفع. حاول مرّة أخرى.",
+  "@supportFailed": {"description": "Support sheet: the payment failed."},
   "loadingApp": "جارٍ تجهيز صُحبة",
   "@loadingApp": {
     "description": "Accessibility label of the opening screen while the app loads."
@@ -1143,7 +1163,7 @@
   "@aboutPrivacyTitle": {
     "description": "About section."
   },
-  "aboutPrivacyBody": "لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.",
+  "aboutPrivacyBody": "لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.",
   "@aboutPrivacyBody": {
     "description": "About: privacy policy, in short. Must stay true to what the app does; keep in step with site/privacy.html."
   },
@@ -2372,7 +2392,7 @@
   "welcome2Body": "فصول السيرة على ترتيب الزمن، مع خطّ زمني للأحداث، وأطلس للأماكن، ورسوم توضيحية تقرّب المشاهد.",
   "welcome3Kicker": "الصحابة",
   "welcome3Title": "سِيَر أصحابه وقصصهم",
-  "welcome3Body": "العشرة المبشّرون بالجنة بسير كاملة، ونخبة من الصحابة والصحابيات بملفات مختصرة، وقصص من السيرة تُقرأ في جلسة.",
+  "welcome3Body": "سِيَر العشرة المبشّرين بالجنة، ونخبة من الصحابة والصحابيات: تقرؤها، أو تستمع إليها، أو تشاهدها في أفلام قصيرة. ومعها قصص من السيرة، وحكايات للصغار.",
   "welcomeJourneysKicker": "رحلتك",
   "welcomeWhatsNewKicker": "جديد في صُحبة",
   "welcomeJourneysTitle": "خطوة كل يوم",
@@ -2857,7 +2877,7 @@
   "@reminderSystemSettings": {
     "description": "Optional reading reminder: reminderSystemSettings"
   },
-  "reminderUnsupported": "التذكير متاح على أندرويد في هذا الإصدار.",
+  "reminderUnsupported": "التذكير غير متاح على هذا الجهاز.",
   "@reminderUnsupported": {
     "description": "Optional reading reminder: reminderUnsupported"
   },
@@ -3116,10 +3136,6 @@
   "@listStatusNote": {
     "description": "One note above a list whose items carry the compact draft mark (review F09)."
   },
-  "depthFull": "سيرة كاملة",
-  "@depthFull": {
-    "description": "Directory row: the biography is at standard depth (review F07, C1)."
-  },
   "depthBrief": "تعريف موجز",
   "@depthBrief": {
     "description": "Directory row: the biography is a short introduction, to be deepened (review F07, C1)."
@@ -3199,5 +3215,60 @@
   "aboutVersion": "إصدار التطبيق: {version}",
   "@aboutVersion": {"description": "About and Settings: the app version and build, e.g. \"2.2.0 (4)\"; digits follow the reader's choice.", "placeholders": {"version": {"type": "String"}}},
   "aboutLicenses": "تراخيص البرمجيات مفتوحة المصدر",
-  "@aboutLicenses": {"description": "About: opens the licences of the open-source software and fonts in the app."}
+  "@aboutLicenses": {"description": "About: opens the licences of the open-source software and fonts in the app."},
+  "narrationListen": "استمع",
+  "@narrationListen": {"description": "Starts the recorded reading of a text."},
+  "narrationResume": "تابع الاستماع",
+  "@narrationResume": {"description": "Resumes the recorded reading where it was left."},
+  "narrationPause": "أوقف الاستماع مؤقتًا",
+  "@narrationPause": {"description": "Pauses the recorded reading."},
+  "narrationClose": "أغلق الاستماع",
+  "@narrationClose": {"description": "Closes the player."},
+  "narrationPrevious": "الفقرة السابقة",
+  "@narrationPrevious": {"description": "Player: previous line of the text."},
+  "narrationNext": "الفقرة التالية",
+  "@narrationNext": {"description": "Player: next line of the text."},
+  "narrationSpeed": "سرعة القراءة",
+  "@narrationSpeed": {"description": "Player: playback speed."},
+  "narrationFailed": "تعذّر تشغيل الصوت",
+  "@narrationFailed": {"description": "The recording could not be played."},
+  "narrationPosition": "موضع الاستماع",
+  "@narrationPosition": {"description": "Player: label of the position slider."},
+  "narrationVoiceNote": "قراءة آلية مسجّلة، ولا تُقرأ الآيات بها",
+  "@narrationVoiceNote": {"description": "Player: the voice is generated, and Qur'an verses are not read by it."},
+  "narrationReport": "أبلغ عن خطأ في القراءة",
+  "@narrationReport": {"description": "Player: opens the feedback sheet about the recording."},
+  "narrationReportPlace": "التسجيل الصوتي، عند {time}",
+  "@narrationReportPlace": {
+    "description": "Feedback: the place in a recording that is reported.",
+    "placeholders": {"time": {"type": "String"}}
+  },
+  "aboutCreditVoiceTitle": "القراءة الصوتية",
+  "@aboutCreditVoiceTitle": {"description": "About, credits: heading for the recorded voice."},
+  "aboutCreditVoiceBody": "صوت آلي مولَّد بتقنية Gemini من Google، سُجّل مسبقًا ويُحفظ داخل التطبيق. يقرأ نصوص التطبيق كما هي، ولا تُقرأ به الآيات القرآنية.",
+  "@aboutCreditVoiceBody": {"description": "About, credits: what the recorded voice is, and that it does not read Qur'an verses."},
+  "filmWatch": "شاهد الفيلم",
+  "@filmWatch": {"description": "Plays an animated film."},
+  "filmFullScreen": "ملء الشاشة",
+  "@filmFullScreen": {"description": "Opens the film on the whole screen."},
+  "filmClose": "أغلق ملء الشاشة",
+  "@filmClose": {"description": "Leaves the full screen film."},
+  "filmCaptions": "الكلام مكتوبًا على الشاشة",
+  "@filmCaptions": {"description": "Turns the film's captions on or off."},
+  "narrationSayName": "استمع إلى الاسم",
+  "@narrationSayName": {"description": "On a profile: says the name aloud."},
+  "overviewFilmTitle": "جولة في صُحبة",
+  "@overviewFilmTitle": {"description": "Home and About: heading of the film about the app."},
+  "overviewFilmHide": "أخفِ الفيلم",
+  "@overviewFilmHide": {"description": "Takes the film at the top of a page away."},
+  "seerahFilmTitle": "جولة في السيرة",
+  "@seerahFilmTitle": {"description": "Seerah page: heading of the film about the Seerah."},
+  "seerahFilm": "السيرة النبوية: حياة النبي محمد ﷺ من مولده إلى وفاته.\nوُلد في مكة، وعرفه قومه بالصدق والأمانة.\nوفي غار حراء نزل عليه الوحي، فدعا إلى الله وصبر على الأذى.\nثم هاجر إلى المدينة، فبنى المسجد وآخى بين المهاجرين والأنصار.\nثم فتح مكة، وحجّ بالناس حجة الوداع.\nاقرأ فصولها بالترتيب، أو ابدأ بما تشاء.",
+  "@seerahFilm": {"description": "As overviewFilm, for the Seerah."},
+  "companionsFilmTitle": "جولة مع الصحابة",
+  "@companionsFilmTitle": {"description": "Companions page: heading of the film about the Companions."},
+  "companionsFilm": "الصحابة: من لقي النبي ﷺ مؤمنًا به ومات على الإسلام.\nمنهم المهاجرون الذين تركوا ديارهم، والأنصار الذين آووا ونصروا.\nومنهم الخلفاء الراشدون، والعشرة المبشرون بالجنة، وأمهات المؤمنين.\nحفظوا القرآن، ورووا الحديث، وحملوا الدين إلى الناس.\nاختر اسمًا لتعرف سيرته: اقرأ، أو استمع، أو شاهد.",
+  "@companionsFilm": {"description": "As overviewFilm, for the Companions."},
+  "overviewFilm": "صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد.\nاقرأ السيرة فصلًا فصلًا، من مكة إلى المدينة.\nوتعرّف على حياة الصحابة والصحابيات.\nاقرأ، أو استمع، أو شاهد فيلمًا قصيرًا.\nومع أهلك حكايات تجتمعون عليها.\nمجانًا، بلا إعلانات، وبلا حاجة إلى الإنترنت.\nأهلًا بك في صُحبة.",
+  "@overviewFilm": {"description": "What the film about the app says, a line for each picture. It is recorded: see tool/narration/render_narration.py."}
 }

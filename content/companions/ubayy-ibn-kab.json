@@ -113,6 +113,48 @@
               "hadithNumber": "3758"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسمع رجلين في المسجد يقرآن قراءة أنكرها، فدخل معهما على النبي ﷺ فحسّن شأنهما، فوقع في نفس أبي من ذلك أمر شديد، فضرب النبي ﷺ في صدره، ففاض عرقًا، وأخبره أنه سأل ربه أن يهوّن على أمته في القراءة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "820"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ووجد صرّة فيها مئة دينار، فأتى بها النبي ﷺ، فأمره أن يعرّفها حولًا ثم حولًا، فلم يجد من يعرفها، فأمره أن يحفظ صفتها، فإن جاء صاحبها وإلا استمتع بها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "2426"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبعث إليه النبي ﷺ طبيبًا يداويه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2207"
+            }
+          ]
         }
       ]
     },
@@ -177,6 +219,34 @@
               "hadithNumber": "3791"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال للنبي ﷺ إنه يكثر الصلاة عليه، فكم يجعل له من صلاته؟ فقال: ما شئت. فما زال أبي يزيد حتى قال: أجعل لك صلاتي كلها. فقال: إذًا تُكفى همّك ويُغفر لك ذنبك، فيما يرويه الترمذي ويحسّنه."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "2457"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان عمر بن الخطاب يقول: أقرؤنا أُبَيّ."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4481"
+            }
+          ]
         }
       ]
     },
@@ -204,7 +274,124 @@
         {
           "type": "paragraph",
           "text": {
+            "ar": "وشهد عند عمر لأبي موسى الأشعري بحديث الاستئذان، وقال له: يا ابن الخطاب، فلا تكوننّ عذابًا على أصحاب رسول الله ﷺ. فقال عمر: سبحان الله! إنما سمعت شيئًا فأحببت أن أتثبّت."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2154"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأل عمر يومًا: ما لك لا تستعملني؟ فقال: أكره أن يدنس دينك، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "398"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
             "ar": "ويذكر الذهبي أن من رآه يوم موته سمع الناس يقولون: مات اليوم سيد المسلمين، وأن عمر قال ذلك."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "399"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ubayy-ibn-kab.teaching",
+      "kind": "contributions",
+      "title": {
+        "ar": "تعليمه ووصاياه"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "روى عنه عبد الله بن عباس حديث النبي ﷺ في قصة موسى والخضر."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "122"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان يحلف أن ليلة القدر ليلة سبع وعشرين، ويستدلّ بالعلامة التي أخبرهم بها النبي ﷺ: أن الشمس تطلع يومئذ لا شعاع لها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "762"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واستوصاه رجل فقال: اتّخذ كتاب الله إمامًا، وارض به قاضيًا وحكمًا، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "392"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأله مسروق عن شيء فقال: أكان بعد؟ قال: لا. قال: فأحمنا حتى يكون، فإذا كان اجتهدنا لك رأينا."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "398"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "399"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان صاحب عبادة، فلما احتاج الناس إليه ترك العبادة وجلس لهم، على ما يرويه الذهبي عن أبي العالية."
           },
           "reliability": "reported",
           "citations": [
@@ -271,6 +458,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن جمع الناس على إمام واحد في العبادة من حسن الرأي الذي سنّه عمر."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن من جعل كتاب الله إمامًا له رضي به قاضيًا وحكمًا، كما أوصى أُبَيّ."
           }
         }
       ]
@@ -381,7 +574,7 @@
     },
     {
       "text": {
-        "ar": "أخبره النبي ﷺ أن الله أمره أن يقرأ عليه سورة البينة، فسأله أبي: وسمّاني لك؟"
+        "ar": "أخبره النبي ﷺ أن الله أمره أن يقرأ عليه سورة البينة، فسأله أبي: وسمّاني لك؟ فقال: نعم، فبكى أبي."
       },
       "reliability": "established",
       "citations": [

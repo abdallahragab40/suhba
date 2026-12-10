@@ -948,6 +948,10 @@
         "id": {
           "$ref": "#/$defs/id"
         },
+        "family": {
+          "type": "boolean",
+          "description": "A short story for children and their parents. Reached only from its journey: left out of the story lists, search and quizzes."
+        },
         "title": {
           "$ref": "#/$defs/localizedText"
         },

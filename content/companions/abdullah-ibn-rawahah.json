@@ -97,6 +97,46 @@
               "page": "231"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وهو من الخزرج، وخال النعمان بن بشير، وأخو أبي الدرداء لأمه على ما يقوله قتيبة، وكان يكتب، واستخلفه النبي ﷺ على المدينة في غزوة بدر الموعد، على ما يذكر الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "230"
+            },
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "231"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومرّ النبي ﷺ قبل بدر بمجلس فيه عبد الله بن أبي، فدعاهم إلى الله وقرأ عليهم القرآن، فقال ابن أبي: لا تؤذنا به في مجلسنا. فقال ابن رواحة: بلى يا رسول الله، فاغشنا به في مجالسنا فإنا نحب ذلك."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "5663"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4566"
+            }
+          ]
         }
       ]
     },
@@ -138,6 +178,59 @@
       ]
     },
     {
+      "id": "abdullah-ibn-rawahah.worship",
+      "kind": "character",
+      "title": {
+        "ar": "عبادته وأمانته"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "خرجوا مع النبي ﷺ في سفر في يوم حار حتى إن الرجل ليضع يده على رأسه من شدة الحر، وما فيهم صائم إلا النبي ﷺ وابن رواحة، كما يروي أبو الدرداء."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1945"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكرت امرأته أنه كان إذا أراد أن يخرج من بيته صلى ركعتين، وإذا دخل صلى ركعتين، لا يدع ذلك أبدًا، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "233"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان النبي ﷺ يبعثه إلى خيبر يقدّر ثمرها بين المسلمين وأهلها، فجمعوا له حليًّا من حليّ نسائهم ليخفّف عنهم، فأبى وقال إن الرشوة سحت، وإن بغضه لهم لا يحمله على أن يجور عليهم. فقالوا: بهذا قامت السماء والأرض، على ما يرويه الذهبي."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "siyar",
+              "locatorStatus": "complete",
+              "volume": 1,
+              "page": "237"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "abdullah-ibn-rawahah.mutah",
       "kind": "death",
       "title": {
@@ -155,6 +248,79 @@
               "sourceId": "bukhari",
               "locatorStatus": "complete",
               "hadithNumber": "4261"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان قد بكى لما ودّعه الناس قبل الخروج، وقال إنه ما به حبّ الدنيا، ولكنه ذكر آية الورود على النار، فلا يدري كيف له بالصدر بعد الورود، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "373"
+            },
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "374"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 71
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وبلغ المسلمين وهم بمعان أن الروم ومن معهم في جموع عظيمة، فهمّوا أن يكتبوا إلى النبي ﷺ، فشجّعهم ابن رواحة وقال إنهم لا يقاتلون الناس بعدد ولا قوة، وإنما يقاتلونهم بهذا الدين الذي أكرمهم الله به، وإنها إحدى الحسنيين: إما ظهور وإما شهادة، على ما يذكر ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "375"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما أخذ الراية تردّد بعض التردد، فجعل يخاطب نفسه بشعر يحملها فيه على الإقدام، ثم نزل عن فرسه فقاتل حتى قُتل، على ما يرويه ابن إسحاق."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "sirat-ibn-hisham",
+              "locatorStatus": "complete",
+              "volume": 2,
+              "page": "379"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونعى النبي ﷺ الأمراء الثلاثة للناس قبل أن يأتيهم خبرهم، وعيناه تذرفان."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4262"
             }
           ]
         },
@@ -196,6 +362,12 @@
           "type": "lesson",
           "text": {
             "ar": "وأن النياحة وتعديد صفات الميت مما نُهي عنه، فقد اتّعظت أخته فلم تبكِ عليه بعد ذلك."
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وأن الخوف من الله لا يُقعد عن العمل، فقد بكى ابن رواحة من ذكر النار ثم مضى يشجّع إخوانه."
           }
         }
       ]
@@ -252,7 +424,9 @@
   ],
   "references": [
     "siyar",
-    "bukhari"
+    "bukhari",
+    "sirat-ibn-hisham",
+    "quran"
   ],
   "review": {
     "status": "approved",

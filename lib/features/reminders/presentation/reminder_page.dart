@@ -16,7 +16,7 @@ String reminderTimeLabel(BuildContext context, ReadingReminder settings) {
 }
 
 /// One shared entry, available from Settings and journey overviews. Not
-/// shown where the platform has no reminder (iOS, for now).
+/// shown where the platform has no reminder.
 class ReminderSettingsTile extends ConsumerWidget {
   const ReminderSettingsTile({super.key});
   @override

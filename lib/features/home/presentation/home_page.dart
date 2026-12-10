@@ -18,6 +18,7 @@ import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/time/local_day_provider.dart';
 import 'package:suhba/features/companions/presentation/directory/directory_page.dart';
+import 'package:suhba/features/films/presentation/app_film.dart';
 import 'package:suhba/features/home/domain/daily_featured.dart';
 import 'package:suhba/features/home/domain/this_month.dart';
 import 'package:suhba/features/home/presentation/daily_portion.dart';
@@ -173,6 +174,7 @@ class _Home extends ConsumerWidget {
           if (manifest.isDraft)
             paper([const SizedBox(height: AppSpacing.md), const DraftBanner()]),
           paper([
+            const AppFilmCard(AppFilm.overview),
             const DailyPortionCard(),
             QuickTiles(seerah: seerah),
             const StartHereLink(),
