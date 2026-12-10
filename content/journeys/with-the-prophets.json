@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "id": "with-the-prophets",
+  "order": 6,
+  "title": {
+    "ar": "مع الأنبياء"
+  },
+  "description": {
+    "ar": "عشر خطوات في قصص الأنبياء عليهم السلام، من آدم إلى عيسى، كما يرويها القرآن والحديث الصحيح. ثم تكمل بسيرة خاتمهم محمد ﷺ."
+  },
+  "review": {
+    "status": "approved",
+    "coverage": "complete",
+    "authoredBy": "with-the-prophets-1"
+  },
+  "steps": [
+    {
+      "id": "with-the-prophets.adam",
+      "title": {
+        "ar": "آدم أبو البشر"
+      },
+      "framing": {
+        "ar": "تبدأ من أول الخلق: خليفة في الأرض، وملائكة يسجدون، وزلّة تعقبها توبة."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "adam.creation",
+          "parentId": "adam"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "adam.garden",
+          "parentId": "adam"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "adam.repentance",
+          "parentId": "adam"
+        }
+      ],
+      "reflection": {
+        "ar": "ما الذي يعلّمك إياه أن آدم تلقّى من ربه كلمات فتاب عليه؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.nuh",
+      "title": {
+        "ar": "نوح والفلك"
+      },
+      "framing": {
+        "ar": "ألف سنة إلا خمسين عامًا من الدعوة، ثم الفلك والطوفان والنجاة."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "nuh.dawah",
+          "parentId": "nuh"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "nuh.ark",
+          "parentId": "nuh"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "nuh.flood",
+          "parentId": "nuh"
+        }
+      ],
+      "reflection": {
+        "ar": "ما الذي يُبقي الداعي صابرًا وقد طال عليه الطريق؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.aad-thamud",
+      "title": {
+        "ar": "عاد وثمود"
+      },
+      "framing": {
+        "ar": "قومان أُعطيا القوة والعمران: عاد مع هود، وثمود مع صالح وناقته."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "hud.dawah",
+          "parentId": "hud"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "hud.wind",
+          "parentId": "hud"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "salih.camel",
+          "parentId": "salih"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "salih.punishment",
+          "parentId": "salih"
+        }
+      ],
+      "reflection": {
+        "ar": "متى تصير النعمة سببًا للكبر بدل الشكر؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.ibrahim-fire",
+      "title": {
+        "ar": "إبراهيم والنار"
+      },
+      "framing": {
+        "ar": "فتى يسأل قومه عن أصنامهم، ثم يُلقى في النار فتكون بردًا وسلامًا."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "ibrahim.idols",
+          "parentId": "ibrahim"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "ibrahim.fire",
+          "parentId": "ibrahim"
+        }
+      ],
+      "reflection": {
+        "ar": "كيف يثبت المرء على الحق وحده وقومه كلهم على غيره؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.ibrahim-house",
+      "title": {
+        "ar": "البيت والفداء"
+      },
+      "framing": {
+        "ar": "إبراهيم يترك أهله بوادٍ غير ذي زرع، ثم يرى الرؤيا، فيُفدى ابنه بذبح عظيم."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "ibrahim.makkah",
+          "parentId": "ibrahim"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "ibrahim.sacrifice",
+          "parentId": "ibrahim"
+        }
+      ],
+      "reflection": {
+        "ar": "ما الذي تتعلمه من تسليم الأب والابن معًا لأمر الله؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.yusuf-well",
+      "title": {
+        "ar": "يوسف: من الجب إلى القصر"
+      },
+      "framing": {
+        "ar": "رؤيا صبي، وحسد إخوته، ثم بيت العزيز وما راودته فيه امرأته."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "yusuf.dream",
+          "parentId": "yusuf"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "yusuf.palace",
+          "parentId": "yusuf"
+        }
+      ],
+      "reflection": {
+        "ar": "متى يكون الصبر على كيد الناس أصعب من الصبر على الشدة؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.yusuf-reunion",
+      "title": {
+        "ar": "يوسف: السجن واللقاء"
+      },
+      "framing": {
+        "ar": "من السجن إلى خزائن الأرض، ثم العفو عن إخوته ولقاء أبيه."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "yusuf.prison",
+          "parentId": "yusuf"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "yusuf.reunion",
+          "parentId": "yusuf"
+        }
+      ],
+      "reflection": {
+        "ar": "ما الذي يجعل العفو ممكنًا عند القدرة على الانتقام؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.musa-pharaoh",
+      "title": {
+        "ar": "موسى أمام فرعون"
+      },
+      "framing": {
+        "ar": "النداء بالوادي المقدس، ثم الوقوف أمام فرعون، ثم البحر ينفلق."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "musa.call",
+          "parentId": "musa"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "musa.pharaoh",
+          "parentId": "musa"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "musa.sea",
+          "parentId": "musa"
+        }
+      ],
+      "reflection": {
+        "ar": "بماذا تستعين إذا وقفت أمام أمر أكبر منك؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.yunus",
+      "title": {
+        "ar": "يونس في بطن الحوت"
+      },
+      "framing": {
+        "ar": "نبي يذهب مغاضبًا، فينادي في الظلمات، ثم ينجو ويؤمن قومه."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "yunus.whale",
+          "parentId": "yunus"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "yunus.rescue",
+          "parentId": "yunus"
+        }
+      ],
+      "reflection": {
+        "ar": "ماذا يعني لك دعاء «لا إله إلا أنت سبحانك إني كنت من الظالمين»؟"
+      }
+    },
+    {
+      "id": "with-the-prophets.isa",
+      "title": {
+        "ar": "عيسى ابن مريم"
+      },
+      "framing": {
+        "ar": "مولده من غير أب، وكلامه في المهد، ثم رفعه: ما قتلوه وما صلبوه."
+      },
+      "readings": [
+        {
+          "type": "prophetSection",
+          "targetId": "isa.birth",
+          "parentId": "isa"
+        },
+        {
+          "type": "prophetSection",
+          "targetId": "isa.raising",
+          "parentId": "isa"
+        }
+      ],
+      "reflection": {
+        "ar": "ماذا تقول لمن يسألك عن عيسى عليه السلام بعد ما قرأت؟"
+      }
+    }
+  ]
+}

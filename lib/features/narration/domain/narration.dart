@@ -16,6 +16,7 @@ class NarrationTrack {
   static String companionId(String id) => 'companions/$id';
   static String seerahId(String id) => 'seerah/$id';
   static String chapterId(String id) => 'stories/$id';
+  static String prophetId(String id) => 'prophets/$id';
 
   /// `companions/<id>`, `seerah/<id>` or `stories/<chapter id>`.
   final String id;

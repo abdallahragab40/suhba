@@ -3,6 +3,7 @@ import 'package:suhba/shared/content/domain/atlas.dart';
 import 'package:suhba/shared/content/domain/catalog.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/domain/content_block.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
 
@@ -14,14 +15,15 @@ List<String> searchableText(List<ContentBlock> blocks) =>
 
 /// The searchable documents of the catalog (Arabic text): names, titles
 /// and headings, plus summaries and passage text as body (see
-/// [searchableText]). The Seerah's chapters and essays, the events and the
-/// places are documents too.
+/// [searchableText]). The Seerah's chapters and essays, the prophets and
+/// their passages, the events and the places are documents too.
 List<SearchDocument> buildSearchDocuments({
   required List<Companion> companions,
   required List<Story> stories,
   required List<CompanionCategory> categories,
   List<SeerahChapter> seerahChapters = const [],
   List<SeerahTopic> seerahTopics = const [],
+  List<Prophet> prophets = const [],
   List<HistoricalEvent> events = const [],
   List<HistoricalPlace> places = const [],
 }) {
@@ -106,6 +108,34 @@ List<SearchDocument> buildSearchDocuments({
           for (final text in searchableText(t.blocks)) SearchField.body(text),
         ],
       ),
+    for (final p in prophets) ...[
+      SearchDocument(
+        kind: SearchKind.prophet,
+        id: p.id,
+        title: p.name.ar,
+        subtitle: p.epithet?.ar ?? p.sentTo?.ar,
+        fields: [
+          SearchField(p.name.ar, SearchField.nameWeight),
+          if (p.epithet case final e?)
+            SearchField(e.ar, SearchField.aliasWeight),
+          if (p.sentTo case final s?)
+            SearchField(s.ar, SearchField.aliasWeight),
+          SearchField.body(p.summary.ar),
+        ],
+      ),
+      for (final s in p.sections)
+        SearchDocument(
+          kind: SearchKind.prophetSection,
+          id: s.id,
+          parentId: p.id,
+          title: s.title.ar,
+          subtitle: p.name.ar,
+          fields: [
+            SearchField(s.title.ar, SearchField.headingWeight),
+            for (final t in searchableText(s.blocks)) SearchField.body(t),
+          ],
+        ),
+    ],
     for (final e in events)
       SearchDocument(
         kind: SearchKind.event,

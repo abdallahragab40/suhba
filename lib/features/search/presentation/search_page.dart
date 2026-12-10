@@ -59,6 +59,11 @@ class _SearchPageState extends ConsumerState<SearchPage> {
           SearchKind.chapter => AppRoutes.chapter(doc.parentId!, doc.id),
           SearchKind.seerahChapter => AppRoutes.seerahChapter(doc.id),
           SearchKind.seerahTopic => AppRoutes.seerahTopic(doc.id),
+          SearchKind.prophet => AppRoutes.prophet(doc.id),
+          SearchKind.prophetSection => AppRoutes.prophetSection(
+            doc.parentId!,
+            doc.id,
+          ),
           SearchKind.event || SearchKind.place => AppRoutes.home,
         });
     }
@@ -203,6 +208,7 @@ class _ResultsView extends ConsumerWidget {
       SearchScope.companions => l10n.searchScopeCompanions,
       SearchScope.biographies => l10n.searchScopeBiographies,
       SearchScope.stories => l10n.searchScopeStories,
+      SearchScope.prophets => l10n.tabProphets,
       SearchScope.seerah => l10n.searchScopeSeerah,
       SearchScope.archive => l10n.searchScopeArchive,
     };
@@ -335,6 +341,8 @@ class _Results extends StatelessWidget {
       SearchKind.chapter => l10n.searchKindChapters,
       SearchKind.seerahChapter => l10n.searchKindSeerahChapters,
       SearchKind.seerahTopic => l10n.searchKindSeerahTopics,
+      SearchKind.prophet => l10n.tabProphets,
+      SearchKind.prophetSection => l10n.searchKindProphets,
       SearchKind.event => l10n.searchKindEvents,
       SearchKind.place => l10n.searchKindPlaces,
     };

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "id": "ibrahim-story",
+  "type": "sequence",
+  "title": {
+    "ar": "قصة إبراهيم عليه السلام في سبع خطوات"
+  },
+  "takeaway": {
+    "ar": "من حجته على قومه إلى بناء البيت: توحيد خالص، وتوكل في النار، وطاعة في أشد البلاء."
+  },
+  "notes": [
+    {
+      "ar": "الخطوات على ترتيب أحداث القصة، وكل خطوة بآيتها."
+    },
+    {
+      "ar": "لا يقطع القرآن بترتيب الذبح وبناء البيت أحدهما قبل الآخر، فعُلّما بأن ترتيبهما غير مؤكد."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "الحجة"
+      },
+      "text": {
+        "ar": "أنكر على أبيه وقومه عبادة التماثيل."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 52
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تحطيم الأصنام"
+      },
+      "text": {
+        "ar": "جعلها قطعًا إلا كبيرًا لهم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 58
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النار"
+      },
+      "text": {
+        "ar": "قال الله: يا نار كوني بردًا وسلامًا على إبراهيم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 69
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الهجرة"
+      },
+      "text": {
+        "ar": "هاجر إلى ربه، وآمن له لوط."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 29,
+            "ayahFrom": 26
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "عند البيت"
+      },
+      "text": {
+        "ar": "أسكن من ذريته بوادٍ غير ذي زرع عند البيت المحرم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 14,
+            "ayahFrom": 37
+          }
+        }
+      ],
+      "placeId": "makkah"
+    },
+    {
+      "title": {
+        "ar": "الذبح والفداء"
+      },
+      "text": {
+        "ar": "صدّق الرؤيا، وفُدي ابنه بذبح عظيم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 105,
+            "ayahTo": 107
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "بناء البيت"
+      },
+      "text": {
+        "ar": "رفع القواعد من البيت مع إسماعيل."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 127
+          }
+        }
+      ],
+      "placeId": "makkah",
+      "orderUncertain": true
+    }
+  ]
+}

@@ -86,6 +86,24 @@ Map<String, dynamic> _$SeerahFeatureDtoToJson(_SeerahFeatureDto instance) =>
       'visualId': instance.visualId,
     };
 
+_SeerahSeasonSourceDto _$SeerahSeasonSourceDtoFromJson(
+  Map<String, dynamic> json,
+) => $checkedCreate('_SeerahSeasonSourceDto', json, ($checkedConvert) {
+  $checkKeys(json, allowedKeys: const ['chapterId', 'topicId']);
+  final val = _SeerahSeasonSourceDto(
+    chapterId: $checkedConvert('chapterId', (v) => v as String?),
+    topicId: $checkedConvert('topicId', (v) => v as String?),
+  );
+  return val;
+});
+
+Map<String, dynamic> _$SeerahSeasonSourceDtoToJson(
+  _SeerahSeasonSourceDto instance,
+) => <String, dynamic>{
+  'chapterId': ?instance.chapterId,
+  'topicId': ?instance.topicId,
+};
+
 _SeerahDto _$SeerahDtoFromJson(Map<String, dynamic> json) =>
     $checkedCreate('_SeerahDto', json, ($checkedConvert) {
       $checkKeys(
@@ -107,6 +125,7 @@ _SeerahDto _$SeerahDtoFromJson(Map<String, dynamic> json) =>
           'visualIds',
           'feature',
           'mapVisualId',
+          'seasonSources',
         ],
       );
       final val = _SeerahDto(
@@ -185,6 +204,17 @@ _SeerahDto _$SeerahDtoFromJson(Map<String, dynamic> json) =>
               : SeerahFeatureDto.fromJson(v as Map<String, dynamic>),
         ),
         mapVisualId: $checkedConvert('mapVisualId', (v) => v as String?),
+        seasonSources: $checkedConvert(
+          'seasonSources',
+          (v) =>
+              (v as Map<String, dynamic>?)?.map(
+                (k, e) => MapEntry(
+                  k,
+                  SeerahSeasonSourceDto.fromJson(e as Map<String, dynamic>),
+                ),
+              ) ??
+              const <String, SeerahSeasonSourceDto>{},
+        ),
       );
       return val;
     });
@@ -207,6 +237,9 @@ Map<String, dynamic> _$SeerahDtoToJson(_SeerahDto instance) =>
       'visualIds': instance.visualIds,
       'feature': ?instance.feature?.toJson(),
       'mapVisualId': ?instance.mapVisualId,
+      'seasonSources': instance.seasonSources.map(
+        (k, e) => MapEntry(k, e.toJson()),
+      ),
     };
 
 _SeerahChapterDto _$SeerahChapterDtoFromJson(Map<String, dynamic> json) =>

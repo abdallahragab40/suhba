@@ -17,7 +17,7 @@ void main() {
     );
     await app.pump(tester);
     expect(
-      tester.widget<SwitchListTile>(find.byType(SwitchListTile)).value,
+      tester.widget<SwitchListTile>(find.byType(SwitchListTile).first).value,
       isFalse,
     );
     expect(find.text('٩ مساءً'), findsOneWidget);
@@ -33,11 +33,11 @@ void main() {
     expect(find.text('٦:٠٥ مساءً'), findsOneWidget);
     expect(service.requests, 0);
     expect(service.scheduled, isNull);
-    await tester.tap(find.byType(SwitchListTile));
+    await tester.tap(find.byType(SwitchListTile).first);
     await tester.pumpAndSettle();
     expect(service.requests, 1);
     expect((service.scheduled!.hour, service.scheduled!.minute), (18, 5));
-    await tester.tap(find.byType(SwitchListTile));
+    await tester.tap(find.byType(SwitchListTile).first);
     await tester.pumpAndSettle();
     expect(service.scheduled, isNull);
   });

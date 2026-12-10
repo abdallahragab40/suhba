@@ -2975,8 +2975,38 @@ abstract class AppLocalizations {
   /// No description provided for @welcome1Body.
   ///
   /// In ar, this message translates to:
-  /// **'سيرة النبي ﷺ وسِيَر أصحابه وقصصهم، مرويّةً على ترتيب الزمن، ومعزوّةً كلّها إلى مصادرها.'**
+  /// **'قصص الأنبياء، وسيرة النبي ﷺ، وسِيَر أصحابه وقصصهم، مرويّةً على ترتيب الزمن، ومعزوّةً كلّها إلى مصادرها.'**
   String get welcome1Body;
+
+  /// No description provided for @welcomeProphetsKicker.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء'**
+  String get welcomeProphetsKicker;
+
+  /// No description provided for @welcomeProphetsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'من آدم إلى عيسى'**
+  String get welcomeProphetsTitle;
+
+  /// No description provided for @welcomeProphetsBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء عليهم السلام كما يرويها القرآن والحديث الصحيح، مع رسوم توضيحية تقرّب القصص. وخاتمهم محمد ﷺ، سيرته في الصفحة التالية.'**
+  String get welcomeProphetsBody;
+
+  /// No description provided for @welcomeProphetsNewTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء'**
+  String get welcomeProphetsNewTitle;
+
+  /// No description provided for @welcomeProphetsNewBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'من آدم إلى عيسى عليهم السلام، كما يرويها القرآن والحديث الصحيح، مع رسوم توضيحية ورحلة «مع الأنبياء». تجدها في تبويب «الأنبياء»، وانتقلت «مكتبتي» إلى الإعدادات.'**
+  String get welcomeProphetsNewBody;
 
   /// No description provided for @welcome2Kicker.
   ///
@@ -3071,7 +3101,7 @@ abstract class AppLocalizations {
   /// No description provided for @quizSubtitle.
   ///
   /// In ar, this message translates to:
-  /// **'أسئلة جديدة في كل جولة، من الصحابة والسيرة، وكل إجابة تُحيلك إلى موضعها.'**
+  /// **'أسئلة جديدة في كل جولة، من قصص الأنبياء والسيرة والصحابة، وكل إجابة تُحيلك إلى موضعها.'**
   String get quizSubtitle;
 
   /// No description provided for @quizModeMixed.
@@ -3083,7 +3113,7 @@ abstract class AppLocalizations {
   /// No description provided for @quizModeMixedHint.
   ///
   /// In ar, this message translates to:
-  /// **'من الصحابة والسيرة معًا'**
+  /// **'من الأنبياء والسيرة والصحابة معًا'**
   String get quizModeMixedHint;
 
   /// No description provided for @quizModeCompanions.
@@ -3109,6 +3139,54 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'الأحداث وتواريخها وأماكنها وترتيبها'**
   String get quizModeSeerahHint;
+
+  /// No description provided for @quizModeProphets.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء'**
+  String get quizModeProphets;
+
+  /// No description provided for @quizModeProphetsHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'ألقابهم وأقوامهم وترتيب قصصهم'**
+  String get quizModeProphetsHint;
+
+  /// No description provided for @quizAboutProphets.
+  ///
+  /// In ar, this message translates to:
+  /// **'عن الأنبياء'**
+  String get quizAboutProphets;
+
+  /// No description provided for @quizQProphetByEpithet.
+  ///
+  /// In ar, this message translates to:
+  /// **'مَن هو «{subject}»؟'**
+  String quizQProphetByEpithet(String subject);
+
+  /// No description provided for @quizQEpithetOfProphet.
+  ///
+  /// In ar, this message translates to:
+  /// **'بماذا يُعرف {subject}؟'**
+  String quizQEpithetOfProphet(String subject);
+
+  /// No description provided for @quizQPeopleOfProphet.
+  ///
+  /// In ar, this message translates to:
+  /// **'إلى مَن أُرسل {subject}؟'**
+  String quizQPeopleOfProphet(String subject);
+
+  /// No description provided for @quizQProphetOfPeople.
+  ///
+  /// In ar, this message translates to:
+  /// **'مَن أُرسل إلى {subject}؟'**
+  String quizQProphetOfPeople(String subject);
+
+  /// No description provided for @quizQEarliestStoryStep.
+  ///
+  /// In ar, this message translates to:
+  /// **'أيّ هذه كان أولًا في قصة {subject}؟'**
+  String quizQEarliestStoryStep(String subject);
 
   /// No description provided for @quizBest.
   ///
@@ -3263,7 +3341,7 @@ abstract class AppLocalizations {
   /// No description provided for @quizTileSubtitle.
   ///
   /// In ar, this message translates to:
-  /// **'أسئلة جديدة في كل جولة من الصحابة والسيرة'**
+  /// **'أسئلة جديدة في كل جولة من الأنبياء والسيرة والصحابة'**
   String get quizTileSubtitle;
 
   /// No description provided for @quizQKunyaMale.
@@ -4357,6 +4435,12 @@ abstract class AppLocalizations {
   /// **'أغلق ملء الشاشة'**
   String get filmClose;
 
+  /// At the end of a film: plays it again from the start.
+  ///
+  /// In ar, this message translates to:
+  /// **'أعد المشاهدة'**
+  String get filmReplay;
+
   /// Turns the film's captions on or off.
   ///
   /// In ar, this message translates to:
@@ -4410,6 +4494,396 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد.\nاقرأ السيرة فصلًا فصلًا، من مكة إلى المدينة.\nوتعرّف على حياة الصحابة والصحابيات.\nاقرأ، أو استمع، أو شاهد فيلمًا قصيرًا.\nومع أهلك حكايات تجتمعون عليها.\nمجانًا، بلا إعلانات، وبلا حاجة إلى الإنترنت.\nأهلًا بك في صُحبة.'**
   String get overviewFilm;
+
+  /// Bottom-bar destination for the prophets' stories (2.5), in place of «مكتبتي».
+  ///
+  /// In ar, this message translates to:
+  /// **'الأنبياء'**
+  String get tabProphets;
+
+  /// No description provided for @prophetsSectionName.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء'**
+  String get prophetsSectionName;
+
+  /// No description provided for @prophetsUnavailableTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء قيد الإعداد'**
+  String get prophetsUnavailableTitle;
+
+  /// No description provided for @prophetsUnavailableMessage.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُنشر قصص الأنبياء هنا بعد مراجعتها. وإلى ذلك الحين، ابدأ بالسيرة النبوية.'**
+  String get prophetsUnavailableMessage;
+
+  /// No description provided for @prophetsChainKicker.
+  ///
+  /// In ar, this message translates to:
+  /// **'من آدم إلى محمد ﷺ'**
+  String get prophetsChainKicker;
+
+  /// No description provided for @prophetsChainTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'سلسلة الأنبياء'**
+  String get prophetsChainTitle;
+
+  /// No description provided for @prophetsChainNote.
+  ///
+  /// In ar, this message translates to:
+  /// **'على الترتيب الشائع في كتب قصص الأنبياء، وما لم يثبت موضعه منه مبيَّن في رسم السلسلة.'**
+  String get prophetsChainNote;
+
+  /// No description provided for @prophetsVisualsKicker.
+  ///
+  /// In ar, this message translates to:
+  /// **'رسوم توضيحية'**
+  String get prophetsVisualsKicker;
+
+  /// No description provided for @prophetsVisualsTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'بالرسم'**
+  String get prophetsVisualsTitle;
+
+  /// No description provided for @prophetsMethodTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'كيف كُتبت هذه القصص'**
+  String get prophetsMethodTitle;
+
+  /// How many prophets this build tells; n is formatted.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, =1{نبي واحد في هذا الإصدار} =2{نبيّان في هذا الإصدار} few{{n} أنبياء في هذا الإصدار} other{{n} نبيًّا في هذا الإصدار}}'**
+  String prophetsCount(int count, String n);
+
+  /// No description provided for @prophetsStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ القصص'**
+  String get prophetsStart;
+
+  /// No description provided for @homeProphetKicker.
+  ///
+  /// In ar, this message translates to:
+  /// **'نبي اليوم'**
+  String get homeProphetKicker;
+
+  /// No description provided for @homeProphetTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'من قصص الأنبياء'**
+  String get homeProphetTitle;
+
+  /// No description provided for @homeReadProphet.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ قصته'**
+  String get homeReadProphet;
+
+  /// No description provided for @homeAllProphets.
+  ///
+  /// In ar, this message translates to:
+  /// **'كل الأنبياء'**
+  String get homeAllProphets;
+
+  /// Passages in a prophet's story; n is formatted.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, =1{مقطع واحد} =2{مقطعان} few{{n} مقاطع} other{{n} مقطعًا}}'**
+  String prophetPassages(int count, String n);
+
+  /// No description provided for @prophetSentTo.
+  ///
+  /// In ar, this message translates to:
+  /// **'أُرسل إلى {people}'**
+  String prophetSentTo(String people);
+
+  /// No description provided for @prophetPassagesRead.
+  ///
+  /// In ar, this message translates to:
+  /// **'قرأت {done} من {total}'**
+  String prophetPassagesRead(String done, String total);
+
+  /// No description provided for @prophetsSealKicker.
+  ///
+  /// In ar, this message translates to:
+  /// **'خاتم النبيين'**
+  String get prophetsSealKicker;
+
+  /// No description provided for @prophetsSealTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'محمد رسول الله ﷺ'**
+  String get prophetsSealTitle;
+
+  /// No description provided for @prophetsSealBody.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيرته ﷺ في قسم السيرة النبوية.'**
+  String get prophetsSealBody;
+
+  /// No description provided for @prophetNotFound.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا النبي غير موجود في هذا الإصدار.'**
+  String get prophetNotFound;
+
+  /// A prophet's place in the section's order.
+  ///
+  /// In ar, this message translates to:
+  /// **'{n} من {total}'**
+  String prophetNumber(String n, String total);
+
+  /// No description provided for @prophetSurahs.
+  ///
+  /// In ar, this message translates to:
+  /// **'سور ذُكرت فيها قصته'**
+  String get prophetSurahs;
+
+  /// No description provided for @surahName.
+  ///
+  /// In ar, this message translates to:
+  /// **'سورة {name}'**
+  String surahName(String name);
+
+  /// No description provided for @prophetContinue.
+  ///
+  /// In ar, this message translates to:
+  /// **'تابع: {title}'**
+  String prophetContinue(String title);
+
+  /// No description provided for @prophetStart.
+  ///
+  /// In ar, this message translates to:
+  /// **'ابدأ القصة'**
+  String get prophetStart;
+
+  /// No description provided for @prophetPassagesTitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'القصة مقطعًا مقطعًا'**
+  String get prophetPassagesTitle;
+
+  /// No description provided for @prophetPrevious.
+  ///
+  /// In ar, this message translates to:
+  /// **'النبي السابق'**
+  String get prophetPrevious;
+
+  /// No description provided for @prophetNext.
+  ///
+  /// In ar, this message translates to:
+  /// **'النبي التالي'**
+  String get prophetNext;
+
+  /// No description provided for @prophetSectionNotFound.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا المقطع غير موجود.'**
+  String get prophetSectionNotFound;
+
+  /// No description provided for @prophetSectionOf.
+  ///
+  /// In ar, this message translates to:
+  /// **'{name}، المقطع {n} من {total}'**
+  String prophetSectionOf(String name, String n, String total);
+
+  /// No description provided for @prophetPreviousPassage.
+  ///
+  /// In ar, this message translates to:
+  /// **'المقطع السابق'**
+  String get prophetPreviousPassage;
+
+  /// No description provided for @prophetNextPassage.
+  ///
+  /// In ar, this message translates to:
+  /// **'المقطع التالي'**
+  String get prophetNextPassage;
+
+  /// No description provided for @savedProphets.
+  ///
+  /// In ar, this message translates to:
+  /// **'الأنبياء'**
+  String get savedProphets;
+
+  /// No description provided for @savedProphetSections.
+  ///
+  /// In ar, this message translates to:
+  /// **'من قصص الأنبياء'**
+  String get savedProphetSections;
+
+  /// No description provided for @settingsLibrarySubtitle.
+  ///
+  /// In ar, this message translates to:
+  /// **'المحفوظات، ومتابعة القراءة، والرحلات، والمراجعة، وسجل القراءة'**
+  String get settingsLibrarySubtitle;
+
+  /// No description provided for @searchKindProphets.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء'**
+  String get searchKindProphets;
+
+  /// Home card, the last days before Ramadan: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'رمضان على الأبواب'**
+  String get ramadanApproachingTitle;
+
+  /// Home card before Ramadan: days left; count drives the plural, days is the formatted number.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, =1{بقي يوم واحد} =2{بقي يومان} few{بقيت {days} أيام} other{بقي {days} يومًا}} بتقويم أم القرى'**
+  String ramadanDaysToGo(int count, String days);
+
+  /// Home card before Ramadan: body.
+  ///
+  /// In ar, this message translates to:
+  /// **'صُحبة معك فيه بقصص ما كان في رمضان من السيرة.'**
+  String get ramadanApproachingBody;
+
+  /// Home card in Ramadan: today's date.
+  ///
+  /// In ar, this message translates to:
+  /// **'اليوم {day} من رمضان {year}'**
+  String ramadanDay(String day, String year);
+
+  /// Home card in Ramadan: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'رمضان كريم'**
+  String get ramadanTitle;
+
+  /// Home card in Ramadan: body; the start of revelation is in the chapter it links to, Badr and the conquest in this month's events.
+  ///
+  /// In ar, this message translates to:
+  /// **'فيه بدأ نزول القرآن، وفيه كانت غزوة بدر وفتح مكة.'**
+  String get ramadanBody;
+
+  /// Home card, the last ten nights: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'العشر الأواخر'**
+  String get ramadanLastTenTitle;
+
+  /// Home card, the last ten nights: body, from the worship topic it links to.
+  ///
+  /// In ar, this message translates to:
+  /// **'كان النبي ﷺ يعتكف فيها، ويجتهد فيها ما لا يجتهد في غيرها.'**
+  String get ramadanLastTenBody;
+
+  /// Home card on Eid: today's date.
+  ///
+  /// In ar, this message translates to:
+  /// **'{day} شوّال {year}'**
+  String eidDay(String day, String year);
+
+  /// Home card on Eid: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'عيد مبارك'**
+  String get eidTitle;
+
+  /// Home card on Eid: body, from the chapter it links to (Anas's hadith).
+  ///
+  /// In ar, this message translates to:
+  /// **'تقبّل الله منا ومنكم. وكان لأهل المدينة يومان يلعبون فيهما، فأبدلهم الله بهما الفطر والأضحى.'**
+  String get eidBody;
+
+  /// Home card: opens the passage its words come from.
+  ///
+  /// In ar, this message translates to:
+  /// **'اقرأ في السيرة'**
+  String get ramadanReadSource;
+
+  /// Home card: moves to this month's events on Home.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص هذا الشهر'**
+  String get ramadanMonthStories;
+
+  /// Home card: hides it until next year's Ramadan.
+  ///
+  /// In ar, this message translates to:
+  /// **'أخفِ حتى العام القادم'**
+  String get ramadanHide;
+
+  /// Home card: turns on the Ramadan and Eid notifications.
+  ///
+  /// In ar, this message translates to:
+  /// **'{phase, select, approaching{نبّهني عند دخول رمضان} ramadan{نبّهني بالعشر الأواخر والعيد} lastTen{نبّهني بالعيد} other{نبّهني}}'**
+  String ramadanNotifyMe(String phase);
+
+  /// Snack bar after the Ramadan and Eid notifications are turned on.
+  ///
+  /// In ar, this message translates to:
+  /// **'سيصلك تنبيه عند دخول رمضان، وليلة العشر الأواخر، وصباح العيد.'**
+  String get ramadanNotifyOn;
+
+  /// Reminder settings: switch for the yearly Ramadan and Eid notifications.
+  ///
+  /// In ar, this message translates to:
+  /// **'رمضان والعيد'**
+  String get seasonSwitch;
+
+  /// Reminder settings: what the Ramadan and Eid notifications are.
+  ///
+  /// In ar, this message translates to:
+  /// **'تنبيه عند دخول رمضان، وليلة العشر الأواخر، وصباح العيد، بتقويم أم القرى.'**
+  String get seasonSwitchNote;
+
+  /// Notification on the first day of Ramadan: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'رمضان كريم'**
+  String get seasonRamadanTitle;
+
+  /// Notification on the first day of Ramadan: body.
+  ///
+  /// In ar, this message translates to:
+  /// **'أهلًا بشهر القرآن. اقرأ في صُحبة ما كان في رمضان من السيرة.'**
+  String get seasonRamadanBody;
+
+  /// Notification on the eve of the last ten nights: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'العشر الأواخر'**
+  String get seasonLastTenTitle;
+
+  /// Notification on the eve of the last ten nights: body.
+  ///
+  /// In ar, this message translates to:
+  /// **'من الليلة تبدأ العشر الأواخر، وكان النبي ﷺ يجتهد فيها ما لا يجتهد في غيرها.'**
+  String get seasonLastTenBody;
+
+  /// Notification on the morning of Eid: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'عيد مبارك'**
+  String get seasonEidTitle;
+
+  /// Notification on the morning of Eid: body.
+  ///
+  /// In ar, this message translates to:
+  /// **'تقبّل الله منا ومنكم، وكل عام وأنتم بخير.'**
+  String get seasonEidBody;
+
+  /// Android notification channel name for the Ramadan and Eid notifications.
+  ///
+  /// In ar, this message translates to:
+  /// **'رمضان والعيد'**
+  String get seasonChannel;
+
+  /// Android notification channel description.
+  ///
+  /// In ar, this message translates to:
+  /// **'تنبيه عند دخول رمضان والعشر الأواخر والعيد.'**
+  String get seasonChannelDescription;
 }
 
 class _AppLocalizationsDelegate

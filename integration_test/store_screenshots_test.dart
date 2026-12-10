@@ -156,7 +156,7 @@ void main() {
       ('02-companions', AppRoutes.companions),
       ('03-profile', AppRoutes.companion('khadijah')),
       ('06-seerah', AppRoutes.seerah),
-      ('07-library', AppRoutes.saved),
+      ('07-library', AppRoutes.library),
     ]) {
       app = await launch(tester, route);
       if (route == AppRoutes.seerah) {

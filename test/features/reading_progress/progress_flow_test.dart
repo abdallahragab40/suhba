@@ -50,7 +50,7 @@ void main() {
     expect(p!.fraction, greaterThan(0));
     expect(p.completed, isFalse);
     expect(p.parentId, 'abu-bakr');
-    expect(p.contentVersion, '0.5.0');
+    expect(p.contentVersion, '0.6.0');
   });
 
   testApp('reaching the end completes the passage', (tester) async {
@@ -96,7 +96,7 @@ void main() {
             parentId: 'abu-bakr',
             fraction: 0.6,
             completed: false,
-            contentVersion: '0.5.0',
+            contentVersion: '0.6.0',
             updatedAt: DateTime(2026, 10, 9),
           ),
         );
@@ -165,7 +165,12 @@ void main() {
     expect(find.text('التالي'), findsOneWidget);
     await tester.tap(find.byType(NextPassageTile));
     await tester.pumpAndSettle();
-    expect(app.location, '/companions/abu-bakr/sections/abu-bakr.conversion');
+    // «مكتبتي» sits above the tabs, in Settings: the passage opens full
+    // screen over it, so Back returns to the library.
+    expect(
+      app.location,
+      '/content/companions/abu-bakr/sections/abu-bakr.conversion',
+    );
   });
 
   testApp('under 1% read is «started», never «٠٪»', (tester) async {

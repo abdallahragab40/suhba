@@ -1,10 +1,13 @@
 import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:suhba/core/text/arabic_normalizer.dart';
 import 'package:suhba/features/quiz/domain/quiz_generator.dart';
 import 'package:suhba/features/quiz/domain/quiz_question.dart';
 import 'package:suhba/features/quiz/presentation/quiz_providers.dart';
+import 'package:suhba/shared/content/domain/atlas.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 
 import '../../helpers/app_harness.dart';
 
@@ -28,6 +31,15 @@ void main() {
       content.companions.firstWhere((c) => c.name.ar == name);
   bool isCompanion(QuizChoice c) =>
       c is TextChoice && content.companions.any((o) => o.name == c.text);
+
+  Prophet? prophetNamed(String name) => content.prophets
+      .where((p) => '${p.name.ar} عليه السلام' == name)
+      .firstOrNull;
+  bool samePeople(String a, String b) {
+    final x = ArabicNormalizer.normalize(a);
+    final y = ArabicNormalizer.normalize(b);
+    return x.contains(y) || y.contains(x);
+  }
 
   /// How many of [q]'s choices satisfy [right].
   int rightCount(QuizQuestion q, bool Function(QuizChoice) right) =>
@@ -122,6 +134,41 @@ void main() {
                 .where((ch) => q.choices.contains(TextChoice(ch.title)))
                 .reduce((a, b) => a.number < b.number ? a : b);
             right = (c) => text(c) == first.title.ar;
+          case QuizKind.prophetByEpithet:
+            right = (c) => prophetNamed(text(c))?.epithet == q.subject;
+          case QuizKind.epithetOfProphet:
+            final epithet = prophetNamed(q.subject!.ar)!.epithet!.ar;
+            right = (c) => text(c) == epithet;
+          case QuizKind.peopleOfProphet:
+            final people = prophetNamed(q.subject!.ar)!.sentTo!.ar;
+            right = (c) => samePeople(text(c), people);
+          case QuizKind.prophetOfPeople:
+            right = (c) => switch (prophetNamed(text(c))?.sentTo) {
+              final people? => samePeople(people.ar, q.subject!.ar),
+              null => false,
+            };
+            expect(
+              content.prophets.where(
+                (p) =>
+                    p.sentTo != null && samePeople(p.sentTo!.ar, q.subject!.ar),
+              ),
+              hasLength(1),
+              reason: '$where: more than one prophet was sent to them',
+            );
+          case QuizKind.earliestStoryStep:
+            final visual =
+                content.visuals[q.provenance!.field.split(':').last]!;
+            final steps = (visual.data as SequenceData).steps;
+            final indices = [
+              for (final c in q.choices)
+                steps.indexWhere((s) => s.title.ar == text(c)),
+            ];
+            expect(indices, isNot(contains(-1)), reason: where);
+            for (final i in indices) {
+              expect(steps[i].orderUncertain, isFalse, reason: where);
+            }
+            final first = indices.reduce(min);
+            right = (c) => text(c) == steps[first].title.ar;
         }
         expect(rightCount(q, right), 1, reason: where);
         expect(right(q.answer), isTrue, reason: where);
@@ -241,6 +288,7 @@ void main() {
           QuizSourceType.story => content.stories.map((s) => s.id),
           QuizSourceType.event => content.events.map((e) => e.id),
           QuizSourceType.seerahChapter => content.chapters.map((c) => c.id),
+          QuizSourceType.prophet => content.prophets.map((p) => p.id),
         };
         expect(sourceIds, contains(origin.recordId), reason: q.key);
         expect(q.explanation?.ar, isNotEmpty, reason: q.key);
@@ -261,5 +309,32 @@ void main() {
       }
     }
     expect(facts.length, greaterThan(100));
+  });
+
+  test('the prophets mode asks about every prophet with an epithet or a '
+      'people, and saved story-order questions come back the same', () {
+    final generator = QuizGenerator(content, random: Random(3));
+    expect(content.prophets, hasLength(24));
+    final asked = {
+      for (final kind in QuizKind.values)
+        if (kind.mode == QuizMode.prophets)
+          for (final q in generator.questionsOf(kind)) q.provenance!.recordId,
+    };
+    for (final p in content.prophets) {
+      if (p.epithet != null || p.sentTo != null) {
+        expect(asked, contains(p.id), reason: p.id);
+      }
+    }
+    final round = generator.round(QuizMode.prophets);
+    expect(round, isNotEmpty);
+    expect(round.every((q) => q.kind.mode == QuizMode.prophets), isTrue);
+    for (final q in generator.questionsOf(QuizKind.earliestStoryStep)) {
+      final again = QuizGenerator(
+        content,
+        random: Random(99),
+      ).questionByKey(q.key);
+      expect(again?.answer, q.answer, reason: q.key);
+      expect(again?.choices.toSet(), q.choices.toSet(), reason: q.key);
+    }
   });
 }

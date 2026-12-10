@@ -6,14 +6,24 @@
 abstract final class AppRoutes {
   // Tab roots.
   static const home = '/home';
+  static const prophets = '/prophets';
   static const seerah = '/seerah';
   static const companions = '/companions';
   static const explore = '/explore';
-  static const saved = '/saved';
 
-  /// Finished reading, under Saved.
-  static const readingHistory = '$saved/history';
+  /// «مكتبتي» was a tab until 2.5; its old paths redirect to [library]
+  /// and [settingsHistory].
+  static const saved = '/saved';
   static const settings = '/settings';
+
+  /// «مكتبتي»: saved items, unfinished reading, journeys, review and
+  /// history, opened from Settings.
+  static const library = '$settings/library';
+
+  // The prophets (2.5).
+  static String prophet(String id) => '$prophets/${_id(id)}';
+  static String prophetSection(String prophetId, String sectionId) =>
+      '${prophet(prophetId)}/sections/${_id(sectionId)}';
 
   // Companions (M2–M3).
 
@@ -86,7 +96,7 @@ abstract final class AppRoutes {
   static String quizPlay(String mode) => '$quiz/${_id(mode)}';
   static const about = '$settings/about';
 
-  /// Reading history opened from Settings, so Back returns there.
+  /// Reading history, opened from Settings or «مكتبتي».
   static const settingsReminder = '$settings/reminder';
   static const settingsHistory = '$settings/history';
   static const sourcesDirectory = '$settings/sources';

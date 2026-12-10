@@ -35,6 +35,16 @@ abstract class SeerahFeatureDto with _$SeerahFeatureDto {
       _$SeerahFeatureDtoFromJson(json);
 }
 
+/// A chapter or a topic: where a seasonal card on Home takes its words.
+@freezed
+abstract class SeerahSeasonSourceDto with _$SeerahSeasonSourceDto {
+  const factory SeerahSeasonSourceDto({String? chapterId, String? topicId}) =
+      _SeerahSeasonSourceDto;
+
+  factory SeerahSeasonSourceDto.fromJson(Map<String, dynamic> json) =>
+      _$SeerahSeasonSourceDtoFromJson(json);
+}
+
 /// `content/seerah/seerah.json`: the Seerah section.
 @freezed
 abstract class SeerahDto with _$SeerahDto {
@@ -55,6 +65,8 @@ abstract class SeerahDto with _$SeerahDto {
     @Default(<String>[]) List<String> visualIds,
     SeerahFeatureDto? feature,
     String? mapVisualId,
+    @Default(<String, SeerahSeasonSourceDto>{})
+    Map<String, SeerahSeasonSourceDto> seasonSources,
   }) = _SeerahDto;
 
   factory SeerahDto.fromJson(Map<String, dynamic> json) =>

@@ -47,7 +47,13 @@ void main() {
   testApp('next pages through to start, which opens the app', (tester) async {
     final store = MemorySettingsStore();
     await open(tester, store: store);
-    for (final kicker in ['السيرة النبوية', 'الصحابة', 'رحلتك', 'المنهج']) {
+    for (final kicker in [
+      'قصص الأنبياء',
+      'السيرة النبوية',
+      'الصحابة',
+      'رحلتك',
+      'المنهج',
+    ]) {
       await tester.tap(find.text('التالي'));
       await tester.pumpAndSettle();
       expect(find.text(kicker), findsWidgets, reason: kicker);
@@ -64,7 +70,7 @@ void main() {
     tester,
   ) async {
     await open(tester);
-    for (var i = 0; i < 4; i++) {
+    for (var i = 0; i < 5; i++) {
       await tester.tap(find.text('التالي'));
       await tester.pumpAndSettle();
     }
@@ -85,12 +91,32 @@ void main() {
         unapprovedCount: 0,
       ),
     );
-    for (var i = 0; i < 4; i++) {
+    for (var i = 0; i < 5; i++) {
       await tester.tap(find.text('التالي'));
       await tester.pumpAndSettle();
     }
     expect(find.textContaining('روجع المحتوى تحريريًا'), findsOneWidget);
     expect(find.textContaining('في مراجعة أولية'), findsNothing);
+  });
+
+  testApp('after the upgrade from 2.4, only the prophets page, once', (
+    tester,
+  ) async {
+    final store = MemorySettingsStore();
+    await store.setString(
+      SettingsKeys.welcomeSeen,
+      WelcomeController.seenBeforeProphets,
+    );
+    await open(tester, store: store);
+    expect(find.text('جديد في صُحبة'), findsOneWidget);
+    expect(find.text('قصص الأنبياء'), findsOneWidget);
+    expect(find.textContaining('إلى الإعدادات'), findsOneWidget);
+    expect(find.text('التالي'), findsNothing);
+    expect(find.text('جولة تعريفية قصيرة'), findsNothing);
+    await tester.tap(find.text('ابدأ'));
+    await tester.pumpAndSettle();
+    expect(find.byType(HomePage), findsOneWidget);
+    expect(store.getString(SettingsKeys.welcomeSeen), WelcomeController.seen);
   });
 
   testApp('after the upgrade from 1.0, only what is new, once', (tester) async {
@@ -103,8 +129,10 @@ void main() {
     expect(find.byType(WelcomePage), findsOneWidget);
     expect(find.text('جديد في صُحبة'), findsOneWidget);
     expect(find.text('خطوة كل يوم'), findsOneWidget);
-    expect(find.text('التالي'), findsNothing);
     expect(find.text('مرحبًا بك'), findsNothing);
+    await tester.tap(find.text('التالي'));
+    await tester.pumpAndSettle();
+    expect(find.text('قصص الأنبياء'), findsOneWidget);
     await tester.tap(find.text('ابدأ'));
     await tester.pumpAndSettle();
     expect(find.byType(HomePage), findsOneWidget);
@@ -147,7 +175,7 @@ void main() {
     tester.platformDispatcher.textScaleFactorTestValue = 2;
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await open(tester);
-    for (var i = 0; i < 4; i++) {
+    for (var i = 0; i < 5; i++) {
       expect(tester.takeException(), isNull);
       await tester.tap(find.text('التالي'));
       await tester.pumpAndSettle();
@@ -171,6 +199,7 @@ void main() {
       final l10n = AppLocalizations.of(tester.element(find.byType(PageView)));
       return [
         l10n.welcome1Body,
+        l10n.welcomeProphetsBody,
         l10n.welcome2Body,
         l10n.welcome3Body,
         l10n.welcomeJourneysBody,
@@ -181,7 +210,7 @@ void main() {
     testApp('every page shows all its words without scrolling', (tester) async {
       await small(tester, 1);
       final view = tester.getRect(find.byType(PageView));
-      for (var i = 0; i < 5; i++) {
+      for (var i = 0; i < 6; i++) {
         final text = tester.getRect(find.text(body(tester, i)));
         expect(text.top, greaterThanOrEqualTo(view.top), reason: 'page $i');
         expect(text.bottom, lessThanOrEqualTo(view.bottom), reason: 'page $i');
@@ -204,7 +233,7 @@ void main() {
     ) async {
       await small(tester, 2);
       final view = tester.getRect(find.byType(PageView));
-      for (var i = 0; i < 5; i++) {
+      for (var i = 0; i < 6; i++) {
         expect(find.byType(SceneBackdrop), findsNothing, reason: 'page $i');
         final text = tester.getRect(find.text(body(tester, i)));
         expect(text.top, greaterThanOrEqualTo(view.top), reason: 'page $i');
@@ -258,7 +287,7 @@ void main() {
     final store = MemorySettingsStore();
     await store.setString(
       SettingsKeys.welcomeSeen,
-      WelcomeController.seenBeforeJourneys,
+      WelcomeController.seenBeforeProphets,
     );
     await open(tester, store: store);
     await expectLater(

@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "id": "yaqub",
+  "name": {
+    "ar": "يعقوب"
+  },
+  "summary": {
+    "ar": "ابن إسحاق بن إبراهيم، بُشّرت به جدته مع أبيه. أبو يوسف وإخوته، صبر على فقد يوسف ثم أخيه صبرًا جميلًا، وشكا بثّه وحزنه إلى الله، حتى ردّ الله عليه بصره وجمع شمله. وأوصى بنيه عند موته ألا يموتوا إلا وهم مسلمون."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "يعقوب عليه السلام ابن إسحاق بن إبراهيم، وأبو يوسف وإخوته."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 71
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3390"
+        }
+      ],
+      "sectionId": "yaqub.story"
+    },
+    {
+      "text": {
+        "ar": "ولما فقد ابنه يوسف قابل كذب بنيه بالصبر الجميل، واستعان بالله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 16,
+            "ayahTo": 18
+          }
+        }
+      ],
+      "sectionId": "yaqub.story"
+    },
+    {
+      "text": {
+        "ar": "ثم فقد ابنه الآخر بمصر، فبكى حتى ابيضّت عيناه، ولم يشكُ حزنه إلا إلى الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 83,
+            "ayahTo": 86
+          }
+        }
+      ],
+      "sectionId": "yaqub.story"
+    },
+    {
+      "text": {
+        "ar": "فلما جاءه قميص يوسف وأُلقي على وجهه عاد بصيرًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 96,
+            "ayahTo": 98
+          }
+        }
+      ],
+      "sectionId": "yaqub.story"
+    },
+    {
+      "text": {
+        "ar": "وأوصى بنيه عند موته بعبادة الله وحده، فعاهدوه على ذلك."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 132,
+            "ayahTo": 133
+          }
+        }
+      ],
+      "sectionId": "yaqub.story"
+    }
+  ],
+  "surahs": [
+    2,
+    6,
+    11,
+    12,
+    19,
+    21,
+    38
+  ],
+  "references": [
+    "quran",
+    "bukhari"
+  ],
+  "visualIds": [
+    "prophets-lineage"
+  ],
+  "sections": [
+    {
+      "id": "yaqub.story",
+      "title": {
+        "ar": "صبر جميل"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "يعقوب عليه السلام ابن إسحاق بن إبراهيم، بُشّرت به جدته مع أبيه، وسمّاه النبي ﷺ في نسب ابنه: «يوسف بن يعقوب بن إسحاق بن إبراهيم»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 71
+              }
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3390"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وهو إسرائيل الذي يُنسب إليه بنو إسرائيل، عند أهل العلم."
+          },
+          "reliability": "reported",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 93
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 58
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما قصّ عليه يوسف رؤياه قال: ﴿يا بنيّ لا تقصص رؤياك على إخوتك فيكيدوا لك كيدًا، إن الشيطان للإنسان عدو مبين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 4,
+                "ayahTo": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاءه بنوه عشاءً يبكون، وجاؤوا على قميص يوسف بدم كذب، فقال: ﴿بل سوّلت لكم أنفسكم أمرًا، فصبر جميل، والله المستعان على ما تصفون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 16,
+                "ayahTo": 18
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 12,
+            "ayahFrom": 18
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم فقد ابنه الآخر بمصر، فقال: ﴿فصبر جميل، عسى الله أن يأتيني بهم جميعًا﴾. وتولّى عنهم وقال: ﴿يا أسفى على يوسف، وابيضّت عيناه من الحزن فهو كظيم﴾. وقال: إنما أشكو ﴿بثّي وحزني إلى الله، وأعلم من الله ما لا تعلمون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 83,
+                "ayahTo": 86
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 12,
+            "ayahFrom": 86,
+            "ayahTo": 87
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما جاء البشير ألقى قميص يوسف ﴿على وجهه فارتدّ بصيرًا﴾، فقال: ﴿ألم أقل لكم إني أعلم من الله ما لا تعلمون﴾. فقال بنوه: ﴿يا أبانا استغفر لنا ذنوبنا﴾، فقال: ﴿سوف أستغفر لكم ربي﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 96,
+                "ayahTo": 98
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وحضره الموت فقال لبنيه: ﴿ما تعبدون من بعدي؟ قالوا: نعبد إلهك وإله آبائك﴾ إبراهيم ﴿وإسماعيل وإسحاق إلهًا واحدًا ونحن له مسلمون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 132,
+                "ayahTo": 133
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 2,
+            "ayahFrom": 133
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "الصبر الجميل صبر لا شكوى فيه إلى الناس؛ وقد شكا يعقوب حزنه إلى الله وحده، فلم ينقص ذلك من صبره."
+          },
+          "basedOn": [
+            "yaqub.story"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "كانت آخر وصية يعقوب لبنيه سؤالًا عن معبودهم من بعده؛ فأعظم ما يُطمأن عليه في الذرية التوحيد."
+          },
+          "basedOn": [
+            "yaqub.story"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

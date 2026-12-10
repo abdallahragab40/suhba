@@ -1,0 +1,8 @@
+# Narration script: the content's own words, marked for the voice. See tool/narration/render_narration.py.
+# The name and the summary are not read: the summary quotes the Qur'an, and the first line names him.
+name	-
+summary	-
+overview.0	شُعَيْبٌ عَلَيْهِ السَّلَامُ رَسُولُ اللهِ إِلَى مَدْيَن، دَعَاهُمْ إِلَى عِبَادَةِ اللهِ وَحْدَه.
+overview.1	وَنَهَاهُمْ عَنْ تَطْفِيفِ الكَيْلِ وَالمِيزَان، وَعَنْ بَخْسِ النَّاسِ حُقُوقَهُم، وَعَنْ تَهْدِيدِ المُؤْمِنِينَ وَصَدِّهِمْ عَنْ دِينِ الله.
+overview.2	فَتَوَعَّدَهُ كُبَرَاؤُهُمْ بِالرَّجْم، أَوْ بِالإِخْرَاجِ مِنْ قَرْيَتِهِمْ إِنْ لَمْ يَرْجِعْ إِلَى دِينِهِم.
+overview.3	فَأَخَذَتْهُمُ الرَّجْفَةُ فَهَلَكُوا، وَنَجَّى اللهُ شُعَيْبًا وَمَنْ آمَنَ مَعَه.

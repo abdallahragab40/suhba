@@ -3,6 +3,7 @@ import 'package:suhba/core/result/failure.dart';
 import 'package:suhba/core/result/result.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/domain/content_repository.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
 
@@ -20,6 +21,11 @@ sealed class ContentTarget with _$ContentTarget {
       ChapterTarget;
   const factory ContentTarget.seerahChapter(String id) = SeerahChapterTarget;
   const factory ContentTarget.seerahTopic(String id) = SeerahTopicTarget;
+  const factory ContentTarget.prophet(String id) = ProphetTarget;
+  const factory ContentTarget.prophetSection(
+    String prophetId,
+    String sectionId,
+  ) = ProphetSectionTarget;
 }
 
 /// The parent id stored with Seerah reading positions and saved items.
@@ -66,6 +72,17 @@ final class FoundSeerahChapter extends TargetLookup {
 final class FoundSeerahTopic extends TargetLookup {
   const FoundSeerahTopic(this.topic);
   final SeerahTopic topic;
+}
+
+final class FoundProphet extends TargetLookup {
+  const FoundProphet(this.prophet);
+  final ProphetSummary prophet;
+}
+
+final class FoundProphetSection extends TargetLookup {
+  const FoundProphetSection(this.prophet, this.section);
+  final Prophet prophet;
+  final ProphetSection section;
 }
 
 /// Resolves [target] against [content]. A target counts as missing only
@@ -116,5 +133,15 @@ Future<Result<TargetLookup>> lookUpTarget(
         await content.seerahTopic(id),
         FoundSeerahTopic.new,
       );
+    case ProphetTarget(:final id):
+      return missingIfNotFound(await content.prophetsIndex(), (index) {
+        final p = index.prophets.where((p) => p.id == id).firstOrNull;
+        return p == null ? const TargetMissing() : FoundProphet(p);
+      });
+    case ProphetSectionTarget(:final prophetId, :final sectionId):
+      return missingIfNotFound(await content.prophet(prophetId), (p) {
+        final s = p.sections.where((s) => s.id == sectionId).firstOrNull;
+        return s == null ? const TargetMissing() : FoundProphetSection(p, s);
+      });
   }
 }

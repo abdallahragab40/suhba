@@ -7,10 +7,12 @@ import 'package:suhba/shared/content/data/dto/catalog_dto.dart';
 import 'package:suhba/shared/content/data/dto/common_dto.dart';
 import 'package:suhba/shared/content/data/dto/companion_dto.dart';
 import 'package:suhba/shared/content/data/dto/glossary_dto.dart';
+import 'package:suhba/shared/content/data/dto/prophets_dto.dart';
 import 'package:suhba/shared/content/data/dto/quran_dto.dart';
 import 'package:suhba/shared/content/data/dto/seerah_dto.dart';
 import 'package:suhba/shared/content/data/dto/story_dto.dart';
 import 'package:suhba/shared/content/data/mappers/content_mappers.dart';
+import 'package:suhba/shared/content/data/mappers/prophets_mappers.dart';
 import 'package:suhba/shared/content/data/mappers/seerah_mappers.dart';
 import 'package:suhba/shared/content/domain/content_format.dart';
 import 'package:suhba/shared/content/domain/review.dart';
@@ -222,6 +224,48 @@ BuildResult buildContent(
             )
             .toJson(),
       );
+    }
+  }
+
+  // The prophets: the index (the section, then each prophet's summary in
+  // reading order) and one file per prophet. As with the Seerah, links to
+  // items left out of this channel are dropped.
+  final prophetsSection = tree.prophetsSection;
+  if (prophetsSection != null && include(prophetsSection)) {
+    Set<String> ids(List<Item<Object>> items) => {
+      for (final i in items.where(include)) i.id,
+    };
+    final prophetIds = ids(tree.prophets);
+    final placeIds = ids(tree.places);
+    final visualIds = ids(tree.visuals);
+    List<String> keep(List<String> list, Set<String> pool) =>
+        list.where(pool.contains).toList();
+    final s = prophetsSection.dto;
+    final prophets = [
+      for (final id in keep(s.prophetIds, prophetIds))
+        tree.prophetById[id]!.dto.copyWith(
+          schemaVersion: outputSchemaVersion,
+          review: shipped(tree.prophetById[id]!.dto.review),
+          placeIds: keep(tree.prophetById[id]!.dto.placeIds, placeIds),
+          visualIds: keep(tree.prophetById[id]!.dto.visualIds, visualIds),
+        ),
+    ];
+    if (prophets.isNotEmpty) {
+      outputs['prophets/index.json'] = encode(
+        ProphetsIndexDto(
+          schemaVersion: outputSchemaVersion,
+          collection: s.copyWith(
+            schemaVersion: outputSchemaVersion,
+            review: shipped(s.review),
+            prophetIds: [for (final p in prophets) p.id],
+            visualIds: keep(s.visualIds, visualIds),
+          ),
+          prophets: [for (final p in prophets) p.toSummary()],
+        ).toJson(),
+      );
+      for (final p in prophets) {
+        outputs['prophets/${p.id}.json'] = encode(p.toJson());
+      }
     }
   }
 

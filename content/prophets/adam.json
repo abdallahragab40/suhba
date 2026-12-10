@@ -1,0 +1,918 @@
+{
+  "schemaVersion": 1,
+  "id": "adam",
+  "name": {
+    "ar": "آدم"
+  },
+  "epithet": {
+    "ar": "أبو البشر"
+  },
+  "summary": {
+    "ar": "أبو البشر، خلقه الله بيده من تراب، ونفخ فيه من روحه، وأسجد له ملائكته، وعلّمه الأسماء كلها. أسكنه الجنة ونهاه عن شجرة واحدة، فلما أكل منها تاب فتاب الله عليه، وأهبطه إلى الأرض ووعد ذريته الهدى."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "خلق الله آدمَ عليه السلام، أبا البشر، من تراب، ونفخ فيه من روحه، وجعله خليفة في الأرض."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 30
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 59
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 71
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 15,
+            "ayahFrom": 26
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 15,
+            "ayahFrom": 29
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 72
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3326"
+        },
+        {
+          "sourceId": "muslim",
+          "locatorStatus": "complete",
+          "hadithNumber": "2841"
+        }
+      ],
+      "sectionId": "adam.creation"
+    },
+    {
+      "text": {
+        "ar": "وعلّمه أسماء الأشياء كلها، فلما سُئلت الملائكة عنها أقرّت بأنها لا تعلم إلا ما علّمها ربها."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 31,
+            "ayahTo": 33
+          }
+        }
+      ],
+      "sectionId": "adam.creation"
+    },
+    {
+      "text": {
+        "ar": "وأمر الله الملائكة بالسجود له فسجدوا، وامتنع إبليس كِبرًا وزعم أنه خير منه، فطرده الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 34
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 15,
+            "ayahFrom": 30,
+            "ayahTo": 31
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 73,
+            "ayahTo": 74
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 75,
+            "ayahTo": 76
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 12,
+            "ayahTo": 13
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 18
+          }
+        }
+      ],
+      "sectionId": "adam.garden"
+    },
+    {
+      "text": {
+        "ar": "وأسكنه الجنة مع زوجه، وأباح لهما ثمارها إلا شجرة واحدة، فأغواهما الشيطان حتى أكلا منها."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 35
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 117,
+            "ayahTo": 119
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 1
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 20,
+            "ayahTo": 22
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 120,
+            "ayahTo": 121
+          }
+        }
+      ],
+      "sectionId": "adam.garden"
+    },
+    {
+      "text": {
+        "ar": "فاعترفا بذنبهما وسألا ربهما المغفرة، فتاب الله على آدم واجتباه، وأهبطه إلى الأرض هو وذريته."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 22,
+            "ayahTo": 23
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 37
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 122
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 38
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 24,
+            "ayahTo": 25
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 123
+          }
+        }
+      ],
+      "sectionId": "adam.repentance"
+    }
+  ],
+  "surahs": [
+    2,
+    3,
+    5,
+    7,
+    15,
+    17,
+    18,
+    20,
+    38
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim",
+    "tirmidhi",
+    "abu-dawud"
+  ],
+  "visualIds": [
+    "adam-story"
+  ],
+  "sections": [
+    {
+      "id": "adam.creation",
+      "title": {
+        "ar": "الخليفة في الأرض"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "أخبر الله ملائكته أنه ﴿جاعل في الأرض خليفة﴾، فسألوا: ﴿أتجعل فيها من يفسد فيها ويسفك الدماء، ونحن نسبّح بحمدك ونقدّس لك﴾؟ فقال: ﴿إني أعلم ما لا تعلمون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 30
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 2,
+            "ayahFrom": 30
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وخلق الله آدم عليه السلام ﴿من تراب، ثم قال له: كن فيكون﴾؛ وذكر في مواضع أخرى أنه خلقه من طين، ومن ﴿صلصال من حمأ مسنون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 59
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 71
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 15,
+                "ayahFrom": 26
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «إن الله خلق آدم من قبضة قبضها من جميع الأرض، فجاء بنو آدم على قدر الأرض: جاء منهم الأحمر والأبيض والأسود وبين ذلك، والسهل والحزن، والخبيث والطيب»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "2955"
+            },
+            {
+              "sourceId": "abu-dawud",
+              "locatorStatus": "complete",
+              "hadithNumber": "4693"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما سوّاه نفخ فيه من روحه. وأخبر النبي ﷺ أن الله خلق آدم وطوله ستون ذراعًا، وأن الخلق لم يزل ينقص بعده."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 15,
+                "ayahFrom": 29
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 72
+              }
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3326"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2841"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم قال له: «اذهب فسلّم على أولئك من الملائكة، فاستمع ما يحيّونك، فإنها تحيتك وتحية ذريتك». فقال: السلام عليكم. فقالوا: السلام عليك ورحمة الله، فزادوه: ورحمة الله."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3326"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2841"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "ar": "تعليم الأسماء"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وعلّم الله آدم الأسماء كلها، ثم عرض المسمّيات على الملائكة فقال: ﴿أنبئوني بأسماء هؤلاء إن كنتم صادقين﴾. فقالوا: ﴿سبحانك لا علم لنا إلا ما علّمتنا﴾. فقال: ﴿يا آدم أنبئهم بأسمائهم؛ فلما أنبأهم﴾ ظهر لهم من علم الله ما لم يكونوا يعلمون."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 31,
+                "ayahTo": 33
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 2,
+            "ayahFrom": 31,
+            "ayahTo": 33
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "بالعلم ظهر فضل آدم عليه السلام؛ والملائكة لما سُئلوا عمّا لا يعلمون ردّوا العلم إلى الله، وهذا أدب كل متعلّم."
+          },
+          "basedOn": [
+            "adam.creation"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "السلام تحية آدم وتحية ذريته من بعده؛ فمن ألقاه على أخيه أحيا سنة أبيه الأول."
+          },
+          "basedOn": [
+            "adam.creation"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "الناس جميعًا من أب واحد، واختلاف ألوانهم وطباعهم على قدر الأرض التي خُلقوا منها، لا فضل فيه لأحد على أحد."
+          },
+          "basedOn": [
+            "adam.creation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adam.garden",
+      "title": {
+        "ar": "السجود والجنة"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأمر الله الملائكة أن يسجدوا لآدم، فسجدوا كلهم أجمعون ﴿إلا إبليس، أبى واستكبر وكان من الكافرين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 34
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 15,
+                "ayahFrom": 30,
+                "ayahTo": 31
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 73,
+                "ayahTo": 74
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فسأله ربه: ﴿ما منعك أن تسجد لما خلقت بيديّ﴾؟ فقال: ﴿أنا خير منه، خلقتني من نار وخلقته من طين﴾. فأخرجه الله ﴿منها مذءومًا مدحورًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 75,
+                "ayahTo": 76
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 12,
+                "ayahTo": 13
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 18
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فسأل الإنظار ﴿إلى يوم يُبعثون﴾ فأُنظر، وتوعّد أن يقعد لبني آدم على صراط الله المستقيم، وأن يأتيهم من كل جهة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 14,
+                "ayahTo": 17
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 7,
+            "ayahFrom": 16,
+            "ayahTo": 17
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأسكن الله آدم وزوجه الجنة، يأكلان ﴿منها رغدًا حيث﴾ شاءا، ونهاهما عن شجرة واحدة، وحذّرهما: ﴿إن هذا عدو لك ولزوجك، فلا يُخرجنّكما من الجنة فتشقى﴾. وقد خلق الله زوجه منه، كما خلق الناس جميعًا من نفس واحدة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 35
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 117,
+                "ayahTo": 119
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فوسوس لهما الشيطان﴾، وقال: ما نهاكما ﴿ربكما عن هذه الشجرة إلا أن تكونا ملكين أو تكونا من الخالدين﴾، وأقسم لهما إنه لهما من الناصحين، فدلّاهما بغرور. ﴿فلما ذاقا الشجرة بدت لهما سوآتهما، وطفقا يخصفان عليهما من ورق الجنة﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 20,
+                "ayahTo": 22
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 120,
+                "ayahTo": 121
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "امتنع إبليس لأنه رأى أصله خيرًا من أصل آدم؛ والكبر يحجب صاحبه عن الحق ولو جاءه أمر الله صريحًا."
+          },
+          "basedOn": [
+            "adam.garden"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "جاء الشيطان آدم وزوجه في ثوب الناصح الأمين، وأقسم لهما؛ فليس كل من أقسم على النصح ناصحًا."
+          },
+          "basedOn": [
+            "adam.garden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adam.repentance",
+      "title": {
+        "ar": "التوبة والهبوط إلى الأرض"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فناداهما ربهما: ﴿ألم أنهكما عن تلكما الشجرة، وأقل لكما إن الشيطان لكما عدو مبين﴾؟ فلم يجادلا، بل قالا: ﴿ربنا ظلمنا أنفسنا، وإن لم تغفر لنا وترحمنا لنكوننّ من الخاسرين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 22,
+                "ayahTo": 23
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 7,
+            "ayahFrom": 23
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فتلقّى آدم من ربه كلمات فتاب عليه، إنه هو التواب الرحيم﴾؛ ﴿ثم اجتباه ربه فتاب عليه وهدى﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 37
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 122
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأهبطهم الله إلى الأرض: فيها يحيون، وفيها يموتون، ومنها يُخرجون؛ ووعدهم: ﴿فإما يأتينّكم مني هدى فمن تبع هداي فلا خوف عليهم ولا هم يحزنون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 38
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 24,
+                "ayahTo": 25
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 123
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأخبر النبي ﷺ أن خير يوم طلعت عليه الشمس يوم الجمعة: فيه خُلق آدم، وفيه أُدخل الجنة، وفيه أُخرج منها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "854"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "ar": "ابنا آدم"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقصّ الله ﴿نبأ ابنَي آدم بالحق﴾: ﴿قرّبا قربانًا فتُقبّل من أحدهما ولم يُتقبّل من الآخر﴾، فحسد أخاه وقتله، ثم ﴿بعث الله غرابًا يبحث في الأرض ليريه كيف يواري﴾ جسد أخيه، ﴿فأصبح من النادمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 5,
+                "ayahFrom": 27,
+                "ayahTo": 31
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «لا تُقتل نفس ظلمًا إلا كان على ابن آدم الأول كِفلٌ من دمها، لأنه أول من سنّ القتل»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3335"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "1677"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": {
+            "ar": "آدم في أخبار النبي ﷺ"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأخبر النبي ﷺ أن آدم وموسى عليهما السلام تحاجّا، فقال موسى: أنت آدم الذي أخرجتك خطيئتك من الجنة؟ فقال آدم: أنت موسى الذي اصطفاك الله برسالاته وبكلامه، ثم تلومني على أمر قُدّر عليّ قبل أن أُخلق؟ قال النبي ﷺ: «فحجّ آدمُ موسى»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3409"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2652"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما عُرج بالنبي ﷺ إلى السماء الدنيا لقي آدم، فسلّم عليه، فقال: «مرحبًا بك من ابن ونبي»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3207"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "162"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويوم القيامة يأتي الناس آدم يقولون: «يا آدم، أنت أبو البشر، خلقك الله بيده، ونفخ فيك من روحه، وأمر الملائكة فسجدوا لك»، ويسألونه الشفاعة، فيذكر الشجرة التي نُهي عنها، ويحيلهم إلى نوح عليه السلام."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3340"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "194"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "لم يبرّر آدم وزوجه ما فعلا ولم يلقيا اللوم على غيرهما، بل اعترفا وسألا المغفرة؛ فكانت كلماتهما دعاء كل تائب من بعدهما."
+          },
+          "basedOn": [
+            "adam.repentance"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أول ذنب في الأرض كان حسدًا انتهى إلى قتل؛ ومن سنّ سنة سيئة كان عليه مثل وزر من عمل بها."
+          },
+          "basedOn": [
+            "adam.repentance"
+          ]
+        },
+        {
+          "type": "infographic",
+          "visualId": "adam-story",
+          "caption": {
+            "ar": "قصة آدم عليه السلام كما ذكرها القرآن."
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

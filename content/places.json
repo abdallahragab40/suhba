@@ -974,6 +974,253 @@
       "companionIds": [
         "khadijah"
       ]
+    },
+    {
+      "id": "al-judi",
+      "name": {
+        "ar": "الجودي"
+      },
+      "kind": "mountain",
+      "location": {
+        "lat": 37.37,
+        "lon": 42.35,
+        "precision": "uncertain"
+      },
+      "summary": {
+        "ar": "الجبل الذي استوت عليه سفينة نوح عليه السلام بعد الطوفان."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 44
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "contemporaryNote": {
+        "ar": "يُنسب اليوم إلى جبل في جنوب شرق تركيا قرب الحدود العراقية، ولا يُقطع بأنه الموضع نفسه."
+      }
+    },
+    {
+      "id": "al-ahqaf",
+      "name": {
+        "ar": "الأحقاف"
+      },
+      "kind": "region",
+      "location": {
+        "lat": 17.5,
+        "lon": 49.0,
+        "precision": "uncertain"
+      },
+      "summary": {
+        "ar": "ديار عاد قوم هود عليه السلام، وقد سمّاها القرآن باسمها."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 46,
+            "ayahFrom": 21
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "contemporaryNote": {
+        "ar": "تُذكر في جنوب جزيرة العرب بين اليمن وعُمان، ولا يُعرف موضعها بدقة."
+      }
+    },
+    {
+      "id": "al-hijr",
+      "name": {
+        "ar": "الحِجر"
+      },
+      "kind": "region",
+      "location": {
+        "lat": 26.79,
+        "lon": 37.95,
+        "precision": "identified"
+      },
+      "summary": {
+        "ar": "ديار ثمود قوم صالح عليه السلام، مرّ بها النبي ﷺ في طريقه إلى تبوك، ونهى أصحابه أن يدخلوا مساكنهم إلا باكين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 15,
+            "ayahFrom": 80
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3379"
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3380"
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "modernName": {
+        "ar": "مدائن صالح في محافظة العُلا"
+      },
+      "contemporaryNote": {
+        "ar": "المدافن المنحوتة القائمة اليوم في الموقع من آثار الأنباط الذين سكنوه بعد ثمود بقرون."
+      }
+    },
+    {
+      "id": "madyan",
+      "name": {
+        "ar": "مَدين"
+      },
+      "kind": "region",
+      "location": {
+        "lat": 28.48,
+        "lon": 34.95,
+        "precision": "approximate"
+      },
+      "summary": {
+        "ar": "قوم شعيب عليه السلام، وإليها توجّه موسى عليه السلام لما خرج من مصر."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 85
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 22
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "contemporaryNote": {
+        "ar": "تُنسب اليوم إلى منطقة البدع في شمال غرب المملكة العربية السعودية."
+      }
+    },
+    {
+      "id": "misr",
+      "name": {
+        "ar": "مصر"
+      },
+      "kind": "region",
+      "location": {
+        "lat": 30.05,
+        "lon": 31.23,
+        "precision": "approximate"
+      },
+      "summary": {
+        "ar": "الأرض التي مكّن الله فيها ليوسف عليه السلام، وأرض موسى وهارون مع فرعون."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 21
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 10,
+            "ayahFrom": 87
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      }
+    },
+    {
+      "id": "tur-sina",
+      "name": {
+        "ar": "طور سيناء"
+      },
+      "kind": "mountain",
+      "location": {
+        "lat": 28.54,
+        "lon": 33.97,
+        "precision": "uncertain"
+      },
+      "summary": {
+        "ar": "الجبل الذي نودي موسى عليه السلام من جانبه، وأقسم الله به في كتابه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 29,
+            "ayahTo": 30
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 95,
+            "ayahFrom": 2
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 23,
+            "ayahFrom": 20
+          }
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "contemporaryNote": {
+        "ar": "يُنسب في سيناء إلى جبل يُعرف اليوم بجبل موسى، ولا يُقطع بأنه الموضع نفسه."
+      }
     }
   ]
 }

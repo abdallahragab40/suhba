@@ -8,10 +8,12 @@ import 'package:suhba/shared/content/data/dto/atlas_dto.dart';
 import 'package:suhba/shared/content/data/dto/catalog_dto.dart';
 import 'package:suhba/shared/content/data/dto/companion_dto.dart';
 import 'package:suhba/shared/content/data/dto/glossary_dto.dart';
+import 'package:suhba/shared/content/data/dto/prophets_dto.dart';
 import 'package:suhba/shared/content/data/dto/quran_dto.dart';
 import 'package:suhba/shared/content/data/dto/seerah_dto.dart';
 import 'package:suhba/shared/content/data/dto/story_dto.dart';
 import 'package:suhba/shared/content/data/mappers/content_mappers.dart';
+import 'package:suhba/shared/content/data/mappers/prophets_mappers.dart';
 import 'package:suhba/shared/content/data/mappers/seerah_mappers.dart';
 import 'package:suhba/shared/content/domain/atlas.dart';
 import 'package:suhba/shared/content/domain/catalog.dart';
@@ -20,6 +22,7 @@ import 'package:suhba/shared/content/domain/content_format.dart';
 import 'package:suhba/shared/content/domain/content_manifest.dart';
 import 'package:suhba/shared/content/domain/content_repository.dart';
 import 'package:suhba/shared/content/domain/glossary.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/quran_verses.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
@@ -145,6 +148,33 @@ class AssetContentRepository implements ContentRepository {
     (index) => index.topics.map((t) => t.id),
     (json, number) => SeerahTopicDto.fromJson(json).toDomain(number: number),
   );
+
+  @override
+  Future<Result<ProphetsIndex>> prophetsIndex() => _load(
+    'prophets/index.json',
+    (json) => ProphetsIndexDto.fromJson(json).toDomain(),
+  );
+
+  /// A prophet, numbered by his place in the section's reading order. One
+  /// that is not in the index is not part of the section: not found.
+  @override
+  Future<Result<Prophet>> prophet(String id) async {
+    final index = await prophetsIndex();
+    switch (index) {
+      case Err(:final failure):
+        return Err(failure);
+      case Ok(:final value):
+        final position = value.prophets.indexWhere((p) => p.id == id);
+        if (position < 0) {
+          return Err(NotFoundFailure('"$id" is not in the prophets index'));
+        }
+        return _byId(
+          id,
+          'prophets/$id.json',
+          (json) => ProphetDto.fromJson(json).toDomain(number: position + 1),
+        );
+    }
+  }
 
   @override
   Future<Result<Map<String, HistoricalPlace>>> places() => _load(

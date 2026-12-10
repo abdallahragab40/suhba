@@ -41,6 +41,7 @@ Scene _kin(String short, String forefather) =>
 final films = <String, Film>{
   ..._seerah,
   ..._app,
+  ..._prophets,
   'companions/abu-bakr': _summary('أبو بكر الصدّيق', [
     _kin('أبو بكر', 'مُرّة بن كعب'),
     makkah,

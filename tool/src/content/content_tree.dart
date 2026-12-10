@@ -7,6 +7,7 @@ import 'package:suhba/shared/content/data/dto/catalog_dto.dart';
 import 'package:suhba/shared/content/data/dto/common_dto.dart';
 import 'package:suhba/shared/content/data/dto/companion_dto.dart';
 import 'package:suhba/shared/content/data/dto/glossary_dto.dart';
+import 'package:suhba/shared/content/data/dto/prophets_dto.dart';
 import 'package:suhba/shared/content/data/dto/seerah_dto.dart';
 import 'package:suhba/shared/content/data/dto/story_dto.dart';
 import 'package:suhba/shared/content/domain/review.dart';
@@ -68,6 +69,11 @@ class ContentTree {
   final seerahChapters = <Item<SeerahChapterDto>>[];
   final seerahTopics = <Item<SeerahTopicDto>>[];
   final visuals = <Item<VisualDto>>[];
+  final prophets = <Item<ProphetDto>>[];
+
+  /// «قصص الأنبياء» (`prophets/prophets.json`), when present. Its id is
+  /// always [prophetsId].
+  Item<ProphetsDto>? prophetsSection;
 
   /// The Seerah section (`seerah/seerah.json`), when present. Its id is
   /// always [seerahId].
@@ -78,6 +84,7 @@ class ContentTree {
   EditionDto? edition;
 
   static const seerahId = 'seerah';
+  static const prophetsId = 'prophets';
 
   /// Approval records by item key (`kind.id`).
   final approvals = <String, ApprovalRecord>{};
@@ -100,6 +107,8 @@ class ContentTree {
     ...seerahChapters,
     ...seerahTopics,
     ...visuals,
+    ?prophetsSection,
+    ...prophets,
   ];
 
   Map<String, Item<T>> _byId<T>(List<Item<T>> items) => {
@@ -117,6 +126,7 @@ class ContentTree {
   late final seerahChapterById = _byId(seerahChapters);
   late final seerahTopicById = _byId(seerahTopics);
   late final visualById = _byId(visuals);
+  late final prophetById = _byId(prophets);
 }
 
 /// Reads [files] into a [ContentTree], reporting JSON and schema problems
@@ -308,6 +318,32 @@ ContentTree parseContent(
             review: dto.review,
           );
         }
+      case 'prophets/prophets.json':
+        final json = load(file, 'prophetsFile', kind: ContentKind.prophets);
+        final dto = json == null
+            ? null
+            : parse(file, () => ProphetsDto.fromJson(json));
+        if (dto != null) {
+          tree.prophetsSection = Item(
+            kind: ContentKind.prophets,
+            id: ContentTree.prophetsId,
+            file: file,
+            path: '',
+            raw: json!,
+            dto: dto,
+            review: dto.review,
+          );
+        }
+      case _ when file.startsWith('prophets/'):
+        _file(
+          tree.prophets,
+          load(file, 'prophetFile', kind: ContentKind.prophet),
+          (json) => parse(file, () => ProphetDto.fromJson(json)),
+          kind: ContentKind.prophet,
+          file: file,
+          idOf: (d) => d.id,
+          reviewOf: (d) => d.review,
+        );
       case _ when file.startsWith('seerah/chapters/'):
         _file(
           tree.seerahChapters,

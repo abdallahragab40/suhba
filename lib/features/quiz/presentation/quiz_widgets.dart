@@ -33,6 +33,11 @@ String quizPrompt(AppLocalizations l10n, QuizQuestion q) {
     QuizKind.eventPlace => l10n.quizQEventPlace(s),
     QuizKind.eventAtPlace => l10n.quizQEventAtPlace(s),
     QuizKind.earliestChapter => l10n.quizQEarliestChapter,
+    QuizKind.prophetByEpithet => l10n.quizQProphetByEpithet(s),
+    QuizKind.epithetOfProphet => l10n.quizQEpithetOfProphet(s),
+    QuizKind.peopleOfProphet => l10n.quizQPeopleOfProphet(s),
+    QuizKind.prophetOfPeople => l10n.quizQProphetOfPeople(s),
+    QuizKind.earliestStoryStep => l10n.quizQEarliestStoryStep(s),
   };
 }
 

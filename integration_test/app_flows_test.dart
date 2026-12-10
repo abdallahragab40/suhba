@@ -80,6 +80,14 @@ void main() {
     await tester.pumpAndSettle();
   }
 
+  /// «مكتبتي», in Settings since 2.5.
+  Future<void> library(WidgetTester tester) async {
+    await tester.tap(find.byTooltip('الإعدادات'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('مكتبتي'));
+    await tester.pumpAndSettle();
+  }
+
   Future<void> wait(WidgetTester tester, Duration duration) async {
     await Future<void>.delayed(duration);
     await tester.pumpAndSettle();
@@ -129,7 +137,7 @@ void main() {
     await close(tester, app);
     app = await launch(tester);
 
-    await tab(tester, 'مكتبتي');
+    await library(tester);
     expect(find.text('أبو بكر الصديق رضي الله عنه'), findsOneWidget);
     expect(find.text('تابع القراءة'), findsOneWidget);
     expect(find.text('فضائله'), findsOneWidget);
@@ -226,7 +234,7 @@ void main() {
     // The reader covers the destination bar: go back to reach it.
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
-    await tab(tester, 'مكتبتي');
+    await library(tester);
     expect(find.text('من فصول السيرة'), findsOneWidget);
     await close(tester, app);
   });

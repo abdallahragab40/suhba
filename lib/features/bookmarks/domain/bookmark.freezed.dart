@@ -14,7 +14,8 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$Bookmark {
 
- BookmarkTarget get target; String get targetId; DateTime get createdAt;/// The companion of a section, or the story of a chapter.
+ BookmarkTarget get target; String get targetId; DateTime get createdAt;/// The companion of a section, the story of a chapter, or the prophet
+/// of a prophet's passage.
  String? get parentId;
 /// Create a copy of Bookmark
 /// with the given fields replaced by the non-null parameter values.
@@ -216,7 +217,8 @@ class _Bookmark extends Bookmark {
 @override final  BookmarkTarget target;
 @override final  String targetId;
 @override final  DateTime createdAt;
-/// The companion of a section, or the story of a chapter.
+/// The companion of a section, the story of a chapter, or the prophet
+/// of a prophet's passage.
 @override final  String? parentId;
 
 /// Create a copy of Bookmark

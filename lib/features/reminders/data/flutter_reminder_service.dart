@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_timezone/flutter_timezone.dart';
+import 'package:suhba/features/ramadan/domain/ramadan_season.dart';
 import 'package:suhba/features/reminders/domain/reading_reminder.dart';
 import 'package:suhba/features/reminders/domain/reminder_time.dart';
 import 'package:timezone/data/latest.dart' as tz_data;
@@ -28,10 +29,20 @@ class FlutterReminderService implements ReminderService {
   static const notificationId = 7201;
   static const channelId = 'daily_reading_v1';
   static const payload = 'reading-reminder';
+
+  /// Ramadan and Eid: one notification of each kind, each with its own ID.
+  static const seasonIds = {
+    SeasonNoticeKind.ramadan: 7211,
+    SeasonNoticeKind.lastTen: 7212,
+    SeasonNoticeKind.eid: 7213,
+  };
+  static const seasonChannelId = 'seasons_v1';
+  static const seasonPayload = 'season';
   final FlutterLocalNotificationsPlugin _plugin;
   final DateTime Function() _clock;
   final Future<String> Function() _timezone;
   void Function()? _onTap;
+  void Function()? _onSeasonTap;
   bool _initialized = false;
   bool _zonesReady = false;
 
@@ -49,8 +60,12 @@ class FlutterReminderService implements ReminderService {
       >();
 
   @override
-  Future<void> initialize(void Function() onTap) async {
+  Future<void> initialize(
+    void Function() onTap, {
+    void Function()? onSeasonTap,
+  }) async {
     _onTap = onTap;
+    _onSeasonTap = onSeasonTap;
     if (!supported || _initialized) return;
     final initialized = await _plugin.initialize(
       settings: const InitializationSettings(
@@ -63,6 +78,7 @@ class FlutterReminderService implements ReminderService {
       ),
       onDidReceiveNotificationResponse: (response) {
         if (response.payload == payload) _onTap?.call();
+        if (response.payload == seasonPayload) _onSeasonTap?.call();
       },
     );
     // On iOS the answer is whether permission was asked for and given here,
@@ -72,9 +88,13 @@ class FlutterReminderService implements ReminderService {
     }
     _initialized = true;
     final launch = await _plugin.getNotificationAppLaunchDetails();
-    if ((launch?.didNotificationLaunchApp ?? false) &&
-        launch?.notificationResponse?.payload == payload) {
-      _onTap?.call();
+    if (launch?.didNotificationLaunchApp ?? false) {
+      switch (launch?.notificationResponse?.payload) {
+        case payload:
+          _onTap?.call();
+        case seasonPayload:
+          _onSeasonTap?.call();
+      }
     }
   }
 
@@ -117,11 +137,7 @@ class FlutterReminderService implements ReminderService {
     if (!supported || !_initialized) {
       throw StateError('Notifications are unavailable');
     }
-    if (!_zonesReady) {
-      tz_data.initializeTimeZones();
-      _zonesReady = true;
-    }
-    final location = tz.getLocation(await _timezone());
+    final location = await _location();
     await _plugin.zonedSchedule(
       id: notificationId,
       scheduledDate: nextReminderTime(
@@ -148,13 +164,80 @@ class FlutterReminderService implements ReminderService {
     );
   }
 
+  Future<tz.Location> _location() async {
+    if (!_zonesReady) {
+      tz_data.initializeTimeZones();
+      _zonesReady = true;
+    }
+    return tz.getLocation(await _timezone());
+  }
+
   @override
   Future<void> cancel() async {
     if (supported && _initialized) await _plugin.cancel(id: notificationId);
   }
 
+  /// Once a year each: no repetition, so every start of the app (and a
+  /// change of setting) schedules the next ones again.
+  @override
+  Future<void> scheduleSeasons(
+    List<SeasonNotice> notices,
+    SeasonCopy copy,
+  ) async {
+    if (!supported || !_initialized) {
+      throw StateError('Notifications are unavailable');
+    }
+    final location = await _location();
+    final now = tz.TZDateTime.from(_clock(), location);
+    final wanted = {for (final n in notices) n.kind: n};
+    for (final kind in SeasonNoticeKind.values) {
+      final id = seasonIds[kind]!;
+      final notice = wanted[kind];
+      final at = notice == null
+          ? null
+          : tz.TZDateTime(
+              location,
+              notice.at.year,
+              notice.at.month,
+              notice.at.day,
+              notice.at.hour,
+            );
+      if (at == null || !at.isAfter(now)) {
+        await _plugin.cancel(id: id);
+        continue;
+      }
+      await _plugin.zonedSchedule(
+        id: id,
+        scheduledDate: at,
+        title: copy.titles[kind],
+        body: copy.bodies[kind],
+        payload: seasonPayload,
+        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+        notificationDetails: NotificationDetails(
+          android: AndroidNotificationDetails(
+            seasonChannelId,
+            copy.channel,
+            channelDescription: copy.channelDescription,
+            icon: 'ic_stat_suhba',
+            enableVibration: false,
+            category: AndroidNotificationCategory.event,
+          ),
+        ),
+      );
+    }
+  }
+
+  @override
+  Future<void> cancelSeasons() async {
+    if (!supported || !_initialized) return;
+    for (final id in seasonIds.values) {
+      await _plugin.cancel(id: id);
+    }
+  }
+
   @override
   void dispose() {
     _onTap = null;
+    _onSeasonTap = null;
   }
 }

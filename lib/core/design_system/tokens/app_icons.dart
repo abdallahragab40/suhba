@@ -11,6 +11,11 @@ abstract final class AppIcons {
   static const companions = Icons.list_alt_outlined;
   static const companionsSelected = Icons.list_alt;
 
+  /// The prophets, peace be upon them, are never depicted either: a scroll
+  /// and pen, for the stories told of them.
+  static const prophets = Icons.history_edu_outlined;
+  static const prophetsSelected = Icons.history_edu;
+
   /// "Companion not found" and similar empty states.
   static const companionMissing = Icons.manage_search_outlined;
 }

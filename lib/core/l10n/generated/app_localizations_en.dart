@@ -1717,7 +1717,24 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get welcome1Body =>
-      'The life of the Prophet ﷺ and the lives and stories of his Companions, told in order of time, every report attributed to its sources.';
+      'The stories of the prophets, the life of the Prophet ﷺ and the lives and stories of his Companions, told in order of time, every report attributed to its sources.';
+
+  @override
+  String get welcomeProphetsKicker => 'Stories of the Prophets';
+
+  @override
+  String get welcomeProphetsTitle => 'From Adam to Jesus';
+
+  @override
+  String get welcomeProphetsBody =>
+      'The stories of the prophets, peace be upon them, as the Qur\'an and authentic hadith tell them, with illustrations that bring them closer. The last of them, Muhammad ﷺ, has his Seerah on the next page.';
+
+  @override
+  String get welcomeProphetsNewTitle => 'Stories of the Prophets';
+
+  @override
+  String get welcomeProphetsNewBody =>
+      'From Adam to Jesus, peace be upon them, as the Qur\'an and authentic hadith tell them, with illustrations and the journey “With the Prophets”. Find them in the Prophets tab; My Library has moved to Settings.';
 
   @override
   String get welcome2Kicker => 'The Seerah';
@@ -1771,13 +1788,14 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get quizSubtitle =>
-      'New questions every round, on the Companions and the Seerah, each answer pointing to its place.';
+      'New questions every round, on the Prophets, the Seerah and the Companions, each answer pointing to its place.';
 
   @override
   String get quizModeMixed => 'Mixed round';
 
   @override
-  String get quizModeMixedHint => 'The Companions and the Seerah together';
+  String get quizModeMixedHint =>
+      'The Prophets, the Seerah and the Companions together';
 
   @override
   String get quizModeCompanions => 'The Companions';
@@ -1790,6 +1808,41 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get quizModeSeerahHint => 'Events, their dates, places and order';
+
+  @override
+  String get quizModeProphets => 'Stories of the Prophets';
+
+  @override
+  String get quizModeProphetsHint =>
+      'Their epithets, their peoples and the order of their stories';
+
+  @override
+  String get quizAboutProphets => 'The Prophets';
+
+  @override
+  String quizQProphetByEpithet(String subject) {
+    return 'Who is “$subject”?';
+  }
+
+  @override
+  String quizQEpithetOfProphet(String subject) {
+    return 'What is $subject known as?';
+  }
+
+  @override
+  String quizQPeopleOfProphet(String subject) {
+    return 'To whom was $subject sent?';
+  }
+
+  @override
+  String quizQProphetOfPeople(String subject) {
+    return 'Who was sent to $subject?';
+  }
+
+  @override
+  String quizQEarliestStoryStep(String subject) {
+    return 'Which of these came first in the story of $subject?';
+  }
 
   @override
   String quizBest(String score, String total) {
@@ -1882,7 +1935,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get quizTileSubtitle =>
-      'New questions every round on the Companions and the Seerah';
+      'New questions every round on the Prophets, the Seerah and the Companions';
 
   @override
   String quizQKunyaMale(String subject) {
@@ -2614,6 +2667,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get filmClose => 'Leave full screen';
 
   @override
+  String get filmReplay => 'Watch again';
+
+  @override
   String get filmCaptions => 'Captions';
 
   @override
@@ -2642,4 +2698,260 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get overviewFilm =>
       'Suhba: the Seerah and the lives of the Companions in one app.\nRead the Seerah chapter by chapter, from Makkah to Madinah.\nMeet the Companions, men and women.\nRead, listen, or watch a short film.\nWith your family, stories to share.\nFree, without ads, and without the internet.\nWelcome to Suhba.';
+
+  @override
+  String get tabProphets => 'Prophets';
+
+  @override
+  String get prophetsSectionName => 'Stories of the Prophets';
+
+  @override
+  String get prophetsUnavailableTitle =>
+      'The prophets\' stories are being prepared';
+
+  @override
+  String get prophetsUnavailableMessage =>
+      'The stories of the prophets appear here once reviewed. Meanwhile, start with the Seerah.';
+
+  @override
+  String get prophetsChainKicker => 'From Adam to Muhammad ﷺ';
+
+  @override
+  String get prophetsChainTitle => 'The chain of prophets';
+
+  @override
+  String get prophetsChainNote =>
+      'In the order common in books of the prophets\' stories; where a place in it is not established, the chain\'s chart says so.';
+
+  @override
+  String get prophetsVisualsKicker => 'Visuals';
+
+  @override
+  String get prophetsVisualsTitle => 'In pictures';
+
+  @override
+  String get prophetsMethodTitle => 'How these stories were written';
+
+  @override
+  String prophetsCount(int count, String n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$n prophets in this edition',
+      one: 'One prophet in this edition',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get prophetsStart => 'Start the stories';
+
+  @override
+  String get homeProphetKicker => 'Prophet of the day';
+
+  @override
+  String get homeProphetTitle => 'From the stories of the Prophets';
+
+  @override
+  String get homeReadProphet => 'Read his story';
+
+  @override
+  String get homeAllProphets => 'All the prophets';
+
+  @override
+  String prophetPassages(int count, String n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$n passages',
+      one: 'One passage',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String prophetSentTo(String people) {
+    return 'Sent to $people';
+  }
+
+  @override
+  String prophetPassagesRead(String done, String total) {
+    return '$done of $total read';
+  }
+
+  @override
+  String get prophetsSealKicker => 'The seal of the prophets';
+
+  @override
+  String get prophetsSealTitle => 'Muhammad, the Messenger of Allah ﷺ';
+
+  @override
+  String get prophetsSealBody => 'His life ﷺ is in the Seerah section.';
+
+  @override
+  String get prophetNotFound => 'This prophet is not in this edition.';
+
+  @override
+  String prophetNumber(String n, String total) {
+    return '$n of $total';
+  }
+
+  @override
+  String get prophetSurahs => 'Surahs that tell his story';
+
+  @override
+  String surahName(String name) {
+    return 'Surat $name';
+  }
+
+  @override
+  String prophetContinue(String title) {
+    return 'Continue: $title';
+  }
+
+  @override
+  String get prophetStart => 'Start the story';
+
+  @override
+  String get prophetPassagesTitle => 'The story, passage by passage';
+
+  @override
+  String get prophetPrevious => 'Previous prophet';
+
+  @override
+  String get prophetNext => 'Next prophet';
+
+  @override
+  String get prophetSectionNotFound => 'This passage does not exist.';
+
+  @override
+  String prophetSectionOf(String name, String n, String total) {
+    return '$name, passage $n of $total';
+  }
+
+  @override
+  String get prophetPreviousPassage => 'Previous passage';
+
+  @override
+  String get prophetNextPassage => 'Next passage';
+
+  @override
+  String get savedProphets => 'Prophets';
+
+  @override
+  String get savedProphetSections => 'From the prophets\' stories';
+
+  @override
+  String get settingsLibrarySubtitle =>
+      'Saved items, continue reading, journeys, review and reading history';
+
+  @override
+  String get searchKindProphets => 'Prophets\' stories';
+
+  @override
+  String get ramadanApproachingTitle => 'Ramadan is near';
+
+  @override
+  String ramadanDaysToGo(int count, String days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$days days left',
+      one: 'One day left',
+    );
+    return '$_temp0 by the Umm al-Qura calendar';
+  }
+
+  @override
+  String get ramadanApproachingBody =>
+      'Suhba is with you in it, with what the Seerah tells of Ramadan.';
+
+  @override
+  String ramadanDay(String day, String year) {
+    return 'Day $day of Ramadan $year';
+  }
+
+  @override
+  String get ramadanTitle => 'Ramadan Kareem';
+
+  @override
+  String get ramadanBody =>
+      'The revelation of the Qur\'an began in it, and Badr and the conquest of Makkah were in it.';
+
+  @override
+  String get ramadanLastTenTitle => 'The last ten nights';
+
+  @override
+  String get ramadanLastTenBody =>
+      'The Prophet ﷺ would retreat in them, and strive in them as in no other.';
+
+  @override
+  String eidDay(String day, String year) {
+    return '$day Shawwal $year';
+  }
+
+  @override
+  String get eidTitle => 'Eid Mubarak';
+
+  @override
+  String get eidBody =>
+      'May God accept it from us and you. The people of Madinah had two days of play, and God gave them in their place al-Fitr and al-Adha.';
+
+  @override
+  String get ramadanReadSource => 'Read in the Seerah';
+
+  @override
+  String get ramadanMonthStories => 'This month\'s stories';
+
+  @override
+  String get ramadanHide => 'Hide until next year';
+
+  @override
+  String ramadanNotifyMe(String phase) {
+    String _temp0 = intl.Intl.selectLogic(phase, {
+      'approaching': 'Tell me when Ramadan begins',
+      'ramadan': 'Tell me at the last ten and Eid',
+      'lastTen': 'Tell me at Eid',
+      'other': 'Tell me',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get ramadanNotifyOn =>
+      'You will be told when Ramadan begins, on the eve of the last ten nights, and on the morning of Eid.';
+
+  @override
+  String get seasonSwitch => 'Ramadan and Eid';
+
+  @override
+  String get seasonSwitchNote =>
+      'A notification when Ramadan begins, on the eve of the last ten nights, and on the morning of Eid, by the Umm al-Qura calendar.';
+
+  @override
+  String get seasonRamadanTitle => 'Ramadan Kareem';
+
+  @override
+  String get seasonRamadanBody =>
+      'Welcome to the month of the Qur\'an. Read in Suhba what the Seerah tells of Ramadan.';
+
+  @override
+  String get seasonLastTenTitle => 'The last ten nights';
+
+  @override
+  String get seasonLastTenBody =>
+      'The last ten nights begin tonight; the Prophet ﷺ would strive in them as in no other.';
+
+  @override
+  String get seasonEidTitle => 'Eid Mubarak';
+
+  @override
+  String get seasonEidBody => 'May God accept it from us and you.';
+
+  @override
+  String get seasonChannel => 'Ramadan and Eid';
+
+  @override
+  String get seasonChannelDescription =>
+      'Notifications when Ramadan, its last ten nights and Eid begin.';
 }

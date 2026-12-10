@@ -13,6 +13,8 @@ enum BookmarkTarget {
   chapter,
   seerahChapter,
   seerahTopic,
+  prophet,
+  prophetSection,
 }
 
 @freezed
@@ -22,7 +24,8 @@ abstract class Bookmark with _$Bookmark {
     required String targetId,
     required DateTime createdAt,
 
-    /// The companion of a section, or the story of a chapter.
+    /// The companion of a section, the story of a chapter, or the prophet
+    /// of a prophet's passage.
     String? parentId,
   }) = _Bookmark;
 
@@ -35,6 +38,9 @@ abstract class Bookmark with _$Bookmark {
     BookmarkTarget.story => ContentTarget.story(targetId),
     BookmarkTarget.seerahChapter => ContentTarget.seerahChapter(targetId),
     BookmarkTarget.seerahTopic => ContentTarget.seerahTopic(targetId),
+    BookmarkTarget.prophet => ContentTarget.prophet(targetId),
+    BookmarkTarget.prophetSection when parentId != null =>
+      ContentTarget.prophetSection(parentId!, targetId),
     BookmarkTarget.section when parentId != null => ContentTarget.section(
       parentId!,
       targetId,

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "id": "ismail",
+  "name": {
+    "ar": "إسماعيل"
+  },
+  "epithet": {
+    "ar": "صادق الوعد"
+  },
+  "summary": {
+    "ar": "ابن إبراهيم البكر. نشأ بمكة مع أمه عند البيت، وأخرج الله لهما زمزم، ورفع مع أبيه قواعد البيت. وصفه الله بأنه ﴿كان صادق الوعد، وكان رسولًا نبيًّا﴾، ﴿يأمر أهله بالصلاة والزكاة﴾. ومن ذريته اصطفى الله محمدًا ﷺ."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "إسماعيل عليه السلام الابن البكر لإبراهيم، نشأ مع أمه في مكة عند البيت، وأخرج الله لهما زمزم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 14,
+            "ayahFrom": 39
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3364"
+        }
+      ],
+      "sectionId": "ismail.story"
+    },
+    {
+      "text": {
+        "ar": "ورفع مع أبيه قواعد البيت، ودعَوَا الله أن يجعلهما وذريتهما مسلمين له."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 127,
+            "ayahTo": 128
+          }
+        }
+      ],
+      "sectionId": "ismail.story"
+    },
+    {
+      "text": {
+        "ar": "ووصفه الله بأنه صادق الوعد، رسول نبي، وكان يحثّ أهله على الصلاة والزكاة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 54,
+            "ayahTo": 55
+          }
+        }
+      ],
+      "sectionId": "ismail.story"
+    },
+    {
+      "text": {
+        "ar": "ومن ولده اصطفى الله كنانة، ثم قريشًا، ثم بني هاشم، ومنهم بعث النبي ﷺ."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "muslim",
+          "locatorStatus": "complete",
+          "hadithNumber": "2276"
+        }
+      ],
+      "sectionId": "ismail.story"
+    }
+  ],
+  "surahs": [
+    2,
+    6,
+    14,
+    19,
+    21,
+    37,
+    38
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "placeIds": [
+    "makkah"
+  ],
+  "visualIds": [
+    "prophets-lineage"
+  ],
+  "sections": [
+    {
+      "id": "ismail.story",
+      "title": {
+        "ar": "صادق الوعد"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وهب الله لإبراهيم عليه السلام ﴿على الكبر إسماعيل وإسحاق﴾، فحمد ربه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 14,
+                "ayahFrom": 39
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاء به أبوه رضيعًا مع أمه إلى مكة، وليس بها يومئذ أحد ولا ماء، فأخرج الله لهما زمزم. ثم نزل عندهما أهل أبيات من جُرهم، فشبّ إسماعيل بينهم وتعلّم العربية منهم، ثم زوّجوه امرأة منهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3364"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما رأى أبوه في المنام أنه يذبح ابنه، قال الغلام الحليم: ﴿يا أبتِ افعل ما تؤمر، ستجدني إن شاء الله من الصابرين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 101,
+                "ayahTo": 102
+              }
+            }
+          ]
+        },
+        {
+          "type": "disputeNote",
+          "text": {
+            "ar": "لم يسمِّ القرآن الذبيح، واختلف أهل العلم فيه:"
+          },
+          "opinions": [
+            {
+              "text": {
+                "ar": "أنه إسماعيل، وهو قول أكثر أهل العلم: لأن الله ذكر البشارة بإسحاق بعد أن قصّ خبر الذبح، فدلّ على أن الذبيح غيره."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 37,
+                    "ayahFrom": 101
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 37,
+                    "ayahFrom": 112
+                  }
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "أنه إسحاق، وقال به بعض السلف: ورأوا أن البشارة بالغلام الحليم هي البشارة بإسحاق المذكورة في سورة هود."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 37,
+                    "ayahFrom": 101
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 11,
+                    "ayahFrom": 71
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ورفع مع أبيه قواعد البيت، ودعَوَا: ﴿ربنا واجعلنا مسلمين لك، ومن ذريتنا أمة مسلمة لك، وأرنا مناسكنا وتب علينا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 127,
+                "ayahTo": 128
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 2,
+            "ayahFrom": 127,
+            "ayahTo": 128
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ووصفه الله فقال: ﴿واذكر في الكتاب إسماعيل إنه كان صادق الوعد وكان رسولًا نبيًّا، وكان يأمر أهله بالصلاة والزكاة وكان عند ربه مرضيًّا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 54,
+                "ayahTo": 55
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 19,
+            "ayahFrom": 54,
+            "ayahTo": 55
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وعدّه في الصابرين، ومن الأخيار."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 85
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 48
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «إن الله اصطفى كنانة من ولد إسماعيل، واصطفى قريشًا من كنانة، واصطفى من قريش بني هاشم، واصطفاني من بني هاشم»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2276"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أثنى الله على إسماعيل بصدق الوعد؛ والوفاء بالوعد من أخلاق الأنبياء، وإخلافه من علامات النفاق."
+          },
+          "basedOn": [
+            "ismail.story"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "كان إسماعيل يبدأ بأهله فيأمرهم بالصلاة والزكاة؛ وأولى الناس بدعوة المرء أهل بيته."
+          },
+          "basedOn": [
+            "ismail.story"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

@@ -4,7 +4,13 @@ import 'package:suhba/shared/content/domain/content_target.dart';
 import 'package:suhba/shared/content/domain/localized_text.dart';
 import 'package:suhba/shared/content/domain/review.dart';
 
-enum StepRefType { companionSection, storyChapter, seerahChapter, seerahTopic }
+enum StepRefType {
+  companionSection,
+  storyChapter,
+  seerahChapter,
+  seerahTopic,
+  prophetSection,
+}
 
 /// References an existing passage; journey files never duplicate its prose.
 class StepRef {
@@ -19,6 +25,7 @@ class StepRef {
     StepRefType.storyChapter => ProgressTarget.chapter,
     StepRefType.seerahChapter => ProgressTarget.seerahChapter,
     StepRefType.seerahTopic => ProgressTarget.seerahTopic,
+    StepRefType.prophetSection => ProgressTarget.prophetSection,
   };
 
   String get route => switch (type) {
@@ -26,6 +33,7 @@ class StepRef {
     StepRefType.storyChapter => AppRoutes.chapter(parentId!, targetId),
     StepRefType.seerahChapter => AppRoutes.seerahChapter(targetId),
     StepRefType.seerahTopic => AppRoutes.seerahTopic(targetId),
+    StepRefType.prophetSection => AppRoutes.prophetSection(parentId!, targetId),
   };
 
   ContentTarget get target => switch (type) {
@@ -33,6 +41,10 @@ class StepRef {
     StepRefType.storyChapter => ContentTarget.chapter(parentId!, targetId),
     StepRefType.seerahChapter => ContentTarget.seerahChapter(targetId),
     StepRefType.seerahTopic => ContentTarget.seerahTopic(targetId),
+    StepRefType.prophetSection => ContentTarget.prophetSection(
+      parentId!,
+      targetId,
+    ),
   };
 }
 

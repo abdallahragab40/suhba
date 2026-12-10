@@ -178,6 +178,71 @@
         "status": "approved",
         "authoredBy": "draft-revision-4"
       }
+    },
+    {
+      "id": "ibrahim",
+      "name": {
+        "ar": "إبراهيم"
+      },
+      "honorific": "alayhiSalam",
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "gender": "male"
+    },
+    {
+      "id": "ismail",
+      "name": {
+        "ar": "إسماعيل"
+      },
+      "honorific": "alayhiSalam",
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "gender": "male"
+    },
+    {
+      "id": "ishaq",
+      "name": {
+        "ar": "إسحاق"
+      },
+      "honorific": "alayhiSalam",
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "gender": "male"
+    },
+    {
+      "id": "yaqub",
+      "name": {
+        "ar": "يعقوب"
+      },
+      "honorific": "alayhiSalam",
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "gender": "male"
+    },
+    {
+      "id": "yusuf",
+      "name": {
+        "ar": "يوسف"
+      },
+      "honorific": "alayhiSalam",
+      "review": {
+        "status": "approved",
+        "editorialFlags": [],
+        "authoredBy": "claude-2026-12-10"
+      },
+      "gender": "male"
     }
   ]
 }

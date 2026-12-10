@@ -7,7 +7,13 @@ part 'reading_progress.freezed.dart';
 /// What has a reading position.
 ///
 /// Stored by name: add values, never rename them.
-enum ProgressTarget { section, chapter, seerahChapter, seerahTopic }
+enum ProgressTarget {
+  section,
+  chapter,
+  seerahChapter,
+  seerahTopic,
+  prophetSection,
+}
 
 @freezed
 abstract class ReadingProgress with _$ReadingProgress {
@@ -15,8 +21,8 @@ abstract class ReadingProgress with _$ReadingProgress {
     required ProgressTarget target,
     required String targetId,
 
-    /// The companion of a section, the story of a chapter, or
-    /// [seerahParentId] for the Seerah.
+    /// The companion of a section, the story of a chapter, the prophet of
+    /// a prophet's passage, or [seerahParentId] for the Seerah.
     required String parentId,
 
     /// 0–1, the share of the text scrolled through.
@@ -58,6 +64,10 @@ ContentTarget progressContentTarget(
   ProgressTarget.chapter => ContentTarget.chapter(parentId, targetId),
   ProgressTarget.seerahChapter => ContentTarget.seerahChapter(targetId),
   ProgressTarget.seerahTopic => ContentTarget.seerahTopic(targetId),
+  ProgressTarget.prophetSection => ContentTarget.prophetSection(
+    parentId,
+    targetId,
+  ),
 };
 
 /// Whether a saved position still fits the passage as it is now.

@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "ilyas",
+  "name": {
+    "ar": "إلياس"
+  },
+  "summary": {
+    "ar": "من المرسلين، دعا قومه إلى تقوى الله، وأنكر عليهم عبادة بعل وتركهم أحسن الخالقين، فكذّبوه ﴿إلا عباد الله المخلصين﴾. وترك الله عليه في الآخرين: ﴿سلام على إل ياسين﴾."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "إلياس عليه السلام من المرسلين، أنكر على قومه عبادة الصنم بعل وتركهم عبادة الله الخالق."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 123,
+            "ayahTo": 126
+          }
+        }
+      ],
+      "sectionId": "ilyas.story"
+    },
+    {
+      "text": {
+        "ar": "فكذّبه قومه إلا من أخلص منهم لله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 127,
+            "ayahTo": 128
+          }
+        }
+      ],
+      "sectionId": "ilyas.story"
+    },
+    {
+      "text": {
+        "ar": "وأبقى الله له الثناء والسلام فيمن جاء بعده، وعدّه من الصالحين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 129,
+            "ayahTo": 132
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 6,
+            "ayahFrom": 85
+          }
+        }
+      ],
+      "sectionId": "ilyas.story"
+    }
+  ],
+  "surahs": [
+    6,
+    37
+  ],
+  "references": [
+    "quran"
+  ],
+  "sections": [
+    {
+      "id": "ilyas.story",
+      "title": {
+        "ar": "أتدعون بعلًا؟"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قال الله: ﴿وإن إلياس لمن المرسلين، إذ قال لقومه: ألا تتقون؟ أتدعون بعلًا وتذرون أحسن الخالقين، الله ربكم ورب آبائكم الأولين﴾؟"
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 123,
+                "ayahTo": 126
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 37,
+            "ayahFrom": 123,
+            "ayahTo": 126
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فكذّبوه، فإنهم لمحضرون للعذاب، ﴿إلا عباد الله المخلصين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 127,
+                "ayahTo": 128
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وترك الله عليه في الآخرين: ﴿سلام على إل ياسين، إنا كذلك نجزي المحسنين، إنه من عبادنا المؤمنين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 129,
+                "ayahTo": 132
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكره الله مع ﴿زكريا ويحيى وعيسى﴾، وقال: ﴿كلٌّ من الصالحين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 6,
+                "ayahFrom": 85
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولم يذكر القرآن ولا الحديث الصحيح موضع قومه ولا زمانه، فلا يُذكر من ذلك ما لا يثبت."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 123
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "سأل إلياس قومه: ﴿أتدعون بعلًا وتذرون أحسن الخالقين﴾؟ فكل ما يُعبد من دون الله يُترك لأجله الخالق الذي هو أحق بالعبادة."
+          },
+          "basedOn": [
+            "ilyas.story"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "نجا من قومه «عباد الله المخلصون»؛ فالإخلاص سبب النجاة إذا هلك الناس."
+          },
+          "basedOn": [
+            "ilyas.story"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

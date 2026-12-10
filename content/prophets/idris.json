@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "id": "idris",
+  "name": {
+    "ar": "إدريس"
+  },
+  "summary": {
+    "ar": "نبي ذكره الله في كتابه صدّيقًا نبيًّا، ورفعه مكانًا عليًّا، وعدّه في الصابرين. ولقيه النبي ﷺ في السماء الرابعة ليلة المعراج. ولم يذكر القرآن ولا الحديث الصحيح قومه ولا زمانه."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "إدريس عليه السلام نبي وصفه الله في كتابه بالصدق والنبوة، وأخبر أنه رفعه مكانًا عاليًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 56,
+            "ayahTo": 57
+          }
+        }
+      ],
+      "sectionId": "idris.story"
+    },
+    {
+      "text": {
+        "ar": "وعدّه الله مع إسماعيل وذي الكفل في أهل الصبر."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 85
+          }
+        }
+      ],
+      "sectionId": "idris.story"
+    },
+    {
+      "text": {
+        "ar": "ولقيه النبي ﷺ ليلة المعراج في السماء الرابعة، فرحّب به أخًا ونبيًّا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3207"
+        },
+        {
+          "sourceId": "muslim",
+          "locatorStatus": "complete",
+          "hadithNumber": "162"
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "349"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 57
+          }
+        }
+      ],
+      "sectionId": "idris.story"
+    }
+  ],
+  "surahs": [
+    19,
+    21
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "sections": [
+    {
+      "id": "idris.story",
+      "title": {
+        "ar": "صدّيق نبي"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ذكر الله إدريس عليه السلام في موضعين من كتابه، فقال: ﴿واذكر في الكتاب إدريس إنه كان صدّيقًا نبيًّا، ورفعناه مكانًا عليًّا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 56,
+                "ayahTo": 57
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 19,
+            "ayahFrom": 56,
+            "ayahTo": 57
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكره مع إسماعيل وذي الكفل عليهم السلام، وقال: ﴿كلٌّ من الصابرين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 85
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 21,
+            "ayahFrom": 85,
+            "ayahTo": 86
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما عُرج بالنبي ﷺ مرّ بإدريس في السماء الرابعة، فسلّم عليه، فقال: «مرحبًا من أخ ونبي»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3207"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وفي حديث أنس رضي الله عنه في صحيح مسلم أنه وجده في السماء الرابعة، وتلا قوله تعالى: ﴿ورفعناه مكانًا عليًّا﴾. وفي رواية البخاري أن جبريل لما مرّ به قال إدريس: «مرحبًا بالنبي الصالح والأخ الصالح»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "162"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "349"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 57
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "قرن الله في وصف إدريس بين الصدق والنبوة؛ فالصدق منزلة رفيعة يبلغها المؤمن بملازمته في قوله وعمله."
+          },
+          "basedOn": [
+            "idris.story"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "ما سكت عنه القرآن والحديث الصحيح من خبره لا نتكلّف معرفته، ويكفينا منه ما فيه العبرة: صدق، وصبر، ومكان عليّ."
+          },
+          "basedOn": [
+            "idris.story"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

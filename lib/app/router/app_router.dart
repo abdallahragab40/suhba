@@ -19,6 +19,9 @@ import 'package:suhba/features/glossary/presentation/glossary_page.dart';
 import 'package:suhba/features/home/presentation/home_page.dart';
 import 'package:suhba/features/journeys/presentation/journey_page.dart';
 import 'package:suhba/features/journeys/presentation/journeys_page.dart';
+import 'package:suhba/features/prophets/presentation/prophet_page.dart';
+import 'package:suhba/features/prophets/presentation/prophet_section_page.dart';
+import 'package:suhba/features/prophets/presentation/prophets_hub_page.dart';
 import 'package:suhba/features/quiz/domain/quiz_question.dart';
 import 'package:suhba/features/quiz/presentation/quiz_home_page.dart';
 import 'package:suhba/features/quiz/presentation/quiz_play_page.dart';
@@ -45,11 +48,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
   return router;
 });
 
-/// The app's routes: a five-destination shell (home, Seerah, companions,
-/// explore, saved) in which each destination keeps its own stack, plus
-/// full-screen routes above it (search, settings, and the shared event,
-/// place and visual pages, so back always returns to where they were
-/// opened from).
+/// The app's routes: a five-destination shell (home, the prophets, the
+/// Seerah, companions, explore) in which each destination keeps its own
+/// stack, plus full-screen routes above it (search, settings with «مكتبتي»,
+/// and the shared event, place and visual pages, so back always returns to
+/// where they were opened from).
 GoRouter buildAppRouter({String initialLocation = AppRoutes.home}) {
   // Readers open on the root navigator, above the destination bar, so the
   // text gets the whole screen (review F16, D6). Their paths still sit
@@ -58,7 +61,13 @@ GoRouter buildAppRouter({String initialLocation = AppRoutes.home}) {
   return ContentRouter(
     navigatorKey: root,
     initialLocation: initialLocation,
-    redirect: (context, state) => state.uri.path == '/' ? AppRoutes.home : null,
+    redirect: (context, state) => switch (state.uri.path) {
+      '/' => AppRoutes.home,
+      // «مكتبتي» moved into Settings in 2.5.
+      AppRoutes.saved => AppRoutes.library,
+      '${AppRoutes.saved}/history' => AppRoutes.settingsHistory,
+      _ => null,
+    },
     errorBuilder: (context, state) => const NotFoundPage(),
     routes: [
       // Full screen, above the destinations.
@@ -137,6 +146,11 @@ GoRouter buildAppRouter({String initialLocation = AppRoutes.home}) {
         pageBuilder: (context, state) =>
             fadeThroughPage(context, state, const SettingsPage()),
         routes: [
+          GoRoute(
+            path: 'library',
+            pageBuilder: (context, state) =>
+                fadeThroughPage(context, state, const SavedPage()),
+          ),
           GoRoute(
             path: 'reminder',
             pageBuilder: (context, state) =>
@@ -322,27 +336,41 @@ GoRouter buildAppRouter({String initialLocation = AppRoutes.home}) {
           StatefulShellBranch(
             routes: [
               GoRoute(
-                path: AppRoutes.explore,
-                builder: (_, state) =>
-                    ExplorePage(filter: state.uri.queryParameters['show']),
+                path: AppRoutes.prophets,
+                builder: (_, _) => const ProphetsHubPage(),
+                routes: [
+                  GoRoute(
+                    path: ':pid',
+                    pageBuilder: (context, state) => fadeThroughPage(
+                      context,
+                      state,
+                      ProphetPage(prophetId: state.pathParameters['pid']!),
+                    ),
+                    routes: [
+                      GoRoute(
+                        path: 'sections/:sid',
+                        parentNavigatorKey: root,
+                        pageBuilder: (context, state) => fadeThroughPage(
+                          context,
+                          state,
+                          ProphetSectionPage(
+                            prophetId: state.pathParameters['pid']!,
+                            sectionId: state.pathParameters['sid']!,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
               ),
             ],
           ),
           StatefulShellBranch(
             routes: [
               GoRoute(
-                path: AppRoutes.saved,
-                builder: (_, _) => const SavedPage(),
-                routes: [
-                  GoRoute(
-                    path: 'history',
-                    pageBuilder: (context, state) => fadeThroughPage(
-                      context,
-                      state,
-                      const ReadingHistoryPage(),
-                    ),
-                  ),
-                ],
+                path: AppRoutes.explore,
+                builder: (_, state) =>
+                    ExplorePage(filter: state.uri.queryParameters['show']),
               ),
             ],
           ),

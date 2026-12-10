@@ -39,6 +39,13 @@ extension SeerahDtoMapper on SeerahDto {
       null => null,
     },
     mapVisualId: mapVisualId,
+    seasonSources: {
+      for (final MapEntry(:key, :value) in seasonSources.entries)
+        key: SeerahPassageLink(
+          chapterId: value.chapterId,
+          topicId: value.topicId,
+        ),
+    },
   );
 }
 

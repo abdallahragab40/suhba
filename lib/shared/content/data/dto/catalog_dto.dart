@@ -205,6 +205,8 @@ enum ContentKind {
   seerahTopic,
   visual,
   glossaryTerm,
+  prophets,
+  prophet,
 }
 
 @freezed

@@ -1,0 +1,8 @@
+# Narration script: the content's own words, marked for the voice. See tool/narration/render_narration.py.
+# The name and the summary are not read: the summary quotes the Qur'an, and the first line names him.
+name	-
+summary	-
+overview.0	صَالِحٌ عَلَيْهِ السَّلَامُ رَسُولُ اللهِ إِلَى ثَمُود، وَكَانُوا يَنْحِتُونَ بُيُوتَهُمْ فِي الجِبَال، فَدَعَاهُمْ إِلَى عِبَادَةِ اللهِ وَحْدَه.
+overview.1	وَطَلَبُوا مِنْهُ آيَة، فَكَانَتْ لَهُمْ نَاقَة، لَهَا يَوْمٌ تَشْرَبُ فِيهِ وَلَهُمْ يَوْم، وَنَهَاهُمْ أَنْ يُؤْذُوهَا.
+overview.2	فَتَآمَرَ المُفْسِدُونَ مِنْهُم، وَعَقَرَهَا أَشْقَاهُم، فَأَمْهَلَهُمْ صَالِحٌ ثَلَاثَةَ أَيَّام.
+overview.3	ثُمَّ أَخَذَتْهُمُ الصَّيْحَةُ فَهَلَكُوا فِي دِيَارِهِم، وَنَجَّى اللهُ صَالِحًا وَالمُؤْمِنِينَ مَعَه.

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
-import 'package:suhba/app/router/app_shell.dart';
 import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
@@ -21,9 +20,11 @@ import 'package:suhba/shared/content/domain/content_target.dart';
 import 'package:suhba/shared/content/presentation/target_description.dart';
 import 'package:suhba/shared/content/providers.dart';
 
-/// Saved items and unfinished reading (S11). Loading, a failed load and an
-/// empty list are three different states: a failure never looks like
-/// "nothing saved", and nothing is deleted because of it.
+/// «مكتبتي»: saved items and unfinished reading (S11), with journeys,
+/// review and history one tap away. Opened from Settings since 2.5, when
+/// its tab went to the prophets. Loading, a failed load and an empty list
+/// are three different states: a failure never looks like "nothing saved",
+/// and nothing is deleted because of it.
 class SavedPage extends ConsumerWidget {
   const SavedPage({super.key});
 
@@ -69,7 +70,18 @@ class SavedPage extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.tabSaved),
-        actions: shellActions(context),
+        // Opened above the tabs; from a direct link, back still leads
+        // somewhere.
+        leading: context.canPop()
+            ? null
+            : BackButton(onPressed: () => context.go(AppRoutes.settings)),
+        actions: [
+          IconButton(
+            tooltip: l10n.searchTooltip,
+            icon: const Icon(Icons.search),
+            onPressed: () => context.push(AppRoutes.search),
+          ),
+        ],
       ),
       // «مكتبتي» (decision 2): the reader's own things, one tap each, above
       // what they saved.
@@ -100,6 +112,8 @@ class _SavedList extends StatelessWidget {
       BookmarkTarget.chapter => l10n.savedChapters,
       BookmarkTarget.seerahChapter => l10n.savedSeerahChapters,
       BookmarkTarget.seerahTopic => l10n.savedSeerahTopics,
+      BookmarkTarget.prophet => l10n.savedProphets,
+      BookmarkTarget.prophetSection => l10n.savedProphetSections,
     };
 
     return ListView(
@@ -295,7 +309,7 @@ class LibraryShelf extends StatelessWidget {
           entry(
             Icons.history,
             l10n.historyTitle,
-            () => context.go(AppRoutes.readingHistory),
+            () => context.push(AppRoutes.settingsHistory),
           ),
         ],
       ),

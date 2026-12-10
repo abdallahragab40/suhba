@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "yunus-story",
+  "type": "sequence",
+  "title": {
+    "ar": "قصة يونس عليه السلام: من الحوت إلى النجاة"
+  },
+  "takeaway": {
+    "ar": "دعوة واحدة في الظلمات، فيها توحيد وتسبيح واعتراف، كانت سبب نجاته؛ وآمن قومه فكُشف عنهم العذاب."
+  },
+  "notes": [
+    {
+      "ar": "الخطوات على ترتيب ذكرها في القرآن، وكل خطوة بآيتها."
+    },
+    {
+      "ar": "يختلف المفسرون في المائة ألف الذين أُرسل إليهم بعد نجاته: أهم قومه الأولون أم قوم آخرون؛ والآيات لا تقطع بأحد القولين."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "الخروج مغاضبًا"
+      },
+      "text": {
+        "ar": "خرج من قومه مغاضبًا، وركب الفلك المشحون."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 87
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 140
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "القرعة"
+      },
+      "text": {
+        "ar": "اقترع ركّاب السفينة، فخرجت القرعة عليه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 141
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الحوت"
+      },
+      "text": {
+        "ar": "التقمه الحوت وهو مُليم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 142
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النداء في الظلمات"
+      },
+      "text": {
+        "ar": "لا إله إلا أنت سبحانك إني كنت من الظالمين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 87
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النجاة"
+      },
+      "text": {
+        "ar": "نجّاه الله من الغم، ونبذه بالعراء وهو سقيم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 88
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 145
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "شجرة اليقطين"
+      },
+      "text": {
+        "ar": "أنبت الله عليه شجرة من يقطين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 146
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "إيمان قومه"
+      },
+      "text": {
+        "ar": "أُرسل إلى مائة ألف أو يزيدون فآمنوا، فكُشف عنهم العذاب."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 147,
+            "ayahTo": 148
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 10,
+            "ayahFrom": 98
+          }
+        }
+      ]
+    }
+  ]
+}

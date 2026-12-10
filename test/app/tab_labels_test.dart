@@ -31,7 +31,7 @@ void main() {
           .height;
       // «السيرة» is short enough never to wrap: every label matches it.
       final oneLine = height('السيرة');
-      for (final label in ['الرئيسية', 'الصحابة', 'استكشف', 'مكتبتي']) {
+      for (final label in ['الرئيسية', 'الأنبياء', 'الصحابة', 'استكشف']) {
         expect(height(label), oneLine, reason: label);
       }
     });

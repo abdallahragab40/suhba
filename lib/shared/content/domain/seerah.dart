@@ -36,6 +36,14 @@ abstract class SeerahFeature with _$SeerahFeature {
   }) = _SeerahFeature;
 }
 
+/// A chapter or a topic of the Seerah: where a seasonal card on Home takes
+/// its words. Chosen in content, so changing it needs no release.
+@freezed
+abstract class SeerahPassageLink with _$SeerahPassageLink {
+  const factory SeerahPassageLink({String? chapterId, String? topicId}) =
+      _SeerahPassageLink;
+}
+
 /// The Seerah section (محمد رسول الله ﷺ): its opening, periods, and the
 /// reading order of its chapters and topics.
 ///
@@ -66,6 +74,11 @@ abstract class SeerahCollection with _$SeerahCollection {
 
     /// The Seerah's map, opened from Home's map tile and shown in the hub.
     String? mapVisualId,
+
+    /// Where Home's Ramadan card takes its words, by phase name
+    /// (`ramadan`, `lastTen`, `eid`).
+    @Default(<String, SeerahPassageLink>{})
+    Map<String, SeerahPassageLink> seasonSources,
   }) = _SeerahCollection;
 }
 

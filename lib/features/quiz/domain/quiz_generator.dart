@@ -2,12 +2,14 @@ import 'dart:math';
 
 import 'package:suhba/core/domain/historical_date.dart';
 import 'package:suhba/core/text/arabic_normalizer.dart';
+import 'package:suhba/core/text/honorifics.dart';
 import 'package:suhba/features/quiz/domain/quiz_question.dart';
 import 'package:suhba/features/search/domain/search_documents.dart';
 import 'package:suhba/shared/content/domain/atlas.dart';
 import 'package:suhba/shared/content/domain/catalog.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/domain/localized_text.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
 
@@ -21,6 +23,8 @@ class QuizContent {
     required this.stories,
     required this.chapters,
     this.people = const {},
+    this.prophets = const [],
+    this.visuals = const {},
   });
 
   final List<Companion> companions;
@@ -33,6 +37,12 @@ class QuizContent {
   final List<Story> stories;
   final List<SeerahChapterSummary> chapters;
   final Map<String, Person> people;
+
+  /// Every prophet in full, in the reading order.
+  final List<Prophet> prophets;
+
+  /// The visuals, for the steps of the prophets' story sequences.
+  final Map<String, Infographic> visuals;
 }
 
 /// Builds rounds of questions from the content. Every question has exactly
@@ -142,7 +152,9 @@ class QuizGenerator {
   /// chronology comparisons. Review resolves those comparisons by their key.
   Map<String, QuizQuestion> questionBank() => {
     for (final kind in QuizKind.values)
-      if (kind != QuizKind.earliestEvent && kind != QuizKind.earliestChapter)
+      if (kind != QuizKind.earliestEvent &&
+          kind != QuizKind.earliestChapter &&
+          kind != QuizKind.earliestStoryStep)
         for (final q in _questions(kind)) q.key: q,
   };
 
@@ -203,6 +215,7 @@ class QuizGenerator {
         route: '/seerah/chapters/${pick.first.id}',
       );
     }
+    if (key.startsWith('first-step:')) return _storyStepByKey(key);
     return questionBank()[key];
   }
 
@@ -229,6 +242,11 @@ class QuizGenerator {
     QuizKind.eventPlace => _eventPlace(),
     QuizKind.eventAtPlace => _eventAtPlace(),
     QuizKind.earliestChapter => _earliestChapter(),
+    QuizKind.prophetByEpithet => _prophetByEpithet(),
+    QuizKind.epithetOfProphet => _epithetOfProphet(),
+    QuizKind.peopleOfProphet => _peopleOfProphet(),
+    QuizKind.prophetOfPeople => _prophetOfPeople(),
+    QuizKind.earliestStoryStep => _earliestStoryStep(),
   };
 
   // ── Companions ─────────────────────────────────────────────────────────
@@ -679,6 +697,220 @@ class QuizGenerator {
 
   // ── Assembly ───────────────────────────────────────────────────────────
 
+  // ── Prophets ───────────────────────────────────────────────────────────
+
+  /// A prophet's name as a choice or subject shows it, with «عليه السلام».
+  static LocalizedText _prophetName(Prophet p) =>
+      LocalizedText(ar: '${p.name.ar} ${Honorifics.alayhiSalam}');
+
+  String _prophetRoute(String id) => '/prophets/$id';
+
+  static String _norm(String text) => ArabicNormalizer.normalize(text);
+
+  /// Two descriptions of a people that one contains the other ("بني
+  /// إسرائيل" in "فرعون وملئه، وبني إسرائيل") are the same answer.
+  static bool _samePeople(String a, String b) {
+    final x = _norm(a);
+    final y = _norm(b);
+    return x.contains(y) || y.contains(x);
+  }
+
+  /// The names of the places in [p]'s story: a people named like one of
+  /// them (Madyan, where Musa lived) is never a wrong answer for him.
+  Set<String> _placeNames(Prophet p) => {
+    for (final id in p.placeIds)
+      if (content.places[id] case final place?) _norm(place.name.ar),
+  };
+
+  /// Epithets held by one prophet only.
+  Iterable<Prophet> get _withEpithet {
+    final counts = <String, int>{};
+    for (final p in content.prophets) {
+      if (p.epithet case final e?) counts[e.ar] = (counts[e.ar] ?? 0) + 1;
+    }
+    return content.prophets.where(
+      (p) => p.epithet != null && counts[p.epithet!.ar] == 1,
+    );
+  }
+
+  List<QuizQuestion> _prophetByEpithet() => [
+    for (final p in _withEpithet)
+      ?_build(
+        key: 'prophet-epithet:${p.id}',
+        kind: QuizKind.prophetByEpithet,
+        subject: p.epithet,
+        correct: TextChoice(_prophetName(p)),
+        wrong: [
+          for (final o in content.prophets)
+            if (o.id != p.id) TextChoice(_prophetName(o)),
+        ],
+        explanation: p.summary,
+        provenance: QuizProvenance(QuizSourceType.prophet, p.id, 'epithet'),
+        route: _prophetRoute(p.id),
+      ),
+  ];
+
+  List<QuizQuestion> _epithetOfProphet() => [
+    for (final p in _withEpithet)
+      ?_build(
+        key: 'epithet-of:${p.id}',
+        kind: QuizKind.epithetOfProphet,
+        subject: _prophetName(p),
+        correct: TextChoice(p.epithet!),
+        wrong: [
+          // Not another's epithet that names him ("أخو موسى" for Musa).
+          for (final o in _withEpithet)
+            if (o.id != p.id && !o.epithet!.ar.contains(p.name.ar))
+              TextChoice(o.epithet!),
+        ],
+        explanation: p.summary,
+        provenance: QuizProvenance(QuizSourceType.prophet, p.id, 'epithet'),
+        route: _prophetRoute(p.id),
+      ),
+  ];
+
+  List<QuizQuestion> _peopleOfProphet() {
+    // One of each people: two that overlap are never both offered.
+    final peoples = <LocalizedText>[];
+    for (final p in content.prophets) {
+      if (p.sentTo case final people?
+          when !peoples.any((o) => _samePeople(o.ar, people.ar))) {
+        peoples.add(people);
+      }
+    }
+    return [
+      for (final p in content.prophets)
+        if (p.sentTo case final people?)
+          ?_build(
+            key: 'prophet-people:${p.id}',
+            kind: QuizKind.peopleOfProphet,
+            subject: _prophetName(p),
+            correct: TextChoice(people),
+            wrong: [
+              for (final o in peoples)
+                if (!_samePeople(o.ar, people.ar) &&
+                    !_placeNames(p).contains(_norm(o.ar)))
+                  TextChoice(o),
+            ],
+            explanation: p.summary,
+            provenance: QuizProvenance(QuizSourceType.prophet, p.id, 'sentTo'),
+            route: _prophetRoute(p.id),
+          ),
+    ];
+  }
+
+  /// Peoples sent many prophets, most of them not marked as sent to them in
+  /// the content: asking which prophet was sent to them has no one answer.
+  static const _peoplesOfMany = {'بني إسرائيل'};
+
+  List<QuizQuestion> _prophetOfPeople() => [
+    for (final p in content.prophets)
+      if (p.sentTo case final people?)
+        if (!_peoplesOfMany.any((m) => _samePeople(m, people.ar)) &&
+            content.prophets.every(
+              (o) =>
+                  o.id == p.id ||
+                  o.sentTo == null ||
+                  !_samePeople(o.sentTo!.ar, people.ar),
+            ))
+          ?_build(
+            key: 'people-prophet:${p.id}',
+            kind: QuizKind.prophetOfPeople,
+            subject: people,
+            correct: TextChoice(_prophetName(p)),
+            wrong: [
+              for (final o in content.prophets)
+                if (o.id != p.id && !_placeNames(o).contains(_norm(people.ar)))
+                  TextChoice(_prophetName(o)),
+            ],
+            explanation: p.summary,
+            provenance: QuizProvenance(QuizSourceType.prophet, p.id, 'sentTo'),
+            route: _prophetRoute(p.id),
+          ),
+  ];
+
+  /// Neighbouring steps of a story can overlap (a duration, a refusal that
+  /// went on), so the step that came first is kept this many steps clear of
+  /// the others.
+  static const _stepGap = 3;
+
+  /// Each prophet's story sequences: the visual and the indices of the steps
+  /// whose place in the order the sources settle.
+  Iterable<(Prophet, Infographic, List<int>)> get _storySequences sync* {
+    for (final p in content.prophets) {
+      for (final id in p.visualIds) {
+        final v = content.visuals[id];
+        if (v == null || v.data is! SequenceData) continue;
+        final steps = (v.data as SequenceData).steps;
+        yield (
+          p,
+          v,
+          [
+            for (final (i, s) in steps.indexed)
+              if (!s.orderUncertain) i,
+          ],
+        );
+      }
+    }
+  }
+
+  List<QuizQuestion> _earliestStoryStep() {
+    final questions = <QuizQuestion>[];
+    for (final (p, v, eligible) in _storySequences) {
+      final seen = <String>{};
+      for (var attempt = 0; attempt < 6; attempt++) {
+        final first = eligible[_random.nextInt(eligible.length)];
+        final later = [
+          for (final i in eligible)
+            if (i >= first + _stepGap) i,
+        ]..shuffle(_random);
+        if (later.length < choiceCount - 1) continue;
+        final picked = [first, ...later.take(choiceCount - 1)]..sort();
+        final q = _storyStep(p, v, picked);
+        if (seen.add(q.key)) questions.add(q);
+      }
+    }
+    return questions;
+  }
+
+  QuizQuestion _storyStep(Prophet p, Infographic v, List<int> picked) {
+    final steps = (v.data as SequenceData).steps;
+    return _ordered(
+      key: 'first-step:${v.id}:${picked.join(',')}',
+      kind: QuizKind.earliestStoryStep,
+      subject: _prophetName(p),
+      items: [for (final i in picked) TextChoice(steps[i].title)],
+      explanation: steps[picked.first].text,
+      provenance: QuizProvenance(
+        QuizSourceType.prophet,
+        p.id,
+        'visual:${v.id}',
+      ),
+      route: _prophetRoute(p.id),
+    );
+  }
+
+  /// Rebuilds a saved story-order question, if its steps still qualify.
+  QuizQuestion? _storyStepByKey(String key) {
+    final parts = key.split(':');
+    if (parts.length != 3) return null;
+    final indices = parts[2].split(',').map(int.tryParse).toList();
+    if (indices.length != choiceCount || indices.contains(null)) return null;
+    final picked = indices.cast<int>();
+    for (final (p, v, eligible) in _storySequences) {
+      if (v.id != parts[1]) continue;
+      final sorted = [...picked]..sort();
+      if (sorted.join(',') != picked.join(',') ||
+          picked.toSet().length != choiceCount ||
+          !picked.every(eligible.contains) ||
+          picked[1] < picked.first + _stepGap) {
+        return null;
+      }
+      return _storyStep(p, v, picked);
+    }
+    return null;
+  }
+
   String _companionRoute(String id) => '/companions/$id';
 
   /// The Prophet's name with ﷺ, as everywhere in the app.
@@ -724,6 +956,7 @@ class QuizGenerator {
     required QuizKind kind,
     required QuizProvenance provenance,
     required List<QuizChoice> items,
+    LocalizedText? subject,
     LocalizedText? explanation,
     String? route,
   }) {
@@ -732,6 +965,7 @@ class QuizGenerator {
       key: key,
       kind: kind,
       provenance: provenance,
+      subject: subject,
       choices: choices,
       correct: choices.indexOf(items.first),
       explanation: explanation,

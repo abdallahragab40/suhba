@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "title": {
+    "ar": "قصص الأنبياء"
+  },
+  "subtitle": {
+    "ar": "من آدم إلى محمد ﷺ"
+  },
+  "introduction": [
+    {
+      "type": "paragraph",
+      "text": {
+        "ar": "قصّ الله في كتابه أخبار أنبيائه ورسله، وسمّى منهم في القرآن خمسة وعشرين، أولهم آدم عليه السلام، وآخرهم محمد ﷺ خاتم النبيين، وأخبر أن منهم من لم يقصص علينا خبره."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 6,
+            "ayahFrom": 83,
+            "ayahTo": 86
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 40,
+            "ayahFrom": 78
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 33,
+            "ayahFrom": 40
+          }
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "ar": "ودعوتهم واحدة: ما أرسل الله من رسول إلا أوحى إليه أنه لا إله إلا هو فاعبدوه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 25
+          }
+        }
+      ]
+    },
+    {
+      "type": "quranQuote",
+      "ref": {
+        "surah": 21,
+        "ayahFrom": 25
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "ar": "وقال النبي ﷺ: «الأنبياء إخوة لعلّات، أمهاتهم شتى، ودينهم واحد»؛ يعني أن أصل دينهم واحد وإن اختلفت شرائعهم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3443"
+        },
+        {
+          "sourceId": "muslim",
+          "locatorStatus": "complete",
+          "hadithNumber": "2365"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "ar": "وفي قصصهم عبرة لأولي الألباب، وليست حديثًا يُفترى."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 111
+          }
+        }
+      ]
+    }
+  ],
+  "prophetIds": [
+    "adam",
+    "idris",
+    "nuh",
+    "hud",
+    "salih",
+    "ibrahim",
+    "lut",
+    "ismail",
+    "ishaq",
+    "yaqub",
+    "yusuf",
+    "ayyub",
+    "shuayb",
+    "musa",
+    "harun",
+    "dhul-kifl",
+    "dawud",
+    "sulayman",
+    "ilyas",
+    "alyasa",
+    "yunus",
+    "zakariyya",
+    "yahya",
+    "isa"
+  ],
+  "methodology": {
+    "ar": "تُروى هذه القصص من القرآن الكريم أولًا، ثم من الحديث الصحيح، وكل خبر فيها معزوّ إلى آيته أو حديثه. ولا يُذكر من أخبار أهل الكتاب (الإسرائيليات) ما لا يشهد له القرآن أو السنة، ولا يُروى ما فيه انتقاص لنبي من الأنبياء. وترتيب الأنبياء هنا هو الترتيب الشائع في كتب قصص الأنبياء؛ وما لم يثبت موضعه منه مبيَّن في رسم السلسلة. ولا تُذكر لهم سنوات، إذ لا يثبت لأزمانهم تاريخ. ولا يُرسم الأنبياء في هذا التطبيق، ولا يُصوَّرون."
+  },
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  },
+  "visualIds": [
+    "prophets-chain",
+    "prophets-lineage",
+    "prophets-map"
+  ]
+}

@@ -274,8 +274,11 @@ void main() {
     await tester.tap(find.widgetWithText(ChoiceChip, 'الأماكن'));
     await tester.pumpAndSettle();
     expect(find.text('سجل الأحداث'), findsNothing);
+    await reveal(tester, find.text('غار حراء'));
     expect(find.text('غار حراء'), findsOneWidget);
     // An undated event is listed apart, never placed on a guessed date.
+    await tester.drag(find.byType(Scrollable).first, const Offset(0, 4000));
+    await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ChoiceChip, 'الأحداث'));
     await tester.pumpAndSettle();
     await reveal(tester, find.text('الإسراء والمعراج'));

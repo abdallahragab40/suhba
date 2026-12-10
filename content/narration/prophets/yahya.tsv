@@ -1,0 +1,8 @@
+# Narration script: the content's own words, marked for the voice. See tool/narration/render_narration.py.
+# The name and the summary are not read: the summary quotes the Qur'an, and the first line names him.
+name	-
+summary	-
+overview.0	يَحْيَى عَلَيْهِ السَّلَامُ ابْنُ زَكَرِيَّا، سَمَّاهُ اللهُ بِاسْمٍ لَمْ يُسَمَّ بِهِ أَحَدٌ قَبْلَه.
+overview.1	وَآتَاهُ الحِكْمَةَ وَهُوَ صَبِيّ، وَكَانَ تَقِيًّا بَارًّا بِوَالِدَيْه، مُتَوَاضِعًا غَيْرَ مُتَكَبِّر.
+overview.2	وَجَعَلَهُ سَيِّدًا عَفِيفًا، وَمُصَدِّقًا بِعِيسَى عَلَيْهِ السَّلَام.
+overview.3	وَلَقِيَهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْلَةَ المِعْرَاجِ فِي السَّمَاءِ الثَّانِيَةِ مَعَ ابْنِ خَالَتِهِ عِيسَى.

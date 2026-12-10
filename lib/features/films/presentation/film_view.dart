@@ -7,10 +7,32 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/films/presentation/film.dart';
 import 'package:suhba/features/narration/domain/narration.dart';
 import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/narration/presentation/narration_controller.dart';
+
+/// Whether films show their captions: one choice for every film, kept.
+final filmCaptionsProvider = NotifierProvider<FilmCaptions, bool>(
+  FilmCaptions.new,
+);
+
+class FilmCaptions extends Notifier<bool> {
+  @override
+  bool build() =>
+      ref.read(settingsStoreProvider).getString(SettingsKeys.filmCaptions) !=
+      'off';
+
+  void toggle() {
+    state = !state;
+    unawaited(
+      ref
+          .read(settingsStoreProvider)
+          .setString(SettingsKeys.filmCaptions, state ? 'on' : 'off'),
+    );
+  }
+}
 
 /// Plays a recording: as its film if it has one, else with the listen button.
 class WatchOrListen extends ConsumerWidget {
@@ -267,7 +289,15 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
   Duration _elapsed = Duration.zero;
   Duration _heardAt = Duration.zero;
 
-  bool _captions = true;
+  /// Heard to its end: it rests on its last picture, to be watched again.
+  bool _ended = false;
+
+  /// Where the slider is being dragged to, in seconds: the picture follows
+  /// the finger, and the sound moves once it is let go.
+  double? _scrub;
+
+  /// Where a double tap on the whole screen came down.
+  double _doubleTapAt = 0;
 
   /// The controls leave a moving film alone.
   bool _controls = true;
@@ -307,6 +337,14 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
     final was = _now;
     _now = now?.track.id == widget.view.track.id ? now : null;
     _heardAt = _elapsed;
+    if (_now != null) {
+      _ended = false;
+    } else if (was != null && now == null) {
+      final ended =
+          was.track.duration - was.position < const Duration(seconds: 2);
+      if (ended != _ended && mounted) setState(() => _ended = ended);
+      if (ended) _time.value = was.track.duration.inMilliseconds / 1000;
+    }
     _show();
     final playing = _now?.playing ?? false;
     if (playing != _ticker.isActive) {
@@ -327,6 +365,10 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
   void _show() {
     final now = _now;
     if (now == null) return;
+    if (_scrub case final seconds?) {
+      _time.value = seconds;
+      return;
+    }
     final since = now.playing ? _elapsed - _heardAt : Duration.zero;
     _time.value =
         (now.position.inMicroseconds + since.inMicroseconds * now.speed) / 1e6;
@@ -356,9 +398,32 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
     if (!started) messenger.showSnackBar(SnackBar(content: Text(failed)));
   }
 
+  void _scrubTo(double seconds) {
+    _showControls();
+    _scrub = seconds;
+    _time.value = seconds;
+  }
+
+  void _scrubbed(double seconds) {
+    _scrub = null;
+    ref
+        .read(narrationProvider.notifier)
+        .seek(Duration(milliseconds: (seconds * 1000).round()));
+  }
+
+  /// A double tap on the whole screen moves a line: back on the left, on
+  /// on the right, as the slider runs.
+  void _doubleTap() {
+    final width = context.size?.width ?? 0;
+    ref
+        .read(narrationProvider.notifier)
+        .skip(_doubleTapAt < width / 2 ? -1 : 1);
+    _showControls();
+  }
+
   String? _caption(NarrationState? now) {
     final track = widget.view.track;
-    if (!_captions || now?.track.id != track.id) return null;
+    if (now?.track.id != track.id) return null;
     final at = track.partAt(now!.position);
     final text = widget.view.of.lines[track.parts[at].unit];
     if (text == null) return null;
@@ -378,7 +443,11 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final playing = _now?.playing;
-    final caption = ref.watch(narrationProvider.select(_caption));
+    final captions = ref.watch(filmCaptionsProvider);
+    final caption = captions
+        ? ref.watch(narrationProvider.select(_caption))
+        : null;
+    final ended = playing == null && _ended;
     return AspectRatio(
       aspectRatio: filmSize.aspectRatio,
       child: Stack(
@@ -388,28 +457,43 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
             container: true,
             button: true,
             label: switch (playing) {
+              null when ended => l10n.filmReplay,
               null => l10n.filmWatch,
               true => l10n.narrationPause,
               false => l10n.narrationResume,
             },
             child: GestureDetector(
               onTap: () => unawaited(_tap()),
+              onDoubleTapDown: widget.full && playing != null
+                  ? (details) => _doubleTapAt = details.localPosition.dx
+                  : null,
+              onDoubleTap: widget.full && playing != null ? _doubleTap : null,
               child: RepaintBoundary(
                 child: CustomPaint(
                   painter: _FilmPainter(
                     _time,
-                    shots: playing == null
+                    shots: playing == null && !ended
                         ? [Shot(-2, widget.view.film.opening)]
                         : _shots,
                     length: widget.view.track.duration.inMilliseconds / 1000,
-                    opening: playing == null,
+                    opening: playing == null && !ended,
                     still: MediaQuery.disableAnimationsOf(context),
                   ),
                 ),
               ),
             ),
           ),
-          if (playing != true)
+          if (ended)
+            IgnorePointer(
+              child: ColoredBox(
+                color: const Color(0x660F221C),
+                // Its words are the picture's own label.
+                child: Center(
+                  child: ExcludeSemantics(child: _Replay(full: widget.full)),
+                ),
+              ),
+            )
+          else if (playing != true)
             IgnorePointer(
               child: Align(
                 // Below the faces; then above the captions and controls.
@@ -441,14 +525,16 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
                   ),
                 ),
               if (playing == null)
-                _Length(widget.view.track.duration)
+                if (!ended) _Length(widget.view.track.duration) else ...[]
               else if (_controls || MediaQuery.accessibleNavigationOf(context))
                 _Controls(
                   time: _time,
                   length: widget.view.track.duration,
-                  captions: widget.full ? _captions : null,
-                  onCaptions: () => setState(() => _captions = !_captions),
+                  playing: playing,
+                  full: widget.full,
                   onTouched: _showControls,
+                  onScrub: _scrubTo,
+                  onScrubbed: _scrubbed,
                 ),
             ],
           ),
@@ -462,11 +548,11 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
               child: _FilmButton(
                 icon: Icons.closed_caption_off,
                 selectedIcon: Icons.closed_caption,
-                selected: _captions,
+                selected: captions,
                 label: l10n.filmCaptions,
                 onPressed: () {
                   _showControls();
-                  setState(() => _captions = !_captions);
+                  ref.read(filmCaptionsProvider.notifier).toggle();
                 },
               ),
             ),
@@ -507,38 +593,118 @@ class _Length extends StatelessWidget {
   );
 }
 
-/// The place in the film, its speed and its captions.
+/// At the end of a film: it can be watched again.
+class _Replay extends StatelessWidget {
+  const _Replay({required this.full});
+  final bool full;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: const BoxDecoration(
+      color: Color(0xCC0F221C),
+      borderRadius: BorderRadius.all(AppRadii.lg),
+    ),
+    child: Padding(
+      padding: EdgeInsets.symmetric(
+        horizontal: full ? AppSpacing.lg : AppSpacing.md,
+        vertical: full ? AppSpacing.sm : AppSpacing.xs,
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(Icons.replay_rounded, color: Colors.white, size: full ? 32 : 24),
+          const SizedBox(width: AppSpacing.xs),
+          Flexible(
+            child: Text(
+              AppLocalizations.of(context).filmReplay,
+              style:
+                  (full
+                          ? Theme.of(context).textTheme.titleMedium
+                          : Theme.of(context).textTheme.labelLarge)
+                      ?.copyWith(color: Colors.white),
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
+}
+
+/// The place in the film, its speed and its captions; on the whole screen,
+/// also the line before, the pause and the line after.
 class _Controls extends ConsumerWidget {
   const _Controls({
     required this.time,
     required this.length,
-    required this.captions,
-    required this.onCaptions,
+    required this.playing,
+    required this.full,
     required this.onTouched,
+    required this.onScrub,
+    required this.onScrubbed,
   });
 
   /// Seconds.
   final ValueListenable<double> time;
   final Duration length;
+  final bool playing;
 
-  /// Whether they are on; null where their button is elsewhere.
-  final bool? captions;
-  final VoidCallback onCaptions;
+  /// On the whole screen; on the page the captions' button is elsewhere.
+  final bool full;
   final VoidCallback onTouched;
+
+  /// While the slider is dragged, and once it is let go: seconds.
+  final ValueChanged<double> onScrub;
+  final ValueChanged<double> onScrubbed;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final controller = ref.read(narrationProvider.notifier);
     final speed = ref.watch(narrationProvider.select((now) => now?.speed ?? 1));
+    final captions = ref.watch(filmCaptionsProvider);
     final style = Theme.of(
       context,
     ).textTheme.labelMedium?.copyWith(color: Colors.white);
     const speeds = NarrationController.speeds;
+    Widget button(IconData icon, String label, VoidCallback onPressed) =>
+        IconButton(
+          tooltip: label,
+          color: Colors.white,
+          icon: Icon(icon, color: Colors.white),
+          onPressed: () {
+            onTouched();
+            onPressed();
+          },
+        );
     return ColoredBox(
       color: const Color(0xCC0F221C),
       child: Row(
         children: [
+          if (full)
+            // As the slider runs: back on the left.
+            Directionality(
+              textDirection: TextDirection.ltr,
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  button(
+                    Icons.skip_previous_rounded,
+                    l10n.narrationPrevious,
+                    () => controller.skip(-1),
+                  ),
+                  button(
+                    playing ? Icons.pause_rounded : Icons.play_arrow_rounded,
+                    playing ? l10n.narrationPause : l10n.narrationResume,
+                    controller.toggle,
+                  ),
+                  button(
+                    Icons.skip_next_rounded,
+                    l10n.narrationNext,
+                    () => controller.skip(1),
+                  ),
+                ],
+              ),
+            ),
           Expanded(
             child: ValueListenableBuilder(
               valueListenable: time,
@@ -556,7 +722,10 @@ class _Controls extends ConsumerWidget {
                       child: FittedBox(
                         fit: BoxFit.scaleDown,
                         child: Text(
-                          '${text(at)} / ${narrationTime(context, length)}',
+                          // The marks keep the time before the length:
+                          // Arabic digits alone would swap them.
+                          '${text(at)}\u200E / \u200E'
+                          '${narrationTime(context, length)}',
                           textDirection: TextDirection.ltr,
                           style: style,
                         ),
@@ -573,12 +742,8 @@ class _Controls extends ConsumerWidget {
                           inactiveColor: Colors.white38,
                           label: l10n.narrationPosition,
                           semanticFormatterCallback: text,
-                          onChanged: (s) {
-                            onTouched();
-                            controller.seek(
-                              Duration(milliseconds: (s * 1000).round()),
-                            );
-                          },
+                          onChanged: onScrub,
+                          onChangeEnd: onScrubbed,
                         ),
                       ),
                     ),
@@ -587,10 +752,10 @@ class _Controls extends ConsumerWidget {
               },
             ),
           ),
-          if (captions case final on?)
+          if (full)
             IconButton(
               tooltip: l10n.filmCaptions,
-              isSelected: on,
+              isSelected: captions,
               color: Colors.white,
               icon: const Icon(Icons.closed_caption_off, color: Colors.white),
               selectedIcon: const Icon(
@@ -599,7 +764,7 @@ class _Controls extends ConsumerWidget {
               ),
               onPressed: () {
                 onTouched();
-                onCaptions();
+                ref.read(filmCaptionsProvider.notifier).toggle();
               },
             ),
           Tooltip(
@@ -615,7 +780,7 @@ class _Controls extends ConsumerWidget {
             ),
           ),
           // The page's full screen button.
-          if (captions == null) const SizedBox(width: 48),
+          if (!full) const SizedBox(width: 48),
         ],
       ),
     );

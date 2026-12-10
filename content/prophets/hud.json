@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "id": "hud",
+  "name": {
+    "ar": "هود"
+  },
+  "sentTo": {
+    "ar": "عاد"
+  },
+  "summary": {
+    "ar": "أرسله الله إلى عاد، أخًا لهم من أنفسهم، وكانوا أهل قوة وبنيان بالأحقاف، جعلهم الله ﴿خلفاء من بعد قوم نوح﴾. فدعاهم إلى عبادة الله وحده، فقالوا: ﴿من أشد منا قوة﴾؟ فأهلكهم الله ﴿بريح صرصر عاتية﴾، ونجّى ﴿هودًا والذين آمنوا معه﴾."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "هود عليه السلام رسول الله إلى عاد، وهم قومه، دعاهم إلى عبادة الله وحده."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 65
+          }
+        }
+      ],
+      "sectionId": "hud.dawah"
+    },
+    {
+      "text": {
+        "ar": "وكانوا يسكنون الأحقاف، أهل أجسام قوية وأبنية عالية، فذكّرهم بنعمة الله عليهم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 46,
+            "ayahFrom": 21
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 69
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 26,
+            "ayahFrom": 128,
+            "ayahTo": 134
+          }
+        }
+      ],
+      "sectionId": "hud.dawah"
+    },
+    {
+      "text": {
+        "ar": "فاستكبروا، وقالوا إنه لم يأتهم ببرهان، وإنهم لن يتركوا آلهتهم لقوله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 53,
+            "ayahTo": 56
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 41,
+            "ayahFrom": 15
+          }
+        }
+      ],
+      "sectionId": "hud.dawah"
+    },
+    {
+      "text": {
+        "ar": "فأقبل عليهم سحاب ظنّوه مطرًا، فإذا هو ريح مهلكة سخّرها الله عليهم أيامًا متتابعة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 46,
+            "ayahFrom": 24,
+            "ayahTo": 25
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 69,
+            "ayahFrom": 6,
+            "ayahTo": 7
+          }
+        }
+      ],
+      "sectionId": "hud.wind"
+    },
+    {
+      "text": {
+        "ar": "ونجّى الله هودًا ومن آمن معه برحمة منه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 58
+          }
+        }
+      ],
+      "sectionId": "hud.wind"
+    }
+  ],
+  "surahs": [
+    7,
+    11,
+    26,
+    41,
+    46,
+    54,
+    69,
+    89
+  ],
+  "references": [
+    "quran",
+    "bukhari"
+  ],
+  "placeIds": [
+    "al-ahqaf"
+  ],
+  "sections": [
+    {
+      "id": "hud.dawah",
+      "title": {
+        "ar": "أخو عاد"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وإلى عاد أرسل الله أخاهم هودًا عليه السلام، فقال: ﴿يا قوم اعبدوا الله ما لكم من إله غيره، أفلا تتقون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 65
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكانت مساكنهم بالأحقاف، وهناك أنذرهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 46,
+                "ayahFrom": 21
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكّرهم بنعمة الله عليهم: جعلهم ﴿خلفاء من بعد قوم نوح﴾، وزادهم في الخلق بسطة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 69
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأنكر عليهم أن يبنوا بكل مرتفع بناء يعبثون به، ويتخذوا المصانع كأنهم يخلدون، وإذا بطشوا بطشوا جبارين؛ وذكّرهم بالذي أمدّهم ﴿بأنعام وبنين، وجنات وعيون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 128,
+                "ayahTo": 134
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 26,
+            "ayahFrom": 128,
+            "ayahTo": 131
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقالوا: ﴿يا هود ما جئتنا ببيّنة، وما نحن بتاركي آلهتنا عن قولك﴾، إن نقول إلا اعتراك ﴿بعض آلهتنا بسوء﴾. فقال: ﴿إني أُشهد الله واشهدوا أني بريء مما تشركون من دونه، فكيدوني جميعًا ثم لا تُنظرون، إني توكلت على الله ربي وربكم، ما من دابة إلا هو آخذ بناصيتها﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 53,
+                "ayahTo": 56
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 11,
+            "ayahFrom": 56
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "وقف هود وحده أمام قوم جبارين، ولم يكن معه إلا توكله على ربه؛ فمن كان الله معه لم يضرّه كيد الناس."
+          },
+          "basedOn": [
+            "hud.dawah"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أنكر هود على قومه البناء للعبث والتفاخر؛ فالنعمة تُشكر بطاعة المنعم، لا بالتطاول بها."
+          },
+          "basedOn": [
+            "hud.dawah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hud.wind",
+      "title": {
+        "ar": "الريح العقيم"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واستكبروا ﴿في الأرض بغير الحق، وقالوا: من أشد منا قوة؟ أولم يروا أن الله الذي خلقهم هو أشد منهم قوة﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 41,
+                "ayahFrom": 15
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما رأوا العذاب سحابًا مقبلًا على أوديتهم قالوا: ﴿هذا عارض ممطرنا. بل هو ما استعجلتم به: ريح فيها عذاب أليم، تدمّر كل شيء بأمر ربها، فأصبحوا لا يُرى إلا مساكنهم﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 46,
+                "ayahFrom": 24,
+                "ayahTo": 25
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 46,
+            "ayahFrom": 24,
+            "ayahTo": 25
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "سخّرها الله ﴿عليهم سبع ليال وثمانية أيام﴾ متتابعة، ﴿فترى القوم فيها صرعى كأنهم أعجاز نخل خاوية﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 69,
+                "ayahFrom": 6,
+                "ayahTo": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونجّى الله ﴿هودًا والذين آمنوا معه برحمة﴾ منه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 58
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «نُصرت بالصَّبا، وأُهلكت عاد بالدَّبور»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "1035"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3343"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وكان النبي ﷺ إذا رأى غيمًا أو ريحًا عُرف ذلك في وجهه، فسألته عائشة رضي الله عنها، فقال: «يا عائشة، ما يؤمّنني أن يكون فيه عذاب؟ عُذّب قوم بالريح، وقد رأى قوم العذاب فقالوا: ﴿هذا عارض ممطرنا﴾»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4829"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 46,
+                "ayahFrom": 24
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "سأل قوم هود: ﴿من أشد منا قوة﴾؟ فأهلكهم الله بالريح، وهي من ألطف خلقه؛ فلا يغترّ أحد بقوته."
+          },
+          "basedOn": [
+            "hud.wind"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "كان النبي ﷺ يخاف إذا رأى السحاب، وقد غفر الله له؛ فالمؤمن لا يأمن مكر الله، ويعتبر بما أصاب من قبله."
+          },
+          "basedOn": [
+            "hud.wind"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

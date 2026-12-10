@@ -71,7 +71,7 @@ class ProfileFacts extends StatelessWidget {
             group: 'overview',
             index: index,
             underFilm: films.containsKey(NarrationTrack.companionId(c.id)),
-            child: _OverviewLine(
+            child: OverviewLine(
               fact: f,
               provisional: provisional,
               onOpen: () => context.push(AppRoutes.section(c.id, f.sectionId)),
@@ -105,11 +105,14 @@ class ProfileFacts extends StatelessWidget {
   }
 }
 
-class _OverviewLine extends StatelessWidget {
-  const _OverviewLine({
+/// One line of «في سطور»: a dot, the sentence, and its sources. Tapping it
+/// opens the passage it comes from.
+class OverviewLine extends StatelessWidget {
+  const OverviewLine({
     required this.fact,
     required this.provisional,
     required this.onOpen,
+    super.key,
   });
 
   final OverviewFact fact;

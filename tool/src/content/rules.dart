@@ -10,6 +10,7 @@ import 'package:suhba/shared/content/data/dto/block_dto.dart';
 import 'package:suhba/shared/content/data/dto/catalog_dto.dart';
 import 'package:suhba/shared/content/data/dto/common_dto.dart';
 import 'package:suhba/shared/content/data/dto/companion_dto.dart';
+import 'package:suhba/shared/content/data/dto/prophets_dto.dart';
 import 'package:suhba/shared/content/data/dto/seerah_dto.dart';
 import 'package:suhba/shared/content/data/dto/story_dto.dart';
 import 'package:suhba/shared/content/domain/atlas.dart';
@@ -86,6 +87,10 @@ class _Rules {
     for (final item in tree.visuals) {
       _visual(item);
     }
+    if (tree.prophetsSection case final section?) _prophetsSection(section);
+    for (final item in tree.prophets) {
+      _prophet(item);
+    }
     for (final item in tree.allItems) {
       _wording(item, item.raw, item.at(r'$'));
       _approval(item);
@@ -117,6 +122,7 @@ class _Rules {
     check(tree.seerahChapters);
     check(tree.seerahTopics);
     check(tree.visuals);
+    check(tree.prophets);
   }
 
   /// Two journeys may not claim the same catalog position.
@@ -176,6 +182,7 @@ class _Rules {
     StepRefType.storyChapter => tree.storyById[r.parentId],
     StepRefType.seerahChapter => tree.seerahChapterById[r.targetId],
     StepRefType.seerahTopic => tree.seerahTopicById[r.targetId],
+    StepRefType.prophetSection => tree.prophetById[r.parentId],
   };
 
   void _journey(Item<JourneyDto> item) {
@@ -199,6 +206,11 @@ class _Rules {
           StepRefType.storyChapter =>
             tree.storyById[r.parentId]?.dto.chapters.any(
                   (c) => c.id == r.targetId,
+                ) ??
+                false,
+          StepRefType.prophetSection =>
+            tree.prophetById[r.parentId]?.dto.sections.any(
+                  (s) => s.id == r.targetId,
                 ) ??
                 false,
           StepRefType.seerahChapter ||
@@ -719,6 +731,25 @@ class _Rules {
         );
       }
     }
+    // The Ramadan card's words come from one of the Seerah's own chapters
+    // or topics.
+    for (final MapEntry(key: phase, value: link) in s.seasonSources.entries) {
+      final path = '\$.seasonSources.$phase';
+      if (link.chapterId case final id? when !s.chapterIds.contains(id)) {
+        sink.error(
+          'V2',
+          item.file,
+          path,
+          'Chapter "$id" is not in chapterIds.',
+        );
+      }
+      if (link.topicId case final id? when !s.topicIds.contains(id)) {
+        sink.error('V2', item.file, path, 'Topic "$id" is not in topicIds.');
+      }
+      if ((link.chapterId == null) == (link.topicId == null)) {
+        sink.error('V2', item.file, path, 'Give a chapterId or a topicId.');
+      }
+    }
     if (s.mapVisualId case final id? when !s.visualIds.contains(id)) {
       sink.error(
         'V2',
@@ -819,6 +850,131 @@ class _Rules {
       _block(item, '\$.blocks[$b]', t.blocks[b]);
     }
     _citations(item, _itemCitations(item));
+  }
+
+  // ── The prophets (2.5) ──────────────────────────────────────────────────
+
+  void _prophetsSection(Item<ProphetsDto> item) {
+    final s = item.dto;
+    if (item.file != 'prophets/prophets.json') {
+      sink.error(
+        'V2',
+        item.file,
+        '',
+        'The prophets section must be prophets/prophets.json.',
+      );
+    }
+    _refs(
+      item,
+      r'$.prophetIds',
+      s.prophetIds,
+      tree.prophetById,
+      ContentKind.prophet,
+    );
+    _refs(
+      item,
+      r'$.visualIds',
+      s.visualIds,
+      tree.visualById,
+      ContentKind.visual,
+    );
+    _workRefs(item, s.references);
+    // Every prophet must be in the reading order, or no screen reaches him.
+    for (final p in tree.prophets) {
+      if (!s.prophetIds.contains(p.id)) {
+        sink.error(
+          'V2',
+          p.file,
+          r'$.id',
+          '"${p.id}" is not in prophets/prophets.json prophetIds, so nothing '
+              'links to it.',
+        );
+      }
+    }
+    for (var b = 0; b < s.introduction.length; b++) {
+      _block(item, '\$.introduction[$b]', s.introduction[b]);
+    }
+    _citations(item, _itemCitations(item));
+  }
+
+  void _prophet(Item<ProphetDto> item) {
+    final p = item.dto;
+    _fileNameMatchesId(item, 'prophets');
+    _noHonorificInName(item, r'$.name', p.name);
+    _childIds(item, r'$.sections', [for (final s in p.sections) s.id]);
+    _workRefs(item, p.references);
+    _refs(item, r'$.placeIds', p.placeIds, tree.placeById, ContentKind.place);
+    _refs(
+      item,
+      r'$.visualIds',
+      p.visualIds,
+      tree.visualById,
+      ContentKind.visual,
+    );
+    final passages = {for (final s in p.sections) s.id};
+    for (var i = 0; i < p.sections.length; i++) {
+      final blocks = p.sections[i].blocks;
+      _lessonSources(item, [
+        for (var b = 0; b < blocks.length; b++)
+          ('\$.sections[$i].blocks[$b]', blocks[b]),
+      ], passages);
+      for (var b = 0; b < blocks.length; b++) {
+        _block(item, '\$.sections[$i].blocks[$b]', blocks[b]);
+      }
+    }
+    _prophetOverview(item, p);
+    _citations(item, _itemCitations(item));
+  }
+
+  /// A prophet's «في سطور» retells his story in plain words, so the voice
+  /// can read it: no verse or hadith marks, and every citation one that a
+  /// paragraph of his file already makes, so it adds no new source.
+  void _prophetOverview(Item<ProphetDto> item, ProphetDto p) {
+    final made = {
+      for (final s in p.sections)
+        for (final b in s.blocks.whereType<ParagraphBlockDto>())
+          for (final c in b.citations) jsonEncode(c.toJson()),
+    };
+    for (var i = 0; i < p.overview.length; i++) {
+      final f = p.overview[i];
+      final path = '\$.overview[$i]';
+      if (!p.sections.any((s) => s.id == f.sectionId)) {
+        sink.error(
+          'V2',
+          item.file,
+          '$path.sectionId',
+          '"${f.sectionId}" is not a section of this prophet.',
+        );
+      }
+      if (RegExp('[﴿﴾«»]').hasMatch(f.text.ar)) {
+        sink.error(
+          'V3',
+          item.file,
+          '$path.text',
+          'An overview line is read by the voice: retell it without verse '
+              'or hadith marks.',
+        );
+      }
+      for (final c in f.citations) {
+        if (!made.contains(jsonEncode(c.toJson()))) {
+          sink.error(
+            'V3',
+            item.file,
+            '$path.citations',
+            'An overview line may cite only what a paragraph of this prophet '
+                'already cites.',
+          );
+        }
+      }
+    }
+    if (p.overview.length < 2) {
+      sink.warning(
+        'V9',
+        item.file,
+        r'$.overview',
+        'The overview has ${p.overview.length} of the 2–5 lines it needs.',
+      );
+    }
   }
 
   /// A passage's work-level bibliography: at least one, all known.
@@ -1358,6 +1514,14 @@ class _Rules {
       }
       final dto = item.dto;
       switch (dto) {
+        case ProphetsDto():
+          for (final id in dto.prophetIds) {
+            needApproved(item, 'prophet', tree.prophetById[id]);
+          }
+        case ProphetDto():
+          for (final id in dto.placeIds) {
+            needApproved(item, 'place', tree.placeById[id]);
+          }
         case SeerahChapterDto():
           for (final id in dto.eventIds) {
             needApproved(item, 'event', tree.eventById[id]);
@@ -1419,6 +1583,8 @@ class _Rules {
       SeerahChapterDto(:final blocks) ||
       SeerahTopicDto(:final blocks) => blocks,
       SeerahDto(:final introduction) => introduction,
+      ProphetsDto(:final introduction) => introduction,
+      ProphetDto(:final sections) => [for (final s in sections) ...s.blocks],
       _ => const <ContentBlockDto>[],
     };
     return {
@@ -1426,7 +1592,9 @@ class _Rules {
         if (b case InfographicBlockDto(:final visualId)) visualId,
       ...switch (dto) {
         SeerahChapterDto(:final visualIds) ||
-        SeerahDto(:final visualIds) => visualIds,
+        SeerahDto(:final visualIds) ||
+        ProphetsDto(:final visualIds) ||
+        ProphetDto(:final visualIds) => visualIds,
         _ => const <String>[],
       },
     };
@@ -1457,6 +1625,16 @@ class _Rules {
       ],
       SeerahChapterDto(:final blocks) => _blocksCitations(r'$.blocks', blocks),
       SeerahTopicDto(:final blocks) => _blocksCitations(r'$.blocks', blocks),
+      ProphetsDto(:final introduction) => _blocksCitations(
+        r'$.introduction',
+        introduction,
+      ),
+      ProphetDto(:final sections, :final overview) => [
+        for (var i = 0; i < sections.length; i++)
+          ..._blocksCitations('\$.sections[$i].blocks', sections[i].blocks),
+        for (var i = 0; i < overview.length; i++)
+          ..._list('\$.overview[$i]', overview[i].citations),
+      ],
       VisualDto() => [
         for (var i = 0; i < dto.route.length; i++)
           ..._list('\$.route[$i]', dto.route[i].citations),

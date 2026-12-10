@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "yusuf-story",
+  "type": "sequence",
+  "title": {
+    "ar": "قصة يوسف عليه السلام: من الرؤيا إلى تأويلها"
+  },
+  "takeaway": {
+    "ar": "بدأت القصة برؤيا وانتهت بتأويلها: جبٌّ وبيعٌ وسجن، ثم تمكين وعفو ولقاء."
+  },
+  "notes": [
+    {
+      "ar": "الخطوات على ترتيب ذكرها في القرآن، وكل خطوة بآيتها."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "الرؤيا"
+      },
+      "text": {
+        "ar": "رأى أحد عشر كوكبًا والشمس والقمر له ساجدين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 4
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الجب"
+      },
+      "text": {
+        "ar": "ألقاه إخوته في غيابة الجب."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 15
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البيع"
+      },
+      "text": {
+        "ar": "باعه السيارة بثمن بخس، واشتراه رجل من مصر."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 20,
+            "ayahTo": 21
+          }
+        }
+      ],
+      "placeId": "misr"
+    },
+    {
+      "title": {
+        "ar": "العفة"
+      },
+      "text": {
+        "ar": "راودته التي هو في بيتها، فقال: معاذ الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 23
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "السجن"
+      },
+      "text": {
+        "ar": "سُجن بضع سنين، ودعا صاحبيه إلى التوحيد."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 39
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 42
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "رؤيا الملك"
+      },
+      "text": {
+        "ar": "عبّر رؤيا الملك، وظهرت براءته."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 47,
+            "ayahTo": 51
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التمكين"
+      },
+      "text": {
+        "ar": "جُعل على خزائن الأرض."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 55,
+            "ayahTo": 56
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "العفو واللقاء"
+      },
+      "text": {
+        "ar": "عفا عن إخوته، وخرّ له أبواه وإخوته سجّدًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 92
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 100
+          }
+        }
+      ]
+    }
+  ]
+}

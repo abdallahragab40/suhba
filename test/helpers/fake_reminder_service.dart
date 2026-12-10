@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:suhba/features/ramadan/domain/ramadan_season.dart';
 import 'package:suhba/features/reminders/domain/reading_reminder.dart';
 
 class FakeReminderService implements ReminderService {
@@ -19,11 +20,20 @@ class FakeReminderService implements ReminderService {
   /// The words of the last reminder scheduled.
   ReminderCopy? copy;
   void Function()? onTap;
+  void Function()? onSeasonTap;
+
+  /// The Ramadan and Eid notifications scheduled, or null when none are.
+  List<SeasonNotice>? seasons;
+  SeasonCopy? seasonCopy;
   @override
   bool get supported => true;
   @override
-  Future<void> initialize(void Function() callback) async {
+  Future<void> initialize(
+    void Function() callback, {
+    void Function()? onSeasonTap,
+  }) async {
     onTap = callback;
+    this.onSeasonTap = onSeasonTap;
     if (launchTap) {
       launchTap = false;
       callback();
@@ -72,7 +82,20 @@ class FakeReminderService implements ReminderService {
   }
 
   @override
+  Future<void> scheduleSeasons(
+    List<SeasonNotice> notices,
+    SeasonCopy copy,
+  ) async {
+    seasons = notices;
+    seasonCopy = copy;
+  }
+
+  @override
+  Future<void> cancelSeasons() async => seasons = null;
+
+  @override
   void dispose() {
     onTap = null;
+    onSeasonTap = null;
   }
 }

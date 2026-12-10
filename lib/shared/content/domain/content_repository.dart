@@ -5,6 +5,7 @@ import 'package:suhba/shared/content/domain/catalog.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/domain/content_manifest.dart';
 import 'package:suhba/shared/content/domain/glossary.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/quran_verses.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
@@ -43,6 +44,13 @@ abstract interface class ContentRepository {
 
   /// A full thematic essay, or `NotFoundFailure`.
   Future<Result<SeerahTopic>> seerahTopic(String id);
+
+  /// «قصص الأنبياء» with every prophet's summary, or `NotFoundFailure` in
+  /// a build without the section.
+  Future<Result<ProphetsIndex>> prophetsIndex();
+
+  /// One prophet in full, or `NotFoundFailure`.
+  Future<Result<Prophet>> prophet(String id);
 
   Future<Result<Map<String, HistoricalPlace>>> places();
 

@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "id": "salih",
+  "name": {
+    "ar": "صالح"
+  },
+  "sentTo": {
+    "ar": "ثمود"
+  },
+  "summary": {
+    "ar": "أرسله الله إلى ثمود أصحاب الحِجر، وكانوا ينحتون من الجبال بيوتًا. فطلبوا آية، فكانت لهم الناقة، وقال لهم: ﴿لا تمسّوها بسوء﴾. فعقروها، فأخذتهم الصيحة، ونجّى الله ﴿صالحًا والذين آمنوا معه﴾."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "صالح عليه السلام رسول الله إلى ثمود، وكانوا ينحتون بيوتهم في الجبال، فدعاهم إلى عبادة الله وحده."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 61
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 74
+          }
+        }
+      ],
+      "sectionId": "salih.camel"
+    },
+    {
+      "text": {
+        "ar": "وطلبوا منه آية، فكانت لهم ناقة، لها يوم تشرب فيه ولهم يوم، ونهاهم أن يؤذوها."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 73
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 26,
+            "ayahFrom": 154,
+            "ayahTo": 156
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 64
+          }
+        }
+      ],
+      "sectionId": "salih.camel"
+    },
+    {
+      "text": {
+        "ar": "فتآمر المفسدون منهم، وعقرها أشقاهم، فأمهلهم صالح ثلاثة أيام."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 27,
+            "ayahFrom": 48,
+            "ayahTo": 50
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 91,
+            "ayahFrom": 12
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 54,
+            "ayahFrom": 29
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3377"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 77
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 65
+          }
+        }
+      ],
+      "sectionId": "salih.punishment"
+    },
+    {
+      "text": {
+        "ar": "ثم أخذتهم الصيحة فهلكوا في ديارهم، ونجّى الله صالحًا والمؤمنين معه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 66,
+            "ayahTo": 67
+          }
+        }
+      ],
+      "sectionId": "salih.punishment"
+    }
+  ],
+  "surahs": [
+    7,
+    11,
+    15,
+    26,
+    27,
+    54,
+    91
+  ],
+  "references": [
+    "quran",
+    "bukhari"
+  ],
+  "placeIds": [
+    "al-hijr"
+  ],
+  "sections": [
+    {
+      "id": "salih.camel",
+      "title": {
+        "ar": "ناقة الله"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وإلى ثمود أرسل الله أخاهم صالحًا عليه السلام، فقال: ﴿يا قوم اعبدوا الله ما لكم من إله غيره، هو أنشأكم من الأرض واستعمركم فيها، فاستغفروه ثم توبوا إليه﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 61
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكّرهم أن الله جعلهم ﴿خلفاء من بعد عاد﴾، وبوّأهم في الأرض، يتخذون ﴿من سهولها قصورًا﴾، وينحتون الجبال بيوتًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 74
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقالوا: ﴿يا صالح قد كنت فينا مرجوًّا قبل هذا﴾، أتنهانا ﴿أن نعبد ما يعبد آباؤنا﴾؟"
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 62
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وطلبوا آية، فقال: ﴿هذه ناقة الله لكم آية﴾، ﴿لها شِرب ولكم شِرب يوم معلوم﴾، ﴿فذروها تأكل في أرض الله ولا تمسّوها بسوء فيأخذكم عذاب أليم﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 73
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 154,
+                "ayahTo": 156
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 64
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 26,
+            "ayahFrom": 155,
+            "ayahTo": 156
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "كان صالح مرجوًّا في قومه قبل دعوته، فلما دعاهم إلى التوحيد أنكروه؛ فقد يخسر الداعي مكانته عند الناس ثمنًا للحق."
+          },
+          "basedOn": [
+            "salih.camel"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أعطاهم الله الآية التي طلبوها؛ ومن طلب الحق ليتبعه كفته الآية، ومن طلبه ليجادل لم تكفه الآيات."
+          },
+          "basedOn": [
+            "salih.camel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salih.punishment",
+      "title": {
+        "ar": "عقر الناقة"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿وكان في المدينة تسعة رهط يفسدون في الأرض ولا يصلحون﴾، تقاسموا بالله ليبيّتُنّ صالحًا وأهله، فمكروا ومكر الله ﴿وهم لا يشعرون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 27,
+                "ayahFrom": 48,
+                "ayahTo": 50
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فانبعث أشقاهم فعقر الناقة. وقال النبي ﷺ في الذي عقرها: «انتدب لها رجل ذو عزّ ومَنَعة»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 91,
+                "ayahFrom": 12
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 54,
+                "ayahFrom": 29
+              }
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3377"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فعقروها ﴿وعتوا عن أمر ربهم﴾، فقال لهم صالح: ﴿تمتعوا في داركم ثلاثة أيام، ذلك وعد غير مكذوب﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 77
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 65
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 11,
+            "ayahFrom": 65
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فأخذتهم ﴿الصيحة فأصبحوا في ديارهم جاثمين﴾، ونجّى الله ﴿صالحًا والذين آمنوا معه برحمة﴾ منه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 66,
+                "ayahTo": 67
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فتولّى عنهم وقال: ﴿يا قوم لقد أبلغتكم رسالة ربي ونصحت لكم، ولكن لا تحبون الناصحين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 79
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما مرّ النبي ﷺ بالحِجر قال لأصحابه: «لا تدخلوا مساكن الذين ظلموا إلا أن تكونوا باكين، أن يصيبكم ما أصابهم»، ثم تقنّع بردائه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3380"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "عقر الناقة رجل واحد، ونُسب الفعل إلى القوم كلهم لأنهم رضوا به؛ فالسكوت عن المنكر مع القدرة مشاركة فيه."
+          },
+          "basedOn": [
+            "salih.punishment"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أمر النبي ﷺ أن تُدخل ديار المعذَّبين بخشوع وبكاء؛ فآثار الهالكين عبرة، لا متعة للنظر."
+          },
+          "basedOn": [
+            "salih.punishment"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

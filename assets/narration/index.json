@@ -1,6 +1,6 @@
 {
  "app/companions": {
-  "audio": "e56a88e005bc",
+  "audio": "0775198e96ef",
   "file": "app_companions.m4a",
   "parts": [
    {
@@ -29,10 +29,10 @@
     "unit": "line.4"
    }
   ],
-  "seconds": 33.54
+  "seconds": 33.45
  },
  "app/overview": {
-  "audio": "2c3eb773edab",
+  "audio": "7825e12b9c47",
   "file": "app_overview.m4a",
   "parts": [
    {
@@ -71,10 +71,10 @@
     "unit": "line.6"
    }
   ],
-  "seconds": 29.82
+  "seconds": 29.74
  },
  "app/seerah": {
-  "audio": "4cf0e8479fb3",
+  "audio": "06a15ee6d035",
   "file": "app_seerah.m4a",
   "parts": [
    {
@@ -108,10 +108,10 @@
     "unit": "line.5"
    }
   ],
-  "seconds": 34.09
+  "seconds": 34.0
  },
  "companions/abd-al-rahman-ibn-awf": {
-  "audio": "307ba9b4ea0a",
+  "audio": "b0f06acc5a73",
   "file": "companions_abd-al-rahman-ibn-awf.m4a",
   "parts": [
    {
@@ -150,10 +150,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 84.35
+  "seconds": 84.26
  },
  "companions/abdullah-ibn-abbas": {
-  "audio": "a3120a280d1b",
+  "audio": "8774bd275139",
   "file": "companions_abdullah-ibn-abbas.m4a",
   "parts": [
    {
@@ -182,10 +182,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 53.03
+  "seconds": 52.95
  },
  "companions/abdullah-ibn-masud": {
-  "audio": "1233060adcc8",
+  "audio": "d6520fc02cd3",
   "file": "companions_abdullah-ibn-masud.m4a",
   "parts": [
    {
@@ -224,10 +224,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 78.21
+  "seconds": 78.12
  },
  "companions/abdullah-ibn-rawahah": {
-  "audio": "009b420e377f",
+  "audio": "72ec2850fabd",
   "file": "companions_abdullah-ibn-rawahah.m4a",
   "parts": [
    {
@@ -256,10 +256,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 62.81
+  "seconds": 62.72
  },
  "companions/abdullah-ibn-umar": {
-  "audio": "6944fd1d8c23",
+  "audio": "c2f970f7d655",
   "file": "companions_abdullah-ibn-umar.m4a",
   "parts": [
    {
@@ -288,10 +288,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 64.3
+  "seconds": 64.21
  },
  "companions/abu-ayyub-al-ansari": {
-  "audio": "b8706fcbe0e0",
+  "audio": "0217b80557f9",
   "file": "companions_abu-ayyub-al-ansari.m4a",
   "parts": [
    {
@@ -320,10 +320,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 56.06
+  "seconds": 55.98
  },
  "companions/abu-bakr": {
-  "audio": "3acb7bdbbeef",
+  "audio": "3887c8725c27",
   "file": "companions_abu-bakr.m4a",
   "parts": [
    {
@@ -362,10 +362,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 62.38
+  "seconds": 62.29
  },
  "companions/abu-dharr": {
-  "audio": "b228ebd36f2b",
+  "audio": "dae4885dbdaa",
   "file": "companions_abu-dharr.m4a",
   "parts": [
    {
@@ -394,10 +394,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 54.78
+  "seconds": 54.7
  },
  "companions/abu-hurayrah": {
-  "audio": "a5a300d1bc5d",
+  "audio": "108562ef8aa7",
   "file": "companions_abu-hurayrah.m4a",
   "parts": [
    {
@@ -426,10 +426,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 66.22
+  "seconds": 66.13
  },
  "companions/abu-musa-al-ashari": {
-  "audio": "ea69f9bda9f9",
+  "audio": "b36a5274527e",
   "file": "companions_abu-musa-al-ashari.m4a",
   "parts": [
    {
@@ -463,10 +463,10 @@
     "unit": "overview.3"
    }
   ],
-  "seconds": 73.39
+  "seconds": 73.3
  },
  "companions/abu-ubaydah": {
-  "audio": "348a8dfea1e2",
+  "audio": "32ba10ca9511",
   "file": "companions_abu-ubaydah.m4a",
   "parts": [
    {
@@ -505,10 +505,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 81.83
+  "seconds": 81.75
  },
  "companions/aisha": {
-  "audio": "66eb0c338459",
+  "audio": "69508189724f",
   "file": "companions_aisha.m4a",
   "parts": [
    {
@@ -547,10 +547,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 83.16
+  "seconds": 83.07
  },
  "companions/ali": {
-  "audio": "ef0159623215",
+  "audio": "a551d93160dc",
   "file": "companions_ali.m4a",
   "parts": [
    {
@@ -589,10 +589,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 75.65
+  "seconds": 75.56
  },
  "companions/ammar-ibn-yasir": {
-  "audio": "368063a11904",
+  "audio": "b5c13cab3bd7",
   "file": "companions_ammar-ibn-yasir.m4a",
   "parts": [
    {
@@ -626,10 +626,10 @@
     "unit": "overview.3"
    }
   ],
-  "seconds": 67.33
+  "seconds": 67.24
  },
  "companions/anas-ibn-malik": {
-  "audio": "8f6b8938dda0",
+  "audio": "8c5ba99ef7d2",
   "file": "companions_anas-ibn-malik.m4a",
   "parts": [
    {
@@ -663,10 +663,10 @@
     "unit": "overview.3"
    }
   ],
-  "seconds": 79.27
+  "seconds": 79.19
  },
  "companions/asma-bint-abi-bakr": {
-  "audio": "b3eaee640881",
+  "audio": "368309e16cb9",
   "file": "companions_asma-bint-abi-bakr.m4a",
   "parts": [
    {
@@ -695,10 +695,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 65.32
+  "seconds": 65.23
  },
  "companions/bilal": {
-  "audio": "a614b6e4a939",
+  "audio": "475c43b6b9ad",
   "file": "companions_bilal.m4a",
   "parts": [
    {
@@ -727,10 +727,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 52.35
+  "seconds": 52.26
  },
  "companions/fatimah": {
-  "audio": "785d08bdf90d",
+  "audio": "c2bea3a92593",
   "file": "companions_fatimah.m4a",
   "parts": [
    {
@@ -759,10 +759,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 51.33
+  "seconds": 51.24
  },
  "companions/hafsa": {
-  "audio": "c3735ff6bbc8",
+  "audio": "3c41cc9ce37a",
   "file": "companions_hafsa.m4a",
   "parts": [
    {
@@ -796,10 +796,10 @@
     "unit": "overview.3"
    }
   ],
-  "seconds": 70.74
+  "seconds": 70.65
  },
  "companions/hamzah": {
-  "audio": "28d9751d87ae",
+  "audio": "dd6db2b8f7c7",
   "file": "companions_hamzah.m4a",
   "parts": [
    {
@@ -828,10 +828,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 49.54
+  "seconds": 49.45
  },
  "companions/hudhayfah-ibn-al-yaman": {
-  "audio": "0b78323d0bb0",
+  "audio": "430fa68e1dc4",
   "file": "companions_hudhayfah-ibn-al-yaman.m4a",
   "parts": [
    {
@@ -860,10 +860,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 70.74
+  "seconds": 70.65
  },
  "companions/jafar-ibn-abi-talib": {
-  "audio": "261b8e24f713",
+  "audio": "e036c5b8a8c2",
   "file": "companions_jafar-ibn-abi-talib.m4a",
   "parts": [
    {
@@ -892,10 +892,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 49.32
+  "seconds": 49.23
  },
  "companions/juwayriyah": {
-  "audio": "af2d660b7c50",
+  "audio": "599bc76bb707",
   "file": "companions_juwayriyah.m4a",
   "parts": [
    {
@@ -924,10 +924,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 72.53
+  "seconds": 72.45
  },
  "companions/khabbab-ibn-al-aratt": {
-  "audio": "942bfb07eeba",
+  "audio": "5b09ef498296",
   "file": "companions_khabbab-ibn-al-aratt.m4a",
   "parts": [
    {
@@ -956,10 +956,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 48.51
+  "seconds": 48.42
  },
  "companions/khadijah": {
-  "audio": "7c07749c8b0f",
+  "audio": "f5098d50da45",
   "file": "companions_khadijah.m4a",
   "parts": [
    {
@@ -998,10 +998,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 77.87
+  "seconds": 77.78
  },
  "companions/khalid-ibn-al-walid": {
-  "audio": "b6aab7526e4b",
+  "audio": "0aaa5ebcc392",
   "file": "companions_khalid-ibn-al-walid.m4a",
   "parts": [
    {
@@ -1040,10 +1040,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 89.94
+  "seconds": 89.85
  },
  "companions/maymunah": {
-  "audio": "58392ca16997",
+  "audio": "ec6a738a691d",
   "file": "companions_maymunah.m4a",
   "parts": [
    {
@@ -1077,10 +1077,10 @@
     "unit": "overview.3"
    }
   ],
-  "seconds": 73.09
+  "seconds": 73.0
  },
  "companions/muadh-ibn-jabal": {
-  "audio": "d6a35d91f734",
+  "audio": "3b6b3dfe0258",
   "file": "companions_muadh-ibn-jabal.m4a",
   "parts": [
    {
@@ -1119,10 +1119,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 89.64
+  "seconds": 89.55
  },
  "companions/musab-ibn-umayr": {
-  "audio": "bf17c9548a3d",
+  "audio": "de1b842bdea0",
   "file": "companions_musab-ibn-umayr.m4a",
   "parts": [
    {
@@ -1151,10 +1151,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 58.24
+  "seconds": 58.15
  },
  "companions/sad-ibn-abi-waqqas": {
-  "audio": "90ce3ce19188",
+  "audio": "d491c4e0ef63",
   "file": "companions_sad-ibn-abi-waqqas.m4a",
   "parts": [
    {
@@ -1193,10 +1193,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 77.82
+  "seconds": 77.74
  },
  "companions/sad-ibn-muadh": {
-  "audio": "c07b858fd168",
+  "audio": "460d39d6bdda",
   "file": "companions_sad-ibn-muadh.m4a",
   "parts": [
    {
@@ -1230,10 +1230,10 @@
     "unit": "overview.3"
    }
   ],
-  "seconds": 59.48
+  "seconds": 59.39
  },
  "companions/safiyyah-bint-huyayy": {
-  "audio": "ea22fee6b9a9",
+  "audio": "a25251054f6f",
   "file": "companions_safiyyah-bint-huyayy.m4a",
   "parts": [
    {
@@ -1262,10 +1262,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 54.57
+  "seconds": 54.48
  },
  "companions/said-ibn-zayd": {
-  "audio": "41d6f344a6cd",
+  "audio": "d243174fa7d1",
   "file": "companions_said-ibn-zayd.m4a",
   "parts": [
    {
@@ -1304,10 +1304,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 76.71
+  "seconds": 76.63
  },
  "companions/salman-al-farisi": {
-  "audio": "a348835b83aa",
+  "audio": "446bc91c5c04",
   "file": "companions_salman-al-farisi.m4a",
   "parts": [
    {
@@ -1336,10 +1336,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 53.21
+  "seconds": 53.12
  },
  "companions/sawdah": {
-  "audio": "c7894d8cac11",
+  "audio": "769b888d002d",
   "file": "companions_sawdah.m4a",
   "parts": [
    {
@@ -1368,10 +1368,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 53.67
+  "seconds": 53.59
  },
  "companions/talha": {
-  "audio": "189a7f4d20a7",
+  "audio": "52aafa0c9238",
   "file": "companions_talha.m4a",
   "parts": [
    {
@@ -1410,10 +1410,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 87.08
+  "seconds": 86.99
  },
  "companions/ubayy-ibn-kab": {
-  "audio": "a38d7b1a8cd3",
+  "audio": "5083ea6d52fa",
   "file": "companions_ubayy-ibn-kab.m4a",
   "parts": [
    {
@@ -1442,10 +1442,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 60.16
+  "seconds": 60.07
  },
  "companions/umar": {
-  "audio": "da81979cbfb6",
+  "audio": "e37056d6b921",
   "file": "companions_umar.m4a",
   "parts": [
    {
@@ -1484,10 +1484,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 65.11
+  "seconds": 65.02
  },
  "companions/umm-habibah": {
-  "audio": "61099a93aa53",
+  "audio": "3892bc66c1b0",
   "file": "companions_umm-habibah.m4a",
   "parts": [
    {
@@ -1516,10 +1516,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 59.18
+  "seconds": 59.09
  },
  "companions/umm-salamah": {
-  "audio": "091f7bc07b1e",
+  "audio": "c6b090ecc27a",
   "file": "companions_umm-salamah.m4a",
   "parts": [
    {
@@ -1558,10 +1558,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 87.04
+  "seconds": 86.95
  },
  "companions/usamah-ibn-zayd": {
-  "audio": "e38827e85968",
+  "audio": "c76a4ce3f547",
   "file": "companions_usamah-ibn-zayd.m4a",
   "parts": [
    {
@@ -1590,10 +1590,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 83.75
+  "seconds": 83.67
  },
  "companions/uthman": {
-  "audio": "62bca41936df",
+  "audio": "bb13388deec8",
   "file": "companions_uthman.m4a",
   "parts": [
    {
@@ -1632,10 +1632,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 70.23
+  "seconds": 70.14
  },
  "companions/zayd-ibn-harithah": {
-  "audio": "cbccbd00e65c",
+  "audio": "7d0d68ed1bec",
   "file": "companions_zayd-ibn-harithah.m4a",
   "parts": [
    {
@@ -1664,10 +1664,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 45.27
+  "seconds": 45.18
  },
  "companions/zayd-ibn-thabit": {
-  "audio": "6999fb7f2ef7",
+  "audio": "9765b70724c8",
   "file": "companions_zayd-ibn-thabit.m4a",
   "parts": [
    {
@@ -1706,10 +1706,10 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 86.02
+  "seconds": 85.93
  },
  "companions/zaynab-bint-jahsh": {
-  "audio": "eb27fcfd467a",
+  "audio": "f27991fc033b",
   "file": "companions_zaynab-bint-jahsh.m4a",
   "parts": [
    {
@@ -1738,10 +1738,10 @@
     "unit": "overview.3"
    }
   ],
-  "seconds": 50.52
+  "seconds": 50.43
  },
  "companions/zaynab-bint-khuzaymah": {
-  "audio": "75ca55af1814",
+  "audio": "a84ecb7b414d",
   "file": "companions_zaynab-bint-khuzaymah.m4a",
   "parts": [
    {
@@ -1770,10 +1770,10 @@
     "unit": "overview.2"
    }
   ],
-  "seconds": 53.16
+  "seconds": 53.07
  },
  "companions/zubayr": {
-  "audio": "c6b876943f68",
+  "audio": "558cbe2a527d",
   "file": "companions_zubayr.m4a",
   "parts": [
    {
@@ -1812,10 +1812,703 @@
     "unit": "overview.4"
    }
   ],
-  "seconds": 84.78
+  "seconds": 84.69
+ },
+ "prophets/adam": {
+  "audio": "3eb009a5b382",
+  "file": "prophets_adam.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "b158786b19d5",
+    "unit": "overview.0"
+   },
+   {
+    "start": 9.62,
+    "text": "fea08775d8af",
+    "unit": "overview.1"
+   },
+   {
+    "start": 21.79,
+    "text": "1ef1e9720b03",
+    "unit": "overview.2"
+   },
+   {
+    "start": 32.19,
+    "text": "22c56d92a699",
+    "unit": "overview.3"
+   },
+   {
+    "start": 42.86,
+    "text": "c0e3a5517a31",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 52.82
+ },
+ "prophets/alyasa": {
+  "audio": "81dbf2dc8ec6",
+  "file": "prophets_alyasa.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "df22c084e57e",
+    "unit": "overview.0"
+   },
+   {
+    "start": 5.36,
+    "text": "c360cc829e6d",
+    "unit": "overview.1"
+   },
+   {
+    "start": 14.65,
+    "text": "837551fa28d1",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 20.72
+ },
+ "prophets/ayyub": {
+  "audio": "9d60d01b1867",
+  "file": "prophets_ayyub.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "5893691e1730",
+    "unit": "overview.0"
+   },
+   {
+    "start": 6.25,
+    "text": "ed9ab1a9a4c7",
+    "unit": "overview.1"
+   },
+   {
+    "start": 14.75,
+    "text": "0387953b8190",
+    "unit": "overview.2"
+   },
+   {
+    "start": 26.06,
+    "text": "e09c943eade5",
+    "unit": "overview.3"
+   },
+   {
+    "start": 31.79,
+    "text": "f924435f6c65",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 37.98
+ },
+ "prophets/dawud": {
+  "audio": "448fdd924076",
+  "file": "prophets_dawud.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "03bfe5aceb3d",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.04,
+    "text": "e0cbe2469e11",
+    "unit": "overview.1"
+   },
+   {
+    "start": 14.29,
+    "text": "a36c374d9efd",
+    "unit": "overview.2"
+   },
+   {
+    "start": 21.68,
+    "text": "d15998da36cd",
+    "unit": "overview.3"
+   },
+   {
+    "start": 26.74,
+    "text": "be57b0c921d2",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 36.62
+ },
+ "prophets/dhul-kifl": {
+  "audio": "f3b43f53960d",
+  "file": "prophets_dhul-kifl.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "c92773c0843b",
+    "unit": "overview.0"
+   },
+   {
+    "start": 5.19,
+    "text": "1471de267f6f",
+    "unit": "overview.1"
+   },
+   {
+    "start": 12.35,
+    "text": "837551fa28d1",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 18.42
+ },
+ "prophets/harun": {
+  "audio": "d18d8880dee0",
+  "file": "prophets_harun.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "4960970cd3c2",
+    "unit": "overview.0"
+   },
+   {
+    "start": 9.84,
+    "text": "abbe59d5cebf",
+    "unit": "overview.1"
+   },
+   {
+    "start": 17.08,
+    "text": "6ac6c6c8b145",
+    "unit": "overview.2"
+   },
+   {
+    "start": 24.8,
+    "text": "36594d19f98d",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 35.87
+ },
+ "prophets/hud": {
+  "audio": "0f063feda8bb",
+  "file": "prophets_hud.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "b6e789be548b",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.31,
+    "text": "ee3366d12aff",
+    "unit": "overview.1"
+   },
+   {
+    "start": 17.32,
+    "text": "0a29553fd486",
+    "unit": "overview.2"
+   },
+   {
+    "start": 24.58,
+    "text": "1a224120d179",
+    "unit": "overview.3"
+   },
+   {
+    "start": 34.26,
+    "text": "1d06892419da",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 38.88
+ },
+ "prophets/ibrahim": {
+  "audio": "96b0b917df81",
+  "file": "prophets_ibrahim.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "97b6ebb653b0",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.84,
+    "text": "b8d2d7de17ba",
+    "unit": "overview.1"
+   },
+   {
+    "start": 19.27,
+    "text": "76e9a90c6d41",
+    "unit": "overview.2"
+   },
+   {
+    "start": 29.51,
+    "text": "444ba86acaf6",
+    "unit": "overview.3"
+   },
+   {
+    "start": 41.79,
+    "text": "c55c3877d39d",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 49.7
+ },
+ "prophets/idris": {
+  "audio": "b98c4b739787",
+  "file": "prophets_idris.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "7460f963206e",
+    "unit": "overview.0"
+   },
+   {
+    "start": 9.3,
+    "text": "598f482a5002",
+    "unit": "overview.1"
+   },
+   {
+    "start": 14.07,
+    "text": "14b1d17414ac",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 21.7
+ },
+ "prophets/ilyas": {
+  "audio": "71e1ec85d858",
+  "file": "prophets_ilyas.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "bd89926111e6",
+    "unit": "overview.0"
+   },
+   {
+    "start": 9.1,
+    "text": "fb865c0c4e6f",
+    "unit": "overview.1"
+   },
+   {
+    "start": 13.74,
+    "text": "796228a2ca44",
+    "unit": "overview.2"
+   }
+  ],
+  "seconds": 19.81
+ },
+ "prophets/isa": {
+  "audio": "adcd5e5bb4cb",
+  "file": "prophets_isa.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "147296ffb65d",
+    "unit": "overview.0"
+   },
+   {
+    "start": 9.64,
+    "text": "7f06af9904c8",
+    "unit": "overview.1"
+   },
+   {
+    "start": 18.67,
+    "text": "31c39245496d",
+    "unit": "overview.2"
+   },
+   {
+    "start": 28.96,
+    "text": "16a9bb3551a4",
+    "unit": "overview.3"
+   },
+   {
+    "start": 33.71,
+    "text": "f1f84acc7b91",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 43.51
+ },
+ "prophets/ishaq": {
+  "audio": "b6d0bf99e5c7",
+  "file": "prophets_ishaq.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "5dd8d27f2c48",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.2,
+    "text": "92ac33929cf6",
+    "unit": "overview.1"
+   },
+   {
+    "start": 13.72,
+    "text": "9e4684b59555",
+    "unit": "overview.2"
+   },
+   {
+    "start": 18.71,
+    "text": "7a3aeecd096f",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 26.75
+ },
+ "prophets/ismail": {
+  "audio": "eba8a3a0e78f",
+  "file": "prophets_ismail.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "32a3159d130e",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.93,
+    "text": "f3ebe25f14cc",
+    "unit": "overview.1"
+   },
+   {
+    "start": 16.99,
+    "text": "8b7aa550177c",
+    "unit": "overview.2"
+   },
+   {
+    "start": 25.16,
+    "text": "a9dac8e93ea4",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 34.73
+ },
+ "prophets/lut": {
+  "audio": "a517a096c998",
+  "file": "prophets_lut.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "9c03ac86179d",
+    "unit": "overview.0"
+   },
+   {
+    "start": 10.63,
+    "text": "4b77309130a4",
+    "unit": "overview.1"
+   },
+   {
+    "start": 18.15,
+    "text": "482d9c1d4c84",
+    "unit": "overview.2"
+   },
+   {
+    "start": 25.59,
+    "text": "a61cecfd4e82",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 34.2
+ },
+ "prophets/musa": {
+  "audio": "c97e7627369a",
+  "file": "prophets_musa.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "8e8fda8a4f20",
+    "unit": "overview.0"
+   },
+   {
+    "start": 13.43,
+    "text": "7ced5a99c432",
+    "unit": "overview.1"
+   },
+   {
+    "start": 23.62,
+    "text": "75550e775a0b",
+    "unit": "overview.2"
+   },
+   {
+    "start": 34.83,
+    "text": "b20e759fee43",
+    "unit": "overview.3"
+   },
+   {
+    "start": 45.71,
+    "text": "5757e7056ad1",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 57.14
+ },
+ "prophets/nuh": {
+  "audio": "97f09b9c114e",
+  "file": "prophets_nuh.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "efe6cc830f96",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.83,
+    "text": "bb49be03d7b8",
+    "unit": "overview.1"
+   },
+   {
+    "start": 20.48,
+    "text": "bae702ee0977",
+    "unit": "overview.2"
+   },
+   {
+    "start": 31.88,
+    "text": "2e0d21cba033",
+    "unit": "overview.3"
+   },
+   {
+    "start": 42.79,
+    "text": "fa8c2f9a8c8c",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 52.69
+ },
+ "prophets/salih": {
+  "audio": "6cab518133d4",
+  "file": "prophets_salih.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "cc9a2d7f9c7a",
+    "unit": "overview.0"
+   },
+   {
+    "start": 9.56,
+    "text": "20687e2f8d05",
+    "unit": "overview.1"
+   },
+   {
+    "start": 18.43,
+    "text": "cfd34b034ccb",
+    "unit": "overview.2"
+   },
+   {
+    "start": 25.81,
+    "text": "7f01c40f11a7",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 33.64
+ },
+ "prophets/shuayb": {
+  "audio": "ee70a460d1e4",
+  "file": "prophets_shuayb.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "945d5fdcdbd3",
+    "unit": "overview.0"
+   },
+   {
+    "start": 7.25,
+    "text": "dd289c2a3ad4",
+    "unit": "overview.1"
+   },
+   {
+    "start": 17.07,
+    "text": "3dd787d92562",
+    "unit": "overview.2"
+   },
+   {
+    "start": 23.99,
+    "text": "84571cf12707",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 29.94
+ },
+ "prophets/sulayman": {
+  "audio": "15bd343f284f",
+  "file": "prophets_sulayman.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "fb0eb960a0d2",
+    "unit": "overview.0"
+   },
+   {
+    "start": 7.68,
+    "text": "14043fa6bbc3",
+    "unit": "overview.1"
+   },
+   {
+    "start": 13.11,
+    "text": "f993e441758a",
+    "unit": "overview.2"
+   },
+   {
+    "start": 20.34,
+    "text": "8dda8e2755e3",
+    "unit": "overview.3"
+   },
+   {
+    "start": 30.62,
+    "text": "0cd17aeb2643",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 40.3
+ },
+ "prophets/yahya": {
+  "audio": "5395f9e1196f",
+  "file": "prophets_yahya.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "c5f5fe651f89",
+    "unit": "overview.0"
+   },
+   {
+    "start": 7.34,
+    "text": "d6dddf711efa",
+    "unit": "overview.1"
+   },
+   {
+    "start": 16.04,
+    "text": "8a1c1a1affe2",
+    "unit": "overview.2"
+   },
+   {
+    "start": 22.01,
+    "text": "3fb59e03f4a3",
+    "unit": "overview.3"
+   }
+  ],
+  "seconds": 29.78
+ },
+ "prophets/yaqub": {
+  "audio": "cdfd20199bf6",
+  "file": "prophets_yaqub.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "097857129f09",
+    "unit": "overview.0"
+   },
+   {
+    "start": 6.45,
+    "text": "5b802f75b690",
+    "unit": "overview.1"
+   },
+   {
+    "start": 13.62,
+    "text": "ea58d6f3c07a",
+    "unit": "overview.2"
+   },
+   {
+    "start": 22.08,
+    "text": "e3cef283efd8",
+    "unit": "overview.3"
+   },
+   {
+    "start": 28.11,
+    "text": "95e98f26a969",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 34.32
+ },
+ "prophets/yunus": {
+  "audio": "55663fda138e",
+  "file": "prophets_yunus.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "44a40221e418",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.0,
+    "text": "d525e1eb6eff",
+    "unit": "overview.1"
+   },
+   {
+    "start": 15.47,
+    "text": "85b76501f344",
+    "unit": "overview.2"
+   },
+   {
+    "start": 23.71,
+    "text": "280e6153cade",
+    "unit": "overview.3"
+   },
+   {
+    "start": 30.74,
+    "text": "844022913391",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 38.63
+ },
+ "prophets/yusuf": {
+  "audio": "9acbde03294e",
+  "file": "prophets_yusuf.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "3294b7940082",
+    "unit": "overview.0"
+   },
+   {
+    "start": 7.87,
+    "text": "c3357dde93e7",
+    "unit": "overview.1"
+   },
+   {
+    "start": 14.19,
+    "text": "f70e7813e017",
+    "unit": "overview.2"
+   },
+   {
+    "start": 21.69,
+    "text": "55a83407e15e",
+    "unit": "overview.3"
+   },
+   {
+    "start": 30.65,
+    "text": "cf92a6961cd2",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 38.44
+ },
+ "prophets/zakariyya": {
+  "audio": "0036bf7ab572",
+  "file": "prophets_zakariyya.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "d9cd14ef121e",
+    "unit": "overview.0"
+   },
+   {
+    "start": 8.26,
+    "text": "82fc69ec296a",
+    "unit": "overview.1"
+   },
+   {
+    "start": 16.19,
+    "text": "5c4d87bf9145",
+    "unit": "overview.2"
+   },
+   {
+    "start": 20.94,
+    "text": "465287b3e415",
+    "unit": "overview.3"
+   },
+   {
+    "start": 26.76,
+    "text": "7fd089cd8007",
+    "unit": "overview.4"
+   }
+  ],
+  "seconds": 31.67
  },
  "seerah/beginning-of-revelation": {
-  "audio": "704d69c14768",
+  "audio": "60d5ba853cae",
   "file": "seerah_beginning-of-revelation.m4a",
   "parts": [
    {
@@ -1944,10 +2637,10 @@
     "unit": "block.25"
    }
   ],
-  "seconds": 326.49
+  "seconds": 326.4
  },
  "seerah/building-madinah": {
-  "audio": "ad022255ccf9",
+  "audio": "4e69f1595d2a",
   "file": "seerah_building-madinah.m4a",
   "parts": [
    {
@@ -2076,10 +2769,10 @@
     "unit": "block.24"
    }
   ],
-  "seconds": 334.85
+  "seconds": 334.76
  },
  "seerah/childhood-youth": {
-  "audio": "6a1271759d68",
+  "audio": "f92c38da3234",
   "file": "seerah_childhood-youth.m4a",
   "parts": [
    {
@@ -2203,10 +2896,10 @@
     "unit": "block.20"
    }
   ],
-  "seconds": 361.98
+  "seconds": 361.9
  },
  "seerah/dawah-in-makkah": {
-  "audio": "6ad99a61bc4a",
+  "audio": "19379b0fffc8",
   "file": "seerah_dawah-in-makkah.m4a",
   "parts": [
    {
@@ -2320,10 +3013,10 @@
     "unit": "block.21"
    }
   ],
-  "seconds": 313.17
+  "seconds": 313.09
  },
  "seerah/family-before-prophethood": {
-  "audio": "fc175e1ca557",
+  "audio": "8559fc2af075",
   "file": "seerah_family-before-prophethood.m4a",
   "parts": [
    {
@@ -2442,10 +3135,10 @@
     "unit": "block.23"
    }
   ],
-  "seconds": 320.0
+  "seconds": 319.91
  },
  "seerah/farewell-and-passing": {
-  "audio": "f8912d5d67b4",
+  "audio": "0f831af43c6b",
   "file": "seerah_farewell-and-passing.m4a",
   "parts": [
    {
@@ -2574,10 +3267,10 @@
     "unit": "block.27"
    }
   ],
-  "seconds": 346.54
+  "seconds": 346.45
  },
  "seerah/hijrah-to-madinah": {
-  "audio": "a25d662a9ad8",
+  "audio": "0b85c43e4b04",
   "file": "seerah_hijrah-to-madinah.m4a",
   "parts": [
    {
@@ -2736,10 +3429,10 @@
     "unit": "block.34"
    }
   ],
-  "seconds": 403.37
+  "seconds": 403.28
  },
  "seerah/hudaybiyah-conquest-delegations": {
-  "audio": "3a508815e166",
+  "audio": "b1c28691bbc4",
   "file": "seerah_hudaybiyah-conquest-delegations.m4a",
   "parts": [
    {
@@ -2858,10 +3551,10 @@
     "unit": "block.24"
    }
   ],
-  "seconds": 330.62
+  "seconds": 330.54
  },
  "seerah/madinan-events": {
-  "audio": "fd1d130b3414",
+  "audio": "0b12a8fe9082",
   "file": "seerah_madinan-events.m4a",
   "parts": [
    {
@@ -2985,10 +3678,10 @@
     "unit": "block.25"
    }
   ],
-  "seconds": 307.93
+  "seconds": 307.84
  },
  "seerah/makkah-lineage-birth": {
-  "audio": "40aa53115348",
+  "audio": "934df4156d38",
   "file": "seerah_makkah-lineage-birth.m4a",
   "parts": [
    {
@@ -3112,10 +3805,10 @@
     "unit": "block.23"
    }
   ],
-  "seconds": 296.53
+  "seconds": 296.45
  },
  "seerah/patience-and-trial": {
-  "audio": "e3b63573083b",
+  "audio": "3d0467d2dda8",
   "file": "seerah_patience-and-trial.m4a",
   "parts": [
    {
@@ -3224,10 +3917,10 @@
     "unit": "block.19"
    }
   ],
-  "seconds": 315.99
+  "seconds": 315.9
  },
  "seerah/taif-to-aqabah": {
-  "audio": "242b662865ea",
+  "audio": "c4f230572419",
   "file": "seerah_taif-to-aqabah.m4a",
   "parts": [
    {
@@ -3341,10 +4034,10 @@
     "unit": "block.21"
    }
   ],
-  "seconds": 365.14
+  "seconds": 365.05
  },
  "stories/asmas-belt.1": {
-  "audio": "131e2bab7694",
+  "audio": "8ab0859925a6",
   "file": "stories_asmas-belt.1.m4a",
   "parts": [
    {
@@ -3378,10 +4071,10 @@
     "unit": "block.4"
    }
   ],
-  "seconds": 41.77
+  "seconds": 41.68
  },
  "stories/bilals-steps.1": {
-  "audio": "cbedb841be28",
+  "audio": "e470b84ad62d",
   "file": "stories_bilals-steps.1.m4a",
   "parts": [
    {
@@ -3410,10 +4103,10 @@
     "unit": "block.3"
    }
   ],
-  "seconds": 39.3
+  "seconds": 39.21
  },
  "stories/cup-of-milk.1": {
-  "audio": "7afe65e591eb",
+  "audio": "6d705335ad24",
   "file": "stories_cup-of-milk.1.m4a",
   "parts": [
    {
@@ -3457,10 +4150,10 @@
     "unit": "block.6"
    }
   ],
-  "seconds": 77.23
+  "seconds": 77.14
  },
  "stories/in-the-cave.1": {
-  "audio": "314a7ad2d78f",
+  "audio": "98fa8127e733",
   "file": "stories_in-the-cave.1.m4a",
   "parts": [
    {
@@ -3499,10 +4192,10 @@
     "unit": "block.5"
    }
   ],
-  "seconds": 48.51
+  "seconds": 48.42
  },
  "stories/little-bird.1": {
-  "audio": "ec9a536448c2",
+  "audio": "ebf373add054",
   "file": "stories_little-bird.1.m4a",
   "parts": [
    {
@@ -3531,10 +4224,10 @@
     "unit": "block.3"
    }
   ],
-  "seconds": 30.63
+  "seconds": 30.55
  },
  "stories/show-me-the-market.1": {
-  "audio": "ff98d64039d4",
+  "audio": "8574552d823e",
   "file": "stories_show-me-the-market.1.m4a",
   "parts": [
    {
@@ -3568,10 +4261,10 @@
     "unit": "block.4"
    }
   ],
-  "seconds": 40.58
+  "seconds": 40.49
  },
  "stories/the-errand.1": {
-  "audio": "d20419b804dd",
+  "audio": "65f1fc4ffa01",
   "file": "stories_the-errand.1.m4a",
   "parts": [
    {
@@ -3610,10 +4303,10 @@
     "unit": "block.5"
    }
   ],
-  "seconds": 52.69
+  "seconds": 52.61
  },
  "stories/umm-salamahs-advice.1": {
-  "audio": "539f0789ac9c",
+  "audio": "d00e6f82c34c",
   "file": "stories_umm-salamahs-advice.1.m4a",
   "parts": [
    {
@@ -3647,6 +4340,6 @@
     "unit": "block.4"
    }
   ],
-  "seconds": 46.59
+  "seconds": 46.5
  }
 }

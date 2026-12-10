@@ -595,12 +595,274 @@ as String,
 }
 
 /// @nodoc
+mixin _$SeerahPassageLink {
+
+ String? get chapterId; String? get topicId;
+/// Create a copy of SeerahPassageLink
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$SeerahPassageLinkCopyWith<SeerahPassageLink> get copyWith => _$SeerahPassageLinkCopyWithImpl<SeerahPassageLink>(this as SeerahPassageLink, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SeerahPassageLink&&(identical(other.chapterId, chapterId) || other.chapterId == chapterId)&&(identical(other.topicId, topicId) || other.topicId == topicId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,chapterId,topicId);
+
+@override
+String toString() {
+  return 'SeerahPassageLink(chapterId: $chapterId, topicId: $topicId)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $SeerahPassageLinkCopyWith<$Res>  {
+  factory $SeerahPassageLinkCopyWith(SeerahPassageLink value, $Res Function(SeerahPassageLink) _then) = _$SeerahPassageLinkCopyWithImpl;
+@useResult
+$Res call({
+ String? chapterId, String? topicId
+});
+
+
+
+
+}
+/// @nodoc
+class _$SeerahPassageLinkCopyWithImpl<$Res>
+    implements $SeerahPassageLinkCopyWith<$Res> {
+  _$SeerahPassageLinkCopyWithImpl(this._self, this._then);
+
+  final SeerahPassageLink _self;
+  final $Res Function(SeerahPassageLink) _then;
+
+/// Create a copy of SeerahPassageLink
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? chapterId = freezed,Object? topicId = freezed,}) {
+  return _then(_self.copyWith(
+chapterId: freezed == chapterId ? _self.chapterId : chapterId // ignore: cast_nullable_to_non_nullable
+as String?,topicId: freezed == topicId ? _self.topicId : topicId // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [SeerahPassageLink].
+extension SeerahPassageLinkPatterns on SeerahPassageLink {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _SeerahPassageLink value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _SeerahPassageLink() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _SeerahPassageLink value)  $default,){
+final _that = this;
+switch (_that) {
+case _SeerahPassageLink():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _SeerahPassageLink value)?  $default,){
+final _that = this;
+switch (_that) {
+case _SeerahPassageLink() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? chapterId,  String? topicId)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _SeerahPassageLink() when $default != null:
+return $default(_that.chapterId,_that.topicId);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? chapterId,  String? topicId)  $default,) {final _that = this;
+switch (_that) {
+case _SeerahPassageLink():
+return $default(_that.chapterId,_that.topicId);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? chapterId,  String? topicId)?  $default,) {final _that = this;
+switch (_that) {
+case _SeerahPassageLink() when $default != null:
+return $default(_that.chapterId,_that.topicId);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+
+
+class _SeerahPassageLink implements SeerahPassageLink {
+  const _SeerahPassageLink({this.chapterId, this.topicId});
+  
+
+@override final  String? chapterId;
+@override final  String? topicId;
+
+/// Create a copy of SeerahPassageLink
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$SeerahPassageLinkCopyWith<_SeerahPassageLink> get copyWith => __$SeerahPassageLinkCopyWithImpl<_SeerahPassageLink>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SeerahPassageLink&&(identical(other.chapterId, chapterId) || other.chapterId == chapterId)&&(identical(other.topicId, topicId) || other.topicId == topicId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,chapterId,topicId);
+
+@override
+String toString() {
+  return 'SeerahPassageLink(chapterId: $chapterId, topicId: $topicId)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$SeerahPassageLinkCopyWith<$Res> implements $SeerahPassageLinkCopyWith<$Res> {
+  factory _$SeerahPassageLinkCopyWith(_SeerahPassageLink value, $Res Function(_SeerahPassageLink) _then) = __$SeerahPassageLinkCopyWithImpl;
+@override @useResult
+$Res call({
+ String? chapterId, String? topicId
+});
+
+
+
+
+}
+/// @nodoc
+class __$SeerahPassageLinkCopyWithImpl<$Res>
+    implements _$SeerahPassageLinkCopyWith<$Res> {
+  __$SeerahPassageLinkCopyWithImpl(this._self, this._then);
+
+  final _SeerahPassageLink _self;
+  final $Res Function(_SeerahPassageLink) _then;
+
+/// Create a copy of SeerahPassageLink
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? chapterId = freezed,Object? topicId = freezed,}) {
+  return _then(_SeerahPassageLink(
+chapterId: freezed == chapterId ? _self.chapterId : chapterId // ignore: cast_nullable_to_non_nullable
+as String?,topicId: freezed == topicId ? _self.topicId : topicId // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+
+}
+
+/// @nodoc
 mixin _$SeerahCollection {
 
  LocalizedText get title; LocalizedText get subtitle; List<ContentBlock> get introduction; List<SeerahPeriod> get periods;/// Reading order.
  List<String> get chapterIds; List<String> get topicIds; LocalizedText get methodology; List<String> get references; ReviewInfo get review; List<String> get featuredEventIds; List<String> get featuredPlaceIds; List<String> get companionIds; List<String> get visualIds;/// Home's featured episode, if any.
  SeerahFeature? get feature;/// The Seerah's map, opened from Home's map tile and shown in the hub.
- String? get mapVisualId;
+ String? get mapVisualId;/// Where Home's Ramadan card takes its words, by phase name
+/// (`ramadan`, `lastTen`, `eid`).
+ Map<String, SeerahPassageLink> get seasonSources;
 /// Create a copy of SeerahCollection
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -611,16 +873,16 @@ $SeerahCollectionCopyWith<SeerahCollection> get copyWith => _$SeerahCollectionCo
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SeerahCollection&&(identical(other.title, title) || other.title == title)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&const DeepCollectionEquality().equals(other.introduction, introduction)&&const DeepCollectionEquality().equals(other.periods, periods)&&const DeepCollectionEquality().equals(other.chapterIds, chapterIds)&&const DeepCollectionEquality().equals(other.topicIds, topicIds)&&(identical(other.methodology, methodology) || other.methodology == methodology)&&const DeepCollectionEquality().equals(other.references, references)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other.featuredEventIds, featuredEventIds)&&const DeepCollectionEquality().equals(other.featuredPlaceIds, featuredPlaceIds)&&const DeepCollectionEquality().equals(other.companionIds, companionIds)&&const DeepCollectionEquality().equals(other.visualIds, visualIds)&&(identical(other.feature, feature) || other.feature == feature)&&(identical(other.mapVisualId, mapVisualId) || other.mapVisualId == mapVisualId));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SeerahCollection&&(identical(other.title, title) || other.title == title)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&const DeepCollectionEquality().equals(other.introduction, introduction)&&const DeepCollectionEquality().equals(other.periods, periods)&&const DeepCollectionEquality().equals(other.chapterIds, chapterIds)&&const DeepCollectionEquality().equals(other.topicIds, topicIds)&&(identical(other.methodology, methodology) || other.methodology == methodology)&&const DeepCollectionEquality().equals(other.references, references)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other.featuredEventIds, featuredEventIds)&&const DeepCollectionEquality().equals(other.featuredPlaceIds, featuredPlaceIds)&&const DeepCollectionEquality().equals(other.companionIds, companionIds)&&const DeepCollectionEquality().equals(other.visualIds, visualIds)&&(identical(other.feature, feature) || other.feature == feature)&&(identical(other.mapVisualId, mapVisualId) || other.mapVisualId == mapVisualId)&&const DeepCollectionEquality().equals(other.seasonSources, seasonSources));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,title,subtitle,const DeepCollectionEquality().hash(introduction),const DeepCollectionEquality().hash(periods),const DeepCollectionEquality().hash(chapterIds),const DeepCollectionEquality().hash(topicIds),methodology,const DeepCollectionEquality().hash(references),review,const DeepCollectionEquality().hash(featuredEventIds),const DeepCollectionEquality().hash(featuredPlaceIds),const DeepCollectionEquality().hash(companionIds),const DeepCollectionEquality().hash(visualIds),feature,mapVisualId);
+int get hashCode => Object.hash(runtimeType,title,subtitle,const DeepCollectionEquality().hash(introduction),const DeepCollectionEquality().hash(periods),const DeepCollectionEquality().hash(chapterIds),const DeepCollectionEquality().hash(topicIds),methodology,const DeepCollectionEquality().hash(references),review,const DeepCollectionEquality().hash(featuredEventIds),const DeepCollectionEquality().hash(featuredPlaceIds),const DeepCollectionEquality().hash(companionIds),const DeepCollectionEquality().hash(visualIds),feature,mapVisualId,const DeepCollectionEquality().hash(seasonSources));
 
 @override
 String toString() {
-  return 'SeerahCollection(title: $title, subtitle: $subtitle, introduction: $introduction, periods: $periods, chapterIds: $chapterIds, topicIds: $topicIds, methodology: $methodology, references: $references, review: $review, featuredEventIds: $featuredEventIds, featuredPlaceIds: $featuredPlaceIds, companionIds: $companionIds, visualIds: $visualIds, feature: $feature, mapVisualId: $mapVisualId)';
+  return 'SeerahCollection(title: $title, subtitle: $subtitle, introduction: $introduction, periods: $periods, chapterIds: $chapterIds, topicIds: $topicIds, methodology: $methodology, references: $references, review: $review, featuredEventIds: $featuredEventIds, featuredPlaceIds: $featuredPlaceIds, companionIds: $companionIds, visualIds: $visualIds, feature: $feature, mapVisualId: $mapVisualId, seasonSources: $seasonSources)';
 }
 
 
@@ -631,7 +893,7 @@ abstract mixin class $SeerahCollectionCopyWith<$Res>  {
   factory $SeerahCollectionCopyWith(SeerahCollection value, $Res Function(SeerahCollection) _then) = _$SeerahCollectionCopyWithImpl;
 @useResult
 $Res call({
- LocalizedText title, LocalizedText subtitle, List<ContentBlock> introduction, List<SeerahPeriod> periods, List<String> chapterIds, List<String> topicIds, LocalizedText methodology, List<String> references, ReviewInfo review, List<String> featuredEventIds, List<String> featuredPlaceIds, List<String> companionIds, List<String> visualIds, SeerahFeature? feature, String? mapVisualId
+ LocalizedText title, LocalizedText subtitle, List<ContentBlock> introduction, List<SeerahPeriod> periods, List<String> chapterIds, List<String> topicIds, LocalizedText methodology, List<String> references, ReviewInfo review, List<String> featuredEventIds, List<String> featuredPlaceIds, List<String> companionIds, List<String> visualIds, SeerahFeature? feature, String? mapVisualId, Map<String, SeerahPassageLink> seasonSources
 });
 
 
@@ -648,7 +910,7 @@ class _$SeerahCollectionCopyWithImpl<$Res>
 
 /// Create a copy of SeerahCollection
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? title = null,Object? subtitle = null,Object? introduction = null,Object? periods = null,Object? chapterIds = null,Object? topicIds = null,Object? methodology = null,Object? references = null,Object? review = null,Object? featuredEventIds = null,Object? featuredPlaceIds = null,Object? companionIds = null,Object? visualIds = null,Object? feature = freezed,Object? mapVisualId = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? title = null,Object? subtitle = null,Object? introduction = null,Object? periods = null,Object? chapterIds = null,Object? topicIds = null,Object? methodology = null,Object? references = null,Object? review = null,Object? featuredEventIds = null,Object? featuredPlaceIds = null,Object? companionIds = null,Object? visualIds = null,Object? feature = freezed,Object? mapVisualId = freezed,Object? seasonSources = null,}) {
   return _then(_self.copyWith(
 title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as LocalizedText,subtitle: null == subtitle ? _self.subtitle : subtitle // ignore: cast_nullable_to_non_nullable
@@ -665,7 +927,8 @@ as List<String>,companionIds: null == companionIds ? _self.companionIds : compan
 as List<String>,visualIds: null == visualIds ? _self.visualIds : visualIds // ignore: cast_nullable_to_non_nullable
 as List<String>,feature: freezed == feature ? _self.feature : feature // ignore: cast_nullable_to_non_nullable
 as SeerahFeature?,mapVisualId: freezed == mapVisualId ? _self.mapVisualId : mapVisualId // ignore: cast_nullable_to_non_nullable
-as String?,
+as String?,seasonSources: null == seasonSources ? _self.seasonSources : seasonSources // ignore: cast_nullable_to_non_nullable
+as Map<String, SeerahPassageLink>,
   ));
 }
 /// Create a copy of SeerahCollection
@@ -798,10 +1061,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( LocalizedText title,  LocalizedText subtitle,  List<ContentBlock> introduction,  List<SeerahPeriod> periods,  List<String> chapterIds,  List<String> topicIds,  LocalizedText methodology,  List<String> references,  ReviewInfo review,  List<String> featuredEventIds,  List<String> featuredPlaceIds,  List<String> companionIds,  List<String> visualIds,  SeerahFeature? feature,  String? mapVisualId)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( LocalizedText title,  LocalizedText subtitle,  List<ContentBlock> introduction,  List<SeerahPeriod> periods,  List<String> chapterIds,  List<String> topicIds,  LocalizedText methodology,  List<String> references,  ReviewInfo review,  List<String> featuredEventIds,  List<String> featuredPlaceIds,  List<String> companionIds,  List<String> visualIds,  SeerahFeature? feature,  String? mapVisualId,  Map<String, SeerahPassageLink> seasonSources)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SeerahCollection() when $default != null:
-return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_that.chapterIds,_that.topicIds,_that.methodology,_that.references,_that.review,_that.featuredEventIds,_that.featuredPlaceIds,_that.companionIds,_that.visualIds,_that.feature,_that.mapVisualId);case _:
+return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_that.chapterIds,_that.topicIds,_that.methodology,_that.references,_that.review,_that.featuredEventIds,_that.featuredPlaceIds,_that.companionIds,_that.visualIds,_that.feature,_that.mapVisualId,_that.seasonSources);case _:
   return orElse();
 
 }
@@ -819,10 +1082,10 @@ return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_tha
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( LocalizedText title,  LocalizedText subtitle,  List<ContentBlock> introduction,  List<SeerahPeriod> periods,  List<String> chapterIds,  List<String> topicIds,  LocalizedText methodology,  List<String> references,  ReviewInfo review,  List<String> featuredEventIds,  List<String> featuredPlaceIds,  List<String> companionIds,  List<String> visualIds,  SeerahFeature? feature,  String? mapVisualId)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( LocalizedText title,  LocalizedText subtitle,  List<ContentBlock> introduction,  List<SeerahPeriod> periods,  List<String> chapterIds,  List<String> topicIds,  LocalizedText methodology,  List<String> references,  ReviewInfo review,  List<String> featuredEventIds,  List<String> featuredPlaceIds,  List<String> companionIds,  List<String> visualIds,  SeerahFeature? feature,  String? mapVisualId,  Map<String, SeerahPassageLink> seasonSources)  $default,) {final _that = this;
 switch (_that) {
 case _SeerahCollection():
-return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_that.chapterIds,_that.topicIds,_that.methodology,_that.references,_that.review,_that.featuredEventIds,_that.featuredPlaceIds,_that.companionIds,_that.visualIds,_that.feature,_that.mapVisualId);case _:
+return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_that.chapterIds,_that.topicIds,_that.methodology,_that.references,_that.review,_that.featuredEventIds,_that.featuredPlaceIds,_that.companionIds,_that.visualIds,_that.feature,_that.mapVisualId,_that.seasonSources);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -839,10 +1102,10 @@ return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_tha
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( LocalizedText title,  LocalizedText subtitle,  List<ContentBlock> introduction,  List<SeerahPeriod> periods,  List<String> chapterIds,  List<String> topicIds,  LocalizedText methodology,  List<String> references,  ReviewInfo review,  List<String> featuredEventIds,  List<String> featuredPlaceIds,  List<String> companionIds,  List<String> visualIds,  SeerahFeature? feature,  String? mapVisualId)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( LocalizedText title,  LocalizedText subtitle,  List<ContentBlock> introduction,  List<SeerahPeriod> periods,  List<String> chapterIds,  List<String> topicIds,  LocalizedText methodology,  List<String> references,  ReviewInfo review,  List<String> featuredEventIds,  List<String> featuredPlaceIds,  List<String> companionIds,  List<String> visualIds,  SeerahFeature? feature,  String? mapVisualId,  Map<String, SeerahPassageLink> seasonSources)?  $default,) {final _that = this;
 switch (_that) {
 case _SeerahCollection() when $default != null:
-return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_that.chapterIds,_that.topicIds,_that.methodology,_that.references,_that.review,_that.featuredEventIds,_that.featuredPlaceIds,_that.companionIds,_that.visualIds,_that.feature,_that.mapVisualId);case _:
+return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_that.chapterIds,_that.topicIds,_that.methodology,_that.references,_that.review,_that.featuredEventIds,_that.featuredPlaceIds,_that.companionIds,_that.visualIds,_that.feature,_that.mapVisualId,_that.seasonSources);case _:
   return null;
 
 }
@@ -854,7 +1117,7 @@ return $default(_that.title,_that.subtitle,_that.introduction,_that.periods,_tha
 
 
 class _SeerahCollection implements SeerahCollection {
-  const _SeerahCollection({required this.title, required this.subtitle, required final  List<ContentBlock> introduction, required final  List<SeerahPeriod> periods, required final  List<String> chapterIds, required final  List<String> topicIds, required this.methodology, required final  List<String> references, required this.review, final  List<String> featuredEventIds = const <String>[], final  List<String> featuredPlaceIds = const <String>[], final  List<String> companionIds = const <String>[], final  List<String> visualIds = const <String>[], this.feature, this.mapVisualId}): _introduction = introduction,_periods = periods,_chapterIds = chapterIds,_topicIds = topicIds,_references = references,_featuredEventIds = featuredEventIds,_featuredPlaceIds = featuredPlaceIds,_companionIds = companionIds,_visualIds = visualIds;
+  const _SeerahCollection({required this.title, required this.subtitle, required final  List<ContentBlock> introduction, required final  List<SeerahPeriod> periods, required final  List<String> chapterIds, required final  List<String> topicIds, required this.methodology, required final  List<String> references, required this.review, final  List<String> featuredEventIds = const <String>[], final  List<String> featuredPlaceIds = const <String>[], final  List<String> companionIds = const <String>[], final  List<String> visualIds = const <String>[], this.feature, this.mapVisualId, final  Map<String, SeerahPassageLink> seasonSources = const <String, SeerahPassageLink>{}}): _introduction = introduction,_periods = periods,_chapterIds = chapterIds,_topicIds = topicIds,_references = references,_featuredEventIds = featuredEventIds,_featuredPlaceIds = featuredPlaceIds,_companionIds = companionIds,_visualIds = visualIds,_seasonSources = seasonSources;
   
 
 @override final  LocalizedText title;
@@ -930,6 +1193,17 @@ class _SeerahCollection implements SeerahCollection {
 @override final  SeerahFeature? feature;
 /// The Seerah's map, opened from Home's map tile and shown in the hub.
 @override final  String? mapVisualId;
+/// Where Home's Ramadan card takes its words, by phase name
+/// (`ramadan`, `lastTen`, `eid`).
+ final  Map<String, SeerahPassageLink> _seasonSources;
+/// Where Home's Ramadan card takes its words, by phase name
+/// (`ramadan`, `lastTen`, `eid`).
+@override@JsonKey() Map<String, SeerahPassageLink> get seasonSources {
+  if (_seasonSources is EqualUnmodifiableMapView) return _seasonSources;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableMapView(_seasonSources);
+}
+
 
 /// Create a copy of SeerahCollection
 /// with the given fields replaced by the non-null parameter values.
@@ -941,16 +1215,16 @@ _$SeerahCollectionCopyWith<_SeerahCollection> get copyWith => __$SeerahCollectio
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SeerahCollection&&(identical(other.title, title) || other.title == title)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&const DeepCollectionEquality().equals(other._introduction, _introduction)&&const DeepCollectionEquality().equals(other._periods, _periods)&&const DeepCollectionEquality().equals(other._chapterIds, _chapterIds)&&const DeepCollectionEquality().equals(other._topicIds, _topicIds)&&(identical(other.methodology, methodology) || other.methodology == methodology)&&const DeepCollectionEquality().equals(other._references, _references)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other._featuredEventIds, _featuredEventIds)&&const DeepCollectionEquality().equals(other._featuredPlaceIds, _featuredPlaceIds)&&const DeepCollectionEquality().equals(other._companionIds, _companionIds)&&const DeepCollectionEquality().equals(other._visualIds, _visualIds)&&(identical(other.feature, feature) || other.feature == feature)&&(identical(other.mapVisualId, mapVisualId) || other.mapVisualId == mapVisualId));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SeerahCollection&&(identical(other.title, title) || other.title == title)&&(identical(other.subtitle, subtitle) || other.subtitle == subtitle)&&const DeepCollectionEquality().equals(other._introduction, _introduction)&&const DeepCollectionEquality().equals(other._periods, _periods)&&const DeepCollectionEquality().equals(other._chapterIds, _chapterIds)&&const DeepCollectionEquality().equals(other._topicIds, _topicIds)&&(identical(other.methodology, methodology) || other.methodology == methodology)&&const DeepCollectionEquality().equals(other._references, _references)&&(identical(other.review, review) || other.review == review)&&const DeepCollectionEquality().equals(other._featuredEventIds, _featuredEventIds)&&const DeepCollectionEquality().equals(other._featuredPlaceIds, _featuredPlaceIds)&&const DeepCollectionEquality().equals(other._companionIds, _companionIds)&&const DeepCollectionEquality().equals(other._visualIds, _visualIds)&&(identical(other.feature, feature) || other.feature == feature)&&(identical(other.mapVisualId, mapVisualId) || other.mapVisualId == mapVisualId)&&const DeepCollectionEquality().equals(other._seasonSources, _seasonSources));
 }
 
 
 @override
-int get hashCode => Object.hash(runtimeType,title,subtitle,const DeepCollectionEquality().hash(_introduction),const DeepCollectionEquality().hash(_periods),const DeepCollectionEquality().hash(_chapterIds),const DeepCollectionEquality().hash(_topicIds),methodology,const DeepCollectionEquality().hash(_references),review,const DeepCollectionEquality().hash(_featuredEventIds),const DeepCollectionEquality().hash(_featuredPlaceIds),const DeepCollectionEquality().hash(_companionIds),const DeepCollectionEquality().hash(_visualIds),feature,mapVisualId);
+int get hashCode => Object.hash(runtimeType,title,subtitle,const DeepCollectionEquality().hash(_introduction),const DeepCollectionEquality().hash(_periods),const DeepCollectionEquality().hash(_chapterIds),const DeepCollectionEquality().hash(_topicIds),methodology,const DeepCollectionEquality().hash(_references),review,const DeepCollectionEquality().hash(_featuredEventIds),const DeepCollectionEquality().hash(_featuredPlaceIds),const DeepCollectionEquality().hash(_companionIds),const DeepCollectionEquality().hash(_visualIds),feature,mapVisualId,const DeepCollectionEquality().hash(_seasonSources));
 
 @override
 String toString() {
-  return 'SeerahCollection(title: $title, subtitle: $subtitle, introduction: $introduction, periods: $periods, chapterIds: $chapterIds, topicIds: $topicIds, methodology: $methodology, references: $references, review: $review, featuredEventIds: $featuredEventIds, featuredPlaceIds: $featuredPlaceIds, companionIds: $companionIds, visualIds: $visualIds, feature: $feature, mapVisualId: $mapVisualId)';
+  return 'SeerahCollection(title: $title, subtitle: $subtitle, introduction: $introduction, periods: $periods, chapterIds: $chapterIds, topicIds: $topicIds, methodology: $methodology, references: $references, review: $review, featuredEventIds: $featuredEventIds, featuredPlaceIds: $featuredPlaceIds, companionIds: $companionIds, visualIds: $visualIds, feature: $feature, mapVisualId: $mapVisualId, seasonSources: $seasonSources)';
 }
 
 
@@ -961,7 +1235,7 @@ abstract mixin class _$SeerahCollectionCopyWith<$Res> implements $SeerahCollecti
   factory _$SeerahCollectionCopyWith(_SeerahCollection value, $Res Function(_SeerahCollection) _then) = __$SeerahCollectionCopyWithImpl;
 @override @useResult
 $Res call({
- LocalizedText title, LocalizedText subtitle, List<ContentBlock> introduction, List<SeerahPeriod> periods, List<String> chapterIds, List<String> topicIds, LocalizedText methodology, List<String> references, ReviewInfo review, List<String> featuredEventIds, List<String> featuredPlaceIds, List<String> companionIds, List<String> visualIds, SeerahFeature? feature, String? mapVisualId
+ LocalizedText title, LocalizedText subtitle, List<ContentBlock> introduction, List<SeerahPeriod> periods, List<String> chapterIds, List<String> topicIds, LocalizedText methodology, List<String> references, ReviewInfo review, List<String> featuredEventIds, List<String> featuredPlaceIds, List<String> companionIds, List<String> visualIds, SeerahFeature? feature, String? mapVisualId, Map<String, SeerahPassageLink> seasonSources
 });
 
 
@@ -978,7 +1252,7 @@ class __$SeerahCollectionCopyWithImpl<$Res>
 
 /// Create a copy of SeerahCollection
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? title = null,Object? subtitle = null,Object? introduction = null,Object? periods = null,Object? chapterIds = null,Object? topicIds = null,Object? methodology = null,Object? references = null,Object? review = null,Object? featuredEventIds = null,Object? featuredPlaceIds = null,Object? companionIds = null,Object? visualIds = null,Object? feature = freezed,Object? mapVisualId = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? title = null,Object? subtitle = null,Object? introduction = null,Object? periods = null,Object? chapterIds = null,Object? topicIds = null,Object? methodology = null,Object? references = null,Object? review = null,Object? featuredEventIds = null,Object? featuredPlaceIds = null,Object? companionIds = null,Object? visualIds = null,Object? feature = freezed,Object? mapVisualId = freezed,Object? seasonSources = null,}) {
   return _then(_SeerahCollection(
 title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as LocalizedText,subtitle: null == subtitle ? _self.subtitle : subtitle // ignore: cast_nullable_to_non_nullable
@@ -995,7 +1269,8 @@ as List<String>,companionIds: null == companionIds ? _self._companionIds : compa
 as List<String>,visualIds: null == visualIds ? _self._visualIds : visualIds // ignore: cast_nullable_to_non_nullable
 as List<String>,feature: freezed == feature ? _self.feature : feature // ignore: cast_nullable_to_non_nullable
 as SeerahFeature?,mapVisualId: freezed == mapVisualId ? _self.mapVisualId : mapVisualId // ignore: cast_nullable_to_non_nullable
-as String?,
+as String?,seasonSources: null == seasonSources ? _self._seasonSources : seasonSources // ignore: cast_nullable_to_non_nullable
+as Map<String, SeerahPassageLink>,
   ));
 }
 

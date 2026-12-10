@@ -5,10 +5,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/quiz/domain/quiz_generator.dart';
 import 'package:suhba/features/quiz/domain/quiz_question.dart';
+import 'package:suhba/shared/content/domain/atlas.dart';
 import 'package:suhba/shared/content/providers.dart';
 
 /// The content the quiz draws on: every companion and story in full, the
-/// events, places, people, categories and Seerah chapters. Anything that
+/// events, places, people, categories and Seerah chapters, and every prophet
+/// with the visuals of his story. Anything that
 /// fails to load is left out (its questions are simply not asked).
 final quizContentProvider = FutureProvider<QuizContent>((ref) async {
   final repo = ref.watch(contentRepositoryProvider);
@@ -25,6 +27,16 @@ final quizContentProvider = FutureProvider<QuizContent>((ref) async {
   final categories = await ref.watch(categoriesProvider.future);
   final seerah = await ref.watch(seerahIndexProvider.future);
   final people = (await repo.people()).valueOrNull ?? const {};
+  final prophetIds = switch (await repo.prophetsIndex()) {
+    final r when r.valueOrNull != null => [
+      for (final p in r.valueOrNull!.prophets) p.id,
+    ],
+    _ => const <String>[],
+  };
+  final prophets = await Future.wait(prophetIds.map(repo.prophet));
+  final visuals = await ref
+      .watch(visualsProvider.future)
+      .catchError((Object _) => const <String, Infographic>{});
   return QuizContent(
     companions: [for (final r in companions) ?r.valueOrNull],
     stories: [for (final r in stories) ?r.valueOrNull],
@@ -33,6 +45,8 @@ final quizContentProvider = FutureProvider<QuizContent>((ref) async {
     categories: categories,
     chapters: seerah.chapters,
     people: people,
+    prophets: [for (final r in prophets) ?r.valueOrNull],
+    visuals: visuals,
   );
 });
 

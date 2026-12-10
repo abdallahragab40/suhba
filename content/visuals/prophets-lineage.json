@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "prophets-lineage",
+  "type": "relationships",
+  "title": {
+    "ar": "آل إبراهيم"
+  },
+  "takeaway": {
+    "ar": "من ذرية إبراهيم عليه السلام أربعة أنبياء: ابناه إسماعيل وإسحاق، ثم يعقوب بن إسحاق، ثم يوسف بن يعقوب."
+  },
+  "notes": [
+    {
+      "ar": "رُسم هنا بيت إبراهيم وحده. وصلات غيرهم من الأنبياء، كموسى وأخيه هارون، وسليمان بن داود، ويحيى بن زكريا، مذكورة في سلسلة الأنبياء."
+    },
+    {
+      "ar": "الصلات صلات نسب، ولا تعني ترتيبًا في الفضل."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "edges": [
+    {
+      "from": {
+        "displayName": {
+          "ar": "إبراهيم"
+        },
+        "personId": "ibrahim"
+      },
+      "to": {
+        "displayName": {
+          "ar": "إسماعيل"
+        },
+        "personId": "ismail"
+      },
+      "type": "child",
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 14,
+            "ayahFrom": 39
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 127
+          }
+        }
+      ]
+    },
+    {
+      "from": {
+        "displayName": {
+          "ar": "إبراهيم"
+        },
+        "personId": "ibrahim"
+      },
+      "to": {
+        "displayName": {
+          "ar": "إسحاق"
+        },
+        "personId": "ishaq"
+      },
+      "type": "child",
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 14,
+            "ayahFrom": 39
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 112
+          }
+        }
+      ]
+    },
+    {
+      "from": {
+        "displayName": {
+          "ar": "إبراهيم"
+        },
+        "personId": "ibrahim"
+      },
+      "to": {
+        "displayName": {
+          "ar": "يعقوب"
+        },
+        "personId": "yaqub"
+      },
+      "type": "relative",
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 71
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3390"
+        }
+      ],
+      "note": {
+        "ar": "ابن ابنه إسحاق"
+      }
+    },
+    {
+      "from": {
+        "displayName": {
+          "ar": "إبراهيم"
+        },
+        "personId": "ibrahim"
+      },
+      "to": {
+        "displayName": {
+          "ar": "يوسف"
+        },
+        "personId": "yusuf"
+      },
+      "type": "relative",
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3390"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 6
+          }
+        }
+      ],
+      "note": {
+        "ar": "يوسف بن يعقوب بن إسحاق بن إبراهيم"
+      }
+    }
+  ]
+}

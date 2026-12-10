@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "prophet",
+  "id": "idris",
+  "reviewerId": "suhba-editorial",
+  "approvedAt": "2026-12-10",
+  "contentHash": "78a953777115cb41bc757186866837811df5b7873a5b128a070014ed22b6ace0",
+  "checklist": {
+    "sourcesMatch": true,
+    "gradingsCorrect": true,
+    "noEmbellishment": true,
+    "reliabilityCorrect": true,
+    "honorificsCorrect": true,
+    "fitnaSignOff": true,
+    "sensitiveSignOff": true
+  },
+  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Written for «قصص الأنبياء» (2026-12-10) from the Qur'an and sahih hadith only, with no Isra'iliyyat. Checked: every Qur'an reference compared with the Tanzil text in content/quran; every hadith number looked up and its wording compared with the cited text in content/hadith; matters the scholars differ on are shown as dispute notes with the verses each opinion rests on. Not checked: chains of transmission beyond the gradings the cited books state. Text written and checked by Claude, an AI model; approved by the app's owner on 2026-12-10. This is an editorial review, not the approval of a qualified scholar. Revised 2026-12-10: every verbatim Qur'an wording in the prose is marked ﴿﴾ (checked letter by letter against the Tanzil text of the cited verses), missing verse citations added, and a «في سطور» of plain-word lines added whose citations are copied from this file's own paragraphs, with no verbatim Qur'an; the owner approved the marks, the lines, their recording and their film on 2026-12-10."
+}

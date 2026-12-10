@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "id": "isa-story",
+  "type": "sequence",
+  "title": {
+    "ar": "قصة عيسى عليه السلام: من البشارة إلى النزول"
+  },
+  "takeaway": {
+    "ar": "وُلد من غير أب، وتكلّم في المهد بأنه عبد الله، ورُفع إلى ربه، وينزل في آخر الزمان حكمًا عدلًا."
+  },
+  "notes": [
+    {
+      "ar": "الخطوات على ترتيب أحداث القصة، وكل خطوة بمصدرها."
+    },
+    {
+      "ar": "النزول لم يقع بعد؛ وهو مما أخبر به النبي ﷺ."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "آل عمران"
+      },
+      "text": {
+        "ar": "اصطفى الله آل عمران، ونذرت امرأة عمران ما في بطنها لله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 33
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 35
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "مريم في المحراب"
+      },
+      "text": {
+        "ar": "كفلها زكريا، وكان رزقها يأتيها من عند الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 37
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البشارة"
+      },
+      "text": {
+        "ar": "بشّرها الملك بغلام زكي."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 19
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المولد"
+      },
+      "text": {
+        "ar": "وُلد عند جذع النخلة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 23,
+            "ayahTo": 25
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "في المهد"
+      },
+      "text": {
+        "ar": "قال: إني عبد الله آتاني الكتاب وجعلني نبيًّا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 30
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الآيات"
+      },
+      "text": {
+        "ar": "أبرأ الأكمه والأبرص، وأحيا الموتى بإذن الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 49
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الحواريون"
+      },
+      "text": {
+        "ar": "قالوا: نحن أنصار الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 52
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الرفع"
+      },
+      "text": {
+        "ar": "ما قتلوه وما صلبوه، بل رفعه الله إليه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 157,
+            "ayahTo": 158
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النزول"
+      },
+      "text": {
+        "ar": "ينزل في آخر الزمان حكمًا عدلًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3448"
+        }
+      ]
+    }
+  ]
+}

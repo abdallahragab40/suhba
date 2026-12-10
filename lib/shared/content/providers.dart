@@ -11,6 +11,7 @@ import 'package:suhba/shared/content/domain/content_manifest.dart';
 import 'package:suhba/shared/content/domain/content_repository.dart';
 import 'package:suhba/shared/content/domain/content_target.dart';
 import 'package:suhba/shared/content/domain/glossary.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/quran_verses.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
@@ -78,6 +79,18 @@ final eventsProvider = FutureProvider<Map<String, HistoricalEvent>>(
 final seerahIndexProvider = FutureProvider<SeerahIndex>(
   (ref) async =>
       (await ref.watch(contentRepositoryProvider).seerahIndex()).getOrThrow(),
+);
+
+/// «قصص الأنبياء», with every prophet's summary.
+final prophetsIndexProvider = FutureProvider<ProphetsIndex>(
+  (ref) async =>
+      (await ref.watch(contentRepositoryProvider).prophetsIndex()).getOrThrow(),
+);
+
+/// One prophet in full; disposed when no screen shows him.
+final prophetProvider = FutureProvider.autoDispose.family<Prophet, String>(
+  (ref, id) async =>
+      (await ref.watch(contentRepositoryProvider).prophet(id)).getOrThrow(),
 );
 
 /// The glossary; empty in a build without one (E3).

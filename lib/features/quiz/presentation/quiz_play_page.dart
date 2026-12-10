@@ -168,6 +168,7 @@ String _modeName(AppLocalizations l10n, QuizMode mode) => switch (mode) {
   QuizMode.mixed => l10n.quizModeMixed,
   QuizMode.companions => l10n.quizModeCompanions,
   QuizMode.seerah => l10n.quizModeSeerah,
+  QuizMode.prophets => l10n.quizModeProphets,
 };
 
 /// One question: progress, the prompt, the choices and, once answered, the
@@ -325,12 +326,11 @@ class _QuizStepState extends State<_QuizStep>
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(
-                  q.kind.mode == QuizMode.seerah
-                      ? l10n.quizAboutSeerah
-                      : l10n.quizAboutCompanions,
-                  style: styles.kicker.copyWith(color: colors.accent),
-                ),
+                Text(switch (q.kind.mode) {
+                  QuizMode.seerah => l10n.quizAboutSeerah,
+                  QuizMode.prophets => l10n.quizAboutProphets,
+                  _ => l10n.quizAboutCompanions,
+                }, style: styles.kicker.copyWith(color: colors.accent)),
                 const SizedBox(height: AppSpacing.xs),
                 Semantics(
                   header: true,
