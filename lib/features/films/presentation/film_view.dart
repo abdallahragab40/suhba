@@ -550,10 +550,17 @@ class _Controls extends ConsumerWidget {
                 return Row(
                   children: [
                     const SizedBox(width: AppSpacing.sm),
-                    Text(
-                      '${text(at)} / ${narrationTime(context, length)}',
-                      textDirection: TextDirection.ltr,
-                      style: style,
+                    // Made smaller, with large text, rather than pushed
+                    // past the edge.
+                    Flexible(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          '${text(at)} / ${narrationTime(context, length)}',
+                          textDirection: TextDirection.ltr,
+                          style: style,
+                        ),
+                      ),
                     ),
                     Expanded(
                       // As in the player: left to right in every language.
