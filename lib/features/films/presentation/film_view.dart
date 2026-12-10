@@ -19,7 +19,6 @@ class WatchOrListen extends ConsumerWidget {
     required this.title,
     required this.subtitle,
     required this.lines,
-    this.captions = false,
     super.key,
   });
 
@@ -29,10 +28,6 @@ class WatchOrListen extends ConsumerWidget {
 
   /// The text of each line, by [NarrationPart.unit]: the film's captions.
   final Map<String, String> lines;
-
-  /// Whether the film has captions on its page too, where nothing else shows
-  /// its text.
-  final bool captions;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -166,8 +161,20 @@ class _Caption extends StatelessWidget {
   final String text;
   final bool full;
 
+  /// All of it shows: with large text on a small film it is made smaller to
+  /// fit above the controls.
   @override
-  Widget build(BuildContext context) => Padding(
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, room) => FittedBox(
+      fit: BoxFit.scaleDown,
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxWidth: room.maxWidth),
+        child: _box(context),
+      ),
+    ),
+  );
+
+  Widget _box(BuildContext context) => Padding(
     padding: EdgeInsets.all(full ? AppSpacing.md : AppSpacing.xs),
     child: DecoratedBox(
       decoration: const BoxDecoration(
@@ -198,26 +205,39 @@ class _FilmButton extends StatelessWidget {
     required this.icon,
     required this.label,
     required this.onPressed,
+    this.selectedIcon,
+    this.selected,
   });
 
   final IconData icon;
   final String label;
   final VoidCallback onPressed;
 
+  /// For a button that turns something on and off.
+  final IconData? selectedIcon;
+  final bool? selected;
+
+  static Widget _round(IconData icon) => DecoratedBox(
+    decoration: const BoxDecoration(
+      color: Color(0x990F221C),
+      shape: BoxShape.circle,
+    ),
+    child: Padding(
+      padding: const EdgeInsets.all(AppSpacing.xxs),
+      child: Icon(icon, color: Colors.white),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) => IconButton(
     tooltip: label,
     onPressed: onPressed,
-    icon: DecoratedBox(
-      decoration: const BoxDecoration(
-        color: Color(0x990F221C),
-        shape: BoxShape.circle,
-      ),
-      child: Padding(
-        padding: const EdgeInsets.all(AppSpacing.xxs),
-        child: Icon(icon, color: Colors.white),
-      ),
-    ),
+    isSelected: selected,
+    icon: _round(icon),
+    selectedIcon: switch (selectedIcon) {
+      final on? => _round(on),
+      null => null,
+    },
   );
 }
 
@@ -247,7 +267,7 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
   Duration _elapsed = Duration.zero;
   Duration _heardAt = Duration.zero;
 
-  late bool _captions = widget.full || widget.view.of.captions;
+  bool _captions = true;
 
   /// The controls leave a moving film alone.
   bool _controls = true;
@@ -415,8 +435,10 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               if (caption != null)
-                IgnorePointer(
-                  child: Center(child: _Caption(caption, full: widget.full)),
+                Flexible(
+                  child: IgnorePointer(
+                    child: _Caption(caption, full: widget.full),
+                  ),
                 ),
               if (playing == null)
                 _Length(widget.view.track.duration)
@@ -430,6 +452,24 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
                 ),
             ],
           ),
+          // On the page the row below has no room for it.
+          if (!widget.full &&
+              playing != null &&
+              (_controls || MediaQuery.accessibleNavigationOf(context)))
+            PositionedDirectional(
+              top: 0,
+              end: 0,
+              child: _FilmButton(
+                icon: Icons.closed_caption_off,
+                selectedIcon: Icons.closed_caption,
+                selected: _captions,
+                label: l10n.filmCaptions,
+                onPressed: () {
+                  _showControls();
+                  setState(() => _captions = !_captions);
+                },
+              ),
+            ),
         ],
       ),
     );
@@ -481,7 +521,7 @@ class _Controls extends ConsumerWidget {
   final ValueListenable<double> time;
   final Duration length;
 
-  /// Whether they are on; null where they cannot be changed.
+  /// Whether they are on; null where their button is elsewhere.
   final bool? captions;
   final VoidCallback onCaptions;
   final VoidCallback onTouched;

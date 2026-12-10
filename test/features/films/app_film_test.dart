@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:suhba/app/router/routes.dart';
@@ -65,6 +66,35 @@ void main() {
     await tester.pumpAndSettle();
     await app(settings).pump(tester);
     expect(title, findsOneWidget);
+  });
+
+  testApp('on its page it shows its captions, which can be turned off', (
+    tester,
+  ) async {
+    // A small phone held upright, with large text.
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(360, 740);
+    tester.platformDispatcher.textScaleFactorTestValue = 1.3;
+    addTearDown(tester.view.reset);
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    final caption = find.text(
+      'صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد',
+    );
+    final player = FakeNarrationPlayer();
+    await app(MemorySettingsStore(), player: player).pump(tester);
+    await tester.tap(film());
+    await tester.pump(const Duration(milliseconds: 100));
+    player.tell(PlayerStatus.paused, const Duration(seconds: 1));
+    await tester.pump();
+    expect(caption, findsOneWidget);
+    expect(tester.takeException(), isNull);
+
+    await tester.tap(find.byTooltip('الكلام مكتوبًا على الشاشة'));
+    await tester.pump();
+    expect(caption, findsNothing);
+    await player.stop();
+    await tester.pumpAndSettle();
   });
 
   testApp('left at its very end, it starts again', (tester) async {

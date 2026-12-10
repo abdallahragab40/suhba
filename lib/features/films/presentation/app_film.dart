@@ -44,7 +44,6 @@ class AppFilmView extends StatelessWidget {
       trackId: film.trackId,
       title: film.title(l10n),
       subtitle: l10n.appTitle,
-      captions: true,
       lines: {
         for (final (i, line) in film._text(l10n).split('\n').indexed)
           'line.$i': line,
