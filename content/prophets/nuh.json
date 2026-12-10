@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "id": "nuh",
+  "name": {
+    "ar": "نوح"
+  },
+  "epithet": {
+    "ar": "أول الرسل إلى أهل الأرض"
+  },
+  "summary": {
+    "ar": "أول الرسل إلى أهل الأرض. لبث في قومه ﴿ألف سنة إلا خمسين عامًا﴾ يدعوهم ليلًا ونهارًا، سرًّا وجهارًا، فما ﴿آمن معه إلا قليل﴾. فأمره الله أن يصنع الفلك، ثم أغرق الذين كذّبوا، ونجّاه ومن معه، واستوت السفينة على الجودي."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "نوح عليه السلام أول رسول بعثه الله إلى أهل الأرض، دعا قومه إلى عبادة الله وحده."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 59
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3340"
+        },
+        {
+          "sourceId": "muslim",
+          "locatorStatus": "complete",
+          "hadithNumber": "194"
+        }
+      ],
+      "sectionId": "nuh.dawah"
+    },
+    {
+      "text": {
+        "ar": "ومكث فيهم تسعمئة وخمسين سنة يدعوهم في الليل والنهار، سرًّا وعلانية، فلم يؤمن معه إلا القليل."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 29,
+            "ayahFrom": 14
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 71,
+            "ayahFrom": 5,
+            "ayahTo": 12
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 40
+          }
+        }
+      ],
+      "sectionId": "nuh.dawah"
+    },
+    {
+      "text": {
+        "ar": "فلما أخبره ربه أنه لا يؤمن بعدُ أحد من قومه، أمره أن يصنع السفينة، وكان قومه يسخرون منه كلما مرّوا به."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 36
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 37,
+            "ayahTo": 38
+          }
+        }
+      ],
+      "sectionId": "nuh.ark"
+    },
+    {
+      "text": {
+        "ar": "ثم فُتحت أبواب السماء بالماء، وتفجّرت الأرض عيونًا، فنجّى الله نوحًا ومن معه في السفينة، وأغرق المكذّبين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 54,
+            "ayahFrom": 11,
+            "ayahTo": 13
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 42,
+            "ayahTo": 43
+          }
+        }
+      ],
+      "sectionId": "nuh.flood"
+    },
+    {
+      "text": {
+        "ar": "ولما استقرت السفينة على الجودي نزل منها بسلام وبركات من الله، وجعل الله ذريته باقية في الأرض."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 44
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 48
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 77,
+            "ayahTo": 79
+          }
+        }
+      ],
+      "sectionId": "nuh.flood"
+    }
+  ],
+  "surahs": [
+    7,
+    10,
+    11,
+    23,
+    26,
+    29,
+    37,
+    54,
+    71
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "placeIds": [
+    "al-judi"
+  ],
+  "visualIds": [
+    "nuh-story"
+  ],
+  "sections": [
+    {
+      "id": "nuh.dawah",
+      "title": {
+        "ar": "﴿ألف سنة إلا خمسين عامًا﴾"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "أرسل الله نوحًا عليه السلام إلى قومه، فقال: ﴿يا قوم اعبدوا الله ما لكم من إله غيره، إني أخاف عليكم عذاب يوم عظيم﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 59
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وهو أول الرسل إلى أهل الأرض، كما يقول له الناس يوم القيامة حين يأتونه يسألونه الشفاعة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3340"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "194"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولبث في قومه ﴿ألف سنة إلا خمسين عامًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 29,
+                "ayahFrom": 14
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعاهم بكل سبيل: ليلًا ونهارًا، وجهارًا وإسرارًا، وأمرهم أن يستغفروا ربهم، ووعدهم أن يرسل السماء عليهم مدرارًا ويمددهم بأموال وبنين. فلم يزدهم دعاؤه إلا فرارًا، وجعلوا ﴿أصابعهم في آذانهم، واستغشوا ثيابهم، وأصرّوا واستكبروا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 71,
+                "ayahFrom": 5,
+                "ayahTo": 12
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 71,
+            "ayahFrom": 10,
+            "ayahTo": 12
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال الملأ من قومه: ما نراك ﴿إلا بشرًا مثلنا﴾، وما نراك ﴿اتبعك إلا الذين هم أراذلنا بادي الرأي﴾. فقال: ﴿وما أنا بطارد الذين آمنوا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 27
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 29
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وتواصوا بأصنامهم: ﴿لا تذرنّ آلهتكم، ولا تذرنّ ودًّا ولا سواعًا ولا يغوث ويعوق ونسرًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 71,
+                "ayahFrom": 23
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قال ابن عباس رضي الله عنهما: هذه أسماء رجال صالحين من قوم نوح، فلما هلكوا أوحى الشيطان إلى قومهم أن انصبوا في مجالسهم التي كانوا يجلسون فيها أنصابًا، وسمّوها بأسمائهم، ففعلوا، فلم تُعبد، حتى إذا هلك أولئك ونُسي العلم عُبدت."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4920"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "دعا نوح قرابة ألف سنة ولم يمل؛ فالداعية مطالب بالبلاغ، لا بعدد من يستجيب."
+          },
+          "basedOn": [
+            "nuh.dawah"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "بدأ الشرك في قوم نوح بتعظيم الصالحين حتى صُوّرت صورهم ثم عُبدت؛ فحفظ التوحيد يبدأ من سدّ أبوابه الأولى."
+          },
+          "basedOn": [
+            "nuh.dawah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuh.ark",
+      "title": {
+        "ar": "الفلك"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوحى الله إلى نوح: ﴿أنه لن يؤمن من قومك إلا من قد آمن، فلا تبتئس بما كانوا يفعلون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 36
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فدعا ربه: ﴿أني مغلوب فانتصر﴾، وقال: ﴿رب لا تذر على الأرض من الكافرين ديّارًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 54,
+                "ayahFrom": 10
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 71,
+                "ayahFrom": 26
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأمره الله أن يصنع الفلك بأعينه ووحيه، ولا يخاطبه ﴿في الذين ظلموا، إنهم مغرقون﴾. ﴿وكلما مرّ عليه ملأ من قومه سخروا منه﴾، فقال: ﴿إن تسخروا منا فإنا نسخر منكم كما تسخرون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 37,
+                "ayahTo": 38
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 11,
+            "ayahFrom": 37,
+            "ayahTo": 38
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "حتى إذا جاء أمر الله وفار التنور، قيل له: ﴿احمل فيها من كل زوجين اثنين، وأهلك إلا من سبق عليه القول، ومن آمن. وما آمن معه إلا قليل﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 40
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال: ﴿اركبوا فيها بسم الله﴾ مجراها ومرساها، ﴿إن ربي لغفور رحيم﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 41
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "صنع نوح السفينة في أرض لا بحر يُرى فيها، وصبر على سخرية قومه؛ فطاعة أمر الله لا تنتظر أن يفهمها الساخرون."
+          },
+          "basedOn": [
+            "nuh.ark"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "ركب نوح ومن معه باسم الله؛ وهكذا يبدأ المؤمن أمره كله."
+          },
+          "basedOn": [
+            "nuh.ark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuh.flood",
+      "title": {
+        "ar": "الطوفان والنجاة"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ففتح الله ﴿أبواب السماء بماء منهمر﴾، وفجّر ﴿الأرض عيونًا، فالتقى الماء على أمر قد قُدر﴾، وحمل نوحًا ﴿على ذات ألواح ودسر﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 54,
+                "ayahFrom": 11,
+                "ayahTo": 13
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿وهي تجري بهم في موج كالجبال، ونادى نوح ابنه وكان في معزل: يا بنيّ اركب معنا ولا تكن مع الكافرين. قال: سآوي إلى جبل يعصمني من الماء. قال: لا عاصم اليوم من أمر الله إلا من رحم. وحال بينهما الموج فكان من المغرقين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 42,
+                "ayahTo": 43
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 11,
+            "ayahFrom": 42,
+            "ayahTo": 43
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم قيل: يا أرض ابلعي ماءك، ويا سماء أقلعي، ﴿وغيض الماء، وقُضي الأمر، واستوت على الجودي، وقيل: بعدًا للقوم الظالمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 44
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 11,
+            "ayahFrom": 44
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿ونادى نوح ربه﴾: ﴿رب إن ابني من أهلي، وإن وعدك الحق﴾. فقال: ﴿يا نوح إنه ليس من أهلك، إنه عمل غير صالح﴾. فقال: ﴿رب إني أعوذ بك أن أسألك ما ليس لي به علم، وإلا تغفر لي وترحمني أكن من الخاسرين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 45,
+                "ayahTo": 47
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وضرب الله امرأة نوح وامرأة لوط ﴿مثلًا للذين كفروا﴾: ﴿كانتا تحت عبدين﴾ من عباده الصالحين، ﴿فلم يغنيا عنهما من الله شيئًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 66,
+                "ayahFrom": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقيل له: ﴿اهبط بسلام منا وبركات عليك وعلى أمم ممن معك﴾. وجعل الله ﴿ذريته هم الباقين﴾، وترك عليه في الآخرين: ﴿سلام على نوح في العالمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 48
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 77,
+                "ayahTo": 79
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويوم القيامة يُدعى نوح فيُسأل: هل بلّغت؟ فيقول: نعم. فتُسأل أمته فتنكر، فيشهد له محمد ﷺ وأمته."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3339"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "لم تنفع ابنَ نوح ولا امرأته قرابتهما من نبي؛ فالنجاة بالإيمان والعمل، لا بالنسب."
+          },
+          "basedOn": [
+            "nuh.flood"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "لما عاتب الله نوحًا في ابنه لم يجادل، بل استعاذ واستغفر؛ وهذا أدب الأنبياء مع ربهم."
+          },
+          "basedOn": [
+            "nuh.flood"
+          ]
+        },
+        {
+          "type": "infographic",
+          "visualId": "nuh-story",
+          "caption": {
+            "ar": "قصة نوح عليه السلام كما ذكرها القرآن."
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

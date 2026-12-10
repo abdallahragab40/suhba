@@ -32,6 +32,7 @@ const _$StepRefTypeEnumMap = {
   StepRefType.storyChapter: 'storyChapter',
   StepRefType.seerahChapter: 'seerahChapter',
   StepRefType.seerahTopic: 'seerahTopic',
+  StepRefType.prophetSection: 'prophetSection',
 };
 
 _JourneyStepDto _$JourneyStepDtoFromJson(Map<String, dynamic> json) =>

@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "id": "yusuf",
+  "name": {
+    "ar": "يوسف"
+  },
+  "epithet": {
+    "ar": "الكريم ابن الكريم"
+  },
+  "summary": {
+    "ar": "ابن يعقوب، الكريم ابن الكريم ابن الكريم ابن الكريم. رأى في صغره ﴿أحد عشر كوكبًا والشمس والقمر﴾ له ساجدين، فكاده إخوته وألقوه في الجب، ثم بيع في مصر، ﴿وراودته التي هو في بيتها﴾ فاستعصم، وسُجن ظلمًا، ثم مكّن الله له في الأرض، فعفا عن إخوته، وجمع الله شمله بأبويه."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "يوسف عليه السلام ابن يعقوب، رأى في صغره الكواكب والشمس والقمر ساجدة له."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 4,
+            "ayahTo": 5
+          }
+        }
+      ],
+      "sectionId": "yusuf.dream"
+    },
+    {
+      "text": {
+        "ar": "فحسده إخوته وألقوه في البئر، ثم بيع في مصر بثمن قليل."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 8,
+            "ayahTo": 10
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 15
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 19,
+            "ayahTo": 20
+          }
+        }
+      ],
+      "sectionId": "yusuf.dream"
+    },
+    {
+      "text": {
+        "ar": "وراودته امرأة العزيز عن نفسه فامتنع خوفًا من الله، فسُجن ظلمًا سنين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 23
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 33,
+            "ayahTo": 34
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 42
+          }
+        }
+      ],
+      "sectionId": "yusuf.palace"
+    },
+    {
+      "text": {
+        "ar": "وفي السجن دعا صاحبيه إلى التوحيد، ثم عبّر رؤيا الملك، فبرّأه الله وجعله على خزائن مصر."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 36,
+            "ayahTo": 41
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 43,
+            "ayahTo": 49
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 50,
+            "ayahTo": 51
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 54,
+            "ayahTo": 56
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 21
+          }
+        }
+      ],
+      "sectionId": "yusuf.prison"
+    },
+    {
+      "text": {
+        "ar": "ثم جاءه إخوته فعفا عنهم، وجمع الله شمله بأبويه، فتحققت رؤياه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 89,
+            "ayahTo": 90
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 91,
+            "ayahTo": 92
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 99,
+            "ayahTo": 100
+          }
+        }
+      ],
+      "sectionId": "yusuf.reunion"
+    }
+  ],
+  "surahs": [
+    6,
+    12,
+    40
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "placeIds": [
+    "misr"
+  ],
+  "visualIds": [
+    "yusuf-story",
+    "prophets-lineage"
+  ],
+  "sections": [
+    {
+      "id": "yusuf.dream",
+      "title": {
+        "ar": "الرؤيا والجب"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قال يوسف عليه السلام لأبيه: ﴿يا أبتِ إني رأيت أحد عشر كوكبًا والشمس والقمر رأيتهم لي ساجدين﴾. فقال: ﴿يا بنيّ لا تقصص رؤياك على إخوتك فيكيدوا لك كيدًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 4,
+                "ayahTo": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 12,
+            "ayahFrom": 4
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال إخوته: ﴿ليوسف وأخوه أحب إلى أبينا منا ونحن عصبة﴾، ﴿اقتلوا يوسف أو اطرحوه أرضًا يخلُ لكم وجه أبيكم﴾. فقال قائل منهم: ﴿لا تقتلوا يوسف وألقوه﴾ في غيابة الجب."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 8,
+                "ayahTo": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فلما ذهبوا به وأجمعوا أن يجعلوه﴾ في غيابة الجب، أوحى الله إليه: ﴿لتنبئنّهم بأمرهم هذا وهم لا يشعرون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 15
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿وجاءت سيارة فأرسلوا واردهم فأدلى دلوه﴾، فقال: ﴿يا بشرى هذا غلام﴾. وباعوه ﴿بثمن بخس دراهم معدودة، وكانوا فيه من الزاهدين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 19,
+                "ayahTo": 20
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "بدأ الكيد بحسد بين الإخوة؛ والحسد إذا تُرك يكبر حتى يصير عزمًا على الأذى."
+          },
+          "basedOn": [
+            "yusuf.dream"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أوحى الله إلى يوسف وهو في قاع الجب أنه سيخبر إخوته بفعلهم؛ فالفرج يبدأ من أشد ساعات الضيق."
+          },
+          "basedOn": [
+            "yusuf.dream"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yusuf.palace",
+      "title": {
+        "ar": "في بيت العزيز"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال الذي اشتراه من مصر لامرأته: أكرمي مثواه ﴿عسى أن ينفعنا أو نتخذه ولدًا﴾. وكذلك مكّن الله ﴿ليوسف في الأرض﴾. ﴿ولما بلغ أشده﴾ آتاه الله حكمًا وعلمًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 21,
+                "ayahTo": 22
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 56
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿وراودته التي هو في بيتها عن نفسه، وغلّقت الأبواب وقالت: هيت لك. قال: معاذ الله، إنه ربي أحسن مثواي، إنه لا يفلح الظالمون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 23
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 12,
+            "ayahFrom": 23
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿واستبقا الباب، وقدّت قميصه من دبر، وألفيا سيدها﴾ لدى الباب، فشهد شاهد من أهلها: ﴿إن كان قميصه قُدّ من دبر فكذبت وهو من الصادقين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 25,
+                "ayahTo": 27
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وتحدّث ﴿نسوة في المدينة﴾، ﴿فلما رأينه أكبرنه وقطّعن أيديهن، وقلن: حاش لله ما هذا بشرًا إن هذا إلا ملك كريم﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 30,
+                "ayahTo": 31
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولقيه النبي ﷺ ليلة المعراج في السماء الثالثة، فإذا هو قد أُعطي شطر الحسن."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "162"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3207"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقال يوسف: ﴿رب السجن أحب إليّ مما يدعونني إليه، وإلا تصرف عني كيدهن أصبُ إليهن وأكن من الجاهلين. فاستجاب له ربه فصرف عنه كيدهن﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 33,
+                "ayahTo": 34
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 12,
+            "ayahFrom": 33
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ في السبعة الذين يظلهم الله في ظله يوم لا ظل إلا ظله: «ورجل طلبته امرأة ذات منصب وجمال فقال: إني أخاف الله»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "660"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "قال يوسف «معاذ الله» قبل كل حجة؛ فأول ما يعتصم به العبد من الفتنة اللجوء إلى الله."
+          },
+          "basedOn": [
+            "yusuf.palace"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "اختار يوسف السجن على المعصية؛ فضيق الجسد أهون من ضيق القلب بالذنب."
+          },
+          "basedOn": [
+            "yusuf.palace"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yusuf.prison",
+      "title": {
+        "ar": "في السجن"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿ثم بدا لهم من بعد ما رأوا الآيات ليسجننّه حتى حين. ودخل معه السجن فتيان﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 35,
+                "ayahTo": 36
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقصّا عليه رؤياهما، فبدأ بدعوتهما إلى التوحيد: ﴿يا صاحبي السجن، أأرباب متفرقون خير أم الله الواحد القهار﴾؟ ثم عبّر لهما رؤياهما."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 36,
+                "ayahTo": 41
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 12,
+            "ayahFrom": 39,
+            "ayahTo": 40
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿وقال للذي ظن أنه ناجٍ منهما: اذكرني عند ربك﴾. فأنساه ﴿الشيطان ذكر ربه، فلبث في السجن بضع سنين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 42
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ورأى الملك ﴿سبع بقرات سمان يأكلهن سبع عجاف، وسبع سنبلات خضر وأُخر يابسات﴾، فعجز الملأ عن تعبيرها، فتذكّر الناجي يوسف. فعبّرها: سبع سنين خصب، ثم سبع شداد، ثم ﴿عام فيه يُغاث الناس﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 43,
+                "ayahTo": 49
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما جاءه رسول الملك قال: ﴿ارجع إلى ربك فاسأله ما بال النسوة﴾ اللاتي قطّعن أيديهن. فقالت امرأة العزيز: ﴿الآن حصحص الحق، أنا راودته عن نفسه وإنه لمن الصادقين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 50,
+                "ayahTo": 51
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "دعا يوسف صاحبيه إلى التوحيد قبل أن يجيبهما عمّا سألا؛ فالداعية يغتنم كل فرصة، ولو كان في سجن."
+          },
+          "basedOn": [
+            "yusuf.prison"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أبى يوسف أن يخرج من السجن حتى تظهر براءته؛ فحفظ العرض والسمعة مقدّم على تعجّل الخلاص."
+          },
+          "basedOn": [
+            "yusuf.prison"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yusuf.reunion",
+      "title": {
+        "ar": "العفو واللقاء"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقال الملك: ﴿ائتوني به أستخلصه لنفسي﴾. وقال يوسف: ﴿اجعلني على خزائن الأرض إني حفيظ عليم﴾. وكذلك مكّن الله ﴿ليوسف في الأرض﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 54,
+                "ayahTo": 56
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 21
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاء إخوته ﴿فدخلوا عليه، فعرفهم وهم له منكرون﴾، فطلب أن يأتوه بأخيهم من أبيهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 58,
+                "ayahTo": 59
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما جاؤوا بأخيه آواه إليه، ثم جعل السقاية في رحله، فاستبقاه عنده؛ كذلك كاد الله ليوسف."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 69,
+                "ayahTo": 76
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما رجعوا إليه قال: ﴿هل علمتم ما فعلتم بيوسف وأخيه إذ أنتم جاهلون؟ قالوا: أئنك لأنت يوسف؟ قال: أنا يوسف وهذا أخي، قد منّ الله علينا، إنه من يتق ويصبر فإن الله لا يضيع أجر المحسنين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 89,
+                "ayahTo": 90
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قالوا: ﴿تالله لقد آثرك الله علينا وإن كنا لخاطئين. قال: لا تثريب عليكم اليوم، يغفر الله لكم وهو أرحم الراحمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 91,
+                "ayahTo": 92
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 12,
+            "ayahFrom": 92
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودخل أبواه عليه، فرفعهما ﴿على العرش، وخرّوا له سجّدًا﴾، فقال: ﴿يا أبتِ هذا تأويل رؤياي من قبل قد جعلها ربي حقًّا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 99,
+                "ayahTo": 100
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم دعا: ﴿رب قد آتيتني من الملك وعلمتني من تأويل الأحاديث، فاطر السماوات والأرض﴾، أنت وليّي ﴿في الدنيا والآخرة، توفّني مسلمًا وألحقني بالصالحين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 12,
+                "ayahFrom": 101
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسُئل النبي ﷺ: من أكرم الناس؟ فقال: «فأكرم الناس يوسف نبي الله، ابن نبي الله، ابن نبي الله، ابن خليل الله»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3374"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3353"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "قدر يوسف على إخوته فقال: ﴿لا تثريب عليكم اليوم﴾؛ والعفو عند القدرة أكرم العفو."
+          },
+          "basedOn": [
+            "yusuf.reunion"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "بلغ يوسف الملك، فكان آخر دعائه أن يتوفاه الله مسلمًا؛ فخاتمة العبد أعظم عنده من كل ما نال."
+          },
+          "basedOn": [
+            "yusuf.reunion"
+          ]
+        },
+        {
+          "type": "infographic",
+          "visualId": "yusuf-story",
+          "caption": {
+            "ar": "قصة يوسف عليه السلام كما ذكرها القرآن."
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

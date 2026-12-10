@@ -842,32 +842,7 @@
           "type": "array",
           "maxItems": 5,
           "items": {
-            "type": "object",
-            "properties": {
-              "text": {
-                "$ref": "#/$defs/localizedText"
-              },
-              "reliability": {
-                "$ref": "#/$defs/reliability"
-              },
-              "citations": {
-                "type": "array",
-                "items": {
-                  "$ref": "#/$defs/citation"
-                },
-                "minItems": 1
-              },
-              "sectionId": {
-                "$ref": "#/$defs/id"
-              }
-            },
-            "additionalProperties": false,
-            "required": [
-              "text",
-              "reliability",
-              "citations",
-              "sectionId"
-            ]
+            "$ref": "#/$defs/overviewFact"
           },
           "description": "«في سطور» (E2): three to five sentences copied from cited paragraphs of the named sections, with those paragraphs' citations. No new claims."
         },
@@ -1360,7 +1335,9 @@
             "seerahTopic",
             "visual",
             "journey",
-            "glossaryTerm"
+            "glossaryTerm",
+            "prophets",
+            "prophet"
           ]
         },
         "id": {
@@ -1734,6 +1711,22 @@
         "mapVisualId": {
           "$ref": "#/$defs/id",
           "description": "The Seerah's map: one of visualIds. Opened from Home's map tile and shown in the hub."
+        },
+        "seasonSources": {
+          "type": "object",
+          "properties": {
+            "ramadan": {
+              "$ref": "#/$defs/seasonSource"
+            },
+            "lastTen": {
+              "$ref": "#/$defs/seasonSource"
+            },
+            "eid": {
+              "$ref": "#/$defs/seasonSource"
+            }
+          },
+          "additionalProperties": false,
+          "description": "Where the words of Home's Ramadan card come from, by phase: its 'read in the Seerah' link."
         },
         "methodology": {
           "$ref": "#/$defs/localizedText"
@@ -2438,7 +2431,8 @@
             "companionSection",
             "storyChapter",
             "seerahChapter",
-            "seerahTopic"
+            "seerahTopic",
+            "prophetSection"
           ]
         },
         "targetId": {
@@ -2460,7 +2454,8 @@
               "type": {
                 "enum": [
                   "companionSection",
-                  "storyChapter"
+                  "storyChapter",
+                  "prophetSection"
                 ]
               }
             }
@@ -2551,6 +2546,232 @@
         "steps",
         "review"
       ]
+    },
+    "prophetsFile": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "title": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "subtitle": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "introduction": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/contentBlock"
+          },
+          "minItems": 1
+        },
+        "prophetIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "description": "Reading order. Every prophet file must be listed."
+        },
+        "methodology": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "visualIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true,
+          "description": "The section's infographics, in the order the hub shows them."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "title",
+        "subtitle",
+        "introduction",
+        "prophetIds",
+        "methodology",
+        "references",
+        "review"
+      ],
+      "description": "content/prophets/prophets.json: the section «قصص الأنبياء». Muhammad ﷺ is not a prophet file here: his life is the Seerah section."
+    },
+    "prophetSection": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id",
+          "description": "<prophet id>.<name>, unique within the section."
+        },
+        "title": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/contentBlock"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "blocks"
+      ]
+    },
+    "prophetFile": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "$ref": "#/$defs/localizedText",
+          "description": "The name alone; the app adds «عليه السلام»."
+        },
+        "epithet": {
+          "$ref": "#/$defs/localizedText",
+          "description": "A title the Qur'an or the Sunnah gives him."
+        },
+        "sentTo": {
+          "$ref": "#/$defs/localizedText",
+          "description": "The people he was sent to, when the Qur'an names them."
+        },
+        "summary": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "overview": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/overviewFact"
+          },
+          "description": "«في سطور»: three to five sentences in plain words drawn from cited paragraphs of the named sections, with those paragraphs' citations. No verbatim Qur'an, so the voice may read them."
+        },
+        "surahs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 114
+          },
+          "uniqueItems": true,
+          "description": "Surahs that tell his story, in mushaf order."
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "placeIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "visualIds": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/prophetSection"
+          },
+          "minItems": 1
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "id",
+        "name",
+        "summary",
+        "references",
+        "sections",
+        "review"
+      ],
+      "description": "content/prophets/<id>.json: one prophet, peace be upon him. Prophets are never depicted."
+    },
+    "overviewFact": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "reliability": {
+          "$ref": "#/$defs/reliability"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 1
+        },
+        "sectionId": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "reliability",
+        "citations",
+        "sectionId"
+      ]
+    },
+    "seasonSource": {
+      "type": "object",
+      "properties": {
+        "chapterId": {
+          "$ref": "#/$defs/id"
+        },
+        "topicId": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "required": [
+            "chapterId"
+          ]
+        },
+        {
+          "required": [
+            "topicId"
+          ]
+        }
+      ],
+      "description": "A Seerah chapter or topic whose passage a seasonal card on Home is taken from."
     }
   }
 }

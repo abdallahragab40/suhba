@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Renders Suhba's narration clips with Google's Gemini text-to-speech.
 
-What is read aloud is the app's own text. For each Companion and each Seerah
-chapter there is a script, content/narration/{companions,seerah,stories}/<id>.tsv, one
-line per unit:
+What is read aloud is the app's own text. For each Companion, prophet and
+Seerah chapter there is a script,
+content/narration/{companions,prophets,seerah,stories}/<id>.tsv, one line per unit:
 
     <unit>\t<the same words, fully marked for the voice>
 
-Companion units: `name`, `summary`, and `overview.N` for the N-th «في سطور»
-sentence. Chapter units: `title`, and `block.N` for the N-th block of text; a
+Companion and prophet units: `name`, `summary`, and `overview.N` for the N-th
+«في سطور» sentence. Chapter units: `title`, and `block.N` for the N-th block of text; a
 hadith's description is `block.N.intro` and is read before its wording.
 A film about the app, `app/<name>`, reads `<name>Film` of the Arabic texts, its
 rows as `line.N`.
@@ -31,14 +31,16 @@ and it stops before sending anything if more than N clips are missing. Say
 the clip count and the price to the owner first.
 
 Output (build/narration/, not bundled until the owner has listened):
-  clips/<hash>.m4a   mono AAC 32 kbps; the hash covers voice, model and text,
-                     so a clip is rendered once and identical lines share it
+  clips/<hash>.wav   the trimmed clip, 24 kHz mono; the hash covers voice,
+                     model and text, so a clip is rendered once and identical
+                     lines share it
+  clips/<hash>.m4a   the same as the app will play it, for the listening page
   clips.json         seconds and size of every clip
   <page>.html        a self-contained listening page
 
 `--bundle` is for items the owner has approved. It joins each one's clips into
-a single track, assets/narration/<kind>_<id>.m4a, without encoding them again,
-and records in assets/narration/index.json when each line starts and a hash of
+a single track, assets/narration/<kind>_<id>.m4a, encoded once as HE-AAC at
+20 kbps (the owner chose it on 2026-12-10 to keep the app small), and records in assets/narration/index.json when each line starts and a hash of
 the text it reads, so a test can tell when the content has moved on.
 
 The Qur'an is never rendered with this voice: a quoted verse must fall in a
@@ -62,8 +64,8 @@ import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-CONTENT = {'companions': ROOT / 'content/companions', 'seerah': ROOT / 'content/seerah/chapters',
-           'stories': ROOT / 'content/stories'}
+CONTENT = {'companions': ROOT / 'content/companions', 'prophets': ROOT / 'content/prophets',
+           'seerah': ROOT / 'content/seerah/chapters', 'stories': ROOT / 'content/stories'}
 SCRIPTS = ROOT / 'content/narration'
 SILENT = '-'
 # Chapter blocks that are read; maps, verses (`quranQuote`) and notes on disputes are for the eye.
@@ -72,10 +74,13 @@ OUT = ROOT / 'build/narration'
 CLIPS = OUT / 'clips'
 INDEX = OUT / 'clips.json'
 BUNDLE = ROOT / 'assets/narration'
-# An AAC frame is 1024 samples, and the clips are 24 kHz.
-SECONDS_PER_FRAME = 1024 / 24000
+RATE = 24000
 # About 0.3 s of rest between lines, besides the little each clip keeps.
-PAUSE_FRAMES = 7
+PAUSE_SECONDS = 0.3
+# A line's mark is set this early, so a jump to it never clips its first sound.
+LEAD_SECONDS = 0.08
+# HE-AAC at 20 kbps: chosen by the owner on 2026-12-10 (32 kbps AAC before).
+ENCODING = ['-f', 'm4af', '-d', 'aach', '-b', '20000']
 
 # The owner chose this voice by ear on 2026-12-03 (Modern Standard Arabic).
 VOICE = 'ar-001-advisor-10'
@@ -123,7 +128,7 @@ def content_units(kind, item_id):
         return [(f'line.{i}', line) for i, line in enumerate(data[f'{item_id}Film'].split('\n'))]
     if kind == 'stories':
         data = next(c for c in data['chapters'] if c['id'] == item_id)
-    if kind != 'companions':
+    if kind not in ('companions', 'prophets'):
         units = [('title', data['title']['ar'])]
         for i, block in enumerate(data['blocks']):
             if block['type'] in SPOKEN_BLOCKS and 'text' in block:
@@ -293,65 +298,88 @@ def trim(source, target, lead_ms=60, tail_ms=140, threshold=600):
     return len(pcm) / rate
 
 
+def encode(wav, m4a):
+    subprocess.run(['afconvert', *ENCODING, str(wav), str(m4a)], check=True, capture_output=True)
+
+
 def save(key, pcm):
+    """Keeps the trimmed clip as it came, and an encoded copy for the listening page."""
     raw, cut, clip = CLIPS / f'{key}.raw.wav', CLIPS / f'{key}.wav', CLIPS / f'{key}.m4a'
     write_wav(pcm, raw)
     seconds = trim(raw, cut)
-    subprocess.run(['afconvert', '-f', 'm4af', '-d', 'aac', '-b', '32000', str(cut), str(clip)],
-                   check=True, capture_output=True)
+    encode(cut, clip)
     raw.unlink()
-    cut.unlink()
     return {'seconds': round(seconds, 2), 'bytes': clip.stat().st_size, 'voice': VOICE, 'model': MODEL}
 
 
-def aac_frames(audio):
-    """The raw AAC frames (ADTS) of an audio file; an m4a is unpacked, not encoded again."""
-    with tempfile.TemporaryDirectory() as folder:
-        adts = Path(folder) / 'a.aac'
-        encoding = ['-d', '0'] if audio.suffix == '.m4a' else ['-d', 'aac', '-b', '32000']
-        subprocess.run(['afconvert', '-f', 'adts', *encoding, str(audio), str(adts)], check=True, capture_output=True)
-        data = adts.read_bytes()
-    frames, at = [], 0
-    while at < len(data):
-        size = (data[at + 3] & 3) << 11 | data[at + 4] << 3 | data[at + 5] >> 5
-        frames.append(data[at:at + size])
-        at += size
-    return frames
+def samples(wav):
+    with wave.open(str(wav)) as source:
+        assert source.getframerate() == RATE and source.getnchannels() == 1 and source.getsampwidth() == 2, wav
+        return source.readframes(source.getnframes())
 
 
 def bundle(rows):
-    """Writes one track per item into the app's assets, and their index."""
+    """Writes one track per item into the app's assets, and their index.
+
+    The clips are joined as sound and encoded once, so the marks fall on exact
+    samples."""
     BUNDLE.mkdir(parents=True, exist_ok=True)
     path = BUNDLE / 'index.json'
     tracks = json.loads(path.read_text()) if path.exists() else {}
+    pause = bytes(2 * round(RATE * PAUSE_SECONDS))
+    items = {}
+    for item, unit, shown, spoken in rows:
+        items.setdefault(item, []).append((unit, shown, spoken))
     with tempfile.TemporaryDirectory() as folder:
-        silence = Path(folder) / 'silence.wav'
-        write_wav(bytes(2 * 24000), silence)
-        pause = aac_frames(silence)[4:4 + PAUSE_FRAMES]
-        items = {}
-        for item, unit, shown, spoken in rows:
-            items.setdefault(item, []).append((unit, shown, spoken))
         for item, units in items.items():
-            frames, parts = [], []
+            pcm, parts = b'', []
             for unit, shown, spoken in units:
-                if frames:
-                    frames += pause
-                # Two frames early, so a jump to the line never clips its first sound.
-                parts.append({'unit': unit, 'start': round(max(0, len(frames) - 2) * SECONDS_PER_FRAME, 2),
+                clip = CLIPS / f'{clip_hash(spoken)}.wav'
+                if not clip.exists():
+                    raise SystemExit(f'{item}.{unit}: no clip {clip.name}: render it first')
+                if pcm:
+                    pcm += pause
+                at = len(pcm) / 2 / RATE
+                parts.append({'unit': unit, 'start': round(max(0, at - LEAD_SECONDS), 2) if pcm else 0.0,
                               'text': hashlib.sha1(shown.encode()).hexdigest()[:12]})
-                frames += aac_frames(CLIPS / f'{clip_hash(spoken)}.m4a')
-            joined = Path(folder) / 'joined.aac'
-            joined.write_bytes(b''.join(frames))
+                pcm += samples(clip)
             name = f'{item.replace("/", "_")}.m4a'
-            audio = hashlib.sha1(joined.read_bytes()).hexdigest()[:12]
+            audio = hashlib.sha1(pcm + repr(ENCODING).encode()).hexdigest()[:12]
             # The container holds a timestamp: an unchanged track keeps its file.
             if tracks.get(item, {}).get('audio') != audio or not (BUNDLE / name).exists():
-                subprocess.run(['afconvert', '-f', 'm4af', '-d', '0', str(joined), str(BUNDLE / name)],
-                               check=True, capture_output=True)
-            tracks[item] = {'file': name, 'audio': audio, 'seconds': round(len(frames) * SECONDS_PER_FRAME, 2), 'parts': parts}
+                joined = Path(folder) / 'joined.wav'
+                write_wav(pcm, joined)
+                encode(joined, BUNDLE / name)
+            tracks[item] = {'file': name, 'audio': audio, 'seconds': round(len(pcm) / 2 / RATE, 2), 'parts': parts}
     path.write_text(json.dumps(tracks, indent=1, sort_keys=True) + '\n')
     size = sum(f.stat().st_size for f in BUNDLE.glob('*.m4a'))
     print(f'{len(items)} tracks written; {len(tracks)} in the app, {size / 1e6:.1f} MB')
+
+
+def reencode():
+    """Brings the bundled tracks made before 2026-12-10 (AAC at 32 kbps) to the
+    present encoding. Their marks stay: decoding keeps the timeline."""
+    path = BUNDLE / 'index.json'
+    tracks = json.loads(path.read_text())
+    before = sum(f.stat().st_size for f in BUNDLE.glob('*.m4a'))
+    done = 0
+    with tempfile.TemporaryDirectory() as folder:
+        wav = Path(folder) / 'track.wav'
+        for item, track in sorted(tracks.items()):
+            m4a = BUNDLE / track['file']
+            info = subprocess.run(['afinfo', str(m4a)], check=True, capture_output=True, text=True).stdout
+            if 'aach' in info:
+                continue
+            subprocess.run(['afconvert', '-f', 'WAVE', '-d', f'LEI16@{RATE}', str(m4a), str(wav)],
+                           check=True, capture_output=True)
+            pcm = samples(wav)
+            encode(wav, m4a)
+            track['audio'] = hashlib.sha1(pcm + repr(ENCODING).encode()).hexdigest()[:12]
+            track['seconds'] = round(len(pcm) / 2 / RATE, 2)
+            done += 1
+    path.write_text(json.dumps(tracks, indent=1, sort_keys=True) + '\n')
+    after = sum(f.stat().st_size for f in BUNDLE.glob('*.m4a'))
+    print(f'{done} tracks encoded again: {before / 1e6:.1f} MB -> {after / 1e6:.1f} MB')
 
 
 def write_page(name, rows, index):
@@ -428,7 +456,10 @@ def main():
     parser.add_argument('--batch', action='store_true', help='render through the Batch API: half price, slower')
     parser.add_argument('--bundle', action='store_true', help='put these items (approved ones) in the app')
     parser.add_argument('--page', default='', help='also write build/narration/<name>.html')
+    parser.add_argument('--reencode', action='store_true', help='bring older bundled tracks to HE-AAC 20 kbps')
     args = parser.parse_args()
+    if args.reencode:
+        return reencode()
 
     rows, problems = load([i for i in args.only.split(',') if i])
     for problem in problems:
@@ -442,7 +473,7 @@ def main():
 
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
     wanted = {clip_hash(spoken): spoken for _, _, _, spoken in rows}
-    missing = {k: s for k, s in wanted.items() if k not in index or not (CLIPS / f'{k}.m4a').exists()}
+    missing = {k: s for k, s in wanted.items() if k not in index or not (CLIPS / f'{k}.wav').exists()}
     seconds = sum(len(s.split()) for s in missing.values()) * SECONDS_PER_WORD
     print(f'{len(wanted)} distinct clips, {len(missing)} to render: about {seconds / 60:.1f} minutes, '
           f'about ${seconds * USD_PER_SECOND / (2 if args.batch else 1):.2f}')

@@ -67,8 +67,8 @@ class AppShell extends StatelessWidget {
       (Icons.home_outlined, Icons.home, l10n.tabHome),
       (Icons.auto_stories_outlined, Icons.auto_stories, l10n.tabSeerah),
       (AppIcons.companions, AppIcons.companionsSelected, l10n.tabCompanions),
+      (AppIcons.prophets, AppIcons.prophetsSelected, l10n.tabProphets),
       (Icons.explore_outlined, Icons.explore, l10n.tabExplore),
-      (Icons.bookmark_border, Icons.bookmark, l10n.tabSaved),
     ];
     final wide = MediaQuery.sizeOf(context).width >= railBreakpoint;
 

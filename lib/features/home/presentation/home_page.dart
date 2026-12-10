@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -16,6 +18,7 @@ import 'package:suhba/core/design_system/widgets/wordmark.dart';
 import 'package:suhba/core/domain/umm_al_qura.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/core/text/honorifics.dart';
 import 'package:suhba/core/time/local_day_provider.dart';
 import 'package:suhba/features/companions/presentation/directory/directory_page.dart';
 import 'package:suhba/features/films/presentation/app_film.dart';
@@ -24,6 +27,8 @@ import 'package:suhba/features/home/domain/this_month.dart';
 import 'package:suhba/features/home/presentation/daily_portion.dart';
 import 'package:suhba/features/home/presentation/quick_tiles.dart';
 import 'package:suhba/features/quiz/presentation/quiz_banner.dart';
+import 'package:suhba/features/ramadan/domain/ramadan_season.dart';
+import 'package:suhba/features/ramadan/presentation/ramadan_card.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/progress_providers.dart';
 import 'package:suhba/features/seerah/presentation/seerah_hub_page.dart';
@@ -33,13 +38,14 @@ import 'package:suhba/shared/content/domain/companion.dart';
 import 'package:suhba/shared/content/domain/content_block.dart';
 import 'package:suhba/shared/content/domain/content_manifest.dart';
 import 'package:suhba/shared/content/domain/content_target.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
 import 'package:suhba/shared/content/presentation/content_text.dart';
 import 'package:suhba/shared/content/presentation/record_links.dart';
 import 'package:suhba/shared/content/providers.dart';
 
-/// Home (S02): the next-step card (today's journey step, due review, or the
+/// Home (S02): in Ramadan's season its card first; the next-step card (today's journey step, due review, or the
 /// most recent unfinished reading; the full list of positions is in
 /// «مكتبتي») and a row of quick tiles, then a short front page: the
 /// Seerah's opening scene with begin/continue; the one episode the content
@@ -106,10 +112,21 @@ class _Home extends ConsumerWidget {
   final SeerahIndex? seerah;
   final DateTime today;
 
+  /// The month's events, which the Ramadan card's button moves to.
+  static final _thisMonthKey = GlobalKey(debugLabel: 'thisMonth');
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
+    final season = ramadanSeasonOn(today);
+    final showSeason =
+        season != null && ref.watch(ramadanHiddenProvider) != season.year;
     final featured = featuredFor(today, companions, channel: manifest.channel);
+    final prophet = prophetOfTheDay(
+      today,
+      ref.watch(prophetsIndexProvider).value?.prophets ?? const [],
+      channel: manifest.channel,
+    );
     final hijri = UmmAlQuraDate.fromGregorian(today);
     final thisMonth = hijri == null
         ? const <HistoricalEvent>[]
@@ -174,6 +191,35 @@ class _Home extends ConsumerWidget {
           if (manifest.isDraft)
             paper([const SizedBox(height: AppSpacing.md), const DraftBanner()]),
           paper([
+            if (showSeason)
+              RamadanCard(
+                season: season,
+                source: switch (seerah?.collection.seasonSources[season
+                    .phase
+                    .name]) {
+                  SeerahPassageLink(chapterId: final id?) =>
+                    AppRoutes.seerahChapter(id),
+                  SeerahPassageLink(topicId: final id?) =>
+                    AppRoutes.seerahTopic(id),
+                  _ => null,
+                },
+                onMonthStories:
+                    thisMonth.isEmpty ||
+                        season.phase == RamadanPhase.approaching
+                    ? null
+                    : () {
+                        final at = _thisMonthKey.currentContext;
+                        if (at == null) return;
+                        unawaited(
+                          Scrollable.ensureVisible(
+                            at,
+                            duration: const Duration(milliseconds: 450),
+                            curve: Curves.easeOutCubic,
+                            alignment: 0.02,
+                          ),
+                        );
+                      },
+              ),
             const AppFilmCard(AppFilm.overview),
             const DailyPortionCard(),
             QuickTiles(seerah: seerah),
@@ -194,13 +240,16 @@ class _Home extends ConsumerWidget {
               final h?,
               final month?,
             ) when thisMonth.isNotEmpty) ...[
-              header(
-                l10n.homeThisMonthKicker,
-                l10n.homeThisMonthTitle(month),
-                note: l10n.homeThisMonthNote(
-                  format.integer(h.day),
-                  month,
-                  format.integer(h.year),
+              KeyedSubtree(
+                key: _thisMonthKey,
+                child: header(
+                  l10n.homeThisMonthKicker,
+                  l10n.homeThisMonthTitle(month),
+                  note: l10n.homeThisMonthNote(
+                    format.integer(h.day),
+                    month,
+                    format.integer(h.year),
+                  ),
                 ),
               ),
               for (final e in thisMonth) EventRow(event: e),
@@ -211,6 +260,10 @@ class _Home extends ConsumerWidget {
                 l10n.homeDiscoverTitle(featured.gender.name),
               ),
               _FeaturedCompanion(companion: featured),
+            ],
+            if (prophet != null) ...[
+              header(l10n.homeProphetKicker, l10n.homeProphetTitle),
+              _ProphetOfTheDay(prophet: prophet),
             ],
             const SizedBox(height: AppSpacing.xl),
             const QuizBanner(),
@@ -402,6 +455,73 @@ class _FeaturedCompanion extends ConsumerWidget {
             onPressed: () => context.push(AppRoutes.companion(c.id)),
             child: Text(l10n.homeReadBiography(c.gender.name)),
           ),
+        ),
+      ],
+    );
+  }
+}
+
+/// «نبي اليوم»: his epithet, name, people and summary, a way into his story
+/// and to all the prophets.
+class _ProphetOfTheDay extends StatelessWidget {
+  const _ProphetOfTheDay({required this.prophet});
+
+  final ProphetSummary prophet;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final colors = SuhbaColors.of(context);
+    final textTheme = Theme.of(context).textTheme;
+    final p = prophet;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (!p.review.isApproved) ...[
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: DraftBadge(preliminary: p.review.isPreliminary),
+          ),
+          const SizedBox(height: AppSpacing.xs),
+        ],
+        if (p.epithet case final e?)
+          Text(
+            e.of(context),
+            style: SuhbaTextStyles.of(
+              context,
+            ).kicker.copyWith(color: colors.accentText),
+          ),
+        Text(
+          '${p.name.of(context)} ${Honorifics.alayhiSalam}',
+          style: CompanionCard.nameStyle(context),
+        ),
+        if (p.sentTo case final to?)
+          Text(
+            l10n.prophetSentTo(to.of(context)),
+            style: textTheme.bodyMedium?.copyWith(color: colors.onSurfaceDim),
+          ),
+        const SizedBox(height: AppSpacing.xs),
+        Text(
+          p.summary.of(context),
+          maxLines: 3,
+          overflow: TextOverflow.ellipsis,
+          style: textTheme.bodyLarge,
+        ),
+        const SizedBox(height: AppSpacing.md),
+        Wrap(
+          spacing: AppSpacing.sm,
+          runSpacing: AppSpacing.xs,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: [
+            FilledButton(
+              onPressed: () => context.push(AppRoutes.prophet(p.id)),
+              child: Text(l10n.homeReadProphet),
+            ),
+            TextButton(
+              onPressed: () => context.go(AppRoutes.prophets),
+              child: Text(l10n.homeAllProphets),
+            ),
+          ],
         ),
       ],
     );

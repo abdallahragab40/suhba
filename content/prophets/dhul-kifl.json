@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "dhul-kifl",
+  "name": {
+    "ar": "ذو الكفل"
+  },
+  "summary": {
+    "ar": "نبي ذكره الله في موضعين من كتابه، وعدّه في الصابرين ومن الأخيار، ولم يذكر القرآن ولا الحديث الصحيح من خبره غير ذلك."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "ذو الكفل عليه السلام نبي ذكره الله في موضعين من كتابه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 85,
+            "ayahTo": 86
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 48
+          }
+        }
+      ],
+      "sectionId": "dhul-kifl.story"
+    },
+    {
+      "text": {
+        "ar": "وعدّه مع إسماعيل وإدريس من الصابرين، ومع إسماعيل واليسع من الأخيار."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 85,
+            "ayahTo": 86
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 48
+          }
+        }
+      ],
+      "sectionId": "dhul-kifl.story"
+    },
+    {
+      "text": {
+        "ar": "ولم يذكر القرآن ولا الحديث الصحيح قومه ولا زمانه ولا قصته."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 85
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 48
+          }
+        }
+      ],
+      "sectionId": "dhul-kifl.story"
+    }
+  ],
+  "surahs": [
+    21,
+    38
+  ],
+  "references": [
+    "quran"
+  ],
+  "sections": [
+    {
+      "id": "dhul-kifl.story",
+      "title": {
+        "ar": "من الصابرين الأخيار"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ذكر الله ذا الكفل عليه السلام مع إسماعيل وإدريس، فقال: ﴿كلٌّ من الصابرين، وأدخلناهم في رحمتنا إنهم من الصالحين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 85,
+                "ayahTo": 86
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 21,
+            "ayahFrom": 85,
+            "ayahTo": 86
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكره مع إسماعيل واليسع فقال: وكلٌّ من الأخيار."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 48
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 38,
+            "ayahFrom": 48
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولم يذكر القرآن ولا الحديث الصحيح قومه ولا زمانه ولا قصته، فلا يُذكر من ذلك ما لا يثبت."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 85
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 48
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أدخل الله ذا الكفل في رحمته بصبره وصلاحه؛ فالصبر طريق إلى رحمة الله."
+          },
+          "basedOn": [
+            "dhul-kifl.story"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "يكفي العبدَ شرفًا أن يذكره الله في كتابه بالصبر والخيرية، ولو لم يُعرف من خبره شيء."
+          },
+          "basedOn": [
+            "dhul-kifl.story"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

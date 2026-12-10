@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "id": "ayyub",
+  "name": {
+    "ar": "أيوب"
+  },
+  "summary": {
+    "ar": "نبي ابتلاه الله في جسده وأهله، فصبر، ونادى ربه: ﴿أني مسّني الضر وأنت أرحم الراحمين﴾. فكشف الله ما به، وآتاه ﴿أهله ومثلهم معهم﴾، وقال فيه: ﴿إنا وجدناه صابرًا، نعم العبد إنه أوّاب﴾."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "أيوب عليه السلام نبي ذكره الله فيمن أوحى إليهم من الأنبياء."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 163
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 6,
+            "ayahFrom": 84
+          }
+        }
+      ],
+      "sectionId": "ayyub.story"
+    },
+    {
+      "text": {
+        "ar": "ابتلاه الله في جسده وأهله، فصبر، ودعا ربه متضرعًا أن يكشف ما به."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 83,
+            "ayahTo": 84
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 43
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 41,
+            "ayahTo": 42
+          }
+        }
+      ],
+      "sectionId": "ayyub.story"
+    },
+    {
+      "text": {
+        "ar": "فاستجاب الله له، وأمره أن يضرب الأرض برجله فنبع له ماء يغتسل منه ويشرب، وردّ إليه أهله وضعفهم معهم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 83,
+            "ayahTo": 84
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 43
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 41,
+            "ayahTo": 42
+          }
+        }
+      ],
+      "sectionId": "ayyub.story"
+    },
+    {
+      "text": {
+        "ar": "وأثنى الله عليه بالصبر، وبأنه كان كثير الرجوع إلى ربه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 44
+          }
+        }
+      ],
+      "sectionId": "ayyub.story"
+    },
+    {
+      "text": {
+        "ar": "ولم يذكر القرآن ولا الحديث الصحيح مدة بلائه ولا صفة مرضه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 83
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 41
+          }
+        }
+      ],
+      "sectionId": "ayyub.story"
+    }
+  ],
+  "surahs": [
+    4,
+    6,
+    21,
+    38
+  ],
+  "references": [
+    "quran",
+    "bukhari"
+  ],
+  "sections": [
+    {
+      "id": "ayyub.story",
+      "title": {
+        "ar": "نعم العبد"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ذكر الله أيوب عليه السلام فيمن أوحى إليهم، وفيمن هداهم من الأنبياء."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 163
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 6,
+                "ayahFrom": 84
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وابتلاه الله فصبر، ونادى ربه: ﴿أني مسّني الضر وأنت أرحم الراحمين﴾. فاستجاب له، فكشف ما به من ضر، وآتاه ﴿أهله ومثلهم معهم﴾، رحمة من عنده وذكرى للعابدين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 83,
+                "ayahTo": 84
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 43
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 21,
+            "ayahFrom": 83,
+            "ayahTo": 84
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونادى ربه: ﴿أني مسّني الشيطان بنُصب وعذاب﴾. فقيل له: ﴿اركض برجلك، هذا مغتسل بارد وشراب﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 41,
+                "ayahTo": 42
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال الله له: ﴿وخذ بيدك ضغثًا فاضرب به ولا تحنث. إنا وجدناه صابرًا، نعم العبد إنه أوّاب﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 44
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 38,
+            "ayahFrom": 44
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «بينما أيوب يغتسل عريانًا خرّ عليه رِجل جراد من ذهب، فجعل يحثي في ثوبه، فناداه ربه: يا أيوب، ألم أكن أغنيتك عما ترى؟ قال: بلى يا رب، ولكن لا غنى لي عن بركتك»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3391"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولم يذكر القرآن ولا الحديث الصحيح مدة بلائه ولا صفة مرضه، فلا يُذكر من ذلك ما لا يثبت."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 83
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 38,
+                "ayahFrom": 41
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "شكا أيوب ضرّه إلى ربه ولم يشكُه إلى الخلق، وسمّاه الله مع ذلك صابرًا؛ فالشكوى إلى الله لا تنافي الصبر."
+          },
+          "basedOn": [
+            "ayyub.story"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "لم يقل أيوب «اشفني»، بل قال: ﴿وأنت أرحم الراحمين﴾؛ فمن أدب الدعاء أن يُذكر الحال ويُثنى على الله."
+          },
+          "basedOn": [
+            "ayyub.story"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أُغني أيوب بعد البلاء، فكان يجمع من الجراد الذهب ويقول: لا غنى لي عن بركتك؛ فالشكر لا يعني الاستغناء عن فضل الله."
+          },
+          "basedOn": [
+            "ayyub.story"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

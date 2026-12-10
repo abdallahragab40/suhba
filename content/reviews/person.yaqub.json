@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "person",
+  "id": "yaqub",
+  "reviewerId": "suhba-editorial",
+  "approvedAt": "2026-12-10",
+  "contentHash": "276ba4bf723c017c0da7164185c5ea427e839094ef337abeb27812abc4e635b5",
+  "checklist": {
+    "sourcesMatch": true,
+    "gradingsCorrect": true,
+    "noEmbellishment": true,
+    "reliabilityCorrect": true,
+    "honorificsCorrect": true,
+    "fitnaSignOff": true,
+    "sensitiveSignOff": true
+  },
+  "notes": "Editorial review on the owner's instruction (2026-11-20); the owner decided the app will have no scholarly reviewer. Written for «قصص الأنبياء» (2026-12-10) from the Qur'an and sahih hadith only, with no Isra'iliyyat. Checked: every Qur'an reference compared with the Tanzil text in content/quran; every hadith number looked up and its wording compared with the cited text in content/hadith; matters the scholars differ on are shown as dispute notes with the verses each opinion rests on. Not checked: chains of transmission beyond the gradings the cited books state. Text written and checked by Claude, an AI model; approved by the app's owner on 2026-12-10. This is an editorial review, not the approval of a qualified scholar."
+}

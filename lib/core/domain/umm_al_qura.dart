@@ -16,6 +16,12 @@ class UmmAlQuraDate {
     return UmmAlQuraDate(h.hYear, h.hMonth, h.hDay);
   }
 
+  /// The local calendar day on which this day falls.
+  DateTime toGregorian() {
+    final g = HijriCalendar().hijriToGregorian(year, month, day);
+    return DateTime(g.year, g.month, g.day);
+  }
+
   static const _firstYear = 1937;
   static const _lastYear = 2076;
 

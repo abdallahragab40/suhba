@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "id": "ibrahim",
+  "name": {
+    "ar": "إبراهيم"
+  },
+  "epithet": {
+    "ar": "خليل الرحمن"
+  },
+  "summary": {
+    "ar": "خليل الله، وأبو الأنبياء من بعده. حاجّ أباه وقومه في الأصنام وكسّرها، فأُلقي في النار فجعلها الله بردًا وسلامًا. هاجر إلى ربه، وأسكن من ذريته ﴿بوادٍ غير ذي زرع﴾ عند البيت، ورفع قواعده مع ابنه إسماعيل، وصدّق الرؤيا فَفُدي ابنه بذبح عظيم."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "إبراهيم عليه السلام خليل الله وأبو الأنبياء من بعده، دعا أباه وقومه إلى ترك الأصنام."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 51,
+            "ayahTo": 53
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 42,
+            "ayahTo": 47
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 124
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 125
+          }
+        }
+      ],
+      "sectionId": "ibrahim.idols"
+    },
+    {
+      "text": {
+        "ar": "وحطّم أصنامهم وترك كبيرها، فأوقدوا له نارًا وألقوه فيها، فجعلها الله عليه بردًا وسلامًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 57,
+            "ayahTo": 65
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 68,
+            "ayahTo": 70
+          }
+        }
+      ],
+      "sectionId": "ibrahim.fire"
+    },
+    {
+      "text": {
+        "ar": "وترك زوجه هاجر وابنه إسماعيل عند البيت في وادٍ لا ماء فيه ولا زرع، فأخرج الله لهما زمزم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3364"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 14,
+            "ayahFrom": 37
+          }
+        }
+      ],
+      "sectionId": "ibrahim.makkah"
+    },
+    {
+      "text": {
+        "ar": "ثم رفع مع إسماعيل قواعد الكعبة، ودعا أن يبعث الله في ذريته نبيًّا منهم، فكان محمد ﷺ إجابة دعوته."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 127
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 129
+          }
+        }
+      ],
+      "sectionId": "ibrahim.makkah"
+    },
+    {
+      "text": {
+        "ar": "ورأى في المنام أنه يذبح ابنه، فأسلما لأمر الله، ففداه الله بذبح عظيم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 100,
+            "ayahTo": 102
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 103,
+            "ayahTo": 107
+          }
+        }
+      ],
+      "sectionId": "ibrahim.sacrifice"
+    }
+  ],
+  "surahs": [
+    2,
+    6,
+    14,
+    19,
+    21,
+    22,
+    26,
+    29,
+    37,
+    51,
+    60
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "placeIds": [
+    "makkah"
+  ],
+  "visualIds": [
+    "ibrahim-story",
+    "prophets-lineage"
+  ],
+  "sections": [
+    {
+      "id": "ibrahim.idols",
+      "title": {
+        "ar": "الفتى الذي حطّم الأصنام"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "آتى الله إبراهيم عليه السلام رشده من قبل، فقال لأبيه وقومه: ﴿ما هذه التماثيل التي أنتم لها عاكفون؟ قالوا: وجدنا آباءنا لها عابدين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 51,
+                "ayahTo": 53
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعا أباه برفق: ﴿يا أبتِ لم تعبد ما لا يسمع ولا يبصر ولا يغني عنك شيئًا؟ يا أبتِ إني قد جاءني من العلم ما لم يأتك فاتبعني أهدك صراطًا سويًّا﴾. فقال أبوه: ﴿لئن لم تنته لأرجمنّك﴾. فقال: ﴿سلام عليك، سأستغفر لك ربي﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 42,
+                "ayahTo": 47
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 19,
+            "ayahFrom": 42,
+            "ayahTo": 43
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وحاجّ قومه بالكوكب والقمر والشمس: كلما رأى منها شيئًا يغيب قال: لا أحب الآفلين، ثم قال: ﴿إني وجّهت وجهي للذي فطر السماوات والأرض حنيفًا وما أنا من المشركين﴾. وتلك حجة آتاه الله إياها على قومه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 6,
+                "ayahFrom": 76,
+                "ayahTo": 79
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 6,
+                "ayahFrom": 83
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم كاد أصنامهم، فجعلها قطعًا ﴿إلا كبيرًا لهم لعلهم إليه يرجعون﴾. فلما سألوه: ﴿أأنت فعلت هذا بآلهتنا يا إبراهيم؟ قال: بل فعله كبيرهم هذا فاسألوهم إن كانوا ينطقون. فرجعوا إلى أنفسهم﴾، ثم انتكسوا فقالوا: ﴿لقد علمت ما هؤلاء ينطقون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 57,
+                "ayahTo": 65
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وحاجّه الذي آتاه الله الملك، فقال إبراهيم: ربي الذي يحيي ويميت. قال: أنا أحيي وأميت. قال إبراهيم: ﴿فإن الله يأتي بالشمس من المشرق فأتِ بها من المغرب، فبُهت الذي كفر﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 258
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 2,
+            "ayahFrom": 258
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "خاطب إبراهيم أباه بـ«يا أبتِ» وهو يدعوه إلى ترك الشرك؛ فالحق يُقال بأرفق لفظ، والبرّ لا يسقط بالخلاف في الدين."
+          },
+          "basedOn": [
+            "ibrahim.idols"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "جعل إبراهيم قومه يقرّون بأن أصنامهم لا تنطق؛ فالحجة البيّنة توقظ العقل قبل أن تُفحم الخصم."
+          },
+          "basedOn": [
+            "ibrahim.idols"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibrahim.fire",
+      "title": {
+        "ar": "بردًا وسلامًا"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقالوا: ﴿حرّقوه وانصروا آلهتكم إن كنتم فاعلين﴾. قال الله: ﴿يا نار كوني بردًا وسلامًا على إبراهيم. وأرادوا به كيدًا﴾ فجعلهم الله الأخسرين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 68,
+                "ayahTo": 70
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 21,
+            "ayahFrom": 68,
+            "ayahTo": 70
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قال ابن عباس رضي الله عنهما: «حسبنا الله ونعم الوكيل» قالها إبراهيم عليه السلام حين أُلقي في النار، وقالها محمد ﷺ حين قيل له: إن الناس قد جمعوا لكم فاخشوهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "4563"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فآمن له لوط، وقال إبراهيم: ﴿إني مهاجر إلى ربي﴾. ونجّاه الله ﴿ولوطًا إلى الأرض﴾ التي بارك فيها للعالمين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 29,
+                "ayahFrom": 26
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 71
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال: رب أرني كيف تحيي الموتى. قال: ﴿أولم تؤمن؟ قال: بلى ولكن ليطمئن قلبي﴾. فأمره أن يأخذ ﴿أربعة من الطير﴾، ثم يجعل ﴿على كل جبل منهن جزءًا﴾، ثم يدعوهن يأتينه سعيًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 260
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "قال إبراهيم ومحمد عليهما الصلاة والسلام «حسبنا الله ونعم الوكيل» في أشد ساعاتهما؛ فهي كلمة المتوكل حين تضيق السبل."
+          },
+          "basedOn": [
+            "ibrahim.fire"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "سأل إبراهيم ربه ليطمئن قلبه وهو مؤمن؛ فطلب زيادة اليقين من الإيمان، لا من الشك."
+          },
+          "basedOn": [
+            "ibrahim.fire"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibrahim.makkah",
+      "title": {
+        "ar": "﴿بوادٍ غير ذي زرع﴾"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاء إبراهيم بهاجر وابنها إسماعيل وهو رضيع، حتى وضعهما عند البيت، وليس بمكة يومئذ أحد، وليس بها ماء، ثم انصرف. فتبعته أم إسماعيل فقالت: آلله الذي أمرك بهذا؟ قال: نعم. قالت: إذن لا يضيّعنا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3364"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعا ربه: ﴿ربنا إني أسكنت من ذريتي بوادٍ غير ذي زرع عند بيتك المحرم، ربنا ليقيموا الصلاة، فاجعل أفئدة من الناس تهوي إليهم، وارزقهم من الثمرات لعلهم يشكرون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 14,
+                "ayahFrom": 37
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 14,
+            "ayahFrom": 37
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما نفد الماء سعت أم إسماعيل بين الصفا والمروة سبع مرات تطلب أحدًا، قال النبي ﷺ: «فذلك سعي الناس بينهما». ثم أخرج الله لها ماء زمزم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3364"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم رفع إبراهيم ﴿القواعد من البيت وإسماعيل﴾، يقولان: ﴿ربنا تقبّل منا إنك أنت السميع العليم﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 127
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 2,
+            "ayahFrom": 127
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ودعا: ﴿ربنا وابعث فيهم رسولًا منهم﴾ يتلو ﴿عليهم آياتك ويعلمهم الكتاب والحكمة ويزكيهم﴾؛ فكان محمد ﷺ من ذريته إجابةً لدعوته."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 129
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأمره الله أن يؤذّن في الناس بالحج: ﴿يأتوك رجالًا وعلى كل ضامر يأتين من كل فج عميق﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 22,
+                "ayahFrom": 27
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "قالت هاجر: «إذن لا يضيّعنا»؛ ومن عمل بأمر الله وتوكل عليه لم يضيّعه الله."
+          },
+          "basedOn": [
+            "ibrahim.makkah"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "بنى إبراهيم وإسماعيل أعظم بيت في الأرض، ثم سألا الله القبول؛ فالمؤمن يعمل ويخاف ألا يُقبل منه."
+          },
+          "basedOn": [
+            "ibrahim.makkah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibrahim.sacrifice",
+      "title": {
+        "ar": "الرؤيا والفداء"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال إبراهيم: ﴿رب هب لي من الصالحين﴾، فبشّره الله ﴿بغلام حليم. فلما بلغ معه السعي قال: يا بنيّ إني أرى في المنام أني أذبحك فانظر ماذا ترى. قال: يا أبتِ افعل ما تؤمر، ستجدني إن شاء الله من الصابرين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 100,
+                "ayahTo": 102
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 37,
+            "ayahFrom": 102
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فلما أسلما وتلّه للجبين﴾، ناداه الله: ﴿أن يا إبراهيم قد صدّقت الرؤيا﴾، إن هذا لهو البلاء المبين؛ وفداه بذبح عظيم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 103,
+                "ayahTo": 107
+              }
+            }
+          ]
+        },
+        {
+          "type": "disputeNote",
+          "text": {
+            "ar": "لم يسمِّ القرآن الذبيح، واختلف أهل العلم فيه:"
+          },
+          "opinions": [
+            {
+              "text": {
+                "ar": "أنه إسماعيل، وهو قول أكثر أهل العلم: لأن الله ذكر البشارة بإسحاق بعد أن قصّ خبر الذبح، فدلّ على أن الذبيح غيره."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 37,
+                    "ayahFrom": 101
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 37,
+                    "ayahFrom": 112
+                  }
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "أنه إسحاق، وقال به بعض السلف: ورأوا أن البشارة بالغلام الحليم هي البشارة بإسحاق المذكورة في سورة هود."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 37,
+                    "ayahFrom": 101
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 11,
+                    "ayahFrom": 71
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وابتلاه ﴿ربه بكلمات فأتمّهن﴾، فقال: ﴿إني جاعلك للناس إمامًا﴾. واتخذه الله خليلًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 2,
+                "ayahFrom": 124
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 125
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما عُرج بالنبي ﷺ لقيه في السماء السابعة مسندًا ظهره إلى البيت المعمور، فقال: «مرحبًا بك من ابن ونبي»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3207"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "162"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأخبر النبي ﷺ أن الناس يُحشرون حفاة عراة، وأن أول من يُكسى يوم القيامة إبراهيم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3349"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأمر الله نبيه ﷺ أن يتبع ﴿ملة إبراهيم حنيفًا وما كان من المشركين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 16,
+                "ayahFrom": 123
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "لم يتردد إبراهيم ولا ابنه في أمر الله؛ فلما ظهر صدقهما رُفع البلاء؛ فالابتلاء يُراد به الصدق، لا الأذى."
+          },
+          "basedOn": [
+            "ibrahim.sacrifice"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "ما سكت عنه القرآن من اسم الذبيح يُذكر فيه قول أكثر العلماء بدليله، ولا يُقطع بما لم يُقطع به."
+          },
+          "basedOn": [
+            "ibrahim.sacrifice"
+          ]
+        },
+        {
+          "type": "infographic",
+          "visualId": "ibrahim-story",
+          "caption": {
+            "ar": "قصة إبراهيم عليه السلام كما ذكرها القرآن."
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

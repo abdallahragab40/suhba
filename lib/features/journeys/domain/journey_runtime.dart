@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:suhba/features/journeys/domain/journey.dart';
 import 'package:suhba/features/journeys/domain/journey_progress.dart';
 import 'package:suhba/features/journeys/domain/journey_questions.dart';
@@ -47,17 +45,14 @@ Future<JourneyRuntime> resolveJourney(
   }
   // One deterministic pool per journey, rather than rescanning every story
   // and candidate name for every step. Step filtering preserves provenance.
-  final bank =
-      journey.steps.any(
-        (step) => step.readings.any(
-          (reading) => reading.type == StepRefType.storyChapter,
-        ),
-      )
-      ? QuizGenerator(
-          quiz,
-          random: Random(0),
-        ).questionsOf(QuizKind.companionInStory)
-      : const <QuizQuestion>[];
+  bool reads(StepRefType type) => journey.steps.any(
+    (step) => step.readings.any((reading) => reading.type == type),
+  );
+  final bank = journeyBank(
+    quiz,
+    stories: reads(StepRefType.storyChapter),
+    prophets: reads(StepRefType.prophetSection),
+  );
   return JourneyRuntime(
     journey: journey,
     readings: readings,

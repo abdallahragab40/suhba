@@ -52,6 +52,16 @@ abstract final class SettingsKeys {
   static const narrationSpeed = 'narrationSpeed';
   static const narrationPlaces = 'narrationPlaces';
 
+  /// Whether films show their captions: 'on' (the default) or 'off'.
+  static const filmCaptions = 'filmCaptions';
+
+  /// The Ramadan and Eid notifications: 'on' or 'off'; unset, they follow
+  /// the daily reminder.
+  static const seasonNotices = 'seasonNotices';
+
+  /// The Hijri year whose Ramadan card was hidden from Home.
+  static const ramadanHidden = 'ramadanHidden';
+
   /// Set once the film at the top of a page is hidden.
   static const overviewHidden = 'overviewHidden';
   static const seerahFilmHidden = 'seerahFilmHidden';
@@ -67,6 +77,9 @@ abstract final class SettingsKeys {
     supportUnfinished,
     narrationSpeed,
     narrationPlaces,
+    filmCaptions,
+    seasonNotices,
+    ramadanHidden,
     ratingKnown,
     ratingAsked,
     ratingLastAsked,

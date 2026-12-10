@@ -86,6 +86,10 @@ Future<List<String>> _readingOrder(
       c.id,
   ],
   (ProgressTarget.seerahTopic, _) => const <String>[],
+  (ProgressTarget.prophetSection, final id) => [
+    for (final s in (await ref.watch(prophetProvider(id).future)).sections)
+      s.id,
+  ],
 };
 
 /// A [ReaderScaffold] that restores the saved position on open and records

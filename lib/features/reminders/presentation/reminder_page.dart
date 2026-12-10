@@ -95,6 +95,14 @@ class ReminderPage extends ConsumerWidget {
                   }
                 : null,
           ),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            secondary: const Icon(Icons.nightlight_outlined),
+            title: Text(l10n.seasonSwitch),
+            subtitle: Text(l10n.seasonSwitchNote),
+            value: value.seasons,
+            onChanged: canChange ? controller.setSeasons : null,
+          ),
           if (!value.supported)
             Text(l10n.reminderUnsupported)
           else ...[

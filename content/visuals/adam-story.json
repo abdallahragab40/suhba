@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "adam-story",
+  "type": "sequence",
+  "title": {
+    "ar": "قصة آدم عليه السلام في ثماني خطوات"
+  },
+  "takeaway": {
+    "ar": "من الخلق إلى الهبوط: علمٌ شرّف الله به آدم، وكِبرٌ أهلك إبليس، وذنبٌ محته التوبة."
+  },
+  "notes": [
+    {
+      "ar": "الخطوات على ترتيب ذكرها في القرآن، وكل خطوة بآيتها."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "الخليفة في الأرض"
+      },
+      "text": {
+        "ar": "أخبر الله الملائكة أنه جاعل في الأرض خليفة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 30
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الخلق"
+      },
+      "text": {
+        "ar": "خلقه الله من تراب، ونفخ فيه من روحه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 59
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 15,
+            "ayahFrom": 29
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الأسماء"
+      },
+      "text": {
+        "ar": "علّمه الأسماء كلها، فأنبأ بها الملائكة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 31,
+            "ayahTo": 33
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "السجود"
+      },
+      "text": {
+        "ar": "سجد الملائكة له، إلا إبليس أبى واستكبر."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 34
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الجنة والشجرة"
+      },
+      "text": {
+        "ar": "أُسكن هو وزوجه الجنة، ونُهيا عن شجرة واحدة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 35
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الوسوسة"
+      },
+      "text": {
+        "ar": "وسوس لهما الشيطان، فأكلا منها."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 20,
+            "ayahTo": 22
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوبة"
+      },
+      "text": {
+        "ar": "قالا: ربنا ظلمنا أنفسنا؛ فتاب الله عليه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 23
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 37
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الهبوط"
+      },
+      "text": {
+        "ar": "أُهبطا إلى الأرض، ووُعدت ذريتهما الهدى."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 38
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,8 @@ enum SearchKind {
   chapter,
   seerahChapter,
   seerahTopic,
+  prophet,
+  prophetSection,
   event,
   place,
 }

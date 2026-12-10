@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "musa-story",
+  "type": "sequence",
+  "title": {
+    "ar": "رحلة موسى عليه السلام: من اليم إلى البحر"
+  },
+  "takeaway": {
+    "ar": "من مصر إلى مدين، ثم إلى الطور، ثم إلى مصر بالرسالة، ثم النجاة من البحر: رحلة نبي حمله الله في كل مرحلة."
+  },
+  "notes": [
+    {
+      "ar": "الخطوات على ترتيب ذكرها في القرآن، وكل خطوة بآيتها."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "اليم"
+      },
+      "text": {
+        "ar": "أُلقي رضيعًا في اليم، فالتقطه آل فرعون."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 7,
+            "ayahTo": 8
+          }
+        }
+      ],
+      "placeId": "misr"
+    },
+    {
+      "title": {
+        "ar": "الرد إلى أمه"
+      },
+      "text": {
+        "ar": "ردّه الله إلى أمه كي تقرّ عينها."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 13
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الخروج"
+      },
+      "text": {
+        "ar": "خرج من المدينة خائفًا يترقب."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 21
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "مدين"
+      },
+      "text": {
+        "ar": "سقى للمرأتين، وأقام سنين في مدين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 23,
+            "ayahTo": 27
+          }
+        }
+      ],
+      "placeId": "madyan"
+    },
+    {
+      "title": {
+        "ar": "النداء"
+      },
+      "text": {
+        "ar": "نودي بالوادي المقدس، وأُرسل إلى فرعون."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 12
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 24
+          }
+        }
+      ],
+      "placeId": "tur-sina"
+    },
+    {
+      "title": {
+        "ar": "أمام فرعون"
+      },
+      "text": {
+        "ar": "ألقى عصاه، فسجد السحرة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 69,
+            "ayahTo": 70
+          }
+        }
+      ],
+      "placeId": "misr"
+    },
+    {
+      "title": {
+        "ar": "البحر"
+      },
+      "text": {
+        "ar": "ضرب البحر بعصاه، فنجا ومن معه، وغرق فرعون."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 26,
+            "ayahFrom": 63,
+            "ayahTo": 66
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الألواح"
+      },
+      "text": {
+        "ar": "واعده ربه أربعين ليلة، وكتب له في الألواح."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 142
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 145
+          }
+        }
+      ]
+    }
+  ]
+}

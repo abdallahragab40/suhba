@@ -1,6 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/core/text/honorifics.dart';
 import 'package:suhba/shared/content/domain/content_target.dart';
 import 'package:suhba/shared/content/presentation/content_text.dart';
 
@@ -45,6 +46,16 @@ TargetDescription? describeTarget(BuildContext context, TargetLookup found) {
       title: topic.title.of(context),
       parent: l10n.seerahSectionName,
       route: AppRoutes.seerahTopic(topic.id),
+    ),
+    FoundProphet(:final prophet) => (
+      title: '${prophet.name.of(context)} ${Honorifics.alayhiSalam}',
+      parent: prophet.epithet?.of(context) ?? l10n.prophetsSectionName,
+      route: AppRoutes.prophet(prophet.id),
+    ),
+    FoundProphetSection(:final prophet, :final section) => (
+      title: section.title.of(context),
+      parent: '${prophet.name.of(context)} ${Honorifics.alayhiSalam}',
+      route: AppRoutes.prophetSection(prophet.id, section.id),
     ),
     TargetMissing() => null,
   };

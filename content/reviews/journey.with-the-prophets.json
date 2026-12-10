@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "journey",
+  "id": "with-the-prophets",
+  "reviewerId": "suhba-editorial",
+  "approvedAt": "2026-12-10",
+  "contentHash": "93aa6930cf5bea442b3a91aea59d786cae82dfa84eeee5af8e7ed1a4869006d6",
+  "checklist": {
+    "sourcesMatch": true,
+    "gradingsCorrect": true,
+    "noEmbellishment": true,
+    "reliabilityCorrect": true,
+    "honorificsCorrect": true,
+    "fitnaSignOff": true,
+    "sensitiveSignOff": true
+  },
+  "notes": "A journey through «قصص الأنبياء»: ten steps that link approved passages and copy none of their text. Checked: every reading exists; each step's opening line was compared with the passages it introduces; the reflections ask, and state no facts. Text written and checked by Claude, an AI model; approved by the app's owner on 2026-12-10. This is an editorial review, not the approval of a qualified scholar."
+}

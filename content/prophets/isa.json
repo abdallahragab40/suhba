@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "id": "isa",
+  "name": {
+    "ar": "عيسى"
+  },
+  "epithet": {
+    "ar": "المسيح ابن مريم"
+  },
+  "sentTo": {
+    "ar": "بني إسرائيل"
+  },
+  "summary": {
+    "ar": "عبد الله ورسوله، وكلمته ألقاها ﴿إلى مريم، وروح منه﴾. وُلد من غير أب، وتكلّم في المهد، وأيّده الله بالآيات، وبعثه إلى بني إسرائيل مصدّقًا للتوراة، ﴿ومبشّرًا برسول يأتي﴾ من بعده اسمه أحمد. ﴿ما قتلوه وما صلبوه﴾، ﴿بل رفعه الله إليه﴾، وينزل في آخر الزمان حكمًا عدلًا."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "عيسى عليه السلام، ابن مريم، عبد الله ورسوله، وُلد من غير أب، كما خلق الله آدم من غير أب ولا أم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 16,
+            "ayahTo": 21
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 59
+          }
+        }
+      ],
+      "sectionId": "isa.birth"
+    },
+    {
+      "text": {
+        "ar": "وتكلّم في المهد يبرّئ أمه، وأخبر أنه عبد الله، آتاه الكتاب وجعله نبيًّا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 27,
+            "ayahTo": 31
+          }
+        }
+      ],
+      "sectionId": "isa.birth"
+    },
+    {
+      "text": {
+        "ar": "وأيّده الله بالمعجزات: يبرئ الأعمى والأبرص ويحيي الموتى، كل ذلك بإذن الله، وأنزل عليه الإنجيل."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 49
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 5,
+            "ayahFrom": 46
+          }
+        }
+      ],
+      "sectionId": "isa.mission"
+    },
+    {
+      "text": {
+        "ar": "وبشّر بنبي يأتي من بعده اسمه أحمد."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 61,
+            "ayahFrom": 6
+          }
+        }
+      ],
+      "sectionId": "isa.mission"
+    },
+    {
+      "text": {
+        "ar": "وما قتله أعداؤه ولا صلبوه، بل نجّاه الله منهم فرفعه إليه، وسينزل في آخر الزمان حكمًا عدلًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 157,
+            "ayahTo": 158
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3448"
+        },
+        {
+          "sourceId": "muslim",
+          "locatorStatus": "complete",
+          "hadithNumber": "2937"
+        }
+      ],
+      "sectionId": "isa.raising"
+    }
+  ],
+  "surahs": [
+    3,
+    4,
+    5,
+    19,
+    43,
+    57,
+    61
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "visualIds": [
+    "isa-story"
+  ],
+  "sections": [
+    {
+      "id": "isa.maryam",
+      "title": {
+        "ar": "مريم وآل عمران"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿إن الله اصطفى آدم ونوحًا وآل إبراهيم وآل عمران على العالمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 33
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونذرت امرأة عمران ما في بطنها محرّرًا لله، فلما وضعتها قالت: ﴿رب إني وضعتها أنثى﴾، ﴿وإني سمّيتها مريم، وإني أعيذها بك وذريتها من الشيطان الرجيم. فتقبّلها ربها بقبول حسن﴾، وكفّلها زكريا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 35,
+                "ayahTo": 37
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «ما من بني آدم مولود إلا يمسّه الشيطان حين يولد، فيستهلّ صارخًا من مسّ الشيطان، غير مريم وابنها»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3431"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقالت الملائكة: يا مريم إن الله اصطفاك وطهّرك واصطفاك ﴿على نساء العالمين، يا مريم اقنتي لربك واسجدي واركعي مع الراكعين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 42,
+                "ayahTo": 43
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 3,
+            "ayahFrom": 42,
+            "ayahTo": 43
+          }
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أجاب الله دعاء امرأة عمران في ابنتها وفي ذريتها؛ فدعاء الوالدين لأولادهم قبل أن يولدوا لا يضيع."
+          },
+          "basedOn": [
+            "isa.maryam"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "اصطفى الله مريم لعبادتها وطهرها؛ وقد ذُكرت في القرآن باسمها ولم تُذكر امرأة غيرها باسمها."
+          },
+          "basedOn": [
+            "isa.maryam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isa.birth",
+      "title": {
+        "ar": "المولد والكلام في المهد"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فأرسل الله إليها روحه ﴿فتمثّل لها بشرًا سويًّا، قالت: إني أعوذ بالرحمن منك إن كنت تقيًّا. قال: إنما أنا رسول ربك لأهب لك غلامًا زكيًّا. قالت: أنّى يكون لي غلام ولم يمسسني بشر﴾؟ قال: ﴿كذلك قال ربك هو عليّ هيّن﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 16,
+                "ayahTo": 21
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فحملته فانتبذت به مكانًا قصيًّا، فأجاءها المخاض إلى جذع النخلة، قالت: يا ليتني متّ قبل هذا﴾. فناداها من تحتها: ﴿ألا تحزني، قد جعل ربك تحتك سريًّا، وهزّي إليك بجذع النخلة تساقط عليك رطبًا جنيًّا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 22,
+                "ayahTo": 25
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فأتت به قومها تحمله﴾، فقالوا: ﴿يا مريم لقد جئت شيئًا فريًّا﴾. فأشارت إليه، فقال: إني عبد الله آتاني ﴿الكتاب وجعلني نبيًّا، وجعلني مباركًا أين ما كنت﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 19,
+                "ayahFrom": 27,
+                "ayahTo": 31
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 19,
+            "ayahFrom": 30,
+            "ayahTo": 33
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «لم يتكلّم في المهد إلا ثلاثة»، وذكر أولهم عيسى."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3436"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿إن مثل عيسى عند الله كمثل آدم، خلقه من تراب ثم قال له كن فيكون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 59
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أول ما نطق به عيسى في المهد: «إني عبد الله»؛ فقد بدأ بنفي ما سيقوله فيه الغالون."
+          },
+          "basedOn": [
+            "isa.birth"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "خلق الله آدم من غير أب ولا أم، وعيسى من غير أب؛ فلا يُستدل بخلقه على غير العبودية."
+          },
+          "basedOn": [
+            "isa.birth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isa.mission",
+      "title": {
+        "ar": "آيات بإذن الله"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأرسله الله ﴿رسولًا إلى بني إسرائيل: أني قد جئتكم بآية من ربكم، أني أخلق لكم من الطين كهيئة الطير فأنفخ فيه فيكون طيرًا بإذن الله، وأبرئ الأكمه والأبرص﴾، وأحيي ﴿الموتى بإذن الله، وأنبئكم بما تأكلون وما تدّخرون في بيوتكم﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 49
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 3,
+            "ayahFrom": 49
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وآتاه الله ﴿الإنجيل فيه هدى ونور، ومصدّقًا لما بين يديه﴾ من التوراة."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 5,
+                "ayahFrom": 46
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال: ﴿يا بني إسرائيل إني رسول الله إليكم، مصدّقًا لما بين يديّ﴾ من التوراة، ﴿ومبشّرًا برسول يأتي من بعدي اسمه أحمد﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 61,
+                "ayahFrom": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 61,
+            "ayahFrom": 6
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما أحسّ منهم الكفر قال: ﴿من أنصاري إلى الله؟ قال الحواريون: نحن أنصار الله، آمنا بالله واشهد بأنا مسلمون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 52
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسأل الحواريون أن ينزّل الله عليهم مائدة من السماء، فدعا عيسى ربه، فقال الله: ﴿إني منزّلها عليكم، فمن يكفر بعد منكم فإني أعذّبه عذابًا لا أعذّبه أحدًا من العالمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 5,
+                "ayahFrom": 112,
+                "ayahTo": 115
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "كرّر عيسى «بإذن الله» مع كل آية؛ فالمعجزة دليل على الرسالة، لا على أن صاحبها إله."
+          },
+          "basedOn": [
+            "isa.mission"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "بشّر عيسى برسول اسمه أحمد؛ فالأنبياء يصدّق بعضهم بعضًا، ودينهم واحد."
+          },
+          "basedOn": [
+            "isa.mission"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isa.raising",
+      "title": {
+        "ar": "﴿ما قتلوه وما صلبوه﴾"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿ومكروا ومكر الله﴾، إذ قال الله: ﴿يا عيسى إني متوفّيك ورافعك إليّ، ومطهّرك من الذين كفروا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 3,
+                "ayahFrom": 54,
+                "ayahTo": 55
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقالوا: ﴿إنا قتلنا المسيح عيسى ابن مريم رسول الله، وما قتلوه وما صلبوه ولكن شُبّه لهم﴾، ﴿وما قتلوه يقينًا، بل رفعه الله إليه﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 157,
+                "ayahTo": 158
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 4,
+            "ayahFrom": 157,
+            "ayahTo": 158
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال الله: ﴿يا أهل الكتاب لا تغلوا في دينكم ولا تقولوا على الله إلا الحق، إنما المسيح عيسى ابن مريم رسول الله وكلمته﴾ ألقاها ﴿إلى مريم وروح منه﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 171
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ويسأله الله: ﴿أأنت قلت للناس اتخذوني وأمي إلهين من دون الله﴾؟ فيقول: سبحانك، ﴿ما يكون لي أن أقول ما ليس لي بحق﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 5,
+                "ayahFrom": 116,
+                "ayahTo": 117
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «والذي نفسي بيده، ليوشكنّ أن ينزل فيكم ابن مريم حكمًا عدلًا، فيكسر الصليب، ويقتل الخنزير، ويضع الجزية». وأخبر أنه يدرك المسيح الدجال فيقتله بباب لُدّ."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3448"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2937"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال: «أنا أولى الناس بابن مريم، والأنبياء أولاد علّات، ليس بيني وبينه نبي»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3442"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال: «من شهد أن لا إله إلا الله وحده لا شريك له، وأن محمدًا عبده ورسوله، وأن عيسى عبد الله ورسوله، وكلمته ألقاها إلى مريم، وروح منه، والجنة حق، والنار حق، أدخله الله الجنة على ما كان من العمل»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3435"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "يتبرأ عيسى يوم القيامة ممن عبده؛ فمحبة الأنبياء في اتباعهم، لا في رفعهم فوق منزلتهم."
+          },
+          "basedOn": [
+            "isa.raising"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "ليس بين عيسى ومحمد عليهما الصلاة والسلام نبي؛ وبنزول عيسى في آخر الزمان حاكمًا بالعدل تتصل سلسلة الأنبياء بخاتمهم."
+          },
+          "basedOn": [
+            "isa.raising"
+          ]
+        },
+        {
+          "type": "infographic",
+          "visualId": "isa-story",
+          "caption": {
+            "ar": "قصة عيسى عليه السلام كما ذكرها القرآن."
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

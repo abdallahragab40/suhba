@@ -124,4 +124,79 @@ void main() {
     expect(player.calls.last, 'pause');
     expect(awake, [true, false]);
   });
+
+  testApp('the whole screen moves by lines, the captions choice is kept, '
+      'and the end offers the film again', (tester) async {
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      const MethodChannel('suhba/screen'),
+      (call) async => null,
+    );
+    final player = FakeNarrationPlayer();
+    final bundle = MemoryAssetBundle.builtContent();
+    bundle.files['assets/narration/index.json'] = _index;
+    await AppUnderTest(
+      location: AppRoutes.chapter('little-bird', 'little-bird.1'),
+      bundle: bundle,
+      overrides: [narrationPlayerProvider.overrideWithValue(player)],
+    ).pump(tester);
+    Future<void> wait() async {
+      for (var i = 0; i < 10; i++) {
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+    }
+
+    await tester.tap(find.bySemanticsLabel('شاهد الفيلم'));
+    await wait();
+    await tester.tap(find.byTooltip('ملء الشاشة'));
+    await wait();
+    player.tell(PlayerStatus.playing, const Duration(seconds: 5));
+    await wait();
+
+    await tester.tap(find.byTooltip('الفقرة التالية'));
+    await wait();
+    expect(player.position, const Duration(seconds: 20));
+    await tester.tap(find.byTooltip('الفقرة السابقة'));
+    await wait();
+    expect(player.position, const Duration(seconds: 4));
+    await tester.tap(find.byTooltip('أوقف الاستماع مؤقتًا').last);
+    await wait();
+    expect(player.calls.last, 'pause');
+    await tester.tap(find.byTooltip('تابع الاستماع').last);
+    await wait();
+
+    // A double tap on the right moves on, as the slider runs.
+    final film = tester.getRect(find.byType(AspectRatio).last);
+    final right = Offset(film.right - 60, film.center.dy);
+    await tester.tapAt(right);
+    await tester.pump(const Duration(milliseconds: 60));
+    await tester.tapAt(right);
+    await wait();
+    expect(player.position, const Duration(seconds: 20));
+
+    // Captions turned off on the whole screen stay off on the page.
+    await tester.tap(find.byTooltip('الكلام مكتوبًا على الشاشة'));
+    await wait();
+    await tester.tap(find.byTooltip('أغلق ملء الشاشة'));
+    await wait();
+    player.tell(PlayerStatus.playing, const Duration(seconds: 25));
+    await wait();
+    expect(
+      find.byType(DecoratedBox).evaluate().where((e) {
+        final box = (e.widget as DecoratedBox).decoration;
+        return box is BoxDecoration && box.color == const Color(0xD90F221C);
+      }),
+      isEmpty,
+    );
+
+    player.tell(PlayerStatus.playing, const Duration(seconds: 59));
+    await wait();
+    player.tell(PlayerStatus.ended, const Duration(seconds: 60));
+    await wait();
+    expect(find.text('أعد المشاهدة'), findsOneWidget);
+    expect(find.bySemanticsLabel('أعد المشاهدة'), findsOneWidget);
+    await tester.tap(find.bySemanticsLabel('أعد المشاهدة'));
+    await wait();
+    expect(player.calls, contains('load stories/little-bird.1 at 0'));
+    expect(find.text('أعد المشاهدة'), findsNothing);
+  });
 }

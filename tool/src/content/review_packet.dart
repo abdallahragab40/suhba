@@ -299,10 +299,12 @@ void _jsonBlock(StringBuffer b, Object value) {
     StepRefType.storyChapter => tree.storyById[ref.parentId]!,
     StepRefType.seerahChapter => tree.seerahChapterById[ref.targetId]!,
     StepRefType.seerahTopic => tree.seerahTopicById[ref.targetId]!,
+    StepRefType.prophetSection => tree.prophetById[ref.parentId]!,
   };
   final field = switch (ref.type) {
     StepRefType.companionSection => 'sections',
     StepRefType.storyChapter => 'chapters',
+    StepRefType.prophetSection => 'sections',
     _ => null,
   };
   if (field == null) return (owner: owner, raw: owner.raw, path: r'$');

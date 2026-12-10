@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 1,
+  "id": "musa",
+  "name": {
+    "ar": "موسى"
+  },
+  "epithet": {
+    "ar": "كليم الله"
+  },
+  "sentTo": {
+    "ar": "فرعون وملئه، وبني إسرائيل"
+  },
+  "summary": {
+    "ar": "كليم الله. وُلد في زمن كان فرعون يذبّح فيه أبناء بني إسرائيل، فأُلقي في اليم ورُدّ إلى أمه. خرج إلى مدين، ثم ناداه ربه بالوادي المقدس وأرسله إلى فرعون بالآيات. فنجّى الله به بني إسرائيل وأغرق فرعون، وآتاه التوراة، ولقي العبد الصالح فتعلّم منه."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "موسى عليه السلام كليم الله، وُلد زمن كان فرعون يقتل أبناء بني إسرائيل، فألقته أمه في اليم بوحي من الله، ثم ردّه الله إليها."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 4
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 7
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 12,
+            "ayahTo": 13
+          }
+        }
+      ],
+      "sectionId": "musa.birth"
+    },
+    {
+      "text": {
+        "ar": "ولما كبر خرج خائفًا إلى مدين، فسقى لامرأتين، وتزوّج إحداهما، وعمل عند أبيها سنين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 20,
+            "ayahTo": 21
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 23,
+            "ayahTo": 24
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 28,
+            "ayahFrom": 25,
+            "ayahTo": 27
+          }
+        }
+      ],
+      "sectionId": "musa.madyan"
+    },
+    {
+      "text": {
+        "ar": "ثم ناداه ربه بالوادي المقدس وكلّمه، وأرسله إلى فرعون بالعصا واليد البيضاء، وجعل معه أخاه هارون."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 11,
+            "ayahTo": 14
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 17,
+            "ayahTo": 22
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 24,
+            "ayahTo": 36
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 164
+          }
+        }
+      ],
+      "sectionId": "musa.call"
+    },
+    {
+      "text": {
+        "ar": "فغلبت آية الله سحر السحرة فآمنوا، واستكبر فرعون حتى أغرقه الله في البحر، ونجّى بني إسرائيل مع نبيهم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 66,
+            "ayahTo": 70
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 26,
+            "ayahFrom": 63,
+            "ayahTo": 66
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 10,
+            "ayahFrom": 90,
+            "ayahTo": 92
+          }
+        }
+      ],
+      "sectionId": "musa.sea"
+    },
+    {
+      "text": {
+        "ar": "وخرج يطلب العلم عند عبد صالح سمّاه النبي ﷺ الخضر، فتعلّم منه أن وراء ما يُرى حكمة من الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "122"
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3401"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 18,
+            "ayahFrom": 60
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 18,
+            "ayahFrom": 65,
+            "ayahTo": 67
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 18,
+            "ayahFrom": 79,
+            "ayahTo": 82
+          }
+        }
+      ],
+      "sectionId": "musa.khidr"
+    }
+  ],
+  "surahs": [
+    2,
+    7,
+    10,
+    18,
+    20,
+    26,
+    27,
+    28,
+    40,
+    79
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim"
+  ],
+  "placeIds": [
+    "misr",
+    "madyan",
+    "tur-sina"
+  ],
+  "visualIds": [
+    "musa-story"
+  ],
+  "sections": [
+    {
+      "id": "musa.birth",
+      "title": {
+        "ar": "في اليم"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "علا فرعون ﴿في الأرض وجعل أهلها شيعًا، يستضعف طائفة منهم: يذبّح أبناءهم﴾ ويستحيي نساءهم."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوحى الله إلى أم موسى: ﴿أن أرضعيه، فإذا خفت عليه فألقيه في اليم، ولا تخافي ولا تحزني، إنا رادّوه إليك وجاعلوه من المرسلين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 28,
+            "ayahFrom": 7
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فالتقطه آل فرعون﴾، وقالت امرأة فرعون: قرة ﴿عين لي ولك، لا تقتلوه، عسى أن ينفعنا أو نتخذه ولدًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 8,
+                "ayahTo": 9
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وحرّم الله عليه المراضع، فقالت أخته: ﴿هل أدلّكم على أهل بيت يكفلونه لكم وهم له ناصحون﴾؟ فردّه الله ﴿إلى أمه كي تقرّ عينها ولا تحزن، ولتعلم أن وعد الله حق﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 12,
+                "ayahTo": 13
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وضرب الله امرأة فرعون ﴿مثلًا للذين آمنوا﴾، إذ قالت: ﴿رب ابنِ لي عندك بيتًا في الجنة ونجّني من فرعون وعمله﴾. وقال النبي ﷺ: «كمل من الرجال كثير، ولم يكمل من النساء إلا آسية امرأة فرعون، ومريم بنت عمران»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 66,
+                "ayahFrom": 11
+              }
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3411"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أُمرت أم موسى أن تلقي رضيعها في البحر لتنجيه؛ فما يأمر الله به فيه النجاة، وإن بدا للناس هلاكًا."
+          },
+          "basedOn": [
+            "musa.birth"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "نشأ موسى في بيت فرعون الذي كان يذبح الأبناء خوفًا منه؛ فلا يغني حذر من قدر."
+          },
+          "basedOn": [
+            "musa.birth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "musa.madyan",
+      "title": {
+        "ar": "إلى مدين"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿ولما بلغ أشده﴾ آتاه الله حكمًا وعلمًا. ودخل المدينة ﴿فوجد فيها رجلين يقتتلان، هذا من شيعته وهذا من عدوه، فاستغاثه الذي من شيعته﴾، ﴿فوكزه موسى فقضى عليه. قال: هذا من عمل الشيطان﴾. ثم قال: ﴿رب إني ظلمت نفسي فاغفر لي، فغفر له﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 14,
+                "ayahTo": 16
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجاء رجل من أقصى المدينة يسعى، قال: ﴿يا موسى إن الملأ يأتمرون بك ليقتلوك فاخرج﴾. ﴿فخرج منها خائفًا يترقّب، قال: رب نجّني من القوم الظالمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 20,
+                "ayahTo": 21
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿ولما ورد ماء مدين وجد عليه أمة من الناس يسقون﴾، ووجد امرأتين تذودان، ﴿فسقى لهما، ثم تولّى إلى الظل فقال: رب إني لما أنزلت إليّ من خير فقير﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 23,
+                "ayahTo": 24
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 28,
+            "ayahFrom": 24
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فجاءته إحداهما ﴿تمشي على استحياء، قالت: إن أبي يدعوك ليجزيك أجر ما سقيت لنا﴾. وقالت إحداهما: ﴿يا أبتِ استأجره، إن خير من استأجرت القوي الأمين﴾. فزوّجه إحدى ابنتيه على أن يأجره ثماني حجج، فإن أتمّ عشرًا فمن عنده."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 25,
+                "ayahTo": 27
+              }
+            }
+          ]
+        },
+        {
+          "type": "disputeNote",
+          "text": {
+            "ar": "ولم يسمِّ القرآن الشيخ الكبير صاحب مدين، واختلف فيه أهل العلم:"
+          },
+          "opinions": [
+            {
+              "text": {
+                "ar": "أنه شعيب عليه السلام: لأن الله أرسل شعيبًا إلى مدين، وإليها توجّه موسى."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 7,
+                    "ayahFrom": 85
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 28,
+                    "ayahFrom": 22,
+                    "ayahTo": 23
+                  }
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "أنه رجل صالح غيره: لأن القرآن لم يسمّه، ولأن شعيبًا ذكّر قومه بقرب قوم لوط منهم، وموسى جاء بعد ذلك بزمن طويل."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 28,
+                    "ayahFrom": 23
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 11,
+                    "ayahFrom": 89
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "سقى موسى للمرأتين وهو غريب طريد، ثم لم يطلب أجرًا من أحد، بل سأل ربه؛ فالمعروف يُبذل لله، والحاجة تُرفع إليه."
+          },
+          "basedOn": [
+            "musa.madyan"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "القوة والأمانة صفتا من يُؤتمن على عمل؛ فلا تكفي إحداهما دون الأخرى."
+          },
+          "basedOn": [
+            "musa.madyan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "musa.call",
+      "title": {
+        "ar": "بالوادي المقدس طوى"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فلما قضى موسى الأجل وسار بأهله آنس من جانب الطور نارًا﴾، فقال لأهله: ﴿امكثوا إني آنست نارًا لعلي آتيكم منها بخبر أو جذوة من النار لعلكم تصطلون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 28,
+                "ayahFrom": 29
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فلما أتاها نودي: ﴿يا موسى، إني أنا ربك فاخلع نعليك﴾، إنك بالوادي ﴿المقدس طوى، وأنا اخترتك فاستمع لما يوحى. إنني أنا الله لا إله إلا أنا فاعبدني وأقم الصلاة لذكري﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 11,
+                "ayahTo": 14
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 20,
+            "ayahFrom": 12,
+            "ayahTo": 14
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأراه آيتين: ألقى عصاه ﴿فإذا هي حية تسعى﴾، وأدخل يده في جيبه فخرجت ﴿بيضاء من غير سوء﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 17,
+                "ayahTo": 22
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ثم قال: ﴿اذهب إلى فرعون إنه طغى﴾. فقال موسى: ﴿رب اشرح لي صدري، ويسّر لي أمري، واحلل عقدة من لساني يفقهوا قولي، واجعل لي وزيرًا من أهلي، هارون أخي﴾. قال: ﴿قد أوتيت سؤلك يا موسى﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 24,
+                "ayahTo": 36
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 20,
+            "ayahFrom": 25,
+            "ayahTo": 28
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿وكلّم الله موسى تكليمًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 164
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أول ما أوحي إلى موسى التوحيد ثم الصلاة؛ فهما أساس كل رسالة."
+          },
+          "basedOn": [
+            "musa.call"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "سأل موسى ربه شرح الصدر وتيسير الأمر قبل أن يسأله النصر؛ فالعون على المهمة يبدأ من القلب."
+          },
+          "basedOn": [
+            "musa.call"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "musa.pharaoh",
+      "title": {
+        "ar": "أمام فرعون"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأمره الله وأخاه: ﴿اذهبا إلى فرعون إنه طغى، فقولا له قولًا ليّنًا لعله يتذكر أو يخشى﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 43,
+                "ayahTo": 44
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 20,
+            "ayahFrom": 43,
+            "ayahTo": 44
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقال فرعون: ﴿فمن ربكما يا موسى؟ قال: ربنا الذي أعطى كل شيء خلقه ثم هدى﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 49,
+                "ayahTo": 50
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وجمع فرعون السحرة، فألقوا حبالهم وعصيّهم، فأوجس موسى ﴿في نفسه خيفة﴾، فقال الله: ﴿لا تخف إنك أنت الأعلى، وألقِ ما في يمينك تلقف ما صنعوا﴾. ﴿فأُلقي السحرة سجّدًا، قالوا: آمنا برب هارون وموسى﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 66,
+                "ayahTo": 70
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فتوعّدهم فرعون بتقطيع الأيدي والأرجل والصلب، فقالوا: ﴿لن نؤثرك على ما جاءنا من البينات والذي فطرنا، فاقض ما أنت قاض، إنما تقضي هذه الحياة الدنيا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 20,
+                "ayahFrom": 71,
+                "ayahTo": 72
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 20,
+            "ayahFrom": 72
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأرسل الله على آل فرعون ﴿الطوفان والجراد والقمّل والضفادع والدم آيات مفصّلات، فاستكبروا وكانوا قومًا مجرمين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 133
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿وقال رجل مؤمن من آل فرعون يكتم إيمانه: أتقتلون رجلًا أن يقول ربي الله وقد جاءكم بالبينات من ربكم﴾؟"
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 40,
+                "ayahFrom": 28
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "أُمر موسى بالقول الليّن مع فرعون، وهو أطغى أهل الأرض؛ فمن دونه أولى باللين."
+          },
+          "basedOn": [
+            "musa.pharaoh"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "آمن السحرة في ساعة، ثم ثبتوا أمام التهديد بالقتل؛ فالإيمان إذا خالط القلب هانت عنده الدنيا."
+          },
+          "basedOn": [
+            "musa.pharaoh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "musa.sea",
+      "title": {
+        "ar": "البحر وما بعده"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأوحى الله إلى موسى: ﴿أن أسرِ بعبادي إنكم متّبعون﴾. فلما تراءى ﴿الجمعان قال أصحاب موسى: إنا لمدركون. قال: كلا إن معي ربي سيهدين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 52
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 61,
+                "ayahTo": 62
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 26,
+            "ayahFrom": 61,
+            "ayahTo": 62
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فأوحى الله إليه ﴿أن اضرب بعصاك البحر، فانفلق فكان كل فرق كالطود العظيم﴾، فنجّى ﴿موسى ومن معه أجمعين﴾، وأغرق الآخرين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 63,
+                "ayahTo": 66
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "حتى إذا أدرك فرعونَ الغرقُ قال: ﴿آمنت أنه لا إله إلا الذي آمنت به﴾ بنو إسرائيل. فقيل له: ﴿آلآن وقد عصيت قبل﴾؟ ﴿فاليوم ننجّيك ببدنك لتكون لمن خلفك آية﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 10,
+                "ayahFrom": 90,
+                "ayahTo": 92
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولما قدم النبي ﷺ المدينة وجد اليهود يصومون عاشوراء، فقالوا: هذا يوم نجّى الله فيه موسى وأغرق آل فرعون. فقال: «أنا أولى بموسى منهم»، فصامه وأمر بصيامه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3397"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وواعد الله موسى أربعين ليلة، وكتب ﴿له في الألواح من كل شيء موعظة وتفصيلًا لكل شيء﴾. واتخذ قومه في غيبته ﴿عجلًا جسدًا له خوار﴾، فرجع إليهم غضبان أسفًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 142
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 145
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 148
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 150
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأمرهم أن يدخلوا الأرض المقدسة، فقالوا: ﴿اذهب أنت وربك فقاتلا إنا هاهنا قاعدون﴾. فحرّمها الله ﴿عليهم أربعين سنة يتيهون في الأرض﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 5,
+                "ayahFrom": 21,
+                "ayahTo": 26
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "قال موسى ﴿كلا إن معي ربي سيهدين﴾ والبحر أمامه والعدو خلفه؛ فاليقين لا ينتظر أن يرى المخرج."
+          },
+          "basedOn": [
+            "musa.sea"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "صام النبي ﷺ عاشوراء شكرًا لله على نجاة موسى؛ فالمؤمنون يفرحون بنصر الله لأنبيائه في كل زمان."
+          },
+          "basedOn": [
+            "musa.sea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "musa.khidr",
+      "title": {
+        "ar": "مع العبد الصالح"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "قام موسى خطيبًا في بني إسرائيل، فسُئل: أي الناس أعلم؟ فقال: أنا. فعتب الله عليه إذ لم يردّ العلم إليه، فأوحى إليه أن له عبدًا بمجمع البحرين هو أعلم منه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "122"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3401"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فخرج موسى وفتاه حتى بلغا مجمع البحرين، فوجدا عبدًا من عباد الله آتاه رحمة من عنده وعلّمه من لدنه علمًا. فقال له موسى: هل أتّبعك على أن تعلّمني ﴿مما عُلّمت رشدًا؟ قال: إنك لن تستطيع معي صبرًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 18,
+                "ayahFrom": 60
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 18,
+                "ayahFrom": 65,
+                "ayahTo": 67
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 18,
+            "ayahFrom": 65,
+            "ayahTo": 66
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فخرق السفينة، وقتل الغلام، وأقام الجدار، وموسى ينكر عليه في كل مرة، حتى قال: ﴿هذا فراق بيني وبينك، سأنبئك بتأويل ما لم تستطع عليه صبرًا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 18,
+                "ayahFrom": 71,
+                "ayahTo": 78
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فأخبره أن السفينة كانت لمساكين، ﴿وكان وراءهم ملك يأخذ كل سفينة غصبًا﴾؛ وأن الغلام ﴿كان أبواه مؤمنين﴾ فخشي ﴿أن يرهقهما طغيانًا وكفرًا﴾؛ وأن الجدار كان لغلامين يتيمين ﴿تحته كنز لهما، وكان أبوهما صالحًا﴾. وقال: ﴿وما فعلته عن أمري﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 18,
+                "ayahFrom": 79,
+                "ayahTo": 82
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وسمّاه النبي ﷺ الخضر، وقال: «يرحم الله موسى، لو كان صبر يُقصّ علينا من أمرهما»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3401"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ولقيه النبي ﷺ ليلة المعراج في السماء السادسة، ثم رجع إليه بعد أن فُرضت الصلاة خمسين، فما زال يشير عليه بسؤال التخفيف حتى صارت خمسًا."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3207"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ومرّ به ليلة أُسري به عند الكثيب الأحمر وهو قائم يصلي في قبره."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2375"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "عوتب كليم الله لأنه لم يردّ العلم إلى الله؛ فمهما بلغ علم العبد فعلم الله فوقه."
+          },
+          "basedOn": [
+            "musa.khidr"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "في خرق السفينة وقتل الغلام رحمة خفيت على موسى؛ فما يكرهه العبد من القدر قد يكون عين الخير له."
+          },
+          "basedOn": [
+            "musa.khidr"
+          ]
+        },
+        {
+          "type": "infographic",
+          "visualId": "musa-story",
+          "caption": {
+            "ar": "قصة موسى عليه السلام كما ذكرها القرآن."
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

@@ -16,7 +16,7 @@ import 'package:suhba/features/review/domain/review_item.dart';
 /// ```json
 /// {
 ///   "format": "suhba.reading-data",
-///   "version": 3,
+///   "version": 4,
 ///   "exportedAt": "2026-10-11T09:30:00.000Z",
 ///   "contentVersion": "0.2.0",
 ///   "bookmarks": [
@@ -51,7 +51,10 @@ class ReadingDataArchive {
 
   /// Files exported before the app was renamed; still imported.
   static const legacyFormats = {'siyar-sahaba.reading-data'};
-  static const version = 3;
+
+  /// 4 added the prophets' saved items and reading positions
+  /// (`prophet`, `prophetSection`), which older apps cannot read.
+  static const version = 4;
 
   /// Files larger than this are refused before parsing.
   static const maxBytes = 2 * 1024 * 1024;
@@ -281,7 +284,9 @@ Bookmark _bookmark(Object? raw, String at) {
   final target = _enum(BookmarkTarget.values, r['target'], '$at.target');
   final parentId = _optionalId(r['parentId'], '$at.parentId');
   if (parentId == null &&
-      (target == BookmarkTarget.section || target == BookmarkTarget.chapter)) {
+      (target == BookmarkTarget.section ||
+          target == BookmarkTarget.chapter ||
+          target == BookmarkTarget.prophetSection)) {
     throw _Invalid('$at.parentId');
   }
   return Bookmark(

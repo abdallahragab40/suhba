@@ -13,9 +13,16 @@ enum WelcomeMode {
   /// First launch: every welcome page.
   full,
 
-  /// Upgraded from 1.0, whose welcome screens came before journeys: only
-  /// the page about what is new.
+  /// Upgraded from 2.0 to 2.4: only the page about what is new since (the
+  /// prophets' stories, and «مكتبتي» in Settings).
   whatsNew,
+
+  /// Upgraded from 1.0, whose welcome screens came before journeys: the
+  /// pages about journeys and about the prophets.
+  whatsNewSinceJourneys;
+
+  /// Whether this shows only what is new to someone who used the app before.
+  bool get isUpgrade => this == whatsNew || this == whatsNewSinceJourneys;
 }
 
 /// The welcome screens: on the first launch, or once after the upgrade
@@ -26,7 +33,10 @@ final welcomeProvider = NotifierProvider<WelcomeController, WelcomeMode>(
 
 class WelcomeController extends Notifier<WelcomeMode> {
   /// Stored once the current welcome screens are seen.
-  static const seen = '2';
+  static const seen = '3';
+
+  /// Stored by 2.0 to 2.4, whose welcome screens came before the prophets.
+  static const seenBeforeProphets = '2';
 
   /// Stored by 1.0, whose welcome screens had no journeys page.
   static const seenBeforeJourneys = '1';
@@ -38,7 +48,8 @@ class WelcomeController extends Notifier<WelcomeMode> {
         .watch(settingsStoreProvider)
         .getString(SettingsKeys.welcomeSeen)) {
       null => WelcomeMode.full,
-      seenBeforeJourneys => WelcomeMode.whatsNew,
+      seenBeforeJourneys => WelcomeMode.whatsNewSinceJourneys,
+      seenBeforeProphets => WelcomeMode.whatsNew,
       _ => WelcomeMode.hidden,
     };
   }

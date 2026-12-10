@@ -5,8 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:suhba/app/font_licenses.dart';
 import 'package:suhba/core/design_system/tokens/palette.dart';
 import 'package:suhba/core/storage/settings_store.dart';
+import 'package:suhba/features/bookmarks/presentation/saved_page.dart';
 import 'package:suhba/features/home/presentation/home_page.dart';
-import 'package:suhba/features/reading_progress/presentation/reading_history_page.dart';
 import 'package:suhba/features/settings/presentation/feedback_tile.dart';
 import 'package:suhba/features/settings/presentation/settings_page.dart';
 import 'package:suhba/features/sources/presentation/about_page.dart';
@@ -64,7 +64,7 @@ void main() {
     expect(find.byType(SettingsPage), findsOneWidget);
 
     for (final (label, page) in [
-      ('سجل القراءة', ReadingHistoryPage),
+      ('مكتبتي', SavedPage),
       ('عن التطبيق والمنهج', AboutPage),
       ('المصادر المعتمدة', SourcesPage),
     ]) {
@@ -230,7 +230,7 @@ void main() {
       location: '/settings',
     ).pump(tester);
     // In the reader's digits.
-    expect(find.text('إصدار المحتوى: ٠.٥.٠'), findsOneWidget);
+    expect(find.text('إصدار المحتوى: ٠.٦.٠'), findsOneWidget);
     expect(find.text('محتوى تجريبي (مسودة)'), findsOneWidget);
   });
 

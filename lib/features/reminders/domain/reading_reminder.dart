@@ -1,5 +1,7 @@
 import 'dart:convert';
 
+import 'package:suhba/features/ramadan/domain/ramadan_season.dart';
+
 /// One shared daily reminder. Stored as one preferences value, independently
 /// of reading-data exports; importing progress never opts a device in.
 class ReadingReminder {
@@ -67,8 +69,12 @@ class ReminderState {
     required this.supported,
     this.issue,
     this.busy = false,
+    this.seasons = false,
   });
   final ReadingReminder settings;
+
+  /// Whether the Ramadan and Eid notifications are wanted.
+  final bool seasons;
   final bool supported;
   final ReminderIssue? issue;
   final bool busy;
@@ -89,12 +95,21 @@ class ReminderCopy {
 
 abstract interface class ReminderService {
   bool get supported;
-  Future<void> initialize(void Function() onTap);
+
+  /// [onTap] for the daily reminder, [onSeasonTap] for Ramadan and Eid.
+  Future<void> initialize(
+    void Function() onTap, {
+    void Function()? onSeasonTap,
+  });
   Future<bool> permissionGranted();
   Future<bool> requestPermission();
   Future<void> openSettings();
   Future<void> schedule(ReadingReminder settings, ReminderCopy copy);
   Future<void> cancel();
+
+  /// Replaces the Ramadan and Eid notifications with [notices].
+  Future<void> scheduleSeasons(List<SeasonNotice> notices, SeasonCopy copy);
+  Future<void> cancelSeasons();
   void dispose();
 }
 
@@ -104,7 +119,10 @@ class UnavailableReminderService implements ReminderService {
   @override
   bool get supported => false;
   @override
-  Future<void> initialize(void Function() onTap) async {}
+  Future<void> initialize(
+    void Function() onTap, {
+    void Function()? onSeasonTap,
+  }) async {}
   @override
   Future<bool> permissionGranted() async => false;
   @override
@@ -115,6 +133,13 @@ class UnavailableReminderService implements ReminderService {
   Future<void> schedule(ReadingReminder settings, ReminderCopy copy) async {}
   @override
   Future<void> cancel() async {}
+  @override
+  Future<void> scheduleSeasons(
+    List<SeasonNotice> notices,
+    SeasonCopy copy,
+  ) async {}
+  @override
+  Future<void> cancelSeasons() async {}
   @override
   void dispose() {}
 }

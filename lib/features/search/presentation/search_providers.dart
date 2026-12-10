@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:suhba/features/search/domain/search_documents.dart';
 import 'package:suhba/features/search/domain/search_index.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
+import 'package:suhba/shared/content/domain/prophets.dart';
 import 'package:suhba/shared/content/domain/seerah.dart';
 import 'package:suhba/shared/content/domain/story.dart';
 import 'package:suhba/shared/content/providers.dart';
@@ -15,7 +16,7 @@ import 'package:suhba/shared/content/providers.dart';
 final searchIsolateThresholdProvider = Provider<int?>((ref) => 300);
 
 /// The search index over every companion, section, story and chapter,
-/// Seerah chapter and essay, event and place.
+/// Seerah chapter and essay, prophet and passage, event and place.
 final searchIndexProvider = FutureProvider<SearchIndex>((ref) async {
   final repo = ref.watch(contentRepositoryProvider);
   final summaries = (await repo.companionIndex()).getOrThrow();
@@ -53,6 +54,12 @@ final searchIndexProvider = FutureProvider<SearchIndex>((ref) async {
   ]);
   final seerahChapters = [for (final r in seerahChapterResults) ?r.valueOrNull];
   final seerahTopics = [for (final r in seerahTopicResults) ?r.valueOrNull];
+  final prophetsIndex = (await repo.prophetsIndex()).valueOrNull;
+  final prophetResults = await Future.wait([
+    for (final p in prophetsIndex?.prophets ?? const <ProphetSummary>[])
+      repo.prophet(p.id),
+  ]);
+  final prophets = [for (final r in prophetResults) ?r.valueOrNull];
   final events = (await repo.events()).valueOrNull;
   final places = (await repo.places()).valueOrNull;
   final unavailableAll =
@@ -61,6 +68,8 @@ final searchIndexProvider = FutureProvider<SearchIndex>((ref) async {
       seerahChapters.length +
       seerahTopicResults.length -
       seerahTopics.length +
+      prophetResults.length -
+      prophets.length +
       (events == null ? 1 : 0) +
       (places == null ? 1 : 0);
 
@@ -70,6 +79,7 @@ final searchIndexProvider = FutureProvider<SearchIndex>((ref) async {
     categories: categories,
     seerahChapters: seerahChapters,
     seerahTopics: seerahTopics,
+    prophets: prophets,
     events: events?.values.toList() ?? const [],
     places: places?.values.toList() ?? const [],
   );
@@ -114,7 +124,15 @@ class SearchQueryController extends Notifier<String> {
 }
 
 /// The kind of result shown, chosen by the reader.
-enum SearchScope { all, seerah, companions, biographies, stories, archive }
+enum SearchScope {
+  all,
+  prophets,
+  seerah,
+  companions,
+  biographies,
+  stories,
+  archive,
+}
 
 /// The reader's filters: a [SearchScope] and, optionally, one companion or
 /// story whose passages to search.
@@ -135,6 +153,7 @@ class SearchFilterController extends Notifier<(SearchScope, String?)> {
 SearchFilter _filterFor((SearchScope, String?) f) => SearchFilter(
   kinds: switch (f.$1) {
     SearchScope.all => null,
+    SearchScope.prophets => {SearchKind.prophet, SearchKind.prophetSection},
     SearchScope.seerah => {SearchKind.seerahChapter, SearchKind.seerahTopic},
     SearchScope.archive => {SearchKind.event, SearchKind.place},
     SearchScope.companions => {SearchKind.companion},

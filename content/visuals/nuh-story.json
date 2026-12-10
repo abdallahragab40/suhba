@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "nuh-story",
+  "type": "sequence",
+  "title": {
+    "ar": "قصة نوح عليه السلام: من الدعوة إلى الجودي"
+  },
+  "takeaway": {
+    "ar": "دعا نوح قومه قرابة ألف سنة، فلما أصرّوا نجّاه الله ومن آمن معه في الفلك، وأغرق المكذّبين."
+  },
+  "notes": [
+    {
+      "ar": "الخطوات على ترتيب ذكرها في القرآن، وكل خطوة بآيتها."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "الدعوة"
+      },
+      "text": {
+        "ar": "دعا قومه إلى عبادة الله وحده."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 59
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "ألف سنة إلا خمسين"
+      },
+      "text": {
+        "ar": "لبث فيهم ألف سنة إلا خمسين عامًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 29,
+            "ayahFrom": 14
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الإصرار"
+      },
+      "text": {
+        "ar": "جعلوا أصابعهم في آذانهم واستغشوا ثيابهم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 71,
+            "ayahFrom": 7
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "صنع الفلك"
+      },
+      "text": {
+        "ar": "صنع الفلك بأعين الله ووحيه، وقومه يسخرون منه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 37,
+            "ayahTo": 38
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "فار التنور"
+      },
+      "text": {
+        "ar": "حمل فيها من كل زوجين اثنين، ومن آمن."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 40
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الطوفان"
+      },
+      "text": {
+        "ar": "التقى ماء السماء بماء الأرض، وغرق ابنه مع المكذّبين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 54,
+            "ayahFrom": 11,
+            "ayahTo": 12
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 43
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الجودي"
+      },
+      "text": {
+        "ar": "استوت السفينة على الجودي."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 44
+          }
+        }
+      ],
+      "placeId": "al-judi"
+    },
+    {
+      "title": {
+        "ar": "الهبوط بسلام"
+      },
+      "text": {
+        "ar": "هبط بسلام وبركات، وجعل الله ذريته هم الباقين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 48
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 77
+          }
+        }
+      ]
+    }
+  ]
+}

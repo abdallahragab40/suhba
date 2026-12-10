@@ -30,7 +30,7 @@ void main() {
         );
         await app.pump(tester);
         if (mode != 'off') {
-          await tester.tap(find.byType(SwitchListTile));
+          await tester.tap(find.byType(SwitchListTile).first);
           await tester.pumpAndSettle();
         }
         await expectLater(

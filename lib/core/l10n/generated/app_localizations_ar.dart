@@ -1749,7 +1749,24 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get welcome1Body =>
-      'سيرة النبي ﷺ وسِيَر أصحابه وقصصهم، مرويّةً على ترتيب الزمن، ومعزوّةً كلّها إلى مصادرها.';
+      'قصص الأنبياء، وسيرة النبي ﷺ، وسِيَر أصحابه وقصصهم، مرويّةً على ترتيب الزمن، ومعزوّةً كلّها إلى مصادرها.';
+
+  @override
+  String get welcomeProphetsKicker => 'قصص الأنبياء';
+
+  @override
+  String get welcomeProphetsTitle => 'من آدم إلى عيسى';
+
+  @override
+  String get welcomeProphetsBody =>
+      'قصص الأنبياء عليهم السلام كما يرويها القرآن والحديث الصحيح، مع رسوم توضيحية تقرّب القصص. وخاتمهم محمد ﷺ، سيرته في الصفحة التالية.';
+
+  @override
+  String get welcomeProphetsNewTitle => 'قصص الأنبياء';
+
+  @override
+  String get welcomeProphetsNewBody =>
+      'من آدم إلى عيسى عليهم السلام، كما يرويها القرآن والحديث الصحيح، مع رسوم توضيحية ورحلة «مع الأنبياء». تجدها في تبويب «الأنبياء»، وانتقلت «مكتبتي» إلى الإعدادات.';
 
   @override
   String get welcome2Kicker => 'السيرة النبوية';
@@ -1803,13 +1820,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get quizSubtitle =>
-      'أسئلة جديدة في كل جولة، من الصحابة والسيرة، وكل إجابة تُحيلك إلى موضعها.';
+      'أسئلة جديدة في كل جولة، من قصص الأنبياء والسيرة والصحابة، وكل إجابة تُحيلك إلى موضعها.';
 
   @override
   String get quizModeMixed => 'جولة منوّعة';
 
   @override
-  String get quizModeMixedHint => 'من الصحابة والسيرة معًا';
+  String get quizModeMixedHint => 'من الأنبياء والسيرة والصحابة معًا';
 
   @override
   String get quizModeCompanions => 'الصحابة';
@@ -1822,6 +1839,40 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get quizModeSeerahHint => 'الأحداث وتواريخها وأماكنها وترتيبها';
+
+  @override
+  String get quizModeProphets => 'قصص الأنبياء';
+
+  @override
+  String get quizModeProphetsHint => 'ألقابهم وأقوامهم وترتيب قصصهم';
+
+  @override
+  String get quizAboutProphets => 'عن الأنبياء';
+
+  @override
+  String quizQProphetByEpithet(String subject) {
+    return 'مَن هو «$subject»؟';
+  }
+
+  @override
+  String quizQEpithetOfProphet(String subject) {
+    return 'بماذا يُعرف $subject؟';
+  }
+
+  @override
+  String quizQPeopleOfProphet(String subject) {
+    return 'إلى مَن أُرسل $subject؟';
+  }
+
+  @override
+  String quizQProphetOfPeople(String subject) {
+    return 'مَن أُرسل إلى $subject؟';
+  }
+
+  @override
+  String quizQEarliestStoryStep(String subject) {
+    return 'أيّ هذه كان أولًا في قصة $subject؟';
+  }
 
   @override
   String quizBest(String score, String total) {
@@ -1913,7 +1964,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get quizTileTitle => 'اختبر معلوماتك';
 
   @override
-  String get quizTileSubtitle => 'أسئلة جديدة في كل جولة من الصحابة والسيرة';
+  String get quizTileSubtitle =>
+      'أسئلة جديدة في كل جولة من الأنبياء والسيرة والصحابة';
 
   @override
   String quizQKunyaMale(String subject) {
@@ -2653,6 +2705,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get filmClose => 'أغلق ملء الشاشة';
 
   @override
+  String get filmReplay => 'أعد المشاهدة';
+
+  @override
   String get filmCaptions => 'الكلام مكتوبًا على الشاشة';
 
   @override
@@ -2681,4 +2736,264 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get overviewFilm =>
       'صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد.\nاقرأ السيرة فصلًا فصلًا، من مكة إلى المدينة.\nوتعرّف على حياة الصحابة والصحابيات.\nاقرأ، أو استمع، أو شاهد فيلمًا قصيرًا.\nومع أهلك حكايات تجتمعون عليها.\nمجانًا، بلا إعلانات، وبلا حاجة إلى الإنترنت.\nأهلًا بك في صُحبة.';
+
+  @override
+  String get tabProphets => 'الأنبياء';
+
+  @override
+  String get prophetsSectionName => 'قصص الأنبياء';
+
+  @override
+  String get prophetsUnavailableTitle => 'قصص الأنبياء قيد الإعداد';
+
+  @override
+  String get prophetsUnavailableMessage =>
+      'تُنشر قصص الأنبياء هنا بعد مراجعتها. وإلى ذلك الحين، ابدأ بالسيرة النبوية.';
+
+  @override
+  String get prophetsChainKicker => 'من آدم إلى محمد ﷺ';
+
+  @override
+  String get prophetsChainTitle => 'سلسلة الأنبياء';
+
+  @override
+  String get prophetsChainNote =>
+      'على الترتيب الشائع في كتب قصص الأنبياء، وما لم يثبت موضعه منه مبيَّن في رسم السلسلة.';
+
+  @override
+  String get prophetsVisualsKicker => 'رسوم توضيحية';
+
+  @override
+  String get prophetsVisualsTitle => 'بالرسم';
+
+  @override
+  String get prophetsMethodTitle => 'كيف كُتبت هذه القصص';
+
+  @override
+  String prophetsCount(int count, String n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$n نبيًّا في هذا الإصدار',
+      few: '$n أنبياء في هذا الإصدار',
+      two: 'نبيّان في هذا الإصدار',
+      one: 'نبي واحد في هذا الإصدار',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get prophetsStart => 'ابدأ القصص';
+
+  @override
+  String get homeProphetKicker => 'نبي اليوم';
+
+  @override
+  String get homeProphetTitle => 'من قصص الأنبياء';
+
+  @override
+  String get homeReadProphet => 'اقرأ قصته';
+
+  @override
+  String get homeAllProphets => 'كل الأنبياء';
+
+  @override
+  String prophetPassages(int count, String n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$n مقطعًا',
+      few: '$n مقاطع',
+      two: 'مقطعان',
+      one: 'مقطع واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String prophetSentTo(String people) {
+    return 'أُرسل إلى $people';
+  }
+
+  @override
+  String prophetPassagesRead(String done, String total) {
+    return 'قرأت $done من $total';
+  }
+
+  @override
+  String get prophetsSealKicker => 'خاتم النبيين';
+
+  @override
+  String get prophetsSealTitle => 'محمد رسول الله ﷺ';
+
+  @override
+  String get prophetsSealBody => 'سيرته ﷺ في قسم السيرة النبوية.';
+
+  @override
+  String get prophetNotFound => 'هذا النبي غير موجود في هذا الإصدار.';
+
+  @override
+  String prophetNumber(String n, String total) {
+    return '$n من $total';
+  }
+
+  @override
+  String get prophetSurahs => 'سور ذُكرت فيها قصته';
+
+  @override
+  String surahName(String name) {
+    return 'سورة $name';
+  }
+
+  @override
+  String prophetContinue(String title) {
+    return 'تابع: $title';
+  }
+
+  @override
+  String get prophetStart => 'ابدأ القصة';
+
+  @override
+  String get prophetPassagesTitle => 'القصة مقطعًا مقطعًا';
+
+  @override
+  String get prophetPrevious => 'النبي السابق';
+
+  @override
+  String get prophetNext => 'النبي التالي';
+
+  @override
+  String get prophetSectionNotFound => 'هذا المقطع غير موجود.';
+
+  @override
+  String prophetSectionOf(String name, String n, String total) {
+    return '$name، المقطع $n من $total';
+  }
+
+  @override
+  String get prophetPreviousPassage => 'المقطع السابق';
+
+  @override
+  String get prophetNextPassage => 'المقطع التالي';
+
+  @override
+  String get savedProphets => 'الأنبياء';
+
+  @override
+  String get savedProphetSections => 'من قصص الأنبياء';
+
+  @override
+  String get settingsLibrarySubtitle =>
+      'المحفوظات، ومتابعة القراءة، والرحلات، والمراجعة، وسجل القراءة';
+
+  @override
+  String get searchKindProphets => 'قصص الأنبياء';
+
+  @override
+  String get ramadanApproachingTitle => 'رمضان على الأبواب';
+
+  @override
+  String ramadanDaysToGo(int count, String days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'بقي $days يومًا',
+      few: 'بقيت $days أيام',
+      two: 'بقي يومان',
+      one: 'بقي يوم واحد',
+    );
+    return '$_temp0 بتقويم أم القرى';
+  }
+
+  @override
+  String get ramadanApproachingBody =>
+      'صُحبة معك فيه بقصص ما كان في رمضان من السيرة.';
+
+  @override
+  String ramadanDay(String day, String year) {
+    return 'اليوم $day من رمضان $year';
+  }
+
+  @override
+  String get ramadanTitle => 'رمضان كريم';
+
+  @override
+  String get ramadanBody => 'فيه بدأ نزول القرآن، وفيه كانت غزوة بدر وفتح مكة.';
+
+  @override
+  String get ramadanLastTenTitle => 'العشر الأواخر';
+
+  @override
+  String get ramadanLastTenBody =>
+      'كان النبي ﷺ يعتكف فيها، ويجتهد فيها ما لا يجتهد في غيرها.';
+
+  @override
+  String eidDay(String day, String year) {
+    return '$day شوّال $year';
+  }
+
+  @override
+  String get eidTitle => 'عيد مبارك';
+
+  @override
+  String get eidBody =>
+      'تقبّل الله منا ومنكم. وكان لأهل المدينة يومان يلعبون فيهما، فأبدلهم الله بهما الفطر والأضحى.';
+
+  @override
+  String get ramadanReadSource => 'اقرأ في السيرة';
+
+  @override
+  String get ramadanMonthStories => 'قصص هذا الشهر';
+
+  @override
+  String get ramadanHide => 'أخفِ حتى العام القادم';
+
+  @override
+  String ramadanNotifyMe(String phase) {
+    String _temp0 = intl.Intl.selectLogic(phase, {
+      'approaching': 'نبّهني عند دخول رمضان',
+      'ramadan': 'نبّهني بالعشر الأواخر والعيد',
+      'lastTen': 'نبّهني بالعيد',
+      'other': 'نبّهني',
+    });
+    return '$_temp0';
+  }
+
+  @override
+  String get ramadanNotifyOn =>
+      'سيصلك تنبيه عند دخول رمضان، وليلة العشر الأواخر، وصباح العيد.';
+
+  @override
+  String get seasonSwitch => 'رمضان والعيد';
+
+  @override
+  String get seasonSwitchNote =>
+      'تنبيه عند دخول رمضان، وليلة العشر الأواخر، وصباح العيد، بتقويم أم القرى.';
+
+  @override
+  String get seasonRamadanTitle => 'رمضان كريم';
+
+  @override
+  String get seasonRamadanBody =>
+      'أهلًا بشهر القرآن. اقرأ في صُحبة ما كان في رمضان من السيرة.';
+
+  @override
+  String get seasonLastTenTitle => 'العشر الأواخر';
+
+  @override
+  String get seasonLastTenBody =>
+      'من الليلة تبدأ العشر الأواخر، وكان النبي ﷺ يجتهد فيها ما لا يجتهد في غيرها.';
+
+  @override
+  String get seasonEidTitle => 'عيد مبارك';
+
+  @override
+  String get seasonEidBody => 'تقبّل الله منا ومنكم، وكل عام وأنتم بخير.';
+
+  @override
+  String get seasonChannel => 'رمضان والعيد';
+
+  @override
+  String get seasonChannelDescription =>
+      'تنبيه عند دخول رمضان والعشر الأواخر والعيد.';
 }

@@ -55,7 +55,7 @@ extension ContentTargetPatterns on ContentTarget {
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( CompanionTarget value)?  companion,TResult Function( SectionTarget value)?  section,TResult Function( StoryTarget value)?  story,TResult Function( ChapterTarget value)?  chapter,TResult Function( SeerahChapterTarget value)?  seerahChapter,TResult Function( SeerahTopicTarget value)?  seerahTopic,required TResult orElse(),}){
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( CompanionTarget value)?  companion,TResult Function( SectionTarget value)?  section,TResult Function( StoryTarget value)?  story,TResult Function( ChapterTarget value)?  chapter,TResult Function( SeerahChapterTarget value)?  seerahChapter,TResult Function( SeerahTopicTarget value)?  seerahTopic,TResult Function( ProphetTarget value)?  prophet,TResult Function( ProphetSectionTarget value)?  prophetSection,required TResult orElse(),}){
 final _that = this;
 switch (_that) {
 case CompanionTarget() when companion != null:
@@ -64,7 +64,9 @@ return section(_that);case StoryTarget() when story != null:
 return story(_that);case ChapterTarget() when chapter != null:
 return chapter(_that);case SeerahChapterTarget() when seerahChapter != null:
 return seerahChapter(_that);case SeerahTopicTarget() when seerahTopic != null:
-return seerahTopic(_that);case _:
+return seerahTopic(_that);case ProphetTarget() when prophet != null:
+return prophet(_that);case ProphetSectionTarget() when prophetSection != null:
+return prophetSection(_that);case _:
   return orElse();
 
 }
@@ -82,7 +84,7 @@ return seerahTopic(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( CompanionTarget value)  companion,required TResult Function( SectionTarget value)  section,required TResult Function( StoryTarget value)  story,required TResult Function( ChapterTarget value)  chapter,required TResult Function( SeerahChapterTarget value)  seerahChapter,required TResult Function( SeerahTopicTarget value)  seerahTopic,}){
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( CompanionTarget value)  companion,required TResult Function( SectionTarget value)  section,required TResult Function( StoryTarget value)  story,required TResult Function( ChapterTarget value)  chapter,required TResult Function( SeerahChapterTarget value)  seerahChapter,required TResult Function( SeerahTopicTarget value)  seerahTopic,required TResult Function( ProphetTarget value)  prophet,required TResult Function( ProphetSectionTarget value)  prophetSection,}){
 final _that = this;
 switch (_that) {
 case CompanionTarget():
@@ -91,7 +93,9 @@ return section(_that);case StoryTarget():
 return story(_that);case ChapterTarget():
 return chapter(_that);case SeerahChapterTarget():
 return seerahChapter(_that);case SeerahTopicTarget():
-return seerahTopic(_that);}
+return seerahTopic(_that);case ProphetTarget():
+return prophet(_that);case ProphetSectionTarget():
+return prophetSection(_that);}
 }
 /// A variant of `map` that fallback to returning `null`.
 ///
@@ -105,7 +109,7 @@ return seerahTopic(_that);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( CompanionTarget value)?  companion,TResult? Function( SectionTarget value)?  section,TResult? Function( StoryTarget value)?  story,TResult? Function( ChapterTarget value)?  chapter,TResult? Function( SeerahChapterTarget value)?  seerahChapter,TResult? Function( SeerahTopicTarget value)?  seerahTopic,}){
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( CompanionTarget value)?  companion,TResult? Function( SectionTarget value)?  section,TResult? Function( StoryTarget value)?  story,TResult? Function( ChapterTarget value)?  chapter,TResult? Function( SeerahChapterTarget value)?  seerahChapter,TResult? Function( SeerahTopicTarget value)?  seerahTopic,TResult? Function( ProphetTarget value)?  prophet,TResult? Function( ProphetSectionTarget value)?  prophetSection,}){
 final _that = this;
 switch (_that) {
 case CompanionTarget() when companion != null:
@@ -114,7 +118,9 @@ return section(_that);case StoryTarget() when story != null:
 return story(_that);case ChapterTarget() when chapter != null:
 return chapter(_that);case SeerahChapterTarget() when seerahChapter != null:
 return seerahChapter(_that);case SeerahTopicTarget() when seerahTopic != null:
-return seerahTopic(_that);case _:
+return seerahTopic(_that);case ProphetTarget() when prophet != null:
+return prophet(_that);case ProphetSectionTarget() when prophetSection != null:
+return prophetSection(_that);case _:
   return null;
 
 }
@@ -131,7 +137,7 @@ return seerahTopic(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id)?  companion,TResult Function( String companionId,  String sectionId)?  section,TResult Function( String id)?  story,TResult Function( String storyId,  String chapterId)?  chapter,TResult Function( String id)?  seerahChapter,TResult Function( String id)?  seerahTopic,required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id)?  companion,TResult Function( String companionId,  String sectionId)?  section,TResult Function( String id)?  story,TResult Function( String storyId,  String chapterId)?  chapter,TResult Function( String id)?  seerahChapter,TResult Function( String id)?  seerahTopic,TResult Function( String id)?  prophet,TResult Function( String prophetId,  String sectionId)?  prophetSection,required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case CompanionTarget() when companion != null:
 return companion(_that.id);case SectionTarget() when section != null:
@@ -139,7 +145,9 @@ return section(_that.companionId,_that.sectionId);case StoryTarget() when story 
 return story(_that.id);case ChapterTarget() when chapter != null:
 return chapter(_that.storyId,_that.chapterId);case SeerahChapterTarget() when seerahChapter != null:
 return seerahChapter(_that.id);case SeerahTopicTarget() when seerahTopic != null:
-return seerahTopic(_that.id);case _:
+return seerahTopic(_that.id);case ProphetTarget() when prophet != null:
+return prophet(_that.id);case ProphetSectionTarget() when prophetSection != null:
+return prophetSection(_that.prophetId,_that.sectionId);case _:
   return orElse();
 
 }
@@ -157,7 +165,7 @@ return seerahTopic(_that.id);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id)  companion,required TResult Function( String companionId,  String sectionId)  section,required TResult Function( String id)  story,required TResult Function( String storyId,  String chapterId)  chapter,required TResult Function( String id)  seerahChapter,required TResult Function( String id)  seerahTopic,}) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id)  companion,required TResult Function( String companionId,  String sectionId)  section,required TResult Function( String id)  story,required TResult Function( String storyId,  String chapterId)  chapter,required TResult Function( String id)  seerahChapter,required TResult Function( String id)  seerahTopic,required TResult Function( String id)  prophet,required TResult Function( String prophetId,  String sectionId)  prophetSection,}) {final _that = this;
 switch (_that) {
 case CompanionTarget():
 return companion(_that.id);case SectionTarget():
@@ -165,7 +173,9 @@ return section(_that.companionId,_that.sectionId);case StoryTarget():
 return story(_that.id);case ChapterTarget():
 return chapter(_that.storyId,_that.chapterId);case SeerahChapterTarget():
 return seerahChapter(_that.id);case SeerahTopicTarget():
-return seerahTopic(_that.id);}
+return seerahTopic(_that.id);case ProphetTarget():
+return prophet(_that.id);case ProphetSectionTarget():
+return prophetSection(_that.prophetId,_that.sectionId);}
 }
 /// A variant of `when` that fallback to returning `null`
 ///
@@ -179,7 +189,7 @@ return seerahTopic(_that.id);}
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id)?  companion,TResult? Function( String companionId,  String sectionId)?  section,TResult? Function( String id)?  story,TResult? Function( String storyId,  String chapterId)?  chapter,TResult? Function( String id)?  seerahChapter,TResult? Function( String id)?  seerahTopic,}) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id)?  companion,TResult? Function( String companionId,  String sectionId)?  section,TResult? Function( String id)?  story,TResult? Function( String storyId,  String chapterId)?  chapter,TResult? Function( String id)?  seerahChapter,TResult? Function( String id)?  seerahTopic,TResult? Function( String id)?  prophet,TResult? Function( String prophetId,  String sectionId)?  prophetSection,}) {final _that = this;
 switch (_that) {
 case CompanionTarget() when companion != null:
 return companion(_that.id);case SectionTarget() when section != null:
@@ -187,7 +197,9 @@ return section(_that.companionId,_that.sectionId);case StoryTarget() when story 
 return story(_that.id);case ChapterTarget() when chapter != null:
 return chapter(_that.storyId,_that.chapterId);case SeerahChapterTarget() when seerahChapter != null:
 return seerahChapter(_that.id);case SeerahTopicTarget() when seerahTopic != null:
-return seerahTopic(_that.id);case _:
+return seerahTopic(_that.id);case ProphetTarget() when prophet != null:
+return prophet(_that.id);case ProphetSectionTarget() when prophetSection != null:
+return prophetSection(_that.prophetId,_that.sectionId);case _:
   return null;
 
 }
@@ -588,6 +600,140 @@ class _$SeerahTopicTargetCopyWithImpl<$Res>
 @pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
   return _then(SeerahTopicTarget(
 null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class ProphetTarget implements ContentTarget {
+  const ProphetTarget(this.id);
+  
+
+ final  String id;
+
+/// Create a copy of ContentTarget
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ProphetTargetCopyWith<ProphetTarget> get copyWith => _$ProphetTargetCopyWithImpl<ProphetTarget>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProphetTarget&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'ContentTarget.prophet(id: $id)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $ProphetTargetCopyWith<$Res> implements $ContentTargetCopyWith<$Res> {
+  factory $ProphetTargetCopyWith(ProphetTarget value, $Res Function(ProphetTarget) _then) = _$ProphetTargetCopyWithImpl;
+@useResult
+$Res call({
+ String id
+});
+
+
+
+
+}
+/// @nodoc
+class _$ProphetTargetCopyWithImpl<$Res>
+    implements $ProphetTargetCopyWith<$Res> {
+  _$ProphetTargetCopyWithImpl(this._self, this._then);
+
+  final ProphetTarget _self;
+  final $Res Function(ProphetTarget) _then;
+
+/// Create a copy of ContentTarget
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
+  return _then(ProphetTarget(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class ProphetSectionTarget implements ContentTarget {
+  const ProphetSectionTarget(this.prophetId, this.sectionId);
+  
+
+ final  String prophetId;
+ final  String sectionId;
+
+/// Create a copy of ContentTarget
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ProphetSectionTargetCopyWith<ProphetSectionTarget> get copyWith => _$ProphetSectionTargetCopyWithImpl<ProphetSectionTarget>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProphetSectionTarget&&(identical(other.prophetId, prophetId) || other.prophetId == prophetId)&&(identical(other.sectionId, sectionId) || other.sectionId == sectionId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,prophetId,sectionId);
+
+@override
+String toString() {
+  return 'ContentTarget.prophetSection(prophetId: $prophetId, sectionId: $sectionId)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $ProphetSectionTargetCopyWith<$Res> implements $ContentTargetCopyWith<$Res> {
+  factory $ProphetSectionTargetCopyWith(ProphetSectionTarget value, $Res Function(ProphetSectionTarget) _then) = _$ProphetSectionTargetCopyWithImpl;
+@useResult
+$Res call({
+ String prophetId, String sectionId
+});
+
+
+
+
+}
+/// @nodoc
+class _$ProphetSectionTargetCopyWithImpl<$Res>
+    implements $ProphetSectionTargetCopyWith<$Res> {
+  _$ProphetSectionTargetCopyWithImpl(this._self, this._then);
+
+  final ProphetSectionTarget _self;
+  final $Res Function(ProphetSectionTarget) _then;
+
+/// Create a copy of ContentTarget
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? prophetId = null,Object? sectionId = null,}) {
+  return _then(ProphetSectionTarget(
+null == prophetId ? _self.prophetId : prophetId // ignore: cast_nullable_to_non_nullable
+as String,null == sectionId ? _self.sectionId : sectionId // ignore: cast_nullable_to_non_nullable
 as String,
   ));
 }

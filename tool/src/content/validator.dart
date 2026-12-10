@@ -2,6 +2,8 @@ import 'package:suhba/features/journeys/data/journey_dto.dart';
 import 'package:suhba/features/journeys/domain/journey_questions.dart';
 import 'package:suhba/features/quiz/domain/quiz_generator.dart';
 import 'package:suhba/shared/content/data/mappers/content_mappers.dart';
+import 'package:suhba/shared/content/data/mappers/prophets_mappers.dart';
+import 'package:suhba/shared/content/data/mappers/seerah_mappers.dart';
 import 'package:suhba/shared/content/domain/review.dart';
 
 import 'content_files.dart';
@@ -83,8 +85,14 @@ ValidationReport validateContent(
     ],
     categories: const [],
     events: const [],
-    places: const {},
     chapters: const [],
+    places: {for (final p in tree.places) p.id: p.dto.toDomain()},
+    prophets: [
+      for (final (i, id)
+          in (tree.prophetsSection?.dto.prophetIds ?? const <String>[]).indexed)
+        if (tree.prophetById[id] case final p?) p.dto.toDomain(number: i + 1),
+    ],
+    visuals: {for (final v in tree.visuals) v.id: v.dto.toDomain()},
   );
   final coverage = <String, int>{
     for (final j in tree.journeys)

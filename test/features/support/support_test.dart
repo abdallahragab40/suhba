@@ -192,8 +192,11 @@ void main() {
       location: AppRoutes.settings,
       overrides: [supportStoreProvider.overrideWithValue(_Gifts(const []))],
     ).pump(tester);
-    await tester.drag(find.byType(ListView).last, const Offset(0, -3000));
-    await tester.pumpAndSettle();
+    // To the end of the list, where the tile would be.
+    for (var i = 0; i < 3; i++) {
+      await tester.drag(find.byType(ListView).last, const Offset(0, -3000));
+      await tester.pumpAndSettle();
+    }
     expect(find.byType(SupportTile), findsOneWidget);
     expect(find.text('ادعم صُحبة'), findsNothing);
   });

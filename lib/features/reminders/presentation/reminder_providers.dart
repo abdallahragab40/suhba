@@ -2,10 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/home/presentation/daily_portion.dart';
+import 'package:suhba/features/ramadan/domain/ramadan_season.dart';
 import 'package:suhba/features/reminders/domain/reading_reminder.dart';
 import 'package:suhba/features/settings/presentation/digit_style_controller.dart';
 
@@ -24,6 +26,30 @@ class ReminderTapController extends Notifier<int> {
   int build() => 0;
   void received() => state++;
 }
+
+/// A tap on a Ramadan or Eid notification: Home opens.
+final seasonTapProvider = NotifierProvider<ReminderTapController, int>(
+  ReminderTapController.new,
+);
+
+/// The words of the Ramadan and Eid notifications.
+final seasonCopyProvider = Provider<SeasonCopy>((ref) {
+  final l10n = lookupAppLocalizations(const Locale('ar'));
+  return SeasonCopy(
+    titles: {
+      SeasonNoticeKind.ramadan: l10n.seasonRamadanTitle,
+      SeasonNoticeKind.lastTen: l10n.seasonLastTenTitle,
+      SeasonNoticeKind.eid: l10n.seasonEidTitle,
+    },
+    bodies: {
+      SeasonNoticeKind.ramadan: l10n.seasonRamadanBody,
+      SeasonNoticeKind.lastTen: l10n.seasonLastTenBody,
+      SeasonNoticeKind.eid: l10n.seasonEidBody,
+    },
+    channel: l10n.seasonChannel,
+    channelDescription: l10n.seasonChannelDescription,
+  );
+});
 
 /// The reminder's words. Its body names today's portion when there is one
 /// (review K1), the same item as Home's first card.
@@ -71,7 +97,47 @@ class ReminderController extends AsyncNotifier<ReminderState>
         settings: config,
         supported: _service.supported,
         issue: issue,
+        seasons: _seasonsWanted(config),
       );
+
+  /// Chosen on or off; until then they go with the daily reminder, so only
+  /// a reader who has let Suhba send notifications gets them.
+  bool _seasonsWanted(ReadingReminder config) =>
+      switch (_store.getString(SettingsKeys.seasonNotices)) {
+        'on' => true,
+        'off' => false,
+        _ => config.enabled,
+      };
+
+  /// Schedules or cancels the Ramadan and Eid notifications. A failure here
+  /// leaves the daily reminder alone.
+  Future<void> _syncSeasons(ReadingReminder config) async {
+    try {
+      final wanted = _seasonsWanted(config);
+      final allowed = wanted && await _service.permissionGranted();
+      if (allowed) {
+        await _service.scheduleSeasons(
+          upcomingSeasonNotices(ref.read(clockProvider)()),
+          ref.read(seasonCopyProvider),
+        );
+        return;
+      }
+      await _service.cancelSeasons();
+      // Notifications turned off in the system: shown as off here too, as
+      // the daily reminder is.
+      if (wanted && _store.getString(SettingsKeys.seasonNotices) == 'on') {
+        await _store.setString(SettingsKeys.seasonNotices, 'off');
+      }
+    } on Object catch (error, stackTrace) {
+      FlutterError.reportError(
+        FlutterErrorDetails(
+          exception: error,
+          stack: stackTrace,
+          library: 'reminders',
+        ),
+      );
+    }
+  }
 
   @override
   Future<ReminderState> build() async {
@@ -93,11 +159,18 @@ class ReminderController extends AsyncNotifier<ReminderState>
       _service.dispose();
     });
     try {
-      await _service.initialize(() {
-        scheduleMicrotask(() {
-          if (_alive) ref.read(reminderTapProvider.notifier).received();
-        });
-      });
+      await _service.initialize(
+        () {
+          scheduleMicrotask(() {
+            if (_alive) ref.read(reminderTapProvider.notifier).received();
+          });
+        },
+        onSeasonTap: () {
+          scheduleMicrotask(() {
+            if (_alive) ref.read(seasonTapProvider.notifier).received();
+          });
+        },
+      );
       final restored = await _restore();
       if (_alive) {
         _ready = true;
@@ -110,6 +183,12 @@ class ReminderController extends AsyncNotifier<ReminderState>
   }
 
   Future<ReminderState> _restore() async {
+    final daily = await _restoreDaily();
+    if (_service.supported) await _syncSeasons(daily.settings);
+    return _view(daily.settings, daily.issue);
+  }
+
+  Future<ReminderState> _restoreDaily() async {
     final config = _read();
     if (!_service.supported) return _view(config);
     final allowed = config.enabled || config.permissionRequested
@@ -158,6 +237,13 @@ class ReminderController extends AsyncNotifier<ReminderState>
   }
 
   Future<void> setEnabled(bool enabled) => _perform(() async {
+    final next = await _setEnabled(enabled);
+    // Unless chosen apart, Ramadan and Eid go with the daily reminder.
+    if (_service.supported) await _syncSeasons(next.settings);
+    return _view(next.settings, next.issue);
+  });
+
+  Future<ReminderState> _setEnabled(bool enabled) async {
     var config = _read();
     if (!_service.supported) return _view(config);
     if (!enabled) {
@@ -189,6 +275,31 @@ class ReminderController extends AsyncNotifier<ReminderState>
       return _view(config, ReminderIssue.denied);
     }
     return _scheduleAndSave(config.copyWith(enabled: true));
+  }
+
+  /// Turns the Ramadan and Eid notifications on or off, asking for
+  /// permission when it is needed, as the daily reminder does.
+  Future<void> setSeasons(bool on) => _perform(() async {
+    var config = _read();
+    if (!_service.supported) return _view(config);
+    if (on) {
+      var allowed = await _service.permissionGranted();
+      if (!allowed) {
+        if (!config.permissionRequested) {
+          config = config.copyWith(permissionRequested: true);
+          await _save(config);
+        }
+        allowed = await _service.requestPermission();
+      }
+      if (!allowed) {
+        await _store.setString(SettingsKeys.seasonNotices, 'off');
+        await _service.cancelSeasons();
+        return _view(config, ReminderIssue.denied);
+      }
+    }
+    await _store.setString(SettingsKeys.seasonNotices, on ? 'on' : 'off');
+    await _syncSeasons(config);
+    return _view(config);
   });
 
   Future<ReminderState> _scheduleAndSave(ReadingReminder next) async {

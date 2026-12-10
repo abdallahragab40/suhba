@@ -75,6 +75,12 @@ class _QuizHomePageState extends ConsumerState<QuizHomePage>
         l10n.quizModeSeerahHint,
         Icons.auto_stories_outlined,
       ),
+      (
+        QuizMode.prophets,
+        l10n.quizModeProphets,
+        l10n.quizModeProphetsHint,
+        AppIcons.prophets,
+      ),
     ];
 
     final feature = AppTheme.featureOf(context);
@@ -153,9 +159,11 @@ class _QuizHomePageState extends ConsumerState<QuizHomePage>
                       _Entrance(
                         animation: CurvedAnimation(
                           parent: _entrance,
+                          // Each card starts a step after the last, and
+                          // the last ends with the animation.
                           curve: Interval(
-                            i * 0.18,
-                            0.55 + i * 0.18,
+                            i * 0.45 / modes.length,
+                            0.55 + i * 0.45 / modes.length,
                             curve: AppMotion.easeStandard,
                           ),
                         ),

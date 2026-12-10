@@ -89,6 +89,13 @@ List<LearningTopic> learningTopics({
             item,
           );
         }
+      case QuizSourceType.prophet:
+        final p = content.prophets
+            .where((p) => p.id == source.recordId)
+            .firstOrNull;
+        if (p != null) {
+          add('prophet:${p.id}', p.name, AppRoutes.prophet(p.id), item);
+        }
       case QuizSourceType.story:
         final story = content.stories
             .where((s) => s.id == source.recordId)

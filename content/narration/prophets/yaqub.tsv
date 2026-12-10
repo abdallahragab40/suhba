@@ -1,0 +1,9 @@
+# Narration script: the content's own words, marked for the voice. See tool/narration/render_narration.py.
+# The name and the summary are not read: the summary quotes the Qur'an, and the first line names him.
+name	-
+summary	-
+overview.0	يَعْقُوبُ عَلَيْهِ السَّلَامُ ابْنُ إِسْحَاقَ بْنِ إِبْرَاهِيم، وَأَبُو يُوسُفَ وَإِخْوَتِه.
+overview.1	وَلَمَّا فَقَدَ ابْنَهُ يُوسُفَ قَابَلَ كَذِبَ بَنِيهِ بِالصَّبْرِ الجَمِيل، وَاسْتَعَانَ بِالله.
+overview.2	ثُمَّ فَقَدَ ابْنَهُ الآخَرَ بِمِصْر، فَبَكَى حَتَّى ابْيَضَّتْ عَيْنَاه، وَلَمْ يَشْكُ حُزْنَهُ إِلَّا إِلَى الله.
+overview.3	فَلَمَّا جَاءَهُ قَمِيصُ يُوسُفَ وَأُلْقِيَ عَلَى وَجْهِهِ عَادَ بَصِيرًا.
+overview.4	وَأَوْصَى بَنِيهِ عِنْدَ مَوْتِهِ بِعِبَادَةِ اللهِ وَحْدَه، فَعَاهَدُوهُ عَلَى ذَلِك.

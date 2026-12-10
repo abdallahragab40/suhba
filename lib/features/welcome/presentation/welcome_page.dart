@@ -20,9 +20,9 @@ import 'package:suhba/features/welcome/presentation/welcome_controller.dart';
 import 'package:suhba/shared/content/providers.dart';
 
 /// The welcome screens shown on the first launch: what the app is, the
-/// Seerah, the Companions, journeys, and the method (sources, reliability
-/// and review). After the upgrade from 1.0 only the journeys page shows,
-/// once. Skippable at any point; finishing or skipping hides them for
+/// prophets, the Seerah, the Companions, journeys, and the method (sources,
+/// reliability and review). After an upgrade only the pages about what is
+/// new show, once. Skippable at any point; finishing or skipping hides them for
 /// good. Drawn on Madinah green with the app's landscape scenes.
 class WelcomePage extends ConsumerStatefulWidget {
   const WelcomePage({super.key, this.mode = WelcomeMode.full});
@@ -63,42 +63,65 @@ class _WelcomePageState extends ConsumerState<WelcomePage> {
     final isDraft = ref.watch(contentManifestProvider).value?.isDraft ?? true;
     final journeys = _WelcomeContent(
       scene: SceneKind.nightDesert,
-      kicker: widget.mode == WelcomeMode.whatsNew
+      kicker: widget.mode.isUpgrade
           ? l10n.welcomeWhatsNewKicker
           : l10n.welcomeJourneysKicker,
       title: l10n.welcomeJourneysTitle,
       body: l10n.welcomeJourneysBody,
     );
-    final pages = widget.mode == WelcomeMode.whatsNew
-        ? [journeys]
-        : [
-            _WelcomeContent(
-              scene: SceneKind.nightDesert,
-              kicker: l10n.welcome1Kicker,
-              title: l10n.appTitle,
-              body: l10n.welcome1Body,
-              showMark: true,
-            ),
-            _WelcomeContent(
-              scene: SceneKind.mountains,
-              kicker: l10n.welcome2Kicker,
-              title: l10n.welcome2Title,
-              body: l10n.welcome2Body,
-            ),
-            _WelcomeContent(
-              scene: SceneKind.oasis,
-              kicker: l10n.welcome3Kicker,
-              title: l10n.welcome3Title,
-              body: l10n.welcome3Body,
-            ),
-            journeys,
-            _WelcomeContent(
-              scene: SceneKind.sea,
-              kicker: l10n.welcome4Kicker,
-              title: l10n.welcome4Title,
-              body: isDraft ? l10n.welcome4Body : l10n.welcome4BodyPublished,
-            ),
-          ];
+    final pages = switch (widget.mode) {
+      WelcomeMode.whatsNew => [
+        _WelcomeContent(
+          scene: SceneKind.sea,
+          kicker: l10n.welcomeWhatsNewKicker,
+          title: l10n.welcomeProphetsNewTitle,
+          body: l10n.welcomeProphetsNewBody,
+        ),
+      ],
+      WelcomeMode.whatsNewSinceJourneys => [
+        journeys,
+        _WelcomeContent(
+          scene: SceneKind.sea,
+          kicker: l10n.welcomeWhatsNewKicker,
+          title: l10n.welcomeProphetsNewTitle,
+          body: l10n.welcomeProphetsNewBody,
+        ),
+      ],
+      _ => [
+        _WelcomeContent(
+          scene: SceneKind.nightDesert,
+          kicker: l10n.welcome1Kicker,
+          title: l10n.appTitle,
+          body: l10n.welcome1Body,
+          showMark: true,
+        ),
+        _WelcomeContent(
+          scene: SceneKind.sea,
+          kicker: l10n.welcomeProphetsKicker,
+          title: l10n.welcomeProphetsTitle,
+          body: l10n.welcomeProphetsBody,
+        ),
+        _WelcomeContent(
+          scene: SceneKind.mountains,
+          kicker: l10n.welcome2Kicker,
+          title: l10n.welcome2Title,
+          body: l10n.welcome2Body,
+        ),
+        _WelcomeContent(
+          scene: SceneKind.oasis,
+          kicker: l10n.welcome3Kicker,
+          title: l10n.welcome3Title,
+          body: l10n.welcome3Body,
+        ),
+        journeys,
+        _WelcomeContent(
+          scene: SceneKind.sea,
+          kicker: l10n.welcome4Kicker,
+          title: l10n.welcome4Title,
+          body: isDraft ? l10n.welcome4Body : l10n.welcome4BodyPublished,
+        ),
+      ],
+    };
     final last = _page == pages.length - 1;
 
     return Theme(
@@ -194,7 +217,7 @@ class _WelcomePageState extends ConsumerState<WelcomePage> {
                               const Spacer(),
                               // A new reader's first journey (E4): the
                               // journey the content orders first.
-                              if (last && widget.mode != WelcomeMode.whatsNew)
+                              if (last && !widget.mode.isUpgrade)
                                 if (ref
                                         .watch(journeysProvider)
                                         .value

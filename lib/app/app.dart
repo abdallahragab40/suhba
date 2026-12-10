@@ -39,6 +39,15 @@ class SuhbaApp extends ConsumerWidget {
       });
       WidgetsBinding.instance.ensureVisualUpdate();
     });
+    // A Ramadan or Eid notification opens Home, where the season's card is.
+    ref.listen(seasonTapProvider, (previous, next) {
+      if (next <= (previous ?? 0)) return;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!context.mounted) return;
+        ref.read(appRouterProvider).go(AppRoutes.home);
+      });
+      WidgetsBinding.instance.ensureVisualUpdate();
+    });
     ref.listen(reminderProvider, (_, next) {});
     final digitStyle = ref.watch(digitStyleProvider);
     final welcome = ref.watch(welcomeProvider);

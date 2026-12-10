@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "id": "shuayb",
+  "name": {
+    "ar": "شعيب"
+  },
+  "sentTo": {
+    "ar": "مدين"
+  },
+  "summary": {
+    "ar": "أرسله الله إلى مدين، فدعاهم إلى عبادة الله وحده، ونهاهم عن نقص المكيال والميزان وبخس الناس أشياءهم. فهدّدوه بالرجم والإخراج، فأخذتهم الرجفة، ونجّى الله ﴿شعيبًا والذين آمنوا معه﴾."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "شعيب عليه السلام رسول الله إلى مدين، دعاهم إلى عبادة الله وحده."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 85
+          }
+        }
+      ],
+      "sectionId": "shuayb.dawah"
+    },
+    {
+      "text": {
+        "ar": "ونهاهم عن تطفيف الكيل والميزان، وعن بخس الناس حقوقهم، وعن تهديد المؤمنين وصدّهم عن دين الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 85
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 86
+          }
+        }
+      ],
+      "sectionId": "shuayb.dawah"
+    },
+    {
+      "text": {
+        "ar": "فتوعّده كبراؤهم بالرجم، أو بالإخراج من قريتهم إن لم يرجع إلى دينهم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 88
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 91,
+            "ayahTo": 92
+          }
+        }
+      ],
+      "sectionId": "shuayb.end"
+    },
+    {
+      "text": {
+        "ar": "فأخذتهم الرجفة فهلكوا، ونجّى الله شعيبًا ومن آمن معه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 91
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 94
+          }
+        }
+      ],
+      "sectionId": "shuayb.end"
+    }
+  ],
+  "surahs": [
+    7,
+    11,
+    26,
+    29
+  ],
+  "references": [
+    "quran"
+  ],
+  "placeIds": [
+    "madyan"
+  ],
+  "sections": [
+    {
+      "id": "shuayb.dawah",
+      "title": {
+        "ar": "﴿أوفوا الكيل والميزان﴾"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وإلى مدين أرسل الله أخاهم شعيبًا عليه السلام، فقال: ﴿يا قوم اعبدوا الله ما لكم من إله غيره، قد جاءتكم بيّنة من ربكم، فأوفوا الكيل والميزان، ولا تبخسوا الناس أشياءهم، ولا تفسدوا في الأرض بعد إصلاحها﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 85
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 11,
+            "ayahFrom": 84,
+            "ayahTo": 85
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونهاهم أن يقعدوا بكل طريق يتوعّدون الناس ويصدّون ﴿عن سبيل الله من آمن به﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 86
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقالوا: ﴿يا شعيب أصلاتك تأمرك أن نترك ما يعبد آباؤنا، أو أن نفعل في أموالنا﴾ ما نشاء؟"
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 87
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقال: ﴿وما أريد أن أخالفكم﴾ إلى ما أنهاكم عنه، ﴿إن أريد إلا الإصلاح ما استطعت، وما توفيقي إلا بالله، عليه توكلت وإليه أنيب﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 88
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 11,
+            "ayahFrom": 88
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وذكّرهم بمن قبلهم: ﴿لا يجرمنّكم شقاقي أن يصيبكم مثل ما أصاب قوم نوح أو قوم هود أو قوم صالح، وما قوم لوط منكم ببعيد﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 89
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "سخر قوم شعيب من أن تتدخل الصلاة في أموالهم؛ والدين يحكم السوق كما يحكم المسجد."
+          },
+          "basedOn": [
+            "shuayb.dawah"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "لم يأمرهم شعيب بشيء يخالفه هو إليه؛ فصدق الداعي أن يكون أول العاملين بما يدعو إليه."
+          },
+          "basedOn": [
+            "shuayb.dawah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shuayb.end",
+      "title": {
+        "ar": "الرجفة"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فقال ﴿الملأ الذين استكبروا من قومه: لنخرجنّك يا شعيب والذين آمنوا معك من قريتنا، أو لتعودنّ في ملتنا﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 88
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقالوا: ﴿يا شعيب ما نفقه كثيرًا مما تقول﴾، وإنا لنراك ﴿فينا ضعيفًا، ولولا رهطك لرجمناك﴾. فقال: ﴿يا قوم أرهطي أعز عليكم من الله﴾؟"
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 91,
+                "ayahTo": 92
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "﴿فأخذتهم الرجفة فأصبحوا في دارهم جاثمين﴾، ونجّى الله ﴿شعيبًا والذين آمنوا معه برحمة﴾ منه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 91
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 11,
+                "ayahFrom": 94
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فتولّى عنهم وقال: ﴿يا قوم لقد أبلغتكم رسالات ربي ونصحت لكم، فكيف آسى على قوم كافرين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 7,
+                "ayahFrom": 93
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وفي سورة الشعراء أن أصحاب الأيكة كذّبوا ﴿المرسلين إذ قال لهم شعيب: ألا تتقون﴾، ﴿فأخذهم عذاب يوم الظلة﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 176,
+                "ayahTo": 177
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 26,
+                "ayahFrom": 189
+              }
+            }
+          ]
+        },
+        {
+          "type": "disputeNote",
+          "text": {
+            "ar": "واختلف أهل العلم في أصحاب الأيكة:"
+          },
+          "opinions": [
+            {
+              "text": {
+                "ar": "أنهم أهل مدين أنفسهم: لأن شعيبًا هو الذي دعاهم، وما أُمروا به من وفاء الكيل هو ما أُمر به أهل مدين."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 26,
+                    "ayahFrom": 177
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 26,
+                    "ayahFrom": 181,
+                    "ayahTo": 182
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 7,
+                    "ayahFrom": 85
+                  }
+                }
+              ]
+            },
+            {
+              "text": {
+                "ar": "أنهم قوم آخرون أُرسل إليهم شعيب أيضًا: لأن الله لم يقل فيهم «أخوهم شعيب» كما قال في مدين، ولأن عذابهم يوم الظلة، وعذاب أهل مدين الرجفة."
+              },
+              "citations": [
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 26,
+                    "ayahFrom": 177
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 26,
+                    "ayahFrom": 189
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 7,
+                    "ayahFrom": 85
+                  }
+                },
+                {
+                  "sourceId": "quran",
+                  "locatorStatus": "complete",
+                  "quranRef": {
+                    "surah": 7,
+                    "ayahFrom": 91
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "عيّروا شعيبًا بضعفه، ولم يمنعهم منه إلا قومه؛ فقال: ﴿أرهطي أعز عليكم من الله﴾؟ فمن عظّم الناس وغفل عن الله فقد قلب الموازين."
+          },
+          "basedOn": [
+            "shuayb.end"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "حزن الأنبياء على أقوامهم وهم يدعونهم، فإذا نزل العذاب لم يأسوا على من أصرّ؛ فالرحمة لا تعني الرضا بالباطل."
+          },
+          "basedOn": [
+            "shuayb.end"
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

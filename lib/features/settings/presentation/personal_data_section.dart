@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
-import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/database/app_database.dart';
 import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/format/display_formatter.dart';
@@ -36,13 +34,6 @@ class PersonalDataSection extends ConsumerWidget {
 
     return Column(
       children: [
-        ListTile(
-          contentPadding: EdgeInsets.zero,
-          leading: const Icon(Icons.history),
-          title: Text(l10n.historyTitle),
-          trailing: const Icon(Icons.chevron_right),
-          onTap: () => context.push(AppRoutes.settingsHistory),
-        ),
         Builder(
           builder: (tile) => ListTile(
             contentPadding: EdgeInsets.zero,

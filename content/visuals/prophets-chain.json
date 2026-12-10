@@ -1,0 +1,713 @@
+{
+  "schemaVersion": 1,
+  "id": "prophets-chain",
+  "type": "sequence",
+  "title": {
+    "ar": "سلسلة الأنبياء من آدم إلى محمد ﷺ"
+  },
+  "takeaway": {
+    "ar": "سمّى القرآن خمسة وعشرين نبيًّا ورسولًا، أولهم آدم وآخرهم محمد ﷺ، ودعوتهم واحدة: أن اعبدوا الله وحده."
+  },
+  "notes": [
+    {
+      "ar": "الترتيب هو الشائع في كتب قصص الأنبياء. وما ثبت تقدّمه أو تأخّره بالقرآن أو الحديث الصحيح مذكور بمصدره؛ والمعلَّم بأن ترتيبه غير مؤكد لا يثبت موضعه من السلسلة."
+    },
+    {
+      "ar": "لا تُذكر للأنبياء سنوات، إذ لا يثبت لأزمانهم تاريخ."
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10"
+  },
+  "steps": [
+    {
+      "title": {
+        "ar": "آدم عليه السلام"
+      },
+      "text": {
+        "ar": "أبو البشر، خلقه الله بيده واصطفاه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 33
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3340"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "إدريس عليه السلام"
+      },
+      "text": {
+        "ar": "كان صدّيقًا نبيًّا، ورفعه الله مكانًا عليًّا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 56,
+            "ayahTo": 57
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "نوح عليه السلام"
+      },
+      "text": {
+        "ar": "أول الرسل إلى أهل الأرض، لبث في قومه ألف سنة إلا خمسين عامًا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3340"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 29,
+            "ayahFrom": 14
+          }
+        }
+      ],
+      "placeId": "al-judi"
+    },
+    {
+      "title": {
+        "ar": "هود عليه السلام"
+      },
+      "text": {
+        "ar": "أُرسل إلى عاد بالأحقاف، وقد جعلهم الله خلفاء من بعد قوم نوح."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 65
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 46,
+            "ayahFrom": 21
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 69
+          }
+        }
+      ],
+      "placeId": "al-ahqaf"
+    },
+    {
+      "title": {
+        "ar": "صالح عليه السلام"
+      },
+      "text": {
+        "ar": "أُرسل إلى ثمود أصحاب الحِجر، وقد جعلهم الله خلفاء من بعد عاد."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 73,
+            "ayahTo": 74
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 15,
+            "ayahFrom": 80
+          }
+        }
+      ],
+      "placeId": "al-hijr"
+    },
+    {
+      "title": {
+        "ar": "إبراهيم عليه السلام"
+      },
+      "text": {
+        "ar": "خليل الله، رفع قواعد البيت مع ابنه إسماعيل."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 125
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 2,
+            "ayahFrom": 127
+          }
+        }
+      ],
+      "placeId": "makkah"
+    },
+    {
+      "title": {
+        "ar": "لوط عليه السلام"
+      },
+      "text": {
+        "ar": "آمن لإبراهيم وهاجر معه، وكان من المرسلين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 29,
+            "ayahFrom": 26
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 133
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "إسماعيل عليه السلام"
+      },
+      "text": {
+        "ar": "ابن إبراهيم، كان صادق الوعد، وكان رسولًا نبيًّا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 54
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 14,
+            "ayahFrom": 39
+          }
+        }
+      ],
+      "placeId": "makkah"
+    },
+    {
+      "title": {
+        "ar": "إسحاق عليه السلام"
+      },
+      "text": {
+        "ar": "ابن إبراهيم، بُشّر به أبوه نبيًّا من الصالحين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 112
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 14,
+            "ayahFrom": 39
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "يعقوب عليه السلام"
+      },
+      "text": {
+        "ar": "ابن إسحاق، بُشّرت به جدته مع أبيه."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 71
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3390"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "يوسف عليه السلام"
+      },
+      "text": {
+        "ar": "ابن يعقوب، الكريم ابن الكريم، مكّن الله له في مصر."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3390"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 12,
+            "ayahFrom": 21
+          }
+        }
+      ],
+      "placeId": "misr"
+    },
+    {
+      "title": {
+        "ar": "أيوب عليه السلام"
+      },
+      "text": {
+        "ar": "الصابر: نعم العبد إنه أوّاب."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 44
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 6,
+            "ayahFrom": 84
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "شعيب عليه السلام"
+      },
+      "text": {
+        "ar": "أُرسل إلى مدين، ولم يكن قوم لوط منهم ببعيد."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 7,
+            "ayahFrom": 85
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 11,
+            "ayahFrom": 89
+          }
+        }
+      ],
+      "placeId": "madyan"
+    },
+    {
+      "title": {
+        "ar": "موسى عليه السلام"
+      },
+      "text": {
+        "ar": "كليم الله، أُرسل إلى فرعون، ونودي بالوادي المقدس."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 164
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 24
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 12
+          }
+        }
+      ],
+      "placeId": "tur-sina"
+    },
+    {
+      "title": {
+        "ar": "هارون عليه السلام"
+      },
+      "text": {
+        "ar": "أخو موسى، وهبه الله له وزيرًا ونبيًّا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 53
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 20,
+            "ayahFrom": 29,
+            "ayahTo": 30
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "ذو الكفل عليه السلام"
+      },
+      "text": {
+        "ar": "من الصابرين ومن الأخيار."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 85
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 48
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "داود عليه السلام"
+      },
+      "text": {
+        "ar": "آتاه الله الزبور."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 163
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 17,
+            "ayahFrom": 55
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "سليمان عليه السلام"
+      },
+      "text": {
+        "ar": "ابن داود ووارثه، عُلّم منطق الطير."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 30
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 27,
+            "ayahFrom": 16
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "إلياس عليه السلام"
+      },
+      "text": {
+        "ar": "من المرسلين ومن الصالحين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 123
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 6,
+            "ayahFrom": 85
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "اليسع عليه السلام"
+      },
+      "text": {
+        "ar": "من الأخيار، فضّله الله على العالمين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 38,
+            "ayahFrom": 48
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 6,
+            "ayahFrom": 86
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "يونس عليه السلام"
+      },
+      "text": {
+        "ar": "ذو النون، من المرسلين، نادى في الظلمات فنجّاه الله."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 139
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 87,
+            "ayahTo": 88
+          }
+        }
+      ],
+      "orderUncertain": true
+    },
+    {
+      "title": {
+        "ar": "زكريا عليه السلام"
+      },
+      "text": {
+        "ar": "كفل مريم، وبُشّر بيحيى."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 3,
+            "ayahFrom": 37
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 7
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "يحيى عليه السلام"
+      },
+      "text": {
+        "ar": "ابن زكريا، آتاه الله الحكم صبيًّا."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 12
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 7
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "عيسى عليه السلام"
+      },
+      "text": {
+        "ar": "عبد الله ورسوله وكلمته ألقاها إلى مريم، ليس بينه وبين محمد ﷺ نبي."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 19,
+            "ayahFrom": 30
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 171
+          }
+        },
+        {
+          "sourceId": "muslim",
+          "locatorStatus": "complete",
+          "hadithNumber": "2365"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "محمد ﷺ"
+      },
+      "text": {
+        "ar": "رسول الله وخاتم النبيين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 33,
+            "ayahFrom": 40
+          }
+        }
+      ],
+      "placeId": "makkah"
+    }
+  ]
+}

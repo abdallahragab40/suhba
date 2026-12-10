@@ -94,8 +94,12 @@ void main() {
     await tester.pump();
     expect(caption, findsNothing);
 
-    // The whole screen has its own captions, on until they are turned off.
+    // One choice for every film: off on the page is off on the whole screen,
+    // where they can be turned on again.
     await tester.tap(find.byTooltip('ملء الشاشة'));
+    await tester.pumpAndSettle();
+    expect(caption, findsNothing);
+    await tester.tap(find.byTooltip('الكلام مكتوبًا على الشاشة').last);
     await tester.pumpAndSettle();
     expect(caption, findsOneWidget);
     expect(tester.takeException(), isNull);

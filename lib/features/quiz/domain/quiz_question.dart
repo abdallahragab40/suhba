@@ -12,6 +12,10 @@ enum QuizMode {
 
   /// The Seerah: events, dates, places and the order of chapters.
   seerah,
+
+  /// The prophets: epithets, the peoples they were sent to, and the order
+  /// of their stories.
+  prophets,
 }
 
 /// The kinds of question the generator writes. Each is phrased by the UI
@@ -54,7 +58,22 @@ enum QuizKind {
   eventAtPlace(QuizMode.seerah),
 
   /// Which of these Seerah chapters comes first? (no subject)
-  earliestChapter(QuizMode.seerah);
+  earliestChapter(QuizMode.seerah),
+
+  /// Which prophet bears this epithet? (subject: the epithet)
+  prophetByEpithet(QuizMode.prophets),
+
+  /// What is this prophet's epithet? (subject: the name)
+  epithetOfProphet(QuizMode.prophets),
+
+  /// To whom was this prophet sent? (subject: the name)
+  peopleOfProphet(QuizMode.prophets),
+
+  /// Which prophet was sent to this people? (subject: the people)
+  prophetOfPeople(QuizMode.prophets),
+
+  /// Which of these came first in this prophet's story? (subject: the name)
+  earliestStoryStep(QuizMode.prophets);
 
   const QuizKind(this.mode);
 
@@ -64,7 +83,7 @@ enum QuizKind {
 
 /// The structured record containing the fact. This deliberately does not
 /// claim a biography section contains a fact recorded only in its metadata.
-enum QuizSourceType { companion, story, event, seerahChapter }
+enum QuizSourceType { companion, story, event, seerahChapter, prophet }
 
 class QuizProvenance {
   const QuizProvenance(this.type, this.recordId, this.field);
@@ -78,6 +97,7 @@ class QuizProvenance {
     QuizSourceType.story => '/stories/$recordId',
     QuizSourceType.event => '/events/$recordId',
     QuizSourceType.seerahChapter => '/seerah/chapters/$recordId',
+    QuizSourceType.prophet => '/prophets/$recordId',
   };
 
   @override

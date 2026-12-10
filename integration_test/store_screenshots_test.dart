@@ -1,11 +1,9 @@
-// Walks the app through the eight store-listing screens. At each one it
+// Walks the app through the eight store-listing screens (2.5). At each one it
 // prints `STORE_SHOT <name>` and holds the screen, so a host script can take
 // a device screenshot (status bar included) with `xcrun simctl io` or
 // `adb exec-out screencap`. Run with:
 //   SUHBA_INTEGRATION_TEST=true flutter drive --driver=test_driver/v2_driver.dart \
 //     --target=integration_test/store_screenshots_test.dart -d <device>
-import 'dart:math';
-
 import 'package:drift_flutter/drift_flutter.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -21,12 +19,13 @@ import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/design_system/widgets/citation_marker.dart';
 import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/biography/presentation/section_reader_page.dart';
-import 'package:suhba/features/companions/presentation/profile/companion_profile_page.dart';
-import 'package:suhba/features/quiz/presentation/quiz_providers.dart';
-import 'package:suhba/features/quiz/presentation/quiz_widgets.dart';
+import 'package:suhba/features/films/presentation/film_view.dart';
+import 'package:suhba/features/narration/presentation/narration_controller.dart';
+import 'package:suhba/features/ramadan/presentation/ramadan_card.dart';
 import 'package:suhba/features/seerah/presentation/seerah_chapter_page.dart';
-import 'package:suhba/features/seerah/presentation/seerah_hub_page.dart';
 import 'package:suhba/features/welcome/presentation/welcome_controller.dart';
+
+import '../test/helpers/fake_narration_player.dart';
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
@@ -40,18 +39,19 @@ void main() {
   Future<ProviderContainer> launch(
     WidgetTester tester,
     String route, {
-    int? quizSeed,
+    DateTime? now,
   }) async {
     final container = ProviderContainer(
       retry: noAutomaticRetry,
       overrides: [
         appDatabaseProvider.overrideWithValue(db),
         settingsStoreProvider.overrideWithValue(settings),
+        // Films play without a sound.
+        narrationPlayerProvider.overrideWithValue(FakeNarrationPlayer()),
+        if (now != null) clockProvider.overrideWithValue(() => now),
         appRouterProvider.overrideWithValue(
           buildAppRouter(initialLocation: route),
         ),
-        if (quizSeed != null)
-          quizRandomProvider.overrideWithValue(Random(quizSeed)),
       ],
     );
     await tester.pumpWidget(
@@ -74,14 +74,49 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  Future<void> save(WidgetTester tester, String companionId) async {
-    final app = await launch(tester, AppRoutes.companion(companionId));
+  /// The film on the page at [route], playing at its line [line].
+  Future<void> film(
+    WidgetTester tester,
+    String name,
+    String route,
+    int line,
+  ) async {
+    final app = await launch(tester, route);
+    Future<void> run(Duration time) async {
+      final end = DateTime.now().add(time);
+      while (DateTime.now().isBefore(end)) {
+        await tester.pump(const Duration(milliseconds: 50));
+      }
+    }
+
+    Future<void> toFilm() async {
+      await Scrollable.ensureVisible(
+        tester.element(find.byType(WatchOrListen).first),
+        alignment: 0.03,
+      );
+    }
+
+    await toFilm();
+    await tester.pumpAndSettle();
     await tester.tap(
-      find.descendant(
-        of: find.byType(CompanionProfilePage),
-        matching: find.byTooltip('حفظ'),
-      ),
+      find
+          .descendant(
+            of: find.byType(WatchOrListen).first,
+            matching: find.byIcon(Icons.play_arrow_rounded),
+          )
+          .first,
     );
+    await run(const Duration(seconds: 1));
+    final part = app.read(narrationProvider)!.track.parts[line];
+    app
+        .read(narrationProvider.notifier)
+        .seek(part.start + const Duration(seconds: 1));
+    await run(const Duration(seconds: 5)); // until the controls hide
+    await toFilm();
+    await run(const Duration(seconds: 1));
+    debugPrintSynchronously('STORE_SHOT $name');
+    await run(hold);
+    app.read(narrationProvider.notifier).close();
     await tester.pumpAndSettle();
     await close(tester, app);
   }
@@ -94,17 +129,27 @@ void main() {
     await settings.setString(SettingsKeys.digitStyle, 'arabicIndic');
     await settings.setString(SettingsKeys.welcomeSeen, WelcomeController.seen);
 
-    // Saved companions, for «مكتبتي».
-    await save(tester, 'khadijah');
-    await save(tester, 'aisha');
+    // Before a chapter has a reading position to open at.
+    await film(tester, '02-prophet', AppRoutes.prophet('ibrahim'), 2);
+    await film(
+      tester,
+      '03-film',
+      AppRoutes.seerahChapter('hijrah-to-madinah'),
+      4,
+    );
+    await film(
+      tester,
+      '04-family',
+      AppRoutes.chapter('little-bird', 'little-bird.1'),
+      1,
+    );
 
-    // The reader, its source sheet, then half a section read so that Home
-    // and «مكتبتي» offer to continue.
+    // A section's source sheet, then half of it read so that Home offers to
+    // continue.
     var app = await launch(
       tester,
       AppRoutes.section('aisha', 'aisha.early-life'),
     );
-    await shot(tester, '04-reader');
     await tester.tap(
       find
           .descendant(
@@ -153,52 +198,21 @@ void main() {
 
     for (final (name, route) in [
       ('01-home', AppRoutes.home),
-      ('02-companions', AppRoutes.companions),
-      ('03-profile', AppRoutes.companion('khadijah')),
       ('06-seerah', AppRoutes.seerah),
-      ('07-library', AppRoutes.saved),
+      ('07-profile', AppRoutes.companion('khadijah')),
     ]) {
       app = await launch(tester, route);
-      if (route == AppRoutes.seerah) {
-        // Past the opening card, to the chapters in order.
-        final heading = find.text('فصول السيرة بالترتيب');
-        await tester.scrollUntilVisible(
-          heading,
-          300,
-          scrollable: find
-              .descendant(
-                of: find.byType(SeerahHubPage),
-                matching: find.byWidgetPredicate(
-                  (w) =>
-                      w is Scrollable && w.axisDirection == AxisDirection.down,
-                ),
-              )
-              .first,
-        );
-        await tester.pumpAndSettle();
-        await Scrollable.ensureVisible(
-          tester.element(heading),
-          alignment: 0.04,
-        );
-      }
       await shot(tester, name);
       await close(tester, app);
     }
 
-    // The quiz with a right answer: try seeds until the first choice is it.
-    for (var seed = 1; seed <= 40; seed++) {
-      app = await launch(tester, AppRoutes.quizPlay('seerah'), quizSeed: seed);
-      await tester.tap(find.byType(QuizChoiceTile).first);
-      await tester.pumpAndSettle();
-      final right = tester
-          .widgetList<QuizChoiceTile>(find.byType(QuizChoiceTile))
-          .any((t) => t.burst);
-      if (right || seed == 40) {
-        await shot(tester, '08-quiz');
-        await close(tester, app);
-        break;
-      }
-      await close(tester, app);
-    }
+    // Home in the middle of Ramadan 1448, at its card.
+    app = await launch(tester, AppRoutes.home, now: DateTime(2027, 2, 20, 9));
+    await Scrollable.ensureVisible(
+      tester.element(find.byType(RamadanCard)),
+      alignment: 0.02,
+    );
+    await shot(tester, '08-ramadan');
+    await close(tester, app);
   });
 }

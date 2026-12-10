@@ -52,6 +52,11 @@ Future<JourneyReading?> resolveJourneyReading(
       title: topic.title,
       blocks: topic.blocks,
     ),
+    FoundProphetSection(:final section) => JourneyReading(
+      ref: ref,
+      title: section.title,
+      blocks: section.blocks,
+    ),
     TargetMissing() => null,
     _ => throw StateError('Journey reference is not a passage'),
   };

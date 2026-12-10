@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "id": "yunus",
+  "name": {
+    "ar": "يونس"
+  },
+  "epithet": {
+    "ar": "ذو النون"
+  },
+  "sentTo": {
+    "ar": "قوم يبلغون مائة ألف أو يزيدون"
+  },
+  "summary": {
+    "ar": "يونس بن متّى، من المرسلين. خرج من قومه مغاضبًا، فالتقمه الحوت، ﴿فنادى في الظلمات﴾: ﴿لا إله إلا أنت سبحانك إني كنت من الظالمين﴾، فنجّاه الله من الغم. وآمن قومه فكشف الله عنهم العذاب، وهم وحدهم من القرى التي نفعها إيمانها حين رأت العذاب."
+  },
+  "overview": [
+    {
+      "text": {
+        "ar": "يونس بن متّى عليه السلام من المرسلين، خرج من قومه غاضبًا، فركب سفينة مملوءة."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 139
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 4,
+            "ayahFrom": 163
+          }
+        },
+        {
+          "sourceId": "bukhari",
+          "locatorStatus": "complete",
+          "hadithNumber": "3395"
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 87
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 140
+          }
+        }
+      ],
+      "sectionId": "yunus.whale"
+    },
+    {
+      "text": {
+        "ar": "فاقترع أهل السفينة فوقعت عليه القرعة، فأُلقي في البحر فابتلعه الحوت."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 141,
+            "ayahTo": 142
+          }
+        }
+      ],
+      "sectionId": "yunus.whale"
+    },
+    {
+      "text": {
+        "ar": "فدعا ربه في الظلمات موحّدًا مسبّحًا معترفًا بذنبه، فنجّاه الله من الغم."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 21,
+            "ayahFrom": 87,
+            "ayahTo": 88
+          }
+        }
+      ],
+      "sectionId": "yunus.whale"
+    },
+    {
+      "text": {
+        "ar": "فألقاه الحوت على أرض خالية وهو مريض، وأنبت الله عليه شجرة يقطين."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 145,
+            "ayahTo": 146
+          }
+        }
+      ],
+      "sectionId": "yunus.rescue"
+    },
+    {
+      "text": {
+        "ar": "ثم أرسله الله إلى قومه، وهم أكثر من مئة ألف، فآمنوا، فكشف الله عنهم العذاب."
+      },
+      "reliability": "established",
+      "citations": [
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 37,
+            "ayahFrom": 147,
+            "ayahTo": 148
+          }
+        },
+        {
+          "sourceId": "quran",
+          "locatorStatus": "complete",
+          "quranRef": {
+            "surah": 10,
+            "ayahFrom": 98
+          }
+        }
+      ],
+      "sectionId": "yunus.rescue"
+    }
+  ],
+  "surahs": [
+    4,
+    6,
+    10,
+    21,
+    37,
+    68
+  ],
+  "references": [
+    "quran",
+    "bukhari",
+    "muslim",
+    "tirmidhi"
+  ],
+  "visualIds": [
+    "yunus-story"
+  ],
+  "sections": [
+    {
+      "id": "yunus.whale",
+      "title": {
+        "ar": "في بطن الحوت"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "يونس عليه السلام من المرسلين، وذكره الله فيمن أوحى إليهم من الأنبياء. وسمّاه النبي ﷺ ونسبه إلى أبيه فقال: «يونس بن متّى»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 139
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 4,
+                "ayahFrom": 163
+              }
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3395"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وخرج يونس مغاضبًا، فأتى سفينة مملوءة بالناس والمتاع فركبها."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 87
+              }
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 140
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فاقترع ركّاب السفينة، فكان يونس ممن خرجت عليهم القرعة، فأُلقي في البحر، ﴿فالتقمه الحوت وهو مُليم﴾: أي آتٍ بما يُلام عليه."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 141,
+                "ayahTo": 142
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 37,
+            "ayahFrom": 139,
+            "ayahTo": 142
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "ونادى في الظلمات: ﴿أن لا إله إلا أنت سبحانك إني كنت من الظالمين﴾. فاستجاب الله له ونجّاه من الغم، وقال: وكذلك ننجي المؤمنين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 87,
+                "ayahTo": 88
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 21,
+            "ayahFrom": 87,
+            "ayahTo": 88
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأخبر الله أنه ﴿لولا أنه كان من المسبّحين للبث في بطنه إلى يوم يُبعثون﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 143,
+                "ayahTo": 144
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «دعوة ذي النون إذ دعا وهو في بطن الحوت: ﴿لا إله إلا أنت سبحانك إني كنت من الظالمين﴾؛ فإنه لم يدعُ بها رجل مسلم في شيء قط إلا استجاب الله له»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "tirmidhi",
+              "locatorStatus": "complete",
+              "hadithNumber": "3505"
+            },
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 21,
+                "ayahFrom": 87
+              }
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "جمع يونس في دعائه التوحيد والتسبيح والاعتراف بالذنب؛ فكانت دعوته مفتاح فرجه، وهي مفتاح فرج كل مكروب يدعو بها."
+          },
+          "basedOn": [
+            "yunus.whale"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "الظلمات لا تحجب الدعاء عن الله؛ فقد سمع ربه نداءه في جوف الحوت وقاع البحر وسواد الليل."
+          },
+          "basedOn": [
+            "yunus.whale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yunus.rescue",
+      "title": {
+        "ar": "النجاة وإيمان قومه"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "فنبذه الله بالعراء، أي بأرض خالية لا نبات فيها، وهو سقيم، وأنبت ﴿عليه شجرة من يقطين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 145,
+                "ayahTo": 146
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 37,
+            "ayahFrom": 145,
+            "ayahTo": 146
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال الله لنبيه محمد ﷺ: ﴿فاصبر لحكم ربك ولا تكن كصاحب الحوت إذ نادى وهو مكظوم، لولا أن تداركه نعمة من ربه لنُبذ بالعراء وهو مذموم، فاجتباه ربه فجعله من الصالحين﴾."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 68,
+                "ayahFrom": 48,
+                "ayahTo": 50
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 68,
+            "ayahFrom": 48,
+            "ayahTo": 50
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وأرسله الله ﴿إلى مائة ألف أو يزيدون﴾، فآمنوا، فمتّعهم إلى حين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 37,
+                "ayahFrom": 147,
+                "ayahTo": 148
+              }
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "واستثنى الله قوم يونس من القرى التي لم ينفعها إيمانها حين جاءها العذاب: لما آمنوا كشف ﴿عنهم عذاب الخزي في الحياة الدنيا﴾، ومتّعهم إلى حين."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "quran",
+              "locatorStatus": "complete",
+              "quranRef": {
+                "surah": 10,
+                "ayahFrom": 98
+              }
+            }
+          ]
+        },
+        {
+          "type": "quranQuote",
+          "ref": {
+            "surah": 10,
+            "ayahFrom": 98
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "ar": "وقال النبي ﷺ: «لا ينبغي لعبد أن يقول: أنا خير من يونس بن متّى»."
+          },
+          "reliability": "established",
+          "citations": [
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3395"
+            },
+            {
+              "sourceId": "bukhari",
+              "locatorStatus": "complete",
+              "hadithNumber": "3413"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2376"
+            },
+            {
+              "sourceId": "muslim",
+              "locatorStatus": "complete",
+              "hadithNumber": "2377"
+            }
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "لم يُغلق الله باب التوبة على قوم يونس؛ فآمنوا فرُفع عنهم العذاب. فلا ييأس داعٍ من قومه، ولا مذنب من رحمة ربه."
+          },
+          "basedOn": [
+            "yunus.rescue"
+          ]
+        },
+        {
+          "type": "lesson",
+          "text": {
+            "ar": "نهى النبي ﷺ أن يقول أحد إنه خير من يونس؛ فلا يُنتقص نبي بما قصّه الله من خبره، وقد اجتباه ربه وجعله من الصالحين."
+          },
+          "basedOn": [
+            "yunus.rescue"
+          ]
+        },
+        {
+          "type": "infographic",
+          "visualId": "yunus-story",
+          "caption": {
+            "ar": "قصة يونس عليه السلام كما ذكرها القرآن."
+          }
+        }
+      ]
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "editorialFlags": [],
+    "authoredBy": "claude-2026-12-10",
+    "coverage": "complete"
+  }
+}

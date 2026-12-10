@@ -88,6 +88,7 @@ Future<ReconciliationReport> reconcileUserData({
           FoundChapter(:final chapter) => chapter.revision,
           FoundSeerahChapter(:final chapter) => chapter.revision,
           FoundSeerahTopic(:final topic) => topic.revision,
+          FoundProphetSection(:final section) => section.revision,
           _ => null,
         };
         if (revision == null) {

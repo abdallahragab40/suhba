@@ -26,7 +26,8 @@ import 'package:suhba/shared/content/presentation/record_links.dart';
 /// A previous or next passage.
 typedef PassageLink = ({String label, String title, VoidCallback open});
 
-/// The reader shared by Seerah chapters and thematic essays: a tracked
+/// The reader shared by Seerah chapters, thematic essays and the prophets'
+/// passages: a tracked
 /// reader (position, completion, contents, bookmark, reading settings)
 /// with a heading, an abstract, the sourced blocks, related records and
 /// previous/next links.
@@ -41,6 +42,7 @@ class SeerahPassageReader extends ConsumerWidget {
     required this.title,
     required this.abstract,
     required this.blocks,
+    this.parentId = seerahParentId,
     required this.review,
     required this.contentsLabel,
     required this.contents,
@@ -58,7 +60,13 @@ class SeerahPassageReader extends ConsumerWidget {
   final String appBarTitle;
   final String kicker;
   final String title;
-  final String abstract;
+
+  /// Shown under the title; null for none.
+  final String? abstract;
+
+  /// The work the passage belongs to, for its position and bookmark:
+  /// [seerahParentId], or a prophet's id.
+  final String parentId;
   final List<ContentBlock> blocks;
   final ReviewInfo review;
   final String contentsLabel;
@@ -86,18 +94,18 @@ class SeerahPassageReader extends ConsumerWidget {
       target: target,
       targetId: id,
       revision: revision,
-      parentId: seerahParentId,
+      parentId: parentId,
       title: appBarTitle,
       actions: [
         BookmarkButton(
           target: bookmarkTarget,
           targetId: id,
-          parentId: seerahParentId,
+          parentId: parentId,
         ),
         PassageContentsButton(
           label: contentsLabel,
           target: target,
-          parentId: seerahParentId,
+          parentId: parentId,
           currentId: id,
           entries: contents,
         ),
@@ -127,13 +135,15 @@ class SeerahPassageReader extends ConsumerWidget {
             style: Theme.of(context).textTheme.displaySmall,
           ),
         ),
-        const SizedBox(height: AppSpacing.sm),
-        Text(
-          abstract,
-          style: Theme.of(
-            context,
-          ).textTheme.bodyLarge?.copyWith(color: colors.onSurfaceDim),
-        ),
+        if (abstract case final abstract?) ...[
+          const SizedBox(height: AppSpacing.sm),
+          Text(
+            abstract,
+            style: Theme.of(
+              context,
+            ).textTheme.bodyLarge?.copyWith(color: colors.onSurfaceDim),
+          ),
+        ],
         const SizedBox(height: AppSpacing.xs),
         CoverageNote(review: review),
         if (narrationId != null)

@@ -20,8 +20,9 @@ import 'package:suhba/features/settings/presentation/theme_mode_controller.dart'
 import 'package:suhba/features/support/presentation/support_tile.dart';
 import 'package:suhba/shared/content/providers.dart';
 
-/// Settings (S12): appearance, reading, and about the content. Everything is
-/// saved on the device.
+/// Settings (S12): «مكتبتي» first (since 2.5 it is no longer a tab), then
+/// appearance, reading, and about the content. Everything is saved on the
+/// device.
 class SettingsPage extends ConsumerWidget {
   const SettingsPage({super.key});
 
@@ -64,6 +65,15 @@ class SettingsPage extends ConsumerWidget {
           AppSpacing.xxl,
         ),
         children: [
+          const SizedBox(height: AppSpacing.sm),
+          ListTile(
+            contentPadding: EdgeInsets.zero,
+            leading: const Icon(Icons.bookmarks_outlined),
+            title: Text(l10n.tabSaved),
+            subtitle: Text(l10n.settingsLibrarySubtitle),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => context.push(AppRoutes.library),
+          ),
           group(l10n.settingsAppearance),
           SegmentedButton<ThemeMode>(
             segments: [

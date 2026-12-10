@@ -1,0 +1,9 @@
+# Narration script: the content's own words, marked for the voice. See tool/narration/render_narration.py.
+# The name and the summary are not read: the summary quotes the Qur'an, and the first line names him.
+name	-
+summary	-
+overview.0	زَكَرِيَّا عَلَيْهِ السَّلَامُ كَفَلَ مَرْيَم، وَكَانَ يَجِدُ عِنْدَهَا رِزْقًا مِنَ اللهِ كُلَّمَا زَارَهَا فِي مِحْرَابِهَا.
+overview.1	فَدَعَا رَبَّهُ سِرًّا، وَقَدْ كَبِرَتْ سِنُّهُ وَامْرَأَتُهُ عَاقِر، أَنْ يَهَبَ لَهُ وَلَدًا صَالِحًا.
+overview.2	فَبَشَّرَتْهُ المَلَائِكَةُ بِيَحْيَى وَهُوَ يُصَلِّي فِي مِحْرَابِه.
+overview.3	وَكَانَ هُوَ وَأَهْلُ بَيْتِهِ سَبَّاقِينَ إِلَى الخَيْر، خَاشِعِينَ لِرَبِّهِم.
+overview.4	وَأَخْبَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ كَانَ نَجَّارًا.

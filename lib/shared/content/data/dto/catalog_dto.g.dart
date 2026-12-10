@@ -657,6 +657,8 @@ const _$ContentKindEnumMap = {
   ContentKind.seerahTopic: 'seerahTopic',
   ContentKind.visual: 'visual',
   ContentKind.glossaryTerm: 'glossaryTerm',
+  ContentKind.prophets: 'prophets',
+  ContentKind.prophet: 'prophet',
 };
 
 _EditionCompanionsDto _$EditionCompanionsDtoFromJson(

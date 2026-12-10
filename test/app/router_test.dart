@@ -11,6 +11,7 @@ import 'package:suhba/features/companions/presentation/directory/directory_page.
 import 'package:suhba/features/companions/presentation/profile/companion_profile_page.dart';
 import 'package:suhba/features/explore/presentation/explore_page.dart';
 import 'package:suhba/features/home/presentation/home_page.dart';
+import 'package:suhba/features/prophets/presentation/prophets_hub_page.dart';
 import 'package:suhba/features/seerah/presentation/seerah_chapter_page.dart';
 import 'package:suhba/features/seerah/presentation/seerah_hub_page.dart';
 import 'package:suhba/features/settings/presentation/settings_page.dart';
@@ -40,6 +41,12 @@ void main() {
       expect(AppRoutes.event('badr'), '/events/badr');
       expect(AppRoutes.place('makkah'), '/places/makkah');
       expect(AppRoutes.visual('hijrah-route'), '/visuals/hijrah-route');
+      expect(AppRoutes.prophet('yunus'), '/prophets/yunus');
+      expect(
+        AppRoutes.prophetSection('yunus', 'yunus.whale'),
+        '/prophets/yunus/sections/yunus.whale',
+      );
+      expect(AppRoutes.library, '/settings/library');
     });
 
     test('rejects IDs that are not ASCII slugs', () {
@@ -77,7 +84,13 @@ void main() {
       tester,
     ) async {
       await pumpRouter(tester);
-      for (final tab in ['الرئيسية', 'السيرة', 'الصحابة', 'استكشف', 'مكتبتي']) {
+      for (final tab in [
+        'الرئيسية',
+        'السيرة',
+        'الصحابة',
+        'الأنبياء',
+        'استكشف',
+      ]) {
         await tapTab(tester, tab);
         expect(find.byTooltip('بحث'), findsOneWidget, reason: tab);
         expect(find.byTooltip('الإعدادات'), findsOneWidget, reason: tab);
@@ -91,14 +104,14 @@ void main() {
 
     testApp('each destination shows its page', (tester) async {
       await pumpRouter(tester);
+      await tapTab(tester, 'الأنبياء');
+      expect(find.byType(ProphetsHubPage), findsOneWidget);
       await tapTab(tester, 'السيرة');
       expect(find.byType(SeerahHubPage), findsOneWidget);
       await tapTab(tester, 'الصحابة');
       expect(find.byType(DirectoryPage), findsOneWidget);
       await tapTab(tester, 'استكشف');
       expect(find.byType(ExplorePage), findsOneWidget);
-      await tapTab(tester, 'مكتبتي');
-      expect(find.byType(SavedPage), findsOneWidget);
       await tapTab(tester, 'الرئيسية');
       expect(find.byType(HomePage), findsOneWidget);
     });
@@ -115,10 +128,38 @@ void main() {
             ),
           )
           .dx;
+      // Seerah and Companions keep their 2.4 places; the prophets take
+      // the place «مكتبتي» left, before Explore.
       expect(x('الرئيسية'), greaterThan(x('السيرة')));
       expect(x('السيرة'), greaterThan(x('الصحابة')));
-      expect(x('الصحابة'), greaterThan(x('استكشف')));
-      expect(x('استكشف'), greaterThan(x('مكتبتي')));
+      expect(x('الصحابة'), greaterThan(x('الأنبياء')));
+      expect(x('الأنبياء'), greaterThan(x('استكشف')));
+    });
+
+    testApp('«مكتبتي» opens from Settings, and old links lead there', (
+      tester,
+    ) async {
+      final router = await pumpRouter(tester);
+      expect(
+        find.descendant(
+          of: find.byType(NavigationBar),
+          matching: find.text('مكتبتي'),
+        ),
+        findsNothing,
+      );
+      await tester.tap(find.byTooltip('الإعدادات'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('مكتبتي'));
+      await tester.pumpAndSettle();
+      expect(find.byType(SavedPage), findsOneWidget);
+
+      router.go('/saved');
+      await tester.pumpAndSettle();
+      expect(find.byType(SavedPage), findsOneWidget);
+      expect(
+        router.routerDelegate.currentConfiguration.uri.path,
+        AppRoutes.library,
+      );
     });
 
     testApp('on a wide screen the destinations move to a rail', (tester) async {
