@@ -59,7 +59,7 @@ void main() {
       reporter: reporter,
       open: () => Future.error(StateError('no preferences')),
     );
-    expect(store, isA<MemorySettingsStore>());
+    expect(store, isA<TemporarySettingsStore>());
     expect(store.getString(SettingsKeys.themeMode), isNull);
     // Still usable for this run.
     await store.setString(SettingsKeys.themeMode, 'dark');

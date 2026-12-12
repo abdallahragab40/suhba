@@ -1,9 +1,16 @@
 import 'package:suhba/features/journeys/domain/journey_progress.dart';
 
+/// A journey whose attempt on this device gives way to a later one, and how
+/// many [steps] done in it (finished or answered) are lost.
+typedef ReplacedJourney = ({String journeyId, int steps});
+
 class JourneyImport {
-  const JourneyImport(this.enrollments, this.steps);
+  const JourneyImport(this.enrollments, this.steps, {this.replaced = const []});
   final List<JourneyEnrollment> enrollments;
   final List<JourneyStepProgress> steps;
+
+  /// Only the journeys in which something is lost.
+  final List<ReplacedJourney> replaced;
 }
 
 /// A restart creates a newer attempt. Old attempts can never resurrect reset
@@ -57,8 +64,22 @@ JourneyImport mergeJourneys({
       answeredKeys: answered,
     );
   }
+  // A step only skipped (its reading left the content) is no work of the
+  // reader's.
+  final lost = <String, int>{};
+  for (final s in localSteps) {
+    if (current(s) || (s.completedAt == null && s.answeredKeys.isEmpty)) {
+      continue;
+    }
+    if (!changed.containsKey(s.journeyId)) continue;
+    lost[s.journeyId] = (lost[s.journeyId] ?? 0) + 1;
+  }
   return JourneyImport(
     changed.values.toList()..sort((a, b) => a.journeyId.compareTo(b.journeyId)),
     changedSteps.values.toList()..sort((a, b) => key(a).compareTo(key(b))),
+    replaced: [
+      for (final MapEntry(key: id, value: steps) in lost.entries)
+        (journeyId: id, steps: steps),
+    ]..sort((a, b) => a.journeyId.compareTo(b.journeyId)),
   );
 }

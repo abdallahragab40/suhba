@@ -17,5 +17,16 @@ abstract interface class SupportStore {
   /// cannot be reached.
   Future<List<SupportGift>> gifts();
 
+  /// Whether an earlier gift is still unresolved. Until it is, [give] opens
+  /// no second payment.
+  bool get waiting;
+
+  /// Opens the store's payment for [gift] and answers for that gift only.
+  /// While [waiting], opens nothing and answers [SupportOutcome.pending].
   Future<SupportOutcome> give(SupportGift gift);
+
+  /// Asks the store again about the gift it was [waiting] for:
+  /// [SupportOutcome.paid] once it is paid, [SupportOutcome.pending] while
+  /// there is no news, [SupportOutcome.failed] if it came to nothing.
+  Future<SupportOutcome> recheck();
 }

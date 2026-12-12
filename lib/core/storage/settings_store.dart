@@ -128,6 +128,66 @@ class MemorySettingsStore implements SettingsStore {
       _values[_known(key)] = value;
 }
 
+/// Stands in for the device's settings when they could not be opened: in
+/// memory, until [retry] opens them after all.
+class TemporarySettingsStore extends MemorySettingsStore {
+  TemporarySettingsStore(this._open);
+
+  final Future<SettingsStore> Function() _open;
+  SettingsStore? _saved;
+
+  bool get temporary => _saved == null;
+
+  /// Records of this run that replace the saved ones: a payment opened now
+  /// must still be finished, and imported data still checked.
+  static const _carried = {
+    SettingsKeys.supportUnfinished,
+    SettingsKeys.reconciledContent,
+  };
+
+  /// Opens the saved settings; throws if that fails again. What is saved
+  /// wins over what was set meanwhile, which started from the defaults:
+  /// nothing saved is lost. Only what was never saved is taken over.
+  Future<void> retry() async {
+    if (!temporary) return;
+    final saved = await _open();
+    for (final MapEntry(:key, :value) in _values.entries.toList()) {
+      switch (value) {
+        case final String text
+            when _carried.contains(key) || saved.getString(key) == null:
+          await saved.setString(key, text);
+        case final double number when saved.getDouble(key) == null:
+          await saved.setDouble(key, number);
+      }
+    }
+    _saved = saved;
+  }
+
+  @override
+  String? getString(String key) => switch (_saved) {
+    final saved? => saved.getString(key),
+    null => super.getString(key),
+  };
+
+  @override
+  double? getDouble(String key) => switch (_saved) {
+    final saved? => saved.getDouble(key),
+    null => super.getDouble(key),
+  };
+
+  @override
+  Future<void> setString(String key, String value) => switch (_saved) {
+    final saved? => saved.setString(key, value),
+    null => super.setString(key, value),
+  };
+
+  @override
+  Future<void> setDouble(String key, double value) => switch (_saved) {
+    final saved? => saved.setDouble(key, value),
+    null => super.setDouble(key, value),
+  };
+}
+
 /// [SettingsStore] over shared_preferences, on the device only.
 class PrefsSettingsStore implements SettingsStore {
   PrefsSettingsStore(this._prefs);

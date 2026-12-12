@@ -4,9 +4,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/database/database_provider.dart';
+import 'package:suhba/core/share/share_service.dart';
 import 'package:suhba/features/journeys/data/journey_reconciliation.dart';
+import 'package:suhba/features/journeys/domain/journey_import.dart';
 import 'package:suhba/features/journeys/domain/journey_progress.dart';
 import 'package:suhba/features/journeys/presentation/journey_providers.dart';
+import 'package:suhba/features/personal_data/data/file_opener.dart';
 import 'package:suhba/features/personal_data/domain/reading_data_archive.dart';
 import 'package:suhba/features/personal_data/presentation/reading_data_transfer.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
@@ -16,6 +19,15 @@ import 'package:suhba/shared/content/providers.dart';
 
 import '../../helpers/app_harness.dart';
 import '../../helpers/journey_bundle.dart';
+import '../../helpers/recording_share.dart';
+
+class _Opener implements FileOpener {
+  _Opener(this.text);
+  String text;
+
+  @override
+  Future<String?> openJsonText() async => text;
+}
 
 void main() {
   const id = 'meet-the-companions';
@@ -376,6 +388,145 @@ void main() {
       expect(decodeArchive(jsonEncode(bad)), isA<ArchiveRejected>());
     },
   );
+
+  testApp(
+    'a journey started again elsewhere asks before it replaces the steps done here',
+    (tester) async {
+      tester.view
+        ..devicePixelRatio = 1
+        ..physicalSize = const Size(600, 2400);
+      addTearDown(tester.view.reset);
+      final started = DateTime.utc(2026, 10);
+      final restarted = DateTime.utc(2026, 10, 5);
+      JourneyEnrollment attempt(DateTime at) => JourneyEnrollment(
+        journeyId: id,
+        startedAt: at,
+        updatedAt: at,
+        paused: false,
+      );
+      String file(DateTime at) => encodeArchive(
+        ReadingDataArchive(
+          bookmarks: const [],
+          progress: const [],
+          exportedAt: DateTime.utc(2026, 10, 8),
+          journeys: [attempt(at)],
+        ),
+      );
+      final opener = _Opener(file(restarted));
+      final share = RecordingShare();
+      final app = AppUnderTest(
+        bundle: journeyBundle(),
+        location: AppRoutes.settings,
+        overrides: [
+          fileOpenerProvider.overrideWithValue(opener),
+          shareServiceProvider.overrideWithValue(share),
+        ],
+      );
+      final repo = app.container.read(journeyRepositoryProvider);
+      await repo.saveEnrollment(attempt(started));
+      for (final step in ['first', 'second']) {
+        await repo.saveStep(
+          JourneyStepProgress(
+            journeyId: id,
+            stepId: '$id.$step',
+            startedAt: started,
+            updatedAt: started,
+            completedAt: started,
+          ),
+        );
+      }
+      Future<String> rows() async => encodeArchive(
+        ReadingDataArchive(
+          bookmarks: const [],
+          progress: const [],
+          exportedAt: started,
+          journeys: await repo.enrollments(),
+          journeySteps: await repo.steps(),
+        ),
+      );
+      final before = await rows();
+      await app.pump(tester);
+      Future<void> open() async {
+        await tester.tap(find.text('استيراد بيانات القراءة'));
+        await tester.pumpAndSettle();
+      }
+
+      await open();
+      expect(
+        find.textContaining('سيحلّ التقدّم الموجود في الملف محلّ تقدّمك'),
+        findsOneWidget,
+      );
+      expect(find.textContaining('ستفقد خطوتين'), findsOneWidget);
+      expect(find.textContaining('لا يُحذف شيء'), findsNothing);
+      expect(find.textContaining('سيُضاف من المحفوظات'), findsNothing);
+      await tester.tap(find.text('إلغاء'));
+      await tester.pumpAndSettle();
+      expect(await rows(), before);
+
+      // Exported first, then asked again.
+      await open();
+      await tester.tap(find.text('تصدير بياناتي أولًا'));
+      await tester.pumpAndSettle();
+      final backup = decodeArchive(share.files.single.content);
+      expect((backup as ArchiveDecoded).archive.journeySteps, hasLength(2));
+      expect(await rows(), before);
+      await tester.tap(find.text('استبدال ومتابعة'));
+      await tester.pumpAndSettle();
+      expect(find.text('تم الاستيراد.'), findsOneWidget);
+      expect((await repo.enrollments()).single.startedAt, restarted);
+      expect(await repo.steps(), isEmpty);
+
+      // The same file again, then the older attempt: neither changes a thing.
+      final after = await rows();
+      for (final text in [file(restarted), share.files.single.content]) {
+        opener.text = text;
+        ScaffoldMessenger.of(
+          tester.element(find.text('استيراد بيانات القراءة')),
+        ).clearSnackBars();
+        await tester.pumpAndSettle();
+        await open();
+        expect(find.textContaining('لا جديد في هذا الملف'), findsOneWidget);
+        expect(await rows(), after);
+      }
+    },
+  );
+
+  test('only steps the reader worked on count as replaced', () {
+    final started = DateTime.utc(2026, 10);
+    JourneyEnrollment attempt(DateTime at) => JourneyEnrollment(
+      journeyId: id,
+      startedAt: at,
+      updatedAt: at,
+      paused: false,
+    );
+    JourneyStepProgress step(
+      String name, {
+      DateTime? completedAt,
+      bool skipped = false,
+      Set<String> answers = const {},
+    }) => JourneyStepProgress(
+      journeyId: id,
+      stepId: '$id.$name',
+      startedAt: started,
+      updatedAt: started,
+      completedAt: completedAt,
+      skipped: skipped,
+      answeredKeys: answers,
+    );
+    List<ReplacedJourney> replaced(DateTime incoming) => mergeJourneys(
+      local: [attempt(started)],
+      localSteps: [
+        step('done', completedAt: started),
+        step('answered', answers: const {'q'}),
+        step('gone', skipped: true),
+      ],
+      incoming: [attempt(incoming)],
+      incomingSteps: const [],
+    ).replaced;
+    expect(replaced(DateTime.utc(2026, 10, 5)), [(journeyId: id, steps: 2)]);
+    expect(replaced(started), isEmpty);
+    expect(replaced(DateTime.utc(2026, 9)), isEmpty);
+  });
 
   testApp('journeys can be opened from Explore and direct links stay locked', (
     tester,

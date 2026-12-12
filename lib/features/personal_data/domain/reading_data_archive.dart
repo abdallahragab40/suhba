@@ -56,8 +56,14 @@ class ReadingDataArchive {
   /// (`prophet`, `prophetSection`), which older apps cannot read.
   static const version = 4;
 
-  /// Files larger than this are refused before parsing.
-  static const maxBytes = 2 * 1024 * 1024;
+  /// Files larger than this are refused before parsing, and never exported:
+  /// every export can be imported.
+  static const maxBytes = maxMegabytes * 1024 * 1024;
+  static const maxMegabytes = 16;
+
+  /// The limit up to 2.5.1. Larger exports leave out the indentation, so
+  /// that as many as possible can still be read there.
+  static const legacyMaxBytes = 2 * 1024 * 1024;
 
   final List<Bookmark> bookmarks;
   final List<ReadingProgress> progress;
@@ -73,8 +79,10 @@ class ReadingDataArchive {
 /// Why a file was refused. The whole file is refused on the first problem:
 /// a partial import would be hard to reason about.
 enum ArchiveProblem {
-  /// Not JSON, or larger than [ReadingDataArchive.maxBytes].
   notJson,
+
+  /// Larger than [ReadingDataArchive.maxBytes].
+  tooLarge,
 
   /// JSON, but not a reading-data export from this app.
   notAnExport,
@@ -109,76 +117,83 @@ final class ArchiveRejected extends ArchiveDecoding {
 /// Same rule as route IDs: ASCII slugs.
 final _slug = RegExp(r'^[a-z0-9]+(?:[-.][a-z0-9]+)*$');
 
-String encodeArchive(ReadingDataArchive a) =>
-    const JsonEncoder.withIndent('  ').convert({
-      'format': ReadingDataArchive.format,
-      'version': ReadingDataArchive.version,
-      'exportedAt': a.exportedAt.toUtc().toIso8601String(),
-      'contentVersion': ?a.contentVersion,
-      'bookmarks': [
-        for (final b in a.bookmarks)
-          {
-            'target': b.target.name,
-            'targetId': b.targetId,
-            'parentId': ?b.parentId,
-            'createdAt': b.createdAt.toUtc().toIso8601String(),
-          },
-      ],
-      'journeys': [
-        for (final j in a.journeys)
-          {
-            'journeyId': j.journeyId,
-            'startedAt': j.startedAt.toUtc().toIso8601String(),
-            'updatedAt': j.updatedAt.toUtc().toIso8601String(),
-            'paused': j.paused,
-          },
-      ],
-      'journeySteps': [
-        for (final s in a.journeySteps)
-          {
-            'journeyId': s.journeyId,
-            'stepId': s.stepId,
-            'startedAt': s.startedAt.toUtc().toIso8601String(),
-            'updatedAt': s.updatedAt.toUtc().toIso8601String(),
-            'completedAt': ?s.completedAt?.toUtc().toIso8601String(),
-            'skipped': s.skipped,
-            'answeredKeys': s.answeredKeys.toList()..sort(),
-          },
-      ],
-      'reviews': [
-        for (final r in a.reviews)
-          {
-            'questionKey': r.questionKey,
-            'box': r.box,
-            'dueOn': r.dueOn.toUtc().toIso8601String(),
-            'lastAnsweredAt': r.lastAnsweredAt.toUtc().toIso8601String(),
-            'timesRight': r.timesRight,
-            'timesWrong': r.timesWrong,
-          },
-      ],
-      'progress': [
-        for (final p in a.progress)
-          {
-            'target': p.target.name,
-            'targetId': p.targetId,
-            'parentId': p.parentId,
-            'fraction': p.fraction,
-            'completed': p.completed,
-            'contentVersion': p.contentVersion,
-            'updatedAt': p.updatedAt.toUtc().toIso8601String(),
-            'targetRevision': ?p.targetRevision,
-            'blockIndex': ?p.blockIndex,
-            'blockOffset': ?p.blockOffset,
-          },
-      ],
-    });
+String encodeArchive(ReadingDataArchive a) {
+  final json = _archiveJson(a);
+  final text = const JsonEncoder.withIndent('  ').convert(json);
+  return utf8.encode(text).length > ReadingDataArchive.legacyMaxBytes
+      ? jsonEncode(json)
+      : text;
+}
+
+Map<String, Object?> _archiveJson(ReadingDataArchive a) => {
+  'format': ReadingDataArchive.format,
+  'version': ReadingDataArchive.version,
+  'exportedAt': a.exportedAt.toUtc().toIso8601String(),
+  'contentVersion': ?a.contentVersion,
+  'bookmarks': [
+    for (final b in a.bookmarks)
+      {
+        'target': b.target.name,
+        'targetId': b.targetId,
+        'parentId': ?b.parentId,
+        'createdAt': b.createdAt.toUtc().toIso8601String(),
+      },
+  ],
+  'journeys': [
+    for (final j in a.journeys)
+      {
+        'journeyId': j.journeyId,
+        'startedAt': j.startedAt.toUtc().toIso8601String(),
+        'updatedAt': j.updatedAt.toUtc().toIso8601String(),
+        'paused': j.paused,
+      },
+  ],
+  'journeySteps': [
+    for (final s in a.journeySteps)
+      {
+        'journeyId': s.journeyId,
+        'stepId': s.stepId,
+        'startedAt': s.startedAt.toUtc().toIso8601String(),
+        'updatedAt': s.updatedAt.toUtc().toIso8601String(),
+        'completedAt': ?s.completedAt?.toUtc().toIso8601String(),
+        'skipped': s.skipped,
+        'answeredKeys': s.answeredKeys.toList()..sort(),
+      },
+  ],
+  'reviews': [
+    for (final r in a.reviews)
+      {
+        'questionKey': r.questionKey,
+        'box': r.box,
+        'dueOn': r.dueOn.toUtc().toIso8601String(),
+        'lastAnsweredAt': r.lastAnsweredAt.toUtc().toIso8601String(),
+        'timesRight': r.timesRight,
+        'timesWrong': r.timesWrong,
+      },
+  ],
+  'progress': [
+    for (final p in a.progress)
+      {
+        'target': p.target.name,
+        'targetId': p.targetId,
+        'parentId': p.parentId,
+        'fraction': p.fraction,
+        'completed': p.completed,
+        'contentVersion': p.contentVersion,
+        'updatedAt': p.updatedAt.toUtc().toIso8601String(),
+        'targetRevision': ?p.targetRevision,
+        'blockIndex': ?p.blockIndex,
+        'blockOffset': ?p.blockOffset,
+      },
+  ],
+};
 
 /// Reads an export, refusing anything malformed. IDs must be slugs; a
 /// section or chapter must name its parent; fractions and offsets lie in
 /// 0–1; dates must parse.
 ArchiveDecoding decodeArchive(String text) {
   if (utf8.encode(text).length > ReadingDataArchive.maxBytes) {
-    return const ArchiveRejected(ArchiveProblem.notJson);
+    return const ArchiveRejected(ArchiveProblem.tooLarge);
   }
   final Object? json;
   try {
@@ -342,6 +357,7 @@ class ImportPlan {
     this.keptReviews = 0,
     this.journeysToSave = const [],
     this.journeyStepsToSave = const [],
+    this.replacedJourneys = const [],
   });
 
   /// Saved items not on this device; added exactly as exported.
@@ -357,6 +373,10 @@ class ImportPlan {
   final int keptReviews;
   final List<JourneyEnrollment> journeysToSave;
   final List<JourneyStepProgress> journeyStepsToSave;
+
+  /// Journeys started again later in the file, whose steps on this device
+  /// are lost. The only thing an import ever takes away; the reader is asked.
+  final List<ReplacedJourney> replacedJourneys;
   int get changedJourneys => {
     ...journeysToSave.map((j) => j.journeyId),
     ...journeyStepsToSave.map((s) => s.journeyId),
@@ -370,8 +390,9 @@ class ImportPlan {
       journeyStepsToSave.isEmpty;
 }
 
-/// Merges an archive into what is on the device, deterministically and
-/// without ever removing anything:
+/// Merges an archive into what is on the device, deterministically. Nothing
+/// is removed but the steps of a journey that the file holds a later start
+/// of, which [ImportPlan.replacedJourneys] names:
 ///
 /// - A **saved item** already here is kept as it is; one that is not is
 ///   added with its original date. Duplicates within the file keep the
@@ -450,6 +471,7 @@ ImportPlan planImport({
   return ImportPlan(
     journeysToSave: journeyPlan.enrollments,
     journeyStepsToSave: journeyPlan.steps,
+    replacedJourneys: journeyPlan.replaced,
     reviewsToSave: reviewsToSave,
     keptReviews: incomingReviews.length - reviewsToSave.length,
     newBookmarks: newBookmarks,

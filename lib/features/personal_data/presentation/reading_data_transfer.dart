@@ -1,11 +1,11 @@
 import 'dart:convert';
-import 'dart:typed_data';
 import 'dart:ui';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:suhba/app/reconciliation/user_data_reconciliation.dart';
 import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/share/share_service.dart';
+import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/bookmarks/presentation/bookmark_providers.dart';
 import 'package:suhba/features/journeys/presentation/journey_providers.dart';
 import 'package:suhba/features/personal_data/data/file_opener.dart';
@@ -35,6 +35,22 @@ final class ImportRefused extends ImportChoice {
 final class ImportReady extends ImportChoice {
   const ImportReady(this.plan);
   final ImportPlan plan;
+}
+
+/// How an import that was saved ended; one that failed is rolled back and
+/// throws instead.
+enum ImportOutcome {
+  /// Saved, and all of it checked against the content.
+  checked,
+
+  /// Saved, but something could not be checked; tried again at the next
+  /// start.
+  unchecked,
+}
+
+/// The data is too large for a file that could be imported again.
+class ExportTooLarge implements Exception {
+  const ExportTooLarge();
 }
 
 /// Export and import of saved items and reading positions (E10).
@@ -69,12 +85,18 @@ class ReadingDataTransfer {
   }
 
   /// Hands the export file to the share sheet (to save it or send it).
+  /// Throws [ExportTooLarge] rather than share a file that [choose] would
+  /// refuse.
   Future<void> export({String? subject, Rect? origin}) async {
     final archive = await snapshot();
+    final bytes = utf8.encode(encodeArchive(archive));
+    if (bytes.length > ReadingDataArchive.maxBytes) {
+      throw const ExportTooLarge();
+    }
     await _ref
         .read(shareServiceProvider)
         .shareFile(
-          Uint8List.fromList(utf8.encode(encodeArchive(archive))),
+          bytes,
           fileName: fileName(archive.exportedAt.toLocal()),
           mimeType: 'application/json',
           subject: subject,
@@ -89,7 +111,7 @@ class ReadingDataTransfer {
     try {
       text = await _ref.read(fileOpenerProvider).openJsonText();
     } on FileTooLarge {
-      return const ImportRefused(ArchiveProblem.notJson);
+      return const ImportRefused(ArchiveProblem.tooLarge);
     }
     if (text == null) return const ImportCancelled();
     return switch (decodeArchive(text)) {
@@ -114,14 +136,49 @@ class ReadingDataTransfer {
     };
   }
 
-  /// Writes [plan] in one transaction (all of it or none), then checks the
+  /// Writes [plan] in one transaction (all of it or none, and throws if
+  /// none), then checks the
   /// result against the content as on a new build: positions in passages
   /// that no longer exist are dropped, and positions in edited passages are
   /// kept but not restored silently.
-  Future<void> apply(ImportPlan plan) async {
+  Future<ImportOutcome> apply(ImportPlan plan) async {
+    final settings = _ref.read(settingsStoreProvider);
+    final checkedBuild =
+        settings.getString(SettingsKeys.reconciledContent) ?? '';
+    // Before anything is written: were the app closed half-way, the next
+    // start would check what was imported.
+    await settings.setString(SettingsKeys.reconciledContent, '');
+    try {
+      await _save(plan);
+    } on Object {
+      await settings.setString(SettingsKeys.reconciledContent, checkedBuild);
+      rethrow;
+    }
+    try {
+      final manifest = await _ref.read(contentManifestProvider.future);
+      final report = await reconcileUserData(
+        content: _ref.read(contentRepositoryProvider),
+        bookmarks: _ref.read(bookmarkRepositoryProvider),
+        progress: _ref.read(readingProgressRepositoryProvider),
+        contentVersion: manifest.contentVersion,
+        journeys: _ref.read(journeyRepositoryProvider),
+        clock: _ref.read(clockProvider),
+      );
+      if (!report.complete) return ImportOutcome.unchecked;
+      await settings.setString(
+        SettingsKeys.reconciledContent,
+        contentBuildOf(manifest),
+      );
+      return ImportOutcome.checked;
+    } on Object {
+      return ImportOutcome.unchecked;
+    }
+  }
+
+  Future<void> _save(ImportPlan plan) {
     final bookmarks = _ref.read(bookmarkRepositoryProvider);
     final progress = _ref.read(readingProgressRepositoryProvider);
-    await _ref.read(appDatabaseProvider).transaction(() async {
+    return _ref.read(appDatabaseProvider).transaction(() async {
       final journeys = _ref.read(journeyRepositoryProvider);
       final local = await journeys.enrollments();
       for (final e in plan.journeysToSave) {
@@ -144,15 +201,6 @@ class ReadingDataTransfer {
         await progress.save(p);
       }
     });
-    final manifest = await _ref.read(contentManifestProvider.future);
-    await reconcileUserData(
-      content: _ref.read(contentRepositoryProvider),
-      bookmarks: bookmarks,
-      progress: progress,
-      contentVersion: manifest.contentVersion,
-      journeys: _ref.read(journeyRepositoryProvider),
-      clock: _ref.read(clockProvider),
-    );
   }
 }
 

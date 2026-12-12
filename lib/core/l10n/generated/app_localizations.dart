@@ -1223,8 +1223,14 @@ abstract class AppLocalizations {
   /// Support sheet: the store has not confirmed the payment yet.
   ///
   /// In ar, this message translates to:
-  /// **'الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.'**
+  /// **'لم يؤكّد المتجر الدفع بعد. لا يلزمك أن تدفع مرّة أخرى، ويمكنك التحقق من حالته لاحقًا.'**
   String get supportPending;
+
+  /// The gift sheet: asks the store again about a payment it has not confirmed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحقّق من حالة الدفع'**
+  String get supportRecheck;
 
   /// Support sheet: the payment failed.
   ///
@@ -2819,7 +2825,7 @@ abstract class AppLocalizations {
   /// Settings: import subtitle.
   ///
   /// In ar, this message translates to:
-  /// **'يضيف ما في الملف إلى ما على هذا الجهاز، ولا يحذف شيئًا.'**
+  /// **'يضيف ما في الملف إلى ما على هذا الجهاز، ويخبرك أولًا إن كان سيستبدل تقدّم رحلة.'**
   String get settingsImportSubtitle;
 
   /// Share subject of the export file.
@@ -2843,8 +2849,56 @@ abstract class AppLocalizations {
   /// Import confirmation: what will change.
   ///
   /// In ar, this message translates to:
-  /// **'سيُضاف من المحفوظات: {items}، ومن مواضع القراءة: {texts}. ويبقى ما سواه على هذا الجهاز كما هو، ولا يُحذف شيء.'**
+  /// **'سيُضاف من المحفوظات: {items}، ومن مواضع القراءة: {texts}.'**
   String importConfirmMessage(String items, String texts);
+
+  /// Import confirmation, when no journey attempt is replaced.
+  ///
+  /// In ar, this message translates to:
+  /// **'ويبقى ما سواه على هذا الجهاز كما هو، ولا يُحذف شيء.'**
+  String get importKeepsAll;
+
+  /// Import confirmation, after the journeys whose progress is replaced.
+  ///
+  /// In ar, this message translates to:
+  /// **'ويبقى ما سوى ذلك على هذا الجهاز كما هو.'**
+  String get importKeepsRest;
+
+  /// Import warning: the file holds a later start of these journeys; the list follows.
+  ///
+  /// In ar, this message translates to:
+  /// **'{count, plural, =1{بدأت هذه الرحلة من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيها:} =2{بدأت هاتين الرحلتين من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيهما:} other{بدأت هذه الرحلات من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيها:}}'**
+  String importReplacesJourneys(int count);
+
+  /// Import warning: one journey and how many of its steps on this device are replaced; n is the formatted count.
+  ///
+  /// In ar, this message translates to:
+  /// **'{journey}: {count, plural, =1{ستفقد خطوة واحدة} =2{ستفقد خطوتين} few{ستفقد {n} خطوات} other{ستفقد {n} خطوة}}'**
+  String importReplacedSteps(String journey, int count, String n);
+
+  /// Import warning: a journey this build of the app does not have.
+  ///
+  /// In ar, this message translates to:
+  /// **'رحلة ليست في هذا الإصدار'**
+  String get importUnknownJourney;
+
+  /// Import warning: the question after what is replaced.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل تريد المتابعة؟'**
+  String get importReplaceQuestion;
+
+  /// Import confirmation button when journey progress is replaced.
+  ///
+  /// In ar, this message translates to:
+  /// **'استبدال ومتابعة'**
+  String get importReplace;
+
+  /// Import warning: exports this device's data before deciding.
+  ///
+  /// In ar, this message translates to:
+  /// **'تصدير بياناتي أولًا'**
+  String get importExportFirst;
 
   /// Import confirmation button.
   ///
@@ -2864,10 +2918,16 @@ abstract class AppLocalizations {
   /// **'تم الاستيراد.'**
   String get importDone;
 
+  /// Import saved, but some records could not be checked against the content; tried again at the next start.
+  ///
+  /// In ar, this message translates to:
+  /// **'تم الاستيراد، وتعذّر التحقق من بعض ما فيه الآن. سيُعاد التحقق عند فتح التطبيق مرّة أخرى.'**
+  String get importDoneUnchecked;
+
   /// Import failed while writing.
   ///
   /// In ar, this message translates to:
-  /// **'تعذّر إكمال الاستيراد. ما أُضيف قبل الخطأ باقٍ، ولم يُحذف شيء.'**
+  /// **'تعذّر الاستيراد، ولم يتغيّر شيء على هذا الجهاز.'**
   String get importFailed;
 
   /// Export failed.
@@ -2875,6 +2935,12 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تعذّر تصدير البيانات.'**
   String get exportFailed;
+
+  /// Export refused: the app could not import a file this large.
+  ///
+  /// In ar, this message translates to:
+  /// **'بياناتك أكبر من أن تُحفظ في ملف واحد يمكن استيراده (الحدّ {limit} ميغابايت)، فلم يُصدَّر شيء. بياناتك على هذا الجهاز كما هي.'**
+  String exportTooLarge(String limit);
 
   /// Import refused: dialog title.
   ///
@@ -2885,8 +2951,14 @@ abstract class AppLocalizations {
   /// Import refused: not JSON or too large.
   ///
   /// In ar, this message translates to:
-  /// **'هذا ليس ملف بيانات صالحًا، أو أنه أكبر مما يُقبل.'**
+  /// **'هذا ليس ملف بيانات صالحًا.'**
   String get importRefusedNotJson;
+
+  /// Import refused: the file is too large.
+  ///
+  /// In ar, this message translates to:
+  /// **'هذا الملف أكبر مما يُقبل (الحدّ {limit} ميغابايت)، فلم يُستورد شيء.'**
+  String importRefusedTooLarge(String limit);
 
   /// Import refused: not an export.
   ///
@@ -2917,6 +2989,30 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تعذّر فتح الملف، ولم يتغير شيء.'**
   String get importReadFailed;
+
+  /// Home and Settings: the saved settings could not be opened; defaults are in use for this run.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر فتح إعداداتك المحفوظة. القراءة متاحة، لكن ما تغيّره الآن في الإعدادات لن يبقى بعد إغلاق التطبيق.'**
+  String get settingsTemporary;
+
+  /// Tries to open the saved settings again.
+  ///
+  /// In ar, this message translates to:
+  /// **'إعادة المحاولة'**
+  String get settingsTemporaryRetry;
+
+  /// After a retry that failed.
+  ///
+  /// In ar, this message translates to:
+  /// **'ما زال فتح الإعدادات المحفوظة متعذّرًا.'**
+  String get settingsTemporaryStill;
+
+  /// After a retry that worked.
+  ///
+  /// In ar, this message translates to:
+  /// **'عادت إعداداتك المحفوظة.'**
+  String get settingsRestored;
 
   /// Settings: short label, follow the system theme.
   ///
