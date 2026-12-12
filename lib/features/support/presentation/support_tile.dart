@@ -57,17 +57,35 @@ class SupportSheet extends ConsumerStatefulWidget {
 class _SupportSheetState extends ConsumerState<SupportSheet> {
   late SupportGift _chosen = widget.gifts.first;
   bool _busy = false;
-  SupportOutcome? _outcome;
+  bool _checking = false;
+
+  // A gift left waiting is shown at once, also after a restart.
+  late SupportOutcome? _outcome = _store.waiting
+      ? SupportOutcome.pending
+      : null;
+
+  SupportStore get _store => ref.read(supportStoreProvider)!;
 
   Future<void> _give() async {
     setState(() {
       _busy = true;
       _outcome = null;
     });
-    final outcome = await ref.read(supportStoreProvider)!.give(_chosen);
+    final outcome = await _store.give(_chosen);
     if (!mounted) return;
     setState(() {
       _busy = false;
+      _outcome = outcome;
+    });
+  }
+
+  /// For when the store's answer is late.
+  Future<void> _recheck() async {
+    setState(() => _checking = true);
+    final outcome = await _store.recheck();
+    if (!mounted) return;
+    setState(() {
+      _checking = false;
       _outcome = outcome;
     });
   }
@@ -86,6 +104,8 @@ class _SupportSheetState extends ConsumerState<SupportSheet> {
       SupportOutcome.paid || SupportOutcome.cancelled || null => null,
     };
     final paid = _outcome == SupportOutcome.paid;
+    // No second gift while one is unresolved.
+    final waiting = _outcome == SupportOutcome.pending;
 
     return SingleChildScrollView(
       padding: const EdgeInsetsDirectional.fromSTEB(
@@ -117,7 +137,7 @@ class _SupportSheetState extends ConsumerState<SupportSheet> {
                     // Store prices are written left to right.
                     label: Text(gift.price, textDirection: TextDirection.ltr),
                     selected: gift == _chosen,
-                    onSelected: _busy
+                    onSelected: _busy || waiting
                         ? null
                         : (_) {
                             Haptics.selection(context);
@@ -142,11 +162,17 @@ class _SupportSheetState extends ConsumerState<SupportSheet> {
               onPressed: () => Navigator.of(context).pop(),
               child: Text(MaterialLocalizations.of(context).closeButtonLabel),
             )
-          else
+          else if (!waiting)
             FilledButton.icon(
               icon: const Icon(Icons.volunteer_activism_outlined),
               label: Text(l10n.supportGive),
               onPressed: _busy ? null : () => unawaited(_give()),
+            ),
+          if (waiting || (_busy && !paid))
+            OutlinedButton.icon(
+              icon: const Icon(Icons.refresh),
+              label: Text(l10n.supportRecheck),
+              onPressed: _checking ? null : () => unawaited(_recheck()),
             ),
         ],
       ),

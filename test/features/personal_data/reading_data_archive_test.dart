@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:suhba/features/bookmarks/domain/bookmark.dart';
 import 'package:suhba/features/personal_data/domain/reading_data_archive.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
+import 'package:suhba/features/review/domain/review_item.dart';
 
 Bookmark _b(
   String id, {
@@ -96,6 +97,44 @@ void main() {
       expect(back.contentVersion, '0.2.0');
     });
 
+    ReadingDataArchive reviews(int count) => ReadingDataArchive(
+      bookmarks: const [],
+      progress: const [],
+      exportedAt: DateTime.utc(2026, 12, 12),
+      reviews: [
+        for (var i = 0; i < count; i++)
+          ReviewItem(
+            questionKey: 'story:the-cave:question-$i',
+            box: 1,
+            dueOn: DateTime.utc(2026, 12, 13),
+            lastAnsweredAt: DateTime.utc(2026, 12, 12),
+            timesRight: 1,
+            timesWrong: 0,
+          ),
+      ],
+    );
+
+    test('a history too long for 2.5.1 can be imported again', () {
+      final text = encodeArchive(reviews(14000));
+      expect(text, isNot(contains('\n')), reason: 'written compactly');
+      final back = decodeArchive(text) as ArchiveDecoded;
+      expect(back.archive.reviews, hasLength(14000));
+      // A shorter one stays easy to read.
+      expect(encodeArchive(reviews(10)), contains('\n'));
+    });
+
+    test('the size limit, just below, at and above it', () {
+      final text = encodeArchive(reviews(1));
+      String sized(int bytes) => text + ' ' * (bytes - text.length);
+      const limit = ReadingDataArchive.maxBytes;
+      expect(decodeArchive(sized(limit - 1)), isA<ArchiveDecoded>());
+      expect(decodeArchive(sized(limit)), isA<ArchiveDecoded>());
+      expect(
+        (decodeArchive(sized(limit + 1)) as ArchiveRejected).problem,
+        ArchiveProblem.tooLarge,
+      );
+    });
+
     test('optional fields may be absent', () {
       final decoded = _decode(_json(progress: [_progressJson()]));
       final p = (decoded as ArchiveDecoded).archive.progress.single;
@@ -121,7 +160,7 @@ void main() {
     test('too large', () {
       refused(
         decodeArchive(' ' * (ReadingDataArchive.maxBytes + 1)),
-        ArchiveProblem.notJson,
+        ArchiveProblem.tooLarge,
       );
     });
 

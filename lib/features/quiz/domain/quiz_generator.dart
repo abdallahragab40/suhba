@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:suhba/core/domain/historical_date.dart';
 import 'package:suhba/core/text/arabic_normalizer.dart';
 import 'package:suhba/core/text/honorifics.dart';
+import 'package:suhba/features/journeys/domain/journey.dart';
 import 'package:suhba/features/quiz/domain/quiz_question.dart';
 import 'package:suhba/features/search/domain/search_documents.dart';
 import 'package:suhba/shared/content/domain/atlas.dart';
@@ -25,6 +26,7 @@ class QuizContent {
     this.people = const {},
     this.prophets = const [],
     this.visuals = const {},
+    this.journeys = const [],
   });
 
   final List<Companion> companions;
@@ -43,6 +45,9 @@ class QuizContent {
 
   /// The visuals, for the steps of the prophets' story sequences.
   final Map<String, Infographic> visuals;
+
+  /// The guided journeys, for the questions written for their passages.
+  final List<Journey> journeys;
 }
 
 /// Builds rounds of questions from the content. Every question has exactly
@@ -113,6 +118,7 @@ class QuizGenerator {
   }) {
     final kinds =
         QuizKind.values
+            .where((k) => k != QuizKind.passage)
             .where((k) => mode == QuizMode.mixed || k.mode == mode)
             .toList()
           ..shuffle(_random);
@@ -247,7 +253,38 @@ class QuizGenerator {
     QuizKind.peopleOfProphet => _peopleOfProphet(),
     QuizKind.prophetOfPeople => _prophetOfPeople(),
     QuizKind.earliestStoryStep => _earliestStoryStep(),
+    QuizKind.passage => [
+      for (final journey in content.journeys)
+        for (final step in journey.steps) ...passageQuestions(step),
+    ],
   };
+
+  /// The questions written for the passages [step] reads.
+  List<QuizQuestion> passageQuestions(JourneyStep step) => [
+    for (final q in step.questions)
+      ?_build(
+        key: 'passage:${q.id}',
+        kind: QuizKind.passage,
+        subject: q.prompt,
+        correct: TextChoice(q.answer),
+        wrong: [for (final w in q.wrong) TextChoice(w)],
+        explanation: q.evidence,
+        provenance: _passageSource(q.reading),
+        route: q.reading.route,
+      ),
+  ];
+
+  static QuizProvenance _passageSource(StepRef ref) => QuizProvenance(
+    switch (ref.type) {
+      StepRefType.companionSection => QuizSourceType.companion,
+      StepRefType.storyChapter => QuizSourceType.story,
+      StepRefType.seerahChapter => QuizSourceType.seerahChapter,
+      StepRefType.seerahTopic => QuizSourceType.seerahTopic,
+      StepRefType.prophetSection => QuizSourceType.prophet,
+    },
+    ref.parentId ?? ref.targetId,
+    ref.targetId,
+  );
 
   // ── Companions ─────────────────────────────────────────────────────────
 

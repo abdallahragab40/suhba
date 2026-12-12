@@ -32,6 +32,7 @@ import 'package:suhba/features/ramadan/presentation/ramadan_card.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/progress_providers.dart';
 import 'package:suhba/features/seerah/presentation/seerah_hub_page.dart';
+import 'package:suhba/features/settings/presentation/settings_storage_notice.dart';
 import 'package:suhba/features/stories/presentation/story_card.dart';
 import 'package:suhba/shared/content/domain/catalog.dart';
 import 'package:suhba/shared/content/domain/companion.dart';
@@ -191,6 +192,7 @@ class _Home extends ConsumerWidget {
           if (manifest.isDraft)
             paper([const SizedBox(height: AppSpacing.md), const DraftBanner()]),
           paper([
+            const SettingsStorageNotice(),
             if (showSeason)
               RamadanCard(
                 season: season,

@@ -28,15 +28,24 @@ List<QuizQuestion> journeyBank(
   ];
 }
 
-/// Only a complete story supports its record-level participation questions.
-/// Companion metadata and chapter-order comparisons cannot honestly be
-/// attributed to an arbitrary subsection. Those readings use reflection until
-/// passage-specific builders are available. Never fill a step with unrelated facts.
+/// How many questions a step asks at most.
+const journeyStepQuestions = 3;
+
+/// The questions written for the step's own passages come first; those drawn
+/// from records fill what is left. Only a complete story supports its
+/// record-level participation questions: companion metadata and chapter-order
+/// comparisons cannot honestly be attributed to an arbitrary subsection. A
+/// step with neither keeps its reflection alone. Never fill a step with
+/// unrelated facts.
 List<QuizQuestion> journeyQuestions(
   QuizContent content,
   JourneyStep step, {
   List<QuizQuestion>? bank,
 }) {
+  final picked = QuizGenerator(
+    content,
+    random: Random(0),
+  ).passageQuestions(step).take(journeyStepQuestions).toList();
   final wholeStories = {
     for (final story in content.stories)
       if (story.chapters.isNotEmpty &&
@@ -63,7 +72,7 @@ List<QuizQuestion> journeyQuestions(
           ))
         prophet.id,
   };
-  if (wholeStories.isEmpty && wholeProphets.isEmpty) return const [];
+  if (wholeStories.isEmpty && wholeProphets.isEmpty) return picked;
   bool fits(QuizQuestion q) => switch (q.provenance) {
     QuizProvenance(type: QuizSourceType.story, :final recordId) =>
       q.kind == QuizKind.companionInStory && wholeStories.contains(recordId),
@@ -87,11 +96,12 @@ List<QuizQuestion> journeyQuestions(
   for (final q in questions) {
     (byKind[q.kind] ??= []).add(q);
   }
-  final picked = <QuizQuestion>[];
-  for (var round = 0; picked.length < 3; round++) {
+  for (var round = 0; picked.length < journeyStepQuestions; round++) {
     final before = picked.length;
     for (final list in byKind.values) {
-      if (round < list.length && picked.length < 3) picked.add(list[round]);
+      if (round < list.length && picked.length < journeyStepQuestions) {
+        picked.add(list[round]);
+      }
     }
     if (picked.length == before) break;
   }

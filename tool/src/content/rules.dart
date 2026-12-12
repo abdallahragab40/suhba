@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:suhba/core/domain/historical_date.dart';
 import 'package:suhba/core/domain/quran_ref.dart';
 import 'package:suhba/core/domain/reliability.dart';
+import 'package:suhba/core/text/arabic_normalizer.dart';
 import 'package:suhba/features/journeys/data/journey_dto.dart';
 import 'package:suhba/features/journeys/domain/journey.dart';
 import 'package:suhba/shared/content/data/dto/atlas_dto.dart';
@@ -220,7 +221,82 @@ class _Rules {
           sink.error('V2', item.file, path, 'Unknown journey passage "$key".');
         }
       }
+      _childIds(
+        item,
+        '\$.steps[$i].questions',
+        step.questions.map((q) => q.id),
+        parent: step.id,
+      );
+      for (final (j, q) in step.questions.indexed) {
+        _stepQuestion(item, '\$.steps[$i].questions[$j]', step, q);
+      }
     }
+  }
+
+  /// A written question is about a passage of its own step, offers four
+  /// different answers, and quotes the words that settle it exactly.
+  void _stepQuestion(
+    Item<JourneyDto> item,
+    String path,
+    JourneyStepDto step,
+    StepQuestionDto q,
+  ) {
+    final answers = {
+      for (final a in [q.answer, ...q.wrong]) ArabicNormalizer.normalize(a.ar),
+    };
+    if (answers.length != q.wrong.length + 1) {
+      sink.error('V5', item.file, path, 'Question "${q.id}" repeats a choice.');
+    }
+    final reading = step.readings
+        .where((r) => r.targetId == q.passage)
+        .firstOrNull;
+    if (reading == null) {
+      sink.error(
+        'V2',
+        item.file,
+        '$path.passage',
+        'Step "${step.id}" does not read "${q.passage}".',
+      );
+      return;
+    }
+    final Map<String, dynamic> passage;
+    try {
+      passage = journeyPassage(tree, reading).raw;
+    } on Object {
+      return; // an unknown reading is reported above
+    }
+    if (!_quotes(passage, q.evidence.ar)) {
+      sink.error(
+        'V5',
+        item.file,
+        '$path.evidence',
+        'The evidence of "${q.id}" is not in "${q.passage}" word for word.',
+      );
+    }
+  }
+
+  static final _arabicLetter = RegExp(r'[\u0621-\u0652]');
+
+  /// Whether one Arabic text of [value] contains [quote] as whole words.
+  static bool _quotes(Object? value, String quote) => switch (value) {
+    {'ar': final String text} => _containsWords(text, quote),
+    Map() => value.values.any((v) => _quotes(v, quote)),
+    List() => value.any((v) => _quotes(v, quote)),
+    _ => false,
+  };
+
+  static bool _containsWords(String text, String quote) {
+    for (
+      var at = text.indexOf(quote);
+      at >= 0;
+      at = text.indexOf(quote, at + 1)
+    ) {
+      final end = at + quote.length;
+      final startsWord = at == 0 || !_arabicLetter.hasMatch(text[at - 1]);
+      final endsWord = end == text.length || !_arabicLetter.hasMatch(text[end]);
+      if (startsWord && endsWord) return true;
+    }
+    return false;
   }
 
   void _fileNameMatchesId(Item<Object> item, String folder) {
@@ -234,16 +310,22 @@ class _Rules {
     }
   }
 
-  void _childIds(Item<Object> item, String path, Iterable<String> ids) {
+  void _childIds(
+    Item<Object> item,
+    String path,
+    Iterable<String> ids, {
+    String? parent,
+  }) {
+    final prefix = '${parent ?? item.id}.';
     final seen = <String>{};
     var index = 0;
     for (final id in ids) {
-      if (!id.startsWith('${item.id}.')) {
+      if (!id.startsWith(prefix)) {
         sink.error(
           'V2',
           item.file,
           '$path[$index].id',
-          'Id "$id" must start with "${item.id}." so it is unique app-wide.',
+          'Id "$id" must start with "$prefix" so it is unique app-wide.',
         );
       }
       if (!seen.add(id)) {

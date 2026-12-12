@@ -706,7 +706,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get supportPending =>
-      'الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.';
+      'لم يؤكّد المتجر الدفع بعد. لا يلزمك أن تدفع مرّة أخرى، ويمكنك التحقق من حالته لاحقًا.';
+
+  @override
+  String get supportRecheck => 'تحقّق من حالة الدفع';
 
   @override
   String get supportFailed => 'لم يكتمل الدفع. حاول مرّة أخرى.';
@@ -1655,7 +1658,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get settingsImportSubtitle =>
-      'يضيف ما في الملف إلى ما على هذا الجهاز، ولا يحذف شيئًا.';
+      'يضيف ما في الملف إلى ما على هذا الجهاز، ويخبرك أولًا إن كان سيستبدل تقدّم رحلة.';
 
   @override
   String exportSubject(String appName) {
@@ -1672,8 +1675,55 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String importConfirmMessage(String items, String texts) {
-    return 'سيُضاف من المحفوظات: $items، ومن مواضع القراءة: $texts. ويبقى ما سواه على هذا الجهاز كما هو، ولا يُحذف شيء.';
+    return 'سيُضاف من المحفوظات: $items، ومن مواضع القراءة: $texts.';
   }
+
+  @override
+  String get importKeepsAll =>
+      'ويبقى ما سواه على هذا الجهاز كما هو، ولا يُحذف شيء.';
+
+  @override
+  String get importKeepsRest => 'ويبقى ما سوى ذلك على هذا الجهاز كما هو.';
+
+  @override
+  String importReplacesJourneys(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'بدأت هذه الرحلات من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيها:',
+      two:
+          'بدأت هاتين الرحلتين من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيهما:',
+      one:
+          'بدأت هذه الرحلة من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيها:',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String importReplacedSteps(String journey, int count, String n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'ستفقد $n خطوة',
+      few: 'ستفقد $n خطوات',
+      two: 'ستفقد خطوتين',
+      one: 'ستفقد خطوة واحدة',
+    );
+    return '$journey: $_temp0';
+  }
+
+  @override
+  String get importUnknownJourney => 'رحلة ليست في هذا الإصدار';
+
+  @override
+  String get importReplaceQuestion => 'هل تريد المتابعة؟';
+
+  @override
+  String get importReplace => 'استبدال ومتابعة';
+
+  @override
+  String get importExportFirst => 'تصدير بياناتي أولًا';
 
   @override
   String get importConfirm => 'استيراد';
@@ -1686,18 +1736,30 @@ class AppLocalizationsAr extends AppLocalizations {
   String get importDone => 'تم الاستيراد.';
 
   @override
-  String get importFailed =>
-      'تعذّر إكمال الاستيراد. ما أُضيف قبل الخطأ باقٍ، ولم يُحذف شيء.';
+  String get importDoneUnchecked =>
+      'تم الاستيراد، وتعذّر التحقق من بعض ما فيه الآن. سيُعاد التحقق عند فتح التطبيق مرّة أخرى.';
+
+  @override
+  String get importFailed => 'تعذّر الاستيراد، ولم يتغيّر شيء على هذا الجهاز.';
 
   @override
   String get exportFailed => 'تعذّر تصدير البيانات.';
 
   @override
+  String exportTooLarge(String limit) {
+    return 'بياناتك أكبر من أن تُحفظ في ملف واحد يمكن استيراده (الحدّ $limit ميغابايت)، فلم يُصدَّر شيء. بياناتك على هذا الجهاز كما هي.';
+  }
+
+  @override
   String get importRefusedTitle => 'تعذّر استيراد الملف';
 
   @override
-  String get importRefusedNotJson =>
-      'هذا ليس ملف بيانات صالحًا، أو أنه أكبر مما يُقبل.';
+  String get importRefusedNotJson => 'هذا ليس ملف بيانات صالحًا.';
+
+  @override
+  String importRefusedTooLarge(String limit) {
+    return 'هذا الملف أكبر مما يُقبل (الحدّ $limit ميغابايت)، فلم يُستورد شيء.';
+  }
 
   @override
   String get importRefusedNotAnExport =>
@@ -1717,6 +1779,20 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get importReadFailed => 'تعذّر فتح الملف، ولم يتغير شيء.';
+
+  @override
+  String get settingsTemporary =>
+      'تعذّر فتح إعداداتك المحفوظة. القراءة متاحة، لكن ما تغيّره الآن في الإعدادات لن يبقى بعد إغلاق التطبيق.';
+
+  @override
+  String get settingsTemporaryRetry => 'إعادة المحاولة';
+
+  @override
+  String get settingsTemporaryStill =>
+      'ما زال فتح الإعدادات المحفوظة متعذّرًا.';
+
+  @override
+  String get settingsRestored => 'عادت إعداداتك المحفوظة.';
 
   @override
   String get themeShortSystem => 'تلقائي';

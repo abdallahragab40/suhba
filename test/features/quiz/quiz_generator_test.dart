@@ -169,6 +169,17 @@ void main() {
             }
             final first = indices.reduce(min);
             right = (c) => text(c) == steps[first].title.ar;
+          case QuizKind.passage:
+            final written = [
+              for (final j in content.journeys)
+                for (final s in j.steps)
+                  for (final w in s.questions)
+                    if ('passage:${w.id}' == q.key) w,
+            ].single;
+            expect(q.subject, written.prompt, reason: where);
+            expect(q.explanation, written.evidence, reason: where);
+            expect(q.route, written.reading.route, reason: where);
+            right = (c) => text(c) == written.answer.ar;
         }
         expect(rightCount(q, right), 1, reason: where);
         expect(right(q.answer), isTrue, reason: where);
@@ -253,6 +264,25 @@ void main() {
     }
   });
 
+  test('questions written for a passage are never asked in a round, and '
+      'review finds each by its key', () {
+    final generator = QuizGenerator(content, random: Random(8));
+    final written = generator.questionsOf(QuizKind.passage);
+    expect(written, hasLength(92));
+    expect(written.map((q) => q.key).toSet(), hasLength(92));
+    final bank = generator.questionBank();
+    expect(written.every((q) => bank[q.key]?.kind == q.kind), isTrue);
+    for (var seed = 0; seed < 100; seed++) {
+      final round = QuizGenerator(
+        content,
+        random: Random(seed),
+      ).round(QuizMode.mixed, count: 60);
+      expect(round.any((q) => q.kind == QuizKind.passage), isFalse);
+    }
+    // The right answer is not always in the same place.
+    expect(written.map((q) => q.correct).toSet(), hasLength(4));
+  });
+
   test('recently asked questions wait their turn', () {
     final generator = QuizGenerator(content, random: Random(6));
     final first = generator.round(QuizMode.mixed);
@@ -289,6 +319,9 @@ void main() {
           QuizSourceType.event => content.events.map((e) => e.id),
           QuizSourceType.seerahChapter => content.chapters.map((c) => c.id),
           QuizSourceType.prophet => content.prophets.map((p) => p.id),
+          // Only questions written for a passage cite a topic, and a round
+          // never asks one.
+          QuizSourceType.seerahTopic => const <String>[],
         };
         expect(sourceIds, contains(origin.recordId), reason: q.key);
         expect(q.explanation?.ar, isNotEmpty, reason: q.key);

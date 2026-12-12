@@ -35,11 +35,66 @@ const _$StepRefTypeEnumMap = {
   StepRefType.prophetSection: 'prophetSection',
 };
 
+_StepQuestionDto _$StepQuestionDtoFromJson(Map<String, dynamic> json) =>
+    $checkedCreate('_StepQuestionDto', json, ($checkedConvert) {
+      $checkKeys(
+        json,
+        allowedKeys: const [
+          'id',
+          'prompt',
+          'answer',
+          'wrong',
+          'passage',
+          'evidence',
+        ],
+      );
+      final val = _StepQuestionDto(
+        id: $checkedConvert('id', (v) => v as String),
+        prompt: $checkedConvert(
+          'prompt',
+          (v) => LocalizedTextDto.fromJson(v as Map<String, dynamic>),
+        ),
+        answer: $checkedConvert(
+          'answer',
+          (v) => LocalizedTextDto.fromJson(v as Map<String, dynamic>),
+        ),
+        wrong: $checkedConvert(
+          'wrong',
+          (v) => (v as List<dynamic>)
+              .map((e) => LocalizedTextDto.fromJson(e as Map<String, dynamic>))
+              .toList(),
+        ),
+        passage: $checkedConvert('passage', (v) => v as String),
+        evidence: $checkedConvert(
+          'evidence',
+          (v) => LocalizedTextDto.fromJson(v as Map<String, dynamic>),
+        ),
+      );
+      return val;
+    });
+
+Map<String, dynamic> _$StepQuestionDtoToJson(_StepQuestionDto instance) =>
+    <String, dynamic>{
+      'id': instance.id,
+      'prompt': instance.prompt.toJson(),
+      'answer': instance.answer.toJson(),
+      'wrong': instance.wrong.map((e) => e.toJson()).toList(),
+      'passage': instance.passage,
+      'evidence': instance.evidence.toJson(),
+    };
+
 _JourneyStepDto _$JourneyStepDtoFromJson(Map<String, dynamic> json) =>
     $checkedCreate('_JourneyStepDto', json, ($checkedConvert) {
       $checkKeys(
         json,
-        allowedKeys: const ['id', 'title', 'readings', 'framing', 'reflection'],
+        allowedKeys: const [
+          'id',
+          'title',
+          'readings',
+          'framing',
+          'reflection',
+          'questions',
+        ],
       );
       final val = _JourneyStepDto(
         id: $checkedConvert('id', (v) => v as String),
@@ -65,6 +120,16 @@ _JourneyStepDto _$JourneyStepDtoFromJson(Map<String, dynamic> json) =>
               ? null
               : LocalizedTextDto.fromJson(v as Map<String, dynamic>),
         ),
+        questions: $checkedConvert(
+          'questions',
+          (v) =>
+              (v as List<dynamic>?)
+                  ?.map(
+                    (e) => StepQuestionDto.fromJson(e as Map<String, dynamic>),
+                  )
+                  .toList() ??
+              const <StepQuestionDto>[],
+        ),
       );
       return val;
     });
@@ -76,6 +141,7 @@ Map<String, dynamic> _$JourneyStepDtoToJson(_JourneyStepDto instance) =>
       'readings': instance.readings.map((e) => e.toJson()).toList(),
       'framing': ?instance.framing?.toJson(),
       'reflection': ?instance.reflection?.toJson(),
+      'questions': instance.questions.map((e) => e.toJson()).toList(),
     };
 
 _JourneyDto _$JourneyDtoFromJson(Map<String, dynamic> json) =>

@@ -9,6 +9,7 @@ import 'package:suhba/features/journeys/data/journey_reconciliation.dart';
 import 'package:suhba/features/journeys/presentation/journey_providers.dart';
 import 'package:suhba/features/reading_progress/domain/reading_progress.dart';
 import 'package:suhba/features/reading_progress/presentation/progress_providers.dart';
+import 'package:suhba/shared/content/domain/content_manifest.dart';
 import 'package:suhba/shared/content/domain/content_repository.dart';
 import 'package:suhba/shared/content/domain/content_target.dart';
 import 'package:suhba/shared/content/providers.dart';
@@ -140,6 +141,12 @@ Future<ReconciliationReport> reconcileUserData({
   );
 }
 
+/// What [SettingsKeys.reconciledContent] holds once everything was checked
+/// against this build of the content. Emptied, it asks for another check at
+/// the next start.
+String contentBuildOf(ContentManifest manifest) =>
+    '${manifest.contentVersion}+${manifest.channel.name}';
+
 /// Runs [reconcileUserData] once per app start when the content build
 /// differs from the one last checked. Null when there was nothing to do.
 final userDataReconciliationProvider = FutureProvider<ReconciliationReport?>((
@@ -147,7 +154,7 @@ final userDataReconciliationProvider = FutureProvider<ReconciliationReport?>((
 ) async {
   final manifest = await ref.watch(contentManifestProvider.future);
   final settings = ref.watch(settingsStoreProvider);
-  final build = '${manifest.contentVersion}+${manifest.channel.name}';
+  final build = contentBuildOf(manifest);
   if (settings.getString(SettingsKeys.reconciledContent) == build) return null;
 
   final report = await reconcileUserData(

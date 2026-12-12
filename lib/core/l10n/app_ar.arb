@@ -976,8 +976,10 @@
   "@supportGive": {"description": "Support sheet: opens the store's payment sheet."},
   "supportThanks": "جزاك الله خيرًا! دعمك يعين على أن يبقى التطبيق مجانيًا للجميع.",
   "@supportThanks": {"description": "Support sheet, after a gift is paid."},
-  "supportPending": "الدفع في انتظار تأكيد المتجر، ولا يلزمك شيء آخر.",
+  "supportPending": "لم يؤكّد المتجر الدفع بعد. لا يلزمك أن تدفع مرّة أخرى، ويمكنك التحقق من حالته لاحقًا.",
   "@supportPending": {"description": "Support sheet: the store has not confirmed the payment yet."},
+  "supportRecheck": "تحقّق من حالة الدفع",
+  "@supportRecheck": {"description": "The gift sheet: asks the store again about a payment it has not confirmed."},
   "supportFailed": "لم يكتمل الدفع. حاول مرّة أخرى.",
   "@supportFailed": {"description": "Support sheet: the payment failed."},
   "loadingApp": "جارٍ تجهيز صُحبة",
@@ -2273,7 +2275,7 @@
   "@settingsImport": {
     "description": "Settings: import a reading-data file."
   },
-  "settingsImportSubtitle": "يضيف ما في الملف إلى ما على هذا الجهاز، ولا يحذف شيئًا.",
+  "settingsImportSubtitle": "يضيف ما في الملف إلى ما على هذا الجهاز، ويخبرك أولًا إن كان سيستبدل تقدّم رحلة.",
   "@settingsImportSubtitle": {
     "description": "Settings: import subtitle."
   },
@@ -2299,7 +2301,7 @@
   "@importConfirmTitle": {
     "description": "Import confirmation title."
   },
-  "importConfirmMessage": "سيُضاف من المحفوظات: {items}، ومن مواضع القراءة: {texts}. ويبقى ما سواه على هذا الجهاز كما هو، ولا يُحذف شيء.",
+  "importConfirmMessage": "سيُضاف من المحفوظات: {items}، ومن مواضع القراءة: {texts}.",
   "@importConfirmMessage": {
     "description": "Import confirmation: what will change.",
     "placeholders": {
@@ -2310,6 +2312,54 @@
         "type": "String"
       }
     }
+  },
+  "importKeepsAll": "ويبقى ما سواه على هذا الجهاز كما هو، ولا يُحذف شيء.",
+  "@importKeepsAll": {
+    "description": "Import confirmation, when no journey attempt is replaced."
+  },
+  "importKeepsRest": "ويبقى ما سوى ذلك على هذا الجهاز كما هو.",
+  "@importKeepsRest": {
+    "description": "Import confirmation, after the journeys whose progress is replaced."
+  },
+  "importReplacesJourneys": "{count, plural, =1{بدأت هذه الرحلة من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيها:} =2{بدأت هاتين الرحلتين من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيهما:} other{بدأت هذه الرحلات من جديد على جهاز آخر. سيحلّ التقدّم الموجود في الملف محلّ تقدّمك الحالي فيها:}}",
+  "@importReplacesJourneys": {
+    "description": "Import warning: the file holds a later start of these journeys; the list follows.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importReplacedSteps": "{journey}: {count, plural, =1{ستفقد خطوة واحدة} =2{ستفقد خطوتين} few{ستفقد {n} خطوات} other{ستفقد {n} خطوة}}",
+  "@importReplacedSteps": {
+    "description": "Import warning: one journey and how many of its steps on this device are replaced; n is the formatted count.",
+    "placeholders": {
+      "journey": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "importUnknownJourney": "رحلة ليست في هذا الإصدار",
+  "@importUnknownJourney": {
+    "description": "Import warning: a journey this build of the app does not have."
+  },
+  "importReplaceQuestion": "هل تريد المتابعة؟",
+  "@importReplaceQuestion": {
+    "description": "Import warning: the question after what is replaced."
+  },
+  "importReplace": "استبدال ومتابعة",
+  "@importReplace": {
+    "description": "Import confirmation button when journey progress is replaced."
+  },
+  "importExportFirst": "تصدير بياناتي أولًا",
+  "@importExportFirst": {
+    "description": "Import warning: exports this device's data before deciding."
   },
   "importConfirm": "استيراد",
   "@importConfirm": {
@@ -2323,7 +2373,11 @@
   "@importDone": {
     "description": "Import finished."
   },
-  "importFailed": "تعذّر إكمال الاستيراد. ما أُضيف قبل الخطأ باقٍ، ولم يُحذف شيء.",
+  "importDoneUnchecked": "تم الاستيراد، وتعذّر التحقق من بعض ما فيه الآن. سيُعاد التحقق عند فتح التطبيق مرّة أخرى.",
+  "@importDoneUnchecked": {
+    "description": "Import saved, but some records could not be checked against the content; tried again at the next start."
+  },
+  "importFailed": "تعذّر الاستيراد، ولم يتغيّر شيء على هذا الجهاز.",
   "@importFailed": {
     "description": "Import failed while writing."
   },
@@ -2331,13 +2385,31 @@
   "@exportFailed": {
     "description": "Export failed."
   },
+  "exportTooLarge": "بياناتك أكبر من أن تُحفظ في ملف واحد يمكن استيراده (الحدّ {limit} ميغابايت)، فلم يُصدَّر شيء. بياناتك على هذا الجهاز كما هي.",
+  "@exportTooLarge": {
+    "description": "Export refused: the app could not import a file this large.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
   "importRefusedTitle": "تعذّر استيراد الملف",
   "@importRefusedTitle": {
     "description": "Import refused: dialog title."
   },
-  "importRefusedNotJson": "هذا ليس ملف بيانات صالحًا، أو أنه أكبر مما يُقبل.",
+  "importRefusedNotJson": "هذا ليس ملف بيانات صالحًا.",
   "@importRefusedNotJson": {
     "description": "Import refused: not JSON or too large."
+  },
+  "importRefusedTooLarge": "هذا الملف أكبر مما يُقبل (الحدّ {limit} ميغابايت)، فلم يُستورد شيء.",
+  "@importRefusedTooLarge": {
+    "description": "Import refused: the file is too large.",
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
   },
   "importRefusedNotAnExport": "هذا الملف ليس تصديرًا لبيانات القراءة من هذا التطبيق.",
   "@importRefusedNotAnExport": {
@@ -2363,6 +2435,22 @@
   "importReadFailed": "تعذّر فتح الملف، ولم يتغير شيء.",
   "@importReadFailed": {
     "description": "Import: the chosen file could not be read."
+  },
+  "settingsTemporary": "تعذّر فتح إعداداتك المحفوظة. القراءة متاحة، لكن ما تغيّره الآن في الإعدادات لن يبقى بعد إغلاق التطبيق.",
+  "@settingsTemporary": {
+    "description": "Home and Settings: the saved settings could not be opened; defaults are in use for this run."
+  },
+  "settingsTemporaryRetry": "إعادة المحاولة",
+  "@settingsTemporaryRetry": {
+    "description": "Tries to open the saved settings again."
+  },
+  "settingsTemporaryStill": "ما زال فتح الإعدادات المحفوظة متعذّرًا.",
+  "@settingsTemporaryStill": {
+    "description": "After a retry that failed."
+  },
+  "settingsRestored": "عادت إعداداتك المحفوظة.",
+  "@settingsRestored": {
+    "description": "After a retry that worked."
   },
   "themeShortSystem": "تلقائي",
   "@themeShortSystem": {

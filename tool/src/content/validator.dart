@@ -57,7 +57,7 @@ class ValidationReport {
         .toList();
     if (thin.isNotEmpty) {
       lines.add(
-        'Journey question coverage: ${thin.length} steps have fewer than 2 generated questions (reflection remains available):',
+        'Journey question coverage: ${thin.length} steps ask fewer than 2 questions (reflection remains available):',
       );
       for (final e in thin) {
         lines.add('  ${e.key}: ${e.value}');

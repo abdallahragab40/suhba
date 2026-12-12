@@ -16,6 +16,7 @@ import 'package:suhba/features/settings/presentation/digit_style_controller.dart
 import 'package:suhba/features/settings/presentation/feedback_tile.dart';
 import 'package:suhba/features/settings/presentation/personal_data_section.dart';
 import 'package:suhba/features/settings/presentation/reading_settings.dart';
+import 'package:suhba/features/settings/presentation/settings_storage_notice.dart';
 import 'package:suhba/features/settings/presentation/theme_mode_controller.dart';
 import 'package:suhba/features/support/presentation/support_tile.dart';
 import 'package:suhba/shared/content/providers.dart';
@@ -65,6 +66,7 @@ class SettingsPage extends ConsumerWidget {
           AppSpacing.xxl,
         ),
         children: [
+          const SettingsStorageNotice(),
           const SizedBox(height: AppSpacing.sm),
           ListTile(
             contentPadding: EdgeInsets.zero,

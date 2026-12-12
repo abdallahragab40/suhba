@@ -75,6 +75,36 @@ void main() {
     expect(journeyQuestions(quiz, step(ibrahim.take(2).toList())), isEmpty);
   });
 
+  test('a question written for the passage comes first', () {
+    const written = StepQuestion(
+      id: 'test.step.whale',
+      prompt: LocalizedText(ar: 'سؤال؟'),
+      answer: LocalizedText(ar: 'أ'),
+      wrong: [
+        LocalizedText(ar: 'ب'),
+        LocalizedText(ar: 'ج'),
+        LocalizedText(ar: 'د'),
+      ],
+      reading: ref,
+      evidence: LocalizedText(ar: 'الشاهد'),
+    );
+    JourneyStep asking(List<StepRef> readings) => JourneyStep(
+      id: 'test.step',
+      title: const LocalizedText(ar: 'خطوة'),
+      readings: readings,
+      questions: const [written],
+    );
+    final one = journeyQuestions(quiz, asking([ref])).single;
+    expect(one.key, 'passage:test.step.whale');
+    expect(one.route, ref.route);
+    expect(one.explanation, written.evidence);
+    expect((one.answer as TextChoice).text, written.answer);
+
+    final whole = journeyQuestions(quiz, asking(sectionsOf('yunus')));
+    expect(whole, hasLength(3));
+    expect(whole.first.key, one.key);
+  });
+
   test('the shared bank gives a step the same questions', () {
     final readings = sectionsOf('nuh');
     final bank = journeyBank(quiz, stories: false, prophets: true);

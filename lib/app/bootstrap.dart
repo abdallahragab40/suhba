@@ -47,9 +47,10 @@ Future<void> bootstrap({
 }
 
 /// The device's saved settings or, if they cannot be opened (storage
-/// unavailable, a corrupt preferences file), settings kept in memory for
-/// this run: the app still opens, with its defaults. The failure is
-/// reported (printed in debug builds).
+/// unavailable, a corrupt preferences file), settings kept in memory: the
+/// app still opens, with its defaults, says so and offers to try again
+/// (`SettingsStorageNotice`). The failure is reported (printed in debug
+/// builds).
 @visibleForTesting
 Future<SettingsStore> openSettingsStore({
   ErrorReporter reporter = const DebugErrorReporter(),
@@ -59,7 +60,7 @@ Future<SettingsStore> openSettingsStore({
     return await open();
   } on Object catch (error, stackTrace) {
     reporter.report(error, stackTrace, context: 'settings store');
-    return MemorySettingsStore();
+    return TemporarySettingsStore(open);
   }
 }
 

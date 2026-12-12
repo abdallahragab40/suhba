@@ -2,7 +2,6 @@ import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
 import 'package:suhba/features/journeys/data/journey_dto.dart';
-import 'package:suhba/features/journeys/domain/journey.dart';
 import 'package:suhba/shared/content/domain/review.dart';
 
 import 'content_files.dart';
@@ -184,10 +183,10 @@ Map<String, String> reviewPacket(ContentFiles files, SchemaSet schemas) {
           ..writeln('### Step ${stepIndex + 1}: ${step.title.ar}\n')
           ..writeln('Stable step ID: `${step.id}`  ')
           ..writeln(
-            'Supported generated questions: ${draft.journeyQuestionCounts[step.id] ?? 0}\n',
+            'Questions asked: ${draft.journeyQuestionCounts[step.id] ?? 0}\n',
           );
         for (final reading in step.readings) {
-          final passage = _journeyPassage(tree, reading);
+          final passage = journeyPassage(tree, reading);
           final ownerHash = contentHash(passage.owner.raw);
           final passageHash = contentHash(passage.raw);
           walk(passage.raw, passage.path, includeText: false);
@@ -288,34 +287,4 @@ void _jsonBlock(StringBuffer b, Object value) {
     ..writeln('${fence}json')
     ..writeln(json)
     ..writeln('$fence\n');
-}
-
-({Item<Object> owner, Map<String, dynamic> raw, String path}) _journeyPassage(
-  ContentTree tree,
-  StepRefDto ref,
-) {
-  final Item<Object> owner = switch (ref.type) {
-    StepRefType.companionSection => tree.companionById[ref.parentId]!,
-    StepRefType.storyChapter => tree.storyById[ref.parentId]!,
-    StepRefType.seerahChapter => tree.seerahChapterById[ref.targetId]!,
-    StepRefType.seerahTopic => tree.seerahTopicById[ref.targetId]!,
-    StepRefType.prophetSection => tree.prophetById[ref.parentId]!,
-  };
-  final field = switch (ref.type) {
-    StepRefType.companionSection => 'sections',
-    StepRefType.storyChapter => 'chapters',
-    StepRefType.prophetSection => 'sections',
-    _ => null,
-  };
-  if (field == null) return (owner: owner, raw: owner.raw, path: r'$');
-  final children = owner.raw[field] as List<dynamic>;
-  final index = children.indexWhere(
-    (child) => (child as Map)['id'] == ref.targetId,
-  );
-  if (index < 0) throw StateError('Missing journey passage ${ref.targetId}');
-  return (
-    owner: owner,
-    raw: children[index] as Map<String, dynamic>,
-    path: '\$.$field[$index]',
-  );
 }

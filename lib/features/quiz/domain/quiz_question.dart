@@ -73,7 +73,12 @@ enum QuizKind {
   prophetOfPeople(QuizMode.prophets),
 
   /// Which of these came first in this prophet's story? (subject: the name)
-  earliestStoryStep(QuizMode.prophets);
+  earliestStoryStep(QuizMode.prophets),
+
+  /// A question written for a passage (subject: the question itself). Asked
+  /// in the journey step that reads the passage and in review, never in a
+  /// quiz round, where its passage has not just been read.
+  passage(QuizMode.mixed);
 
   const QuizKind(this.mode);
 
@@ -83,7 +88,14 @@ enum QuizKind {
 
 /// The structured record containing the fact. This deliberately does not
 /// claim a biography section contains a fact recorded only in its metadata.
-enum QuizSourceType { companion, story, event, seerahChapter, prophet }
+enum QuizSourceType {
+  companion,
+  story,
+  event,
+  seerahChapter,
+  seerahTopic,
+  prophet,
+}
 
 class QuizProvenance {
   const QuizProvenance(this.type, this.recordId, this.field);
@@ -97,6 +109,7 @@ class QuizProvenance {
     QuizSourceType.story => '/stories/$recordId',
     QuizSourceType.event => '/events/$recordId',
     QuizSourceType.seerahChapter => '/seerah/chapters/$recordId',
+    QuizSourceType.seerahTopic => '/seerah/topics/$recordId',
     QuizSourceType.prophet => '/prophets/$recordId',
   };
 

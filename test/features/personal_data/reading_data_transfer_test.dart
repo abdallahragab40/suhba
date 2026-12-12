@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:suhba/app/reconciliation/user_data_reconciliation.dart';
 import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/share/share_service.dart';
+import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/bookmarks/domain/bookmark.dart';
 import 'package:suhba/features/bookmarks/presentation/bookmark_providers.dart';
 import 'package:suhba/features/journeys/domain/journey_progress.dart';
@@ -16,6 +18,7 @@ import 'package:suhba/features/review/domain/leitner_scheduler.dart';
 import 'package:suhba/features/review/presentation/review_providers.dart';
 
 import '../../helpers/app_harness.dart';
+import '../../helpers/content_bundle.dart';
 import '../../helpers/recording_share.dart';
 
 class _FakeOpener implements FileOpener {
@@ -56,6 +59,19 @@ class _FailingProgress extends DriftReadingProgressRepository {
   @override
   Future<void> save(ReadingProgress progress) async =>
       throw StateError('disk full');
+}
+
+/// More data than one file may hold.
+class _Huge extends ReadingDataTransfer {
+  _Huge(super.ref);
+
+  @override
+  Future<ReadingDataArchive> snapshot() async => ReadingDataArchive(
+    bookmarks: const [],
+    progress: const [],
+    exportedAt: DateTime.utc(2026, 12, 12),
+    contentVersion: 'x' * ReadingDataArchive.maxBytes,
+  );
 }
 
 /// E10: exporting and importing saved items and reading positions.
@@ -130,6 +146,26 @@ void main() {
     ]);
   });
 
+  testApp('a file too large to import again is not shared', (tester) async {
+    tall(tester);
+    final share = RecordingShare();
+    final app = AppUnderTest(
+      location: '/settings',
+      overrides: [
+        shareServiceProvider.overrideWithValue(share),
+        readingDataTransferProvider.overrideWith(_Huge.new),
+      ],
+    );
+    await app.container
+        .read(bookmarkRepositoryProvider)
+        .restore(_companion('umar'));
+    await app.pump(tester);
+    await tester.tap(find.text('تصدير بيانات القراءة'));
+    await tester.pumpAndSettle();
+    expect(share.files, isEmpty);
+    expect(find.textContaining('الحدّ ١٦ ميغابايت'), findsOneWidget);
+  });
+
   testApp('there is nothing to export on an empty device', (tester) async {
     await settings(tester);
     final tile = tester.widget<ListTile>(
@@ -167,6 +203,103 @@ void main() {
       'abu-bakr.hijrah',
       'abu-bakr.virtues',
     });
+  });
+
+  testApp('what could not be checked is checked at the next start', (
+    tester,
+  ) async {
+    tall(tester);
+    final chapter = ReadingProgress(
+      target: ProgressTarget.chapter,
+      targetId: 'the-cave.1',
+      parentId: 'the-cave',
+      fraction: 0.4,
+      completed: false,
+      contentVersion: '0.1.0',
+      updatedAt: DateTime.utc(2026, 10),
+    );
+    final gone = ReadingProgress(
+      target: ProgressTarget.chapter,
+      targetId: 'the-cave.no-such-chapter',
+      parentId: 'the-cave',
+      fraction: 0.4,
+      completed: false,
+      contentVersion: '0.1.0',
+      updatedAt: DateTime.utc(2026, 10),
+    );
+    final store = MemorySettingsStore();
+    final file = export(
+      bookmarks: [_companion('umar')],
+      progress: [chapter, gone],
+    );
+    AppUnderTest start(MemoryAssetBundle bundle, [AppUnderTest? before]) =>
+        AppUnderTest(
+          location: '/settings',
+          bundle: bundle,
+          database: before?.database,
+          settings: store,
+          overrides: [fileOpenerProvider.overrideWithValue(_FakeOpener(file))],
+        );
+    String? checked() => store.getString(SettingsKeys.reconciledContent);
+
+    final bundle = MemoryAssetBundle.builtContent();
+    const cave = 'assets/content/stories/the-cave.json';
+    final good = bundle.files[cave]!;
+    final app = start(bundle);
+    await app.pump(tester);
+    expect(checked(), isNotEmpty, reason: 'checked at the start');
+
+    bundle.files[cave] = '{}';
+    await tester.tap(find.text('استيراد بيانات القراءة'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(FilledButton, 'استيراد'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('سيُعاد التحقق'), findsOneWidget);
+    expect(find.text('تم الاستيراد.'), findsNothing);
+    expect(await positions(app), hasLength(2), reason: 'saved all the same');
+    expect(checked(), isEmpty);
+
+    bundle.files[cave] = good;
+    final again = start(bundle, app);
+    await again.pump(tester);
+    await again.container.read(userDataReconciliationProvider.future);
+    expect((await positions(again)).single.targetId, 'the-cave.1');
+    expect((await saved(again)).single.targetId, 'umar');
+    expect(checked(), isNotEmpty);
+  });
+
+  testApp('a failed import says that nothing changed', (tester) async {
+    tall(tester);
+    final store = MemorySettingsStore();
+    final app = AppUnderTest(
+      location: '/settings',
+      settings: store,
+      overrides: [
+        fileOpenerProvider.overrideWithValue(
+          _FakeOpener(
+            export(
+              bookmarks: [_companion('umar')],
+              progress: [_p('abu-bakr.hijrah')],
+            ),
+          ),
+        ),
+        readingProgressRepositoryProvider.overrideWith(
+          (ref) => _FailingProgress(ref.watch(appDatabaseProvider)),
+        ),
+      ],
+    );
+    await app.pump(tester);
+    final before = store.getString(SettingsKeys.reconciledContent);
+    await tester.tap(find.text('استيراد بيانات القراءة'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(FilledButton, 'استيراد'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('تعذّر الاستيراد، ولم يتغيّر شيء على هذا الجهاز.'),
+      findsOneWidget,
+    );
+    expect(await saved(app), isEmpty);
+    expect(store.getString(SettingsKeys.reconciledContent), before);
   });
 
   testApp('an import that fails part-way writes nothing', (tester) async {

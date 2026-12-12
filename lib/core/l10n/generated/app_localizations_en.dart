@@ -688,7 +688,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get supportPending =>
-      'The store has not confirmed the payment yet. There is nothing else to do.';
+      'The store has not confirmed the payment yet. You do not need to pay again, and can check on it later.';
+
+  @override
+  String get supportRecheck => 'Check the payment';
 
   @override
   String get supportFailed => 'The payment was not completed. Try again.';
@@ -1622,7 +1625,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsImportSubtitle =>
-      'Adds what the file holds to what is on this device; nothing is deleted.';
+      'Adds what the file holds to what is on this device, and tells you first if it would replace a journey\'s progress.';
 
   @override
   String exportSubject(String appName) {
@@ -1639,8 +1642,52 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String importConfirmMessage(String items, String texts) {
-    return 'Saved items to add: $items. Reading positions to add or advance: $texts. Everything else on this device stays as it is; nothing is deleted.';
+    return 'Saved items to add: $items. Reading positions to add or advance: $texts.';
   }
+
+  @override
+  String get importKeepsAll =>
+      'Everything else on this device stays as it is; nothing is deleted.';
+
+  @override
+  String get importKeepsRest =>
+      'Everything else on this device stays as it is.';
+
+  @override
+  String importReplacesJourneys(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'You started these journeys again on another device. The progress in the file will replace your progress here:',
+      one:
+          'You started this journey again on another device. The progress in the file will replace your progress here:',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String importReplacedSteps(String journey, int count, String n) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'you lose $n steps',
+      one: 'you lose one step',
+    );
+    return '$journey: $_temp0';
+  }
+
+  @override
+  String get importUnknownJourney => 'A journey not in this version';
+
+  @override
+  String get importReplaceQuestion => 'Continue?';
+
+  @override
+  String get importReplace => 'Replace and continue';
+
+  @override
+  String get importExportFirst => 'Export my data first';
 
   @override
   String get importConfirm => 'Import';
@@ -1653,18 +1700,31 @@ class AppLocalizationsEn extends AppLocalizations {
   String get importDone => 'Imported.';
 
   @override
+  String get importDoneUnchecked =>
+      'Imported, but some of it could not be checked now. It is checked again the next time the app opens.';
+
+  @override
   String get importFailed =>
-      'The import could not be completed. Anything added before the error remains; nothing was deleted.';
+      'The import failed; nothing changed on this device.';
 
   @override
   String get exportFailed => 'The data could not be exported.';
 
   @override
+  String exportTooLarge(String limit) {
+    return 'Your data is too large for one file that can be imported (the limit is $limit MB), so nothing was exported. Your data on this device is unchanged.';
+  }
+
+  @override
   String get importRefusedTitle => 'The file cannot be imported';
 
   @override
-  String get importRefusedNotJson =>
-      'This is not a valid data file, or it is too large.';
+  String get importRefusedNotJson => 'This is not a valid data file.';
+
+  @override
+  String importRefusedTooLarge(String limit) {
+    return 'This file is larger than what is accepted (the limit is $limit MB), so nothing was imported.';
+  }
 
   @override
   String get importRefusedNotAnExport =>
@@ -1685,6 +1745,20 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get importReadFailed =>
       'The file could not be opened; nothing changed.';
+
+  @override
+  String get settingsTemporary =>
+      'Your saved settings could not be opened. Reading works, but changes to settings will not last after the app closes.';
+
+  @override
+  String get settingsTemporaryRetry => 'Try again';
+
+  @override
+  String get settingsTemporaryStill =>
+      'The saved settings still cannot be opened.';
+
+  @override
+  String get settingsRestored => 'Your saved settings are back.';
 
   @override
   String get themeShortSystem => 'Automatic';
