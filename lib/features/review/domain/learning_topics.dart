@@ -38,14 +38,15 @@ List<LearningTopic> learningTopics({
   required Map<String, QuizQuestion> questions,
   required QuizContent content,
   required List<SeerahPeriod> periods,
+  List<SeerahTopicSummary> topics = const [],
 }) {
-  final topics =
+  final found =
       <
         String,
         ({LocalizedText title, String route, Map<String, ReviewItem> items})
       >{};
   void add(String key, LocalizedText title, String route, ReviewItem item) {
-    final topic = topics.putIfAbsent(
+    final topic = found.putIfAbsent(
       key,
       () => (title: title, route: route, items: {}),
     );
@@ -89,6 +90,16 @@ List<LearningTopic> learningTopics({
             item,
           );
         }
+      case QuizSourceType.seerahTopic:
+        final topic = topics.where((t) => t.id == source.recordId).firstOrNull;
+        if (topic != null) {
+          add(
+            'topic:${topic.id}',
+            topic.title,
+            AppRoutes.seerahTopic(topic.id),
+            item,
+          );
+        }
       case QuizSourceType.prophet:
         final p = content.prophets
             .where((p) => p.id == source.recordId)
@@ -120,7 +131,7 @@ List<LearningTopic> learningTopics({
     }
   }
   return [
-    for (final MapEntry(:key, :value) in topics.entries)
+    for (final MapEntry(:key, :value) in found.entries)
       LearningTopic(
         key: key,
         title: value.title,

@@ -49,7 +49,8 @@ final reviewQuestionsProvider = FutureProvider<Map<String, QuizQuestion>>((
   for (final item in history) {
     final isComparison =
         item.questionKey.startsWith('first-event:') ||
-        item.questionKey.startsWith('first-chapter:');
+        item.questionKey.startsWith('first-chapter:') ||
+        item.questionKey.startsWith('first-step:');
     final q =
         bank[item.questionKey] ??
         (isComparison ? generator.questionByKey(item.questionKey) : null);
@@ -82,5 +83,6 @@ final learningTopicsProvider = FutureProvider<List<LearningTopic>>((ref) async {
     questions: questions,
     content: content,
     periods: seerah.collection.periods,
+    topics: seerah.topics,
   );
 });

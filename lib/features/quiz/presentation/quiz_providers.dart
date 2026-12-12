@@ -9,9 +9,9 @@ import 'package:suhba/shared/content/domain/atlas.dart';
 import 'package:suhba/shared/content/providers.dart';
 
 /// The content the quiz draws on: every companion and story in full, the
-/// events, places, people, categories and Seerah chapters, and every prophet
-/// with the visuals of his story. Anything that
-/// fails to load is left out (its questions are simply not asked).
+/// events, places, people, categories and Seerah chapters, every prophet with
+/// the visuals of his story, and the journeys. Anything that fails to load is
+/// left out (its questions are simply not asked).
 final quizContentProvider = FutureProvider<QuizContent>((ref) async {
   final repo = ref.watch(contentRepositoryProvider);
   final summaries = await ref.watch(companionIndexProvider.future);
@@ -47,6 +47,7 @@ final quizContentProvider = FutureProvider<QuizContent>((ref) async {
     people: people,
     prophets: [for (final r in prophets) ?r.valueOrNull],
     visuals: visuals,
+    journeys: (await repo.journeys()).valueOrNull ?? const [],
   );
 });
 

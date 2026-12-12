@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:drift/native.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:suhba/core/database/app_database.dart';
 import 'package:suhba/features/quiz/domain/quiz_generator.dart';
@@ -9,6 +10,7 @@ import 'package:suhba/features/quiz/presentation/quiz_providers.dart';
 import 'package:suhba/features/review/data/drift_review_repository.dart';
 import 'package:suhba/features/review/domain/learning_topics.dart';
 import 'package:suhba/features/review/domain/review_item.dart';
+import 'package:suhba/features/review/presentation/review_providers.dart';
 import 'package:suhba/shared/content/providers.dart';
 
 import '../../helpers/app_harness.dart';
@@ -113,6 +115,7 @@ void main() {
         questions: {event.key: event, chapter.key: chapter},
         content: content,
         periods: index.collection.periods,
+        topics: index.topics,
       );
       expect(topics.any((t) => t.key == 'event:badr'), isTrue);
       final period = index.collection.periods.firstWhere(
@@ -121,6 +124,49 @@ void main() {
       expect(topics.any((t) => t.key == 'period:${period.id}'), isTrue);
       expect(topics, hasLength(2));
       expect(topics.every((t) => t.state == LearningState.mastered), isTrue);
+
+      // Every question written for a passage belongs to a topic.
+      for (final q in generator.questionsOf(QuizKind.passage)) {
+        final own = learningTopics(
+          history: [history(q.key)],
+          questions: {q.key: q},
+          content: content,
+          periods: index.collection.periods,
+          topics: index.topics,
+        );
+        expect(own, hasLength(1), reason: q.key);
+      }
     },
   );
+
+  testApp('review brings back what journeys ask, story-order included', (
+    tester,
+  ) async {
+    final app = AppUnderTest();
+    final content = await app.container.read(quizContentProvider.future);
+    final generator = QuizGenerator(content, random: Random(3));
+    final keys = {
+      generator.questionsOf(QuizKind.earliestStoryStep).first.key,
+      'passage:start-here.mercy.umamah',
+    };
+    for (final key in keys) {
+      await app.container
+          .read(reviewRepositoryProvider)
+          .save(
+            ReviewItem(
+              questionKey: key,
+              box: 1,
+              dueOn: DateTime.utc(2026, 10, 9),
+              lastAnsweredAt: DateTime.utc(2026, 10, 8),
+              timesRight: 0,
+              timesWrong: 1,
+            ),
+          );
+    }
+    final found = app.container.listen(reviewQuestionsProvider, (_, _) {});
+    for (var i = 0; i < 100 && !found.read().hasValue; i++) {
+      await tester.pump(const Duration(milliseconds: 20));
+    }
+    expect(found.read().requireValue.keys.toSet(), keys);
+  });
 }

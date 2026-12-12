@@ -78,7 +78,57 @@
       },
       "framing": {
         "ar": "تقرأ عن أمانته وصدقه ﷺ، ثم عن جوار ابن الدغنة لأبي بكر."
-      }
+      },
+      "questions": [
+        {
+          "id": "moments-and-lessons.trustworthiness.al-amin",
+          "prompt": {
+            "ar": "بمَ عُرف النبي ﷺ في قومه قبل البعثة؟"
+          },
+          "answer": {
+            "ar": "بالأمين"
+          },
+          "wrong": [
+            {
+              "ar": "بالفاروق"
+            },
+            {
+              "ar": "بالصدّيق"
+            },
+            {
+              "ar": "بالحليم"
+            }
+          ],
+          "passage": "trustworthiness",
+          "evidence": {
+            "ar": "يذكر ابن إسحاق أن النبي ﷺ عُرف في قومه قبل البعثة بالأمين"
+          }
+        },
+        {
+          "id": "moments-and-lessons.trustworthiness.heraclius",
+          "prompt": {
+            "ar": "من الذي سأل أبا سفيان عن صدق النبي ﷺ؟"
+          },
+          "answer": {
+            "ar": "هرقل"
+          },
+          "wrong": [
+            {
+              "ar": "النجاشي"
+            },
+            {
+              "ar": "كسرى"
+            },
+            {
+              "ar": "المقوقس"
+            }
+          ],
+          "passage": "trustworthiness",
+          "evidence": {
+            "ar": "حديث أبي سفيان حين سأله هرقل عن النبي ﷺ: هل كانوا يتهمونه بالكذب قبل أن يقول ما قال؟ فأجاب بالنفي"
+          }
+        }
+      ]
     },
     {
       "id": "moments-and-lessons.justice-loyalty",
@@ -301,7 +351,57 @@
       },
       "framing": {
         "ar": "تقرأ عن هديه ﷺ في يومه، ثم عن سرية سيف البحر."
-      }
+      },
+      "questions": [
+        {
+          "id": "moments-and-lessons.daily-guidance.neighbour",
+          "prompt": {
+            "ar": "بمن كان جبريل عليه السلام يوصي النبي ﷺ حتى ظن أنه سيورّثه؟"
+          },
+          "answer": {
+            "ar": "بالجار"
+          },
+          "wrong": [
+            {
+              "ar": "بالضيف"
+            },
+            {
+              "ar": "باليتيم"
+            },
+            {
+              "ar": "بالمسافر"
+            }
+          ],
+          "passage": "daily-guidance",
+          "evidence": {
+            "ar": "وأوصى بالجار، وذكر أن جبريل عليه السلام ما زال يوصيه به حتى ظن أنه سيورّثه"
+          }
+        },
+        {
+          "id": "moments-and-lessons.daily-guidance.khabat",
+          "prompt": {
+            "ar": "لماذا سُمّي جيش أبي عبيدة رضي الله عنه جيش الخبط؟"
+          },
+          "answer": {
+            "ar": "لأنهم أكلوا ورق الشجر"
+          },
+          "wrong": [
+            {
+              "ar": "لأنهم تاهوا في الصحراء"
+            },
+            {
+              "ar": "لأنهم نصبوا خيامهم على الساحل"
+            },
+            {
+              "ar": "لأنهم حاربوا بالعصيّ"
+            }
+          ],
+          "passage": "the-coastal-expedition.2",
+          "evidence": {
+            "ar": "فكانوا يضربون ورق الشجر بعصيّهم ثم يبلّونه بالماء فيأكلونه، حتى سُمّي ذلك الجيش جيش الخبط"
+          }
+        }
+      ]
     },
     {
       "id": "moments-and-lessons.army-of-hardship",

@@ -18,6 +18,22 @@ abstract class StepRefDto with _$StepRefDto {
 }
 
 @freezed
+abstract class StepQuestionDto with _$StepQuestionDto {
+  const factory StepQuestionDto({
+    required String id,
+    required LocalizedTextDto prompt,
+    required LocalizedTextDto answer,
+    required List<LocalizedTextDto> wrong,
+
+    /// The `targetId` of the step's reading that answers it.
+    required String passage,
+    required LocalizedTextDto evidence,
+  }) = _StepQuestionDto;
+  factory StepQuestionDto.fromJson(Map<String, dynamic> json) =>
+      _$StepQuestionDtoFromJson(json);
+}
+
+@freezed
 abstract class JourneyStepDto with _$JourneyStepDto {
   const factory JourneyStepDto({
     required String id,
@@ -25,6 +41,7 @@ abstract class JourneyStepDto with _$JourneyStepDto {
     required List<StepRefDto> readings,
     LocalizedTextDto? framing,
     LocalizedTextDto? reflection,
+    @Default(<StepQuestionDto>[]) List<StepQuestionDto> questions,
   }) = _JourneyStepDto;
   factory JourneyStepDto.fromJson(Map<String, dynamic> json) =>
       _$JourneyStepDtoFromJson(json);
@@ -55,18 +72,36 @@ extension JourneyDtoMapper on JourneyDto {
     title: title.toDomain(),
     description: description.toDomain(),
     review: review.toDomain(),
-    steps: [
-      for (final s in steps)
-        JourneyStep(
-          id: s.id,
-          title: s.title.toDomain(),
-          framing: s.framing?.toDomain(),
-          reflection: s.reflection?.toDomain(),
-          readings: [
-            for (final r in s.readings)
-              StepRef(type: r.type, targetId: r.targetId, parentId: r.parentId),
-          ],
-        ),
-    ],
+    steps: [for (final s in steps) s.toDomain()],
   );
+}
+
+extension JourneyStepDtoMapper on JourneyStepDto {
+  JourneyStep toDomain() {
+    final refs = [
+      for (final r in readings)
+        StepRef(type: r.type, targetId: r.targetId, parentId: r.parentId),
+    ];
+    return JourneyStep(
+      id: id,
+      title: title.toDomain(),
+      framing: framing?.toDomain(),
+      reflection: reflection?.toDomain(),
+      readings: refs,
+      questions: [
+        for (final q in questions)
+          // A question about a passage the step does not read is an authoring
+          // error, reported by the content checker; it is never asked.
+          for (final ref in refs.where((r) => r.targetId == q.passage).take(1))
+            StepQuestion(
+              id: q.id,
+              prompt: q.prompt.toDomain(),
+              answer: q.answer.toDomain(),
+              wrong: [for (final w in q.wrong) w.toDomain()],
+              reading: ref,
+              evidence: q.evidence.toDomain(),
+            ),
+      ],
+    );
+  }
 }

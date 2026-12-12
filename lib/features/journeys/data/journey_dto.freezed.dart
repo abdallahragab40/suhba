@@ -282,9 +282,349 @@ as String?,
 
 
 /// @nodoc
+mixin _$StepQuestionDto {
+
+ String get id; LocalizedTextDto get prompt; LocalizedTextDto get answer; List<LocalizedTextDto> get wrong;/// The `targetId` of the step's reading that answers it.
+ String get passage; LocalizedTextDto get evidence;
+/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$StepQuestionDtoCopyWith<StepQuestionDto> get copyWith => _$StepQuestionDtoCopyWithImpl<StepQuestionDto>(this as StepQuestionDto, _$identity);
+
+  /// Serializes this StepQuestionDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StepQuestionDto&&(identical(other.id, id) || other.id == id)&&(identical(other.prompt, prompt) || other.prompt == prompt)&&(identical(other.answer, answer) || other.answer == answer)&&const DeepCollectionEquality().equals(other.wrong, wrong)&&(identical(other.passage, passage) || other.passage == passage)&&(identical(other.evidence, evidence) || other.evidence == evidence));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,prompt,answer,const DeepCollectionEquality().hash(wrong),passage,evidence);
+
+@override
+String toString() {
+  return 'StepQuestionDto(id: $id, prompt: $prompt, answer: $answer, wrong: $wrong, passage: $passage, evidence: $evidence)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class $StepQuestionDtoCopyWith<$Res>  {
+  factory $StepQuestionDtoCopyWith(StepQuestionDto value, $Res Function(StepQuestionDto) _then) = _$StepQuestionDtoCopyWithImpl;
+@useResult
+$Res call({
+ String id, LocalizedTextDto prompt, LocalizedTextDto answer, List<LocalizedTextDto> wrong, String passage, LocalizedTextDto evidence
+});
+
+
+$LocalizedTextDtoCopyWith<$Res> get prompt;$LocalizedTextDtoCopyWith<$Res> get answer;$LocalizedTextDtoCopyWith<$Res> get evidence;
+
+}
+/// @nodoc
+class _$StepQuestionDtoCopyWithImpl<$Res>
+    implements $StepQuestionDtoCopyWith<$Res> {
+  _$StepQuestionDtoCopyWithImpl(this._self, this._then);
+
+  final StepQuestionDto _self;
+  final $Res Function(StepQuestionDto) _then;
+
+/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? prompt = null,Object? answer = null,Object? wrong = null,Object? passage = null,Object? evidence = null,}) {
+  return _then(_self.copyWith(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,prompt: null == prompt ? _self.prompt : prompt // ignore: cast_nullable_to_non_nullable
+as LocalizedTextDto,answer: null == answer ? _self.answer : answer // ignore: cast_nullable_to_non_nullable
+as LocalizedTextDto,wrong: null == wrong ? _self.wrong : wrong // ignore: cast_nullable_to_non_nullable
+as List<LocalizedTextDto>,passage: null == passage ? _self.passage : passage // ignore: cast_nullable_to_non_nullable
+as String,evidence: null == evidence ? _self.evidence : evidence // ignore: cast_nullable_to_non_nullable
+as LocalizedTextDto,
+  ));
+}
+/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LocalizedTextDtoCopyWith<$Res> get prompt {
+  
+  return $LocalizedTextDtoCopyWith<$Res>(_self.prompt, (value) {
+    return _then(_self.copyWith(prompt: value));
+  });
+}/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LocalizedTextDtoCopyWith<$Res> get answer {
+  
+  return $LocalizedTextDtoCopyWith<$Res>(_self.answer, (value) {
+    return _then(_self.copyWith(answer: value));
+  });
+}/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LocalizedTextDtoCopyWith<$Res> get evidence {
+  
+  return $LocalizedTextDtoCopyWith<$Res>(_self.evidence, (value) {
+    return _then(_self.copyWith(evidence: value));
+  });
+}
+}
+
+
+/// Adds pattern-matching-related methods to [StepQuestionDto].
+extension StepQuestionDtoPatterns on StepQuestionDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _StepQuestionDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _StepQuestionDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _StepQuestionDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _StepQuestionDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _StepQuestionDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _StepQuestionDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  LocalizedTextDto prompt,  LocalizedTextDto answer,  List<LocalizedTextDto> wrong,  String passage,  LocalizedTextDto evidence)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _StepQuestionDto() when $default != null:
+return $default(_that.id,_that.prompt,_that.answer,_that.wrong,_that.passage,_that.evidence);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  LocalizedTextDto prompt,  LocalizedTextDto answer,  List<LocalizedTextDto> wrong,  String passage,  LocalizedTextDto evidence)  $default,) {final _that = this;
+switch (_that) {
+case _StepQuestionDto():
+return $default(_that.id,_that.prompt,_that.answer,_that.wrong,_that.passage,_that.evidence);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  LocalizedTextDto prompt,  LocalizedTextDto answer,  List<LocalizedTextDto> wrong,  String passage,  LocalizedTextDto evidence)?  $default,) {final _that = this;
+switch (_that) {
+case _StepQuestionDto() when $default != null:
+return $default(_that.id,_that.prompt,_that.answer,_that.wrong,_that.passage,_that.evidence);case _:
+  return null;
+
+}
+}
+
+}
+
+/// @nodoc
+@JsonSerializable()
+
+class _StepQuestionDto implements StepQuestionDto {
+  const _StepQuestionDto({required this.id, required this.prompt, required this.answer, required final  List<LocalizedTextDto> wrong, required this.passage, required this.evidence}): _wrong = wrong;
+  factory _StepQuestionDto.fromJson(Map<String, dynamic> json) => _$StepQuestionDtoFromJson(json);
+
+@override final  String id;
+@override final  LocalizedTextDto prompt;
+@override final  LocalizedTextDto answer;
+ final  List<LocalizedTextDto> _wrong;
+@override List<LocalizedTextDto> get wrong {
+  if (_wrong is EqualUnmodifiableListView) return _wrong;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_wrong);
+}
+
+/// The `targetId` of the step's reading that answers it.
+@override final  String passage;
+@override final  LocalizedTextDto evidence;
+
+/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$StepQuestionDtoCopyWith<_StepQuestionDto> get copyWith => __$StepQuestionDtoCopyWithImpl<_StepQuestionDto>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$StepQuestionDtoToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StepQuestionDto&&(identical(other.id, id) || other.id == id)&&(identical(other.prompt, prompt) || other.prompt == prompt)&&(identical(other.answer, answer) || other.answer == answer)&&const DeepCollectionEquality().equals(other._wrong, _wrong)&&(identical(other.passage, passage) || other.passage == passage)&&(identical(other.evidence, evidence) || other.evidence == evidence));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,prompt,answer,const DeepCollectionEquality().hash(_wrong),passage,evidence);
+
+@override
+String toString() {
+  return 'StepQuestionDto(id: $id, prompt: $prompt, answer: $answer, wrong: $wrong, passage: $passage, evidence: $evidence)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$StepQuestionDtoCopyWith<$Res> implements $StepQuestionDtoCopyWith<$Res> {
+  factory _$StepQuestionDtoCopyWith(_StepQuestionDto value, $Res Function(_StepQuestionDto) _then) = __$StepQuestionDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ String id, LocalizedTextDto prompt, LocalizedTextDto answer, List<LocalizedTextDto> wrong, String passage, LocalizedTextDto evidence
+});
+
+
+@override $LocalizedTextDtoCopyWith<$Res> get prompt;@override $LocalizedTextDtoCopyWith<$Res> get answer;@override $LocalizedTextDtoCopyWith<$Res> get evidence;
+
+}
+/// @nodoc
+class __$StepQuestionDtoCopyWithImpl<$Res>
+    implements _$StepQuestionDtoCopyWith<$Res> {
+  __$StepQuestionDtoCopyWithImpl(this._self, this._then);
+
+  final _StepQuestionDto _self;
+  final $Res Function(_StepQuestionDto) _then;
+
+/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? prompt = null,Object? answer = null,Object? wrong = null,Object? passage = null,Object? evidence = null,}) {
+  return _then(_StepQuestionDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,prompt: null == prompt ? _self.prompt : prompt // ignore: cast_nullable_to_non_nullable
+as LocalizedTextDto,answer: null == answer ? _self.answer : answer // ignore: cast_nullable_to_non_nullable
+as LocalizedTextDto,wrong: null == wrong ? _self._wrong : wrong // ignore: cast_nullable_to_non_nullable
+as List<LocalizedTextDto>,passage: null == passage ? _self.passage : passage // ignore: cast_nullable_to_non_nullable
+as String,evidence: null == evidence ? _self.evidence : evidence // ignore: cast_nullable_to_non_nullable
+as LocalizedTextDto,
+  ));
+}
+
+/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LocalizedTextDtoCopyWith<$Res> get prompt {
+  
+  return $LocalizedTextDtoCopyWith<$Res>(_self.prompt, (value) {
+    return _then(_self.copyWith(prompt: value));
+  });
+}/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LocalizedTextDtoCopyWith<$Res> get answer {
+  
+  return $LocalizedTextDtoCopyWith<$Res>(_self.answer, (value) {
+    return _then(_self.copyWith(answer: value));
+  });
+}/// Create a copy of StepQuestionDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$LocalizedTextDtoCopyWith<$Res> get evidence {
+  
+  return $LocalizedTextDtoCopyWith<$Res>(_self.evidence, (value) {
+    return _then(_self.copyWith(evidence: value));
+  });
+}
+}
+
+
+/// @nodoc
 mixin _$JourneyStepDto {
 
- String get id; LocalizedTextDto get title; List<StepRefDto> get readings; LocalizedTextDto? get framing; LocalizedTextDto? get reflection;
+ String get id; LocalizedTextDto get title; List<StepRefDto> get readings; LocalizedTextDto? get framing; LocalizedTextDto? get reflection; List<StepQuestionDto> get questions;
 /// Create a copy of JourneyStepDto
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -297,16 +637,16 @@ $JourneyStepDtoCopyWith<JourneyStepDto> get copyWith => _$JourneyStepDtoCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is JourneyStepDto&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&const DeepCollectionEquality().equals(other.readings, readings)&&(identical(other.framing, framing) || other.framing == framing)&&(identical(other.reflection, reflection) || other.reflection == reflection));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is JourneyStepDto&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&const DeepCollectionEquality().equals(other.readings, readings)&&(identical(other.framing, framing) || other.framing == framing)&&(identical(other.reflection, reflection) || other.reflection == reflection)&&const DeepCollectionEquality().equals(other.questions, questions));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,const DeepCollectionEquality().hash(readings),framing,reflection);
+int get hashCode => Object.hash(runtimeType,id,title,const DeepCollectionEquality().hash(readings),framing,reflection,const DeepCollectionEquality().hash(questions));
 
 @override
 String toString() {
-  return 'JourneyStepDto(id: $id, title: $title, readings: $readings, framing: $framing, reflection: $reflection)';
+  return 'JourneyStepDto(id: $id, title: $title, readings: $readings, framing: $framing, reflection: $reflection, questions: $questions)';
 }
 
 
@@ -317,7 +657,7 @@ abstract mixin class $JourneyStepDtoCopyWith<$Res>  {
   factory $JourneyStepDtoCopyWith(JourneyStepDto value, $Res Function(JourneyStepDto) _then) = _$JourneyStepDtoCopyWithImpl;
 @useResult
 $Res call({
- String id, LocalizedTextDto title, List<StepRefDto> readings, LocalizedTextDto? framing, LocalizedTextDto? reflection
+ String id, LocalizedTextDto title, List<StepRefDto> readings, LocalizedTextDto? framing, LocalizedTextDto? reflection, List<StepQuestionDto> questions
 });
 
 
@@ -334,14 +674,15 @@ class _$JourneyStepDtoCopyWithImpl<$Res>
 
 /// Create a copy of JourneyStepDto
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? readings = null,Object? framing = freezed,Object? reflection = freezed,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? readings = null,Object? framing = freezed,Object? reflection = freezed,Object? questions = null,}) {
   return _then(_self.copyWith(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as LocalizedTextDto,readings: null == readings ? _self.readings : readings // ignore: cast_nullable_to_non_nullable
 as List<StepRefDto>,framing: freezed == framing ? _self.framing : framing // ignore: cast_nullable_to_non_nullable
 as LocalizedTextDto?,reflection: freezed == reflection ? _self.reflection : reflection // ignore: cast_nullable_to_non_nullable
-as LocalizedTextDto?,
+as LocalizedTextDto?,questions: null == questions ? _self.questions : questions // ignore: cast_nullable_to_non_nullable
+as List<StepQuestionDto>,
   ));
 }
 /// Create a copy of JourneyStepDto
@@ -459,10 +800,10 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  LocalizedTextDto title,  List<StepRefDto> readings,  LocalizedTextDto? framing,  LocalizedTextDto? reflection)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  LocalizedTextDto title,  List<StepRefDto> readings,  LocalizedTextDto? framing,  LocalizedTextDto? reflection,  List<StepQuestionDto> questions)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _JourneyStepDto() when $default != null:
-return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflection);case _:
+return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflection,_that.questions);case _:
   return orElse();
 
 }
@@ -480,10 +821,10 @@ return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflecti
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  LocalizedTextDto title,  List<StepRefDto> readings,  LocalizedTextDto? framing,  LocalizedTextDto? reflection)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  LocalizedTextDto title,  List<StepRefDto> readings,  LocalizedTextDto? framing,  LocalizedTextDto? reflection,  List<StepQuestionDto> questions)  $default,) {final _that = this;
 switch (_that) {
 case _JourneyStepDto():
-return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflection);case _:
+return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflection,_that.questions);case _:
   throw StateError('Unexpected subclass');
 
 }
@@ -500,10 +841,10 @@ return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflecti
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  LocalizedTextDto title,  List<StepRefDto> readings,  LocalizedTextDto? framing,  LocalizedTextDto? reflection)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  LocalizedTextDto title,  List<StepRefDto> readings,  LocalizedTextDto? framing,  LocalizedTextDto? reflection,  List<StepQuestionDto> questions)?  $default,) {final _that = this;
 switch (_that) {
 case _JourneyStepDto() when $default != null:
-return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflection);case _:
+return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflection,_that.questions);case _:
   return null;
 
 }
@@ -515,7 +856,7 @@ return $default(_that.id,_that.title,_that.readings,_that.framing,_that.reflecti
 @JsonSerializable()
 
 class _JourneyStepDto implements JourneyStepDto {
-  const _JourneyStepDto({required this.id, required this.title, required final  List<StepRefDto> readings, this.framing, this.reflection}): _readings = readings;
+  const _JourneyStepDto({required this.id, required this.title, required final  List<StepRefDto> readings, this.framing, this.reflection, final  List<StepQuestionDto> questions = const <StepQuestionDto>[]}): _readings = readings,_questions = questions;
   factory _JourneyStepDto.fromJson(Map<String, dynamic> json) => _$JourneyStepDtoFromJson(json);
 
 @override final  String id;
@@ -529,6 +870,13 @@ class _JourneyStepDto implements JourneyStepDto {
 
 @override final  LocalizedTextDto? framing;
 @override final  LocalizedTextDto? reflection;
+ final  List<StepQuestionDto> _questions;
+@override@JsonKey() List<StepQuestionDto> get questions {
+  if (_questions is EqualUnmodifiableListView) return _questions;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_questions);
+}
+
 
 /// Create a copy of JourneyStepDto
 /// with the given fields replaced by the non-null parameter values.
@@ -543,16 +891,16 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JourneyStepDto&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&const DeepCollectionEquality().equals(other._readings, _readings)&&(identical(other.framing, framing) || other.framing == framing)&&(identical(other.reflection, reflection) || other.reflection == reflection));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _JourneyStepDto&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&const DeepCollectionEquality().equals(other._readings, _readings)&&(identical(other.framing, framing) || other.framing == framing)&&(identical(other.reflection, reflection) || other.reflection == reflection)&&const DeepCollectionEquality().equals(other._questions, _questions));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,title,const DeepCollectionEquality().hash(_readings),framing,reflection);
+int get hashCode => Object.hash(runtimeType,id,title,const DeepCollectionEquality().hash(_readings),framing,reflection,const DeepCollectionEquality().hash(_questions));
 
 @override
 String toString() {
-  return 'JourneyStepDto(id: $id, title: $title, readings: $readings, framing: $framing, reflection: $reflection)';
+  return 'JourneyStepDto(id: $id, title: $title, readings: $readings, framing: $framing, reflection: $reflection, questions: $questions)';
 }
 
 
@@ -563,7 +911,7 @@ abstract mixin class _$JourneyStepDtoCopyWith<$Res> implements $JourneyStepDtoCo
   factory _$JourneyStepDtoCopyWith(_JourneyStepDto value, $Res Function(_JourneyStepDto) _then) = __$JourneyStepDtoCopyWithImpl;
 @override @useResult
 $Res call({
- String id, LocalizedTextDto title, List<StepRefDto> readings, LocalizedTextDto? framing, LocalizedTextDto? reflection
+ String id, LocalizedTextDto title, List<StepRefDto> readings, LocalizedTextDto? framing, LocalizedTextDto? reflection, List<StepQuestionDto> questions
 });
 
 
@@ -580,14 +928,15 @@ class __$JourneyStepDtoCopyWithImpl<$Res>
 
 /// Create a copy of JourneyStepDto
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? readings = null,Object? framing = freezed,Object? reflection = freezed,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? readings = null,Object? framing = freezed,Object? reflection = freezed,Object? questions = null,}) {
   return _then(_JourneyStepDto(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
 as LocalizedTextDto,readings: null == readings ? _self._readings : readings // ignore: cast_nullable_to_non_nullable
 as List<StepRefDto>,framing: freezed == framing ? _self.framing : framing // ignore: cast_nullable_to_non_nullable
 as LocalizedTextDto?,reflection: freezed == reflection ? _self.reflection : reflection // ignore: cast_nullable_to_non_nullable
-as LocalizedTextDto?,
+as LocalizedTextDto?,questions: null == questions ? _self._questions : questions // ignore: cast_nullable_to_non_nullable
+as List<StepQuestionDto>,
   ));
 }
 

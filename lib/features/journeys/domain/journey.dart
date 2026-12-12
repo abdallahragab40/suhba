@@ -48,6 +48,31 @@ class StepRef {
   };
 }
 
+/// A question an editor wrote about one of a step's passages. The content
+/// checker refuses it unless [evidence] is in that passage word for word.
+class StepQuestion {
+  const StepQuestion({
+    required this.id,
+    required this.prompt,
+    required this.answer,
+    required this.wrong,
+    required this.reading,
+    required this.evidence,
+  });
+
+  /// Stable: spaced review finds the question again by it.
+  final String id;
+  final LocalizedText prompt;
+  final LocalizedText answer;
+  final List<LocalizedText> wrong;
+
+  /// The passage that answers it, one of the step's own readings.
+  final StepRef reading;
+
+  /// The words of the passage that answer it, shown after answering.
+  final LocalizedText evidence;
+}
+
 class JourneyStep {
   const JourneyStep({
     required this.id,
@@ -55,6 +80,7 @@ class JourneyStep {
     required this.readings,
     this.framing,
     this.reflection,
+    this.questions = const [],
   });
 
   /// Stable across editorial reordering; progress must not use array indices.
@@ -63,6 +89,7 @@ class JourneyStep {
   final List<StepRef> readings;
   final LocalizedText? framing;
   final LocalizedText? reflection;
+  final List<StepQuestion> questions;
 }
 
 class Journey {

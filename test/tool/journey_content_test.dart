@@ -8,6 +8,7 @@ import 'package:suhba/shared/content/domain/content_target.dart';
 import 'package:suhba/shared/content/domain/review.dart';
 
 import '../../tool/src/content/builder.dart';
+import '../../tool/src/content/issues.dart';
 import '../../tool/src/content/schema_set.dart';
 import '../../tool/src/content/validator.dart';
 import 'content_fixture.dart';
@@ -46,7 +47,7 @@ void main() {
   ValidationReport validate() =>
       validateContent(fx.toFiles(), schemas, channel: ContentChannel.draft);
 
-  test('journeys map references without copying or authoring questions', () {
+  test('journeys map references without copying their text', () {
     expect(validate().hasErrors, isFalse);
     expect(validate().journeyQuestionCounts, {'journey-a.first': 0});
     final domain = JourneyDto.fromJson(journey).toDomain();
@@ -56,6 +57,76 @@ void main() {
     );
     step['questions'] = <Object>[];
     expect(validate().issues.any((i) => i.rule == 'V1'), isTrue);
+  });
+
+  group('a question written for a passage', () {
+    late Map<String, dynamic> question;
+    late String passage;
+
+    setUp(() {
+      final section =
+          ((fx.files['companions/comp-a.json']! as Map)['sections'] as List)
+                  .firstWhere((s) => (s as Map)['id'] == 'comp-a.early')
+              as Map;
+      passage = (section['blocks'] as List)
+          .map((b) => ((b as Map)['text'] as Map?)?['ar'])
+          .whereType<String>()
+          .first;
+      question = {
+        'id': 'journey-a.first.where',
+        'prompt': {'ar': 'سؤال؟'},
+        'answer': {'ar': 'أ'},
+        'wrong': [
+          {'ar': 'ب'},
+          {'ar': 'ج'},
+          {'ar': 'د'},
+        ],
+        'passage': 'comp-a.early',
+        'evidence': {'ar': passage},
+      };
+      step['questions'] = [question];
+    });
+
+    Iterable<String> messages() => validate().issues.map((i) => i.message);
+
+    test('is accepted, counted and shipped', () {
+      expect(
+        validate().issues
+            .where((i) => i.file.startsWith('journeys/'))
+            .map((i) => i.severity),
+        isNot(contains(Severity.error)),
+      );
+      expect(validate().journeyQuestionCounts, {'journey-a.first': 1});
+      final q = JourneyDto.fromJson(
+        journey,
+      ).toDomain().steps.single.questions.single;
+      expect(q.reading.targetId, 'comp-a.early');
+    });
+
+    test('must quote its passage word for word, in whole words', () {
+      question['evidence'] = {'ar': 'كلام ليس في الموضع'};
+      expect(messages(), contains(contains('word for word')));
+      question['evidence'] = {'ar': passage.substring(1)};
+      expect(messages(), contains(contains('word for word')));
+    });
+
+    test('must be about a passage its step reads', () {
+      question['passage'] = 'comp-a.other';
+      expect(messages(), contains(contains('does not read')));
+    });
+
+    test('must offer four different answers', () {
+      (question['wrong'] as List)[2] = {'ar': 'أ'};
+      expect(messages(), contains(contains('repeats a choice')));
+    });
+
+    test('has an id of its own under its step', () {
+      question['id'] = 'journey-a.where';
+      expect(messages(), contains(contains('must start with')));
+      question['id'] = 'journey-a.first.where';
+      step['questions'] = [question, question];
+      expect(messages(), contains(contains('Duplicate id')));
+    });
   });
 
   test('every supported passage type resolves against the content', () {

@@ -2475,6 +2475,46 @@
         }
       ]
     },
+    "journeyStepQuestion": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id",
+          "description": "Starts with the step id. Stable: spaced review finds the question by it."
+        },
+        "prompt": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "answer": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "wrong": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/localizedText"
+          }
+        },
+        "passage": {
+          "$ref": "#/$defs/id",
+          "description": "The targetId of the step's reading that answers the question."
+        },
+        "evidence": {
+          "$ref": "#/$defs/localizedText",
+          "description": "The words of the passage that answer it, copied exactly."
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "prompt",
+        "answer",
+        "wrong",
+        "passage",
+        "evidence"
+      ]
+    },
     "journeyStep": {
       "type": "object",
       "properties": {
@@ -2496,6 +2536,14 @@
         },
         "reflection": {
           "$ref": "#/$defs/localizedText"
+        },
+        "questions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/journeyStepQuestion"
+          }
         }
       },
       "additionalProperties": false,

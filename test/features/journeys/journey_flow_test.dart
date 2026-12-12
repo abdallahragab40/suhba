@@ -237,6 +237,15 @@ void main() {
                 ),
               );
         }
+        // Every step asks something, but for the family's tales, which stay
+        // with their reflection.
+        final asked = runtime.questions[step.id]!.length;
+        if (journey.id == 'family-tales') {
+          expect(asked, 0, reason: step.id);
+          expect(step.reflection, isNotNull, reason: step.id);
+        } else {
+          expect(asked, inInclusiveRange(2, 3), reason: step.id);
+        }
         for (final q in runtime.questions[step.id]!) {
           await actions.answer(
             runtime,

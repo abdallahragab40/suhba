@@ -3,8 +3,8 @@
   "kind": "journey",
   "id": "meet-the-companions",
   "reviewerId": "suhba-editorial",
-  "approvedAt": "2026-11-23",
-  "contentHash": "d01054211ff290ed899032eb71191254b8206665447fe2573b769f81b78e33fe",
+  "approvedAt": "2026-12-12",
+  "contentHash": "40df2d4dccd5159080459ed226fc6f8f1b2c562e3feefc26b641ba273eb1fcac",
   "checklist": {
     "sourcesMatch": true,
     "gradingsCorrect": true,
@@ -14,5 +14,5 @@
     "fitnaSignOff": true,
     "sensitiveSignOff": true
   },
-  "notes": "Editorial review on the owner's instruction (2026-11-23); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors, after checking the sources. The Khadijah step now reads her new sections (support in Makkah, virtues, the Prophet's loyalty to her); the framing line was updated to match and the step has no authored questions. Not checked: chains of transmission, and page locators against printed copies. This is not the approval of a qualified scholar."
+  "notes": "Editorial review on the owner's instruction (2026-11-23); the owner decided the app will have no scholarly reviewer. Done by Claude, an AI model, for the app's editors, after checking the sources. The Khadijah step now reads her new sections (support in Makkah, virtues, the Prophet's loyalty to her); the framing line was updated to match. Not checked: chains of transmission, and page locators against printed copies. This is not the approval of a qualified scholar. Re-approved 2026-12-12 after 28 questions were written for the step passages on the owner's instruction. Written and checked by Claude, an AI model: each answer read against its passage, each supporting quotation compared with the passage word for word by the validator, and each wrong choice checked against the passage. The owner had not read the questions one by one at this date. This is an editorial review, not the approval of a qualified scholar."
 }

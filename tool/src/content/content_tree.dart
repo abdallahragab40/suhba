@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:json_annotation/json_annotation.dart';
 import 'package:suhba/features/journeys/data/journey_dto.dart';
+import 'package:suhba/features/journeys/domain/journey.dart';
 import 'package:suhba/shared/content/data/dto/atlas_dto.dart';
 import 'package:suhba/shared/content/data/dto/catalog_dto.dart';
 import 'package:suhba/shared/content/data/dto/common_dto.dart';
@@ -468,5 +469,37 @@ void _file<D>(
       dto: dto,
       review: reviewOf(dto),
     ),
+  );
+}
+
+/// The passage [ref] points at, with the item that owns it. Throws when the
+/// item or the passage does not exist.
+({Item<Object> owner, Map<String, dynamic> raw, String path}) journeyPassage(
+  ContentTree tree,
+  StepRefDto ref,
+) {
+  final Item<Object> owner = switch (ref.type) {
+    StepRefType.companionSection => tree.companionById[ref.parentId]!,
+    StepRefType.storyChapter => tree.storyById[ref.parentId]!,
+    StepRefType.seerahChapter => tree.seerahChapterById[ref.targetId]!,
+    StepRefType.seerahTopic => tree.seerahTopicById[ref.targetId]!,
+    StepRefType.prophetSection => tree.prophetById[ref.parentId]!,
+  };
+  final field = switch (ref.type) {
+    StepRefType.companionSection => 'sections',
+    StepRefType.storyChapter => 'chapters',
+    StepRefType.prophetSection => 'sections',
+    _ => null,
+  };
+  if (field == null) return (owner: owner, raw: owner.raw, path: r'$');
+  final children = owner.raw[field] as List<dynamic>;
+  final index = children.indexWhere(
+    (child) => (child as Map)['id'] == ref.targetId,
+  );
+  if (index < 0) throw StateError('Missing journey passage ${ref.targetId}');
+  return (
+    owner: owner,
+    raw: children[index] as Map<String, dynamic>,
+    path: '\$.$field[$index]',
   );
 }
