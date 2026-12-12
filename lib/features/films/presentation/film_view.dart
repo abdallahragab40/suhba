@@ -91,6 +91,9 @@ class _CoverPainter extends CustomPainter {
   bool shouldRepaint(_CoverPainter old) => old.scene != scene;
 }
 
+/// What the full screen button takes of the film's lower corner on its page.
+const _fullScreenRoom = 48.0;
+
 /// The film on its page. The sound, the place and the speed are the player's.
 class _FilmView extends StatelessWidget {
   const _FilmView(this.of, this.track, this.film);
@@ -386,16 +389,14 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
   }
 
   Future<void> _tap() async {
-    final controller = ref.read(narrationProvider.notifier);
-    if (_now != null) return controller.toggle();
-    final messenger = ScaffoldMessenger.of(context);
-    final failed = AppLocalizations.of(context).narrationFailed;
-    final started = await controller.start(
+    if (_now != null) return ref.read(narrationProvider.notifier).toggle();
+    await startNarration(
+      context,
+      ref,
       widget.view.track,
       title: widget.view.of.title,
       subtitle: widget.view.of.subtitle,
     );
-    if (!started) messenger.showSnackBar(SnackBar(content: Text(failed)));
   }
 
   void _scrubTo(double seconds) {
@@ -448,6 +449,9 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
         ? ref.watch(narrationProvider.select(_caption))
         : null;
     final ended = playing == null && _ended;
+    final controls =
+        playing != null &&
+        (_controls || MediaQuery.accessibleNavigationOf(context));
     return AspectRatio(
       aspectRatio: filmSize.aspectRatio,
       child: Stack(
@@ -521,12 +525,21 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
               if (caption != null)
                 Flexible(
                   child: IgnorePointer(
-                    child: _Caption(caption, full: widget.full),
+                    child: Padding(
+                      // With the controls away it comes down beside the
+                      // page's full screen button.
+                      padding: EdgeInsets.symmetric(
+                        horizontal: widget.full || controls
+                            ? 0
+                            : _fullScreenRoom,
+                      ),
+                      child: _Caption(caption, full: widget.full),
+                    ),
                   ),
                 ),
               if (playing == null)
                 if (!ended) _Length(widget.view.track.duration) else ...[]
-              else if (_controls || MediaQuery.accessibleNavigationOf(context))
+              else if (controls)
                 _Controls(
                   time: _time,
                   length: widget.view.track.duration,
@@ -539,9 +552,7 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
             ],
           ),
           // On the page the row below has no room for it.
-          if (!widget.full &&
-              playing != null &&
-              (_controls || MediaQuery.accessibleNavigationOf(context)))
+          if (!widget.full && controls)
             PositionedDirectional(
               top: 0,
               end: 0,
@@ -780,7 +791,7 @@ class _Controls extends ConsumerWidget {
             ),
           ),
           // The page's full screen button.
-          if (!full) const SizedBox(width: 48),
+          if (!full) const SizedBox(width: _fullScreenRoom),
         ],
       ),
     );

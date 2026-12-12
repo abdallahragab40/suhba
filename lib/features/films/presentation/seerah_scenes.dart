@@ -162,7 +162,8 @@ Scene names(List<String> all) => (c, m) {
     final here = min(inRow, all.length - row * inRow);
     final at = Offset(
       640 + ((here - 1) / 2 - i % inRow) * (1060 / inRow),
-      360 + (row - (rows - 1) / 2) * 190,
+      // Two rows stand higher, clear of a caption of two lines.
+      (rows > 1 ? 312 : 360) + (row - (rows - 1) / 2) * 190,
     );
     final from = 0.05 + i * 0.7 / all.length;
     final shown = m.share(from, from + 0.06);

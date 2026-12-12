@@ -30,6 +30,22 @@ String narrationSpeedLabel(BuildContext context, double speed) {
   );
 }
 
+/// Plays [track], and says so if it cannot be played.
+Future<void> startNarration(
+  BuildContext context,
+  WidgetRef ref,
+  NarrationTrack track, {
+  required String title,
+  required String subtitle,
+}) async {
+  final messenger = ScaffoldMessenger.of(context);
+  final failed = AppLocalizations.of(context).narrationFailed;
+  final started = await ref
+      .read(narrationProvider.notifier)
+      .start(track, title: title, subtitle: subtitle);
+  if (!started) messenger.showSnackBar(SnackBar(content: Text(failed)));
+}
+
 /// "Listen" beside a text that has a recording; nothing when it has none.
 class NarrationButton extends ConsumerWidget {
   const NarrationButton({
@@ -62,18 +78,6 @@ class NarrationButton extends ConsumerWidget {
     );
     final controller = ref.read(narrationProvider.notifier);
 
-    Future<void> start() async {
-      final messenger = ScaffoldMessenger.of(context);
-      final started = await controller.start(
-        track,
-        title: title,
-        subtitle: subtitle,
-      );
-      if (!started) {
-        messenger.showSnackBar(SnackBar(content: Text(l10n.narrationFailed)));
-      }
-    }
-
     final label = switch (playing) {
       null =>
         '${l10n.narrationListen} (${narrationTime(context, track.duration)})',
@@ -81,7 +85,17 @@ class NarrationButton extends ConsumerWidget {
       false => l10n.narrationResume,
     };
     final button = OutlinedButton.icon(
-      onPressed: playing == null ? () => unawaited(start()) : controller.toggle,
+      onPressed: playing == null
+          ? () => unawaited(
+              startNarration(
+                context,
+                ref,
+                track,
+                title: title,
+                subtitle: subtitle,
+              ),
+            )
+          : controller.toggle,
       icon: Icon(playing ?? false ? Icons.pause : Icons.headphones_outlined),
       label: compact
           ? Text(l10n.narrationListen, semanticsLabel: label)

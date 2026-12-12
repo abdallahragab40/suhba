@@ -1,6 +1,6 @@
 import 'dart:convert';
-import 'dart:ui';
 
+import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/core/storage/settings_store.dart';
@@ -38,9 +38,8 @@ void main() {
     ],
   );
 
-  testApp('Home shows the film about the app until it is hidden', (
-    tester,
-  ) async {
+  testApp('Home shows the film about the app; hidden, one line brings it '
+      'back', (tester) async {
     final settings = MemorySettingsStore();
     await app(settings).pump(tester);
     expect(title, findsOneWidget);
@@ -48,13 +47,28 @@ void main() {
     await tester.pumpAndSettle();
     expect(title, findsNothing);
 
-    await app(settings).pump(tester);
+    final player = FakeNarrationPlayer();
+    await app(settings, player: player).pump(tester);
     expect(title, findsNothing);
+    await tester.tap(find.text('شاهد الفيلم'));
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.pump(const Duration(milliseconds: 100));
+    expect(find.byTooltip('أخفِ الفيلم'), findsOneWidget);
+    expect(player.calls.last, 'play');
+    expect(find.text('شاهد الفيلم'), findsNothing);
+    await player.pause();
+    await tester.pumpAndSettle();
+
+    // It stays, until it is hidden again.
+    await app(settings).pump(tester);
+    expect(title, findsOneWidget);
+    await tester.tap(find.byTooltip('أخفِ الفيلم'));
+    await tester.pumpAndSettle();
     await app(settings, location: AppRoutes.about).pump(tester);
     expect(film(), findsOneWidget);
   });
 
-  testApp('the prophets page shows its own film until it is hidden', (
+  testApp('the prophets page shows its own film, and its line once hidden', (
     tester,
   ) async {
     final settings = MemorySettingsStore();
@@ -86,6 +100,7 @@ void main() {
       bundle: bundle,
     ).pump(tester);
     expect(prophets, findsNothing);
+    expect(find.text('شاهد الفيلم'), findsOneWidget);
   });
 
   testApp('it stays after it has been watched', (tester) async {
@@ -140,6 +155,45 @@ void main() {
     await tester.tap(find.byTooltip('أغلق ملء الشاشة'));
     await tester.pumpAndSettle();
     await player.stop();
+    await tester.pumpAndSettle();
+  });
+
+  testApp('a long caption keeps clear of the full screen button', (
+    tester,
+  ) async {
+    tester.view
+      ..devicePixelRatio = 1
+      ..physicalSize = const Size(360, 740);
+    addTearDown(tester.view.reset);
+    final player = FakeNarrationPlayer();
+    await app(MemorySettingsStore(), player: player).pump(tester);
+    await tester.tap(film());
+    await tester.pump(const Duration(milliseconds: 100));
+    player.tell(PlayerStatus.playing, const Duration(seconds: 1));
+    void clear() {
+      final caption = find.ancestor(
+        of: find.text('صُحبة: السيرة النبوية وسِيَر الصحابة في تطبيق واحد'),
+        matching: find.byType(DecoratedBox),
+      );
+      expect(
+        tester
+            .getRect(caption.first)
+            .overlaps(tester.getRect(find.byTooltip('ملء الشاشة'))),
+        isFalse,
+      );
+    }
+
+    await tester.pump();
+    expect(find.byType(Slider), findsOneWidget);
+    clear();
+    // The controls leave, and the caption comes down to where they were.
+    for (var i = 0; i < 40; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+      player.tell(PlayerStatus.playing, const Duration(seconds: 1));
+    }
+    expect(find.byType(Slider), findsNothing);
+    clear();
+    await player.pause();
     await tester.pumpAndSettle();
   });
 
