@@ -39,6 +39,15 @@ final _app = <String, Film>{
     quran,
     _ways,
   ]),
+  'app/prophets': _lines([
+    title('قصص الأنبياء'),
+    names(['آدم', 'نوح', 'إبراهيم', 'موسى', 'عيسى', 'محمد ﷺ']),
+    quran,
+    ark(1),
+    fire(cool: true),
+    seaSplit,
+    _ways,
+  ]),
 };
 
 /// A book, headphones and a film: the ways into the app's texts.

@@ -12,7 +12,8 @@ import 'package:suhba/features/narration/presentation/narration_controller.dart'
 enum AppFilm {
   overview(SettingsKeys.overviewHidden),
   seerah(SettingsKeys.seerahFilmHidden),
-  companions(SettingsKeys.companionsFilmHidden);
+  companions(SettingsKeys.companionsFilmHidden),
+  prophets(SettingsKeys.prophetsFilmHidden);
 
   const AppFilm(this.hiddenKey);
 
@@ -24,12 +25,14 @@ enum AppFilm {
     overview => l10n.overviewFilmTitle,
     seerah => l10n.seerahFilmTitle,
     companions => l10n.companionsFilmTitle,
+    prophets => l10n.prophetsFilmTitle,
   };
 
   String _text(AppLocalizations l10n) => switch (this) {
     overview => l10n.overviewFilm,
     seerah => l10n.seerahFilm,
     companions => l10n.companionsFilm,
+    prophets => l10n.prophetsFilm,
   };
 }
 

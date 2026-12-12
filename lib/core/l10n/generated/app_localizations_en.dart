@@ -2696,6 +2696,13 @@ class AppLocalizationsEn extends AppLocalizations {
       'The Companions: those who met the Prophet ﷺ believing in him, and died as Muslims.\nAmong them are the Muhajirun, who left their homes, and the Ansar, who gave shelter and support.\nAnd the rightly guided caliphs, the ten promised Paradise, and the Mothers of the Believers.\nThey memorised the Qur\'an, passed on the hadith, and carried the religion to people.\nChoose a name to know its story: read, listen or watch.';
 
   @override
+  String get prophetsFilmTitle => 'A look at the prophets';
+
+  @override
+  String get prophetsFilm =>
+      'The stories of the prophets, as they came in the Qur\'an and the authentic hadith.\nAllah named twenty-five of them in the Qur\'an: the first is Adam, peace be upon him, and the last is Muhammad ﷺ.\nTheir call was one: that people worship Allah alone.\nAllah saved Noah, peace be upon him, and those who believed with him in the ark.\nHe kept Abraham, peace be upon him, safe from the fire.\nAnd He parted the sea for Moses, peace be upon him, and his people.\nRead their stories in order, listen or watch.';
+
+  @override
   String get overviewFilm =>
       'Suhba: the Seerah and the lives of the Companions in one app.\nRead the Seerah chapter by chapter, from Makkah to Madinah.\nMeet the Companions, men and women.\nRead, listen, or watch a short film.\nWith your family, stories to share.\nFree, without ads, and without the internet.\nWelcome to Suhba.';
 

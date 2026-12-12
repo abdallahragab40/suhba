@@ -39,7 +39,8 @@ abstract final class SettingsKeys {
   /// Question keys the quiz asked lately (a JSON list).
   static const quizRecent = 'quizRecent';
 
-  /// The best quiz score in a mode ('mixed', 'companions', 'seerah').
+  /// The best quiz score in a mode (a `QuizMode` name). Each
+  /// mode's key must also be in [all].
   static String quizBest(String mode) => 'quizBest.$mode';
 
   /// The rating prompt (see `decideRatingPrompt`): achievements already
@@ -66,14 +67,18 @@ abstract final class SettingsKeys {
   static const overviewHidden = 'overviewHidden';
   static const seerahFilmHidden = 'seerahFilmHidden';
   static const companionsFilmHidden = 'companionsFilmHidden';
+  static const prophetsFilmHidden = 'prophetsFilmHidden';
 
   /// '1' while a gift's payment may still need finishing with the store.
   static const supportUnfinished = 'supportUnfinished';
 
+  /// Every key the app stores. The device refuses to read or write any
+  /// other, so a key left out here breaks whatever uses it.
   static const all = {
     overviewHidden,
     seerahFilmHidden,
     companionsFilmHidden,
+    prophetsFilmHidden,
     supportUnfinished,
     narrationSpeed,
     narrationPlaces,
@@ -95,25 +100,32 @@ abstract final class SettingsKeys {
     'quizBest.mixed',
     'quizBest.companions',
     'quizBest.seerah',
+    'quizBest.prophets',
   };
 }
 
+/// Refuses a key missing from [SettingsKeys.all], as [PrefsSettingsStore]
+/// does on a device, so a test fails where the app would.
 class MemorySettingsStore implements SettingsStore {
   final _values = <String, Object>{};
 
-  @override
-  String? getString(String key) => _values[key] as String?;
+  String _known(String key) => SettingsKeys.all.contains(key)
+      ? key
+      : throw ArgumentError.value(key, 'key', 'Not in SettingsKeys.all');
 
   @override
-  double? getDouble(String key) => _values[key] as double?;
+  String? getString(String key) => _values[_known(key)] as String?;
+
+  @override
+  double? getDouble(String key) => _values[_known(key)] as double?;
 
   @override
   Future<void> setString(String key, String value) async =>
-      _values[key] = value;
+      _values[_known(key)] = value;
 
   @override
   Future<void> setDouble(String key, double value) async =>
-      _values[key] = value;
+      _values[_known(key)] = value;
 }
 
 /// [SettingsStore] over shared_preferences, on the device only.
