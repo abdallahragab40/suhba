@@ -63,7 +63,7 @@ abstract final class SettingsKeys {
   /// The Hijri year whose Ramadan card was hidden from Home.
   static const ramadanHidden = 'ramadanHidden';
 
-  /// Set once the film at the top of a page is hidden.
+  /// 'true' while the film at the top of a page is hidden.
   static const overviewHidden = 'overviewHidden';
   static const seerahFilmHidden = 'seerahFilmHidden';
   static const companionsFilmHidden = 'companionsFilmHidden';

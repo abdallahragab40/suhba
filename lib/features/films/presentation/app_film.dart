@@ -6,6 +6,8 @@ import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/storage/settings_store.dart';
 import 'package:suhba/features/films/presentation/film_view.dart';
+import 'package:suhba/features/narration/domain/narration.dart';
+import 'package:suhba/features/narration/presentation/narration_button.dart';
 import 'package:suhba/features/narration/presentation/narration_controller.dart';
 
 /// The films about the app and its sections.
@@ -55,7 +57,8 @@ class AppFilmView extends StatelessWidget {
   }
 }
 
-/// [film] at the top of its page, until it is hidden.
+/// [film] at the top of its page. Hidden, it leaves one line that brings it
+/// back.
 class AppFilmCard extends ConsumerStatefulWidget {
   const AppFilmCard(this.film, {super.key});
   final AppFilm film;
@@ -66,24 +69,53 @@ class AppFilmCard extends ConsumerStatefulWidget {
 
 class _AppFilmCardState extends ConsumerState<AppFilmCard> {
   late final AppFilm _film = widget.film;
-  late bool _shown =
-      ref.read(settingsStoreProvider).getString(_film.hiddenKey) == null;
+  late bool _hidden =
+      ref.read(settingsStoreProvider).getString(_film.hiddenKey) == 'true';
+
+  void _setHidden(bool hidden) {
+    unawaited(
+      ref.read(settingsStoreProvider).setString(_film.hiddenKey, '$hidden'),
+    );
+    setState(() => _hidden = hidden);
+  }
 
   void _hide() {
-    unawaited(
-      ref.read(settingsStoreProvider).setString(_film.hiddenKey, 'true'),
-    );
     if (ref.read(narrationProvider)?.track.id == _film.trackId) {
       ref.read(narrationProvider.notifier).close();
     }
-    setState(() => _shown = false);
+    _setHidden(true);
+  }
+
+  /// Brings the film back, playing: "watch" was what was tapped.
+  void _watch(NarrationTrack track) {
+    _setHidden(false);
+    final l10n = AppLocalizations.of(context);
+    unawaited(
+      startNarration(
+        context,
+        ref,
+        track,
+        title: _film.title(l10n),
+        subtitle: l10n.appTitle,
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     final track = ref.watch(narrationIndexProvider).value?[_film.trackId];
-    if (!_shown || track == null) return const SizedBox.shrink();
+    if (track == null) return const SizedBox.shrink();
     final l10n = AppLocalizations.of(context);
+    if (_hidden) {
+      return Align(
+        alignment: AlignmentDirectional.centerStart,
+        child: TextButton.icon(
+          onPressed: () => _watch(track),
+          icon: const Icon(Icons.play_circle_outline),
+          label: Text(l10n.filmWatch),
+        ),
+      );
+    }
     return Padding(
       padding: const EdgeInsets.only(top: AppSpacing.xs),
       child: Column(
