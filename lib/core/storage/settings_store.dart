@@ -67,6 +67,7 @@ abstract final class SettingsKeys {
   static const overviewHidden = 'overviewHidden';
   static const seerahFilmHidden = 'seerahFilmHidden';
   static const companionsFilmHidden = 'companionsFilmHidden';
+  static const prophetsFilmHidden = 'prophetsFilmHidden';
 
   /// '1' while a gift's payment may still need finishing with the store.
   static const supportUnfinished = 'supportUnfinished';
@@ -77,6 +78,7 @@ abstract final class SettingsKeys {
     overviewHidden,
     seerahFilmHidden,
     companionsFilmHidden,
+    prophetsFilmHidden,
     supportUnfinished,
     narrationSpeed,
     narrationPlaces,

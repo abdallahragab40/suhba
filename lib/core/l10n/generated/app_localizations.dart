@@ -4489,6 +4489,18 @@ abstract class AppLocalizations {
   /// **'الصحابة: من لقي النبي ﷺ مؤمنًا به ومات على الإسلام.\nمنهم المهاجرون الذين تركوا ديارهم، والأنصار الذين آووا ونصروا.\nومنهم الخلفاء الراشدون، والعشرة المبشرون بالجنة، وأمهات المؤمنين.\nحفظوا القرآن، ورووا الحديث، وحملوا الدين إلى الناس.\nاختر اسمًا لتعرف سيرته: اقرأ، أو استمع، أو شاهد.'**
   String get companionsFilm;
 
+  /// Prophets page: heading of the film about the prophets.
+  ///
+  /// In ar, this message translates to:
+  /// **'جولة مع الأنبياء'**
+  String get prophetsFilmTitle;
+
+  /// As overviewFilm, for the prophets.
+  ///
+  /// In ar, this message translates to:
+  /// **'قصص الأنبياء: أخبارهم كما جاءت في القرآن والحديث الصحيح.\nسمّى الله منهم في القرآن خمسة وعشرين، أولهم آدم عليه السلام، وآخرهم محمد ﷺ.\nودعوتهم واحدة: أن يعبد الناس الله وحده.\nنجّى الله نوحًا عليه السلام ومن آمن معه في السفينة.\nوسلّم إبراهيم عليه السلام من النار.\nوشقّ البحر لموسى عليه السلام وقومه.\nاقرأ قصصهم بالترتيب، أو استمع، أو شاهد.'**
+  String get prophetsFilm;
+
   /// What the film about the app says, a line for each picture. It is recorded: see tool/narration/render_narration.py.
   ///
   /// In ar, this message translates to:

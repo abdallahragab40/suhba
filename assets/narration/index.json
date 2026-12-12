@@ -73,6 +73,48 @@
   ],
   "seconds": 29.74
  },
+ "app/prophets": {
+  "audio": "e7e491f4cd3a",
+  "file": "app_prophets.m4a",
+  "parts": [
+   {
+    "start": 0.0,
+    "text": "0336f71485b2",
+    "unit": "line.0"
+   },
+   {
+    "start": 5.65,
+    "text": "e19e31384dc0",
+    "unit": "line.1"
+   },
+   {
+    "start": 15.61,
+    "text": "1657a49ea12c",
+    "unit": "line.2"
+   },
+   {
+    "start": 20.27,
+    "text": "2d534c81f7ec",
+    "unit": "line.3"
+   },
+   {
+    "start": 25.62,
+    "text": "1ac5c38f62d6",
+    "unit": "line.4"
+   },
+   {
+    "start": 29.19,
+    "text": "5e14f374ad15",
+    "unit": "line.5"
+   },
+   {
+    "start": 33.13,
+    "text": "4b4a0abe9d00",
+    "unit": "line.6"
+   }
+  ],
+  "seconds": 37.53
+ },
  "app/seerah": {
   "audio": "06a15ee6d035",
   "file": "app_seerah.m4a",

@@ -19,6 +19,7 @@ import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/result/failure.dart';
 import 'package:suhba/core/text/honorifics.dart';
+import 'package:suhba/features/films/presentation/app_film.dart';
 import 'package:suhba/features/prophets/domain/prophet_reading.dart';
 import 'package:suhba/features/reading_progress/presentation/progress_providers.dart';
 import 'package:suhba/features/seerah/presentation/seerah_hub_page.dart'
@@ -123,6 +124,7 @@ class _Hub extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          paper([const AppFilmCard(AppFilm.prophets)]),
           _Opening(index: index, read: read),
           paper([
             const SizedBox(height: AppSpacing.md),

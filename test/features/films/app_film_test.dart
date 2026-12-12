@@ -54,6 +54,40 @@ void main() {
     expect(film(), findsOneWidget);
   });
 
+  testApp('the prophets page shows its own film until it is hidden', (
+    tester,
+  ) async {
+    final settings = MemorySettingsStore();
+    final bundle = MemoryAssetBundle.builtContent()
+      ..files['assets/narration/index.json'] = jsonEncode({
+        'app/prophets': {
+          'file': 'app_prophets.m4a',
+          'seconds': 30,
+          'parts': [
+            {'unit': 'line.0', 'start': 0.0},
+          ],
+        },
+      });
+    final prophets = find.text('جولة مع الأنبياء');
+    await AppUnderTest(
+      location: AppRoutes.prophets,
+      settings: settings,
+      bundle: bundle,
+    ).pump(tester);
+    expect(prophets, findsOneWidget);
+    expect(film(), findsOneWidget);
+    await tester.tap(find.byTooltip('أخفِ الفيلم'));
+    await tester.pumpAndSettle();
+    expect(prophets, findsNothing);
+
+    await AppUnderTest(
+      location: AppRoutes.prophets,
+      settings: settings,
+      bundle: bundle,
+    ).pump(tester);
+    expect(prophets, findsNothing);
+  });
+
   testApp('it stays after it has been watched', (tester) async {
     final settings = MemorySettingsStore();
     final player = FakeNarrationPlayer();
