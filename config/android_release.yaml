@@ -6,8 +6,8 @@
 # so after uploading code N, raise this to N + 1.
 # 2.0 = code 2 (Alpha, 2026-11-11); 2.3.0 = code 5 (uploaded 2026-11-25, track "Fresh test 2.3").
 # 2.4.0 = code 8 (uploaded 2026-12-04); 2.5.0 = code 9 (uploaded 2026-12-10).
-# 2.5.1 = code 10 (uploaded 2026-12-12).
-minVersionCode: 11
+# 2.5.1 = code 10 (uploaded 2026-12-12); 2.5.2 = code 11 (uploaded 2026-12-13).
+minVersionCode: 12
 
 # Google Play's minimum target API level for new apps and updates.
 minTargetSdk: 35
