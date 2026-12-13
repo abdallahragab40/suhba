@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "815628448405",
+    "project_id": "suhba-251db",
+    "storage_bucket": "suhba-251db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:815628448405:android:303372471609205a84a19c",
+        "android_client_info": {
+          "package_name": "com.abdallahragab.suhba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLqwW3QX0mfEHbDxYo4Iy3ePWbsdz7mKU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

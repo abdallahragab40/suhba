@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/storage/settings_store.dart';
@@ -97,6 +98,7 @@ class _AppFilmCardState extends ConsumerState<AppFilmCard> {
         track,
         title: _film.title(l10n),
         subtitle: l10n.appTitle,
+        event: AnalyticsEvents.filmStarted,
       ),
     );
   }

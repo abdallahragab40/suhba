@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
@@ -237,7 +238,13 @@ class ReminderController extends AsyncNotifier<ReminderState>
   }
 
   Future<void> setEnabled(bool enabled) => _perform(() async {
+    final was = _read().enabled;
     final next = await _setEnabled(enabled);
+    if (next.settings.enabled != was) {
+      ref.read(analyticsProvider).event(AnalyticsEvents.reminderChanged, {
+        AnalyticsParams.state: was ? 'off' : 'on',
+      });
+    }
     // Unless chosen apart, Ramadan and Eid go with the daily reminder.
     if (_service.supported) await _syncSeasons(next.settings);
     return _view(next.settings, next.issue);

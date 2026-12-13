@@ -10,7 +10,7 @@
 //       For an .aab/.apk also the merged manifest and signer against
 //       config/android_release.yaml (versionCode floor, versionName =
 //       pubspec, not debuggable, target SDK, permission allowlist, no
-//       INTERNET, forbidden components; the .aab must carry the upload
+//       the advertising ID, forbidden components; the .aab must carry the upload
 //       certificate). Needs aapt2 (Android SDK build-tools, found through
 //       ANDROID_HOME) and keytool (JDK); missing tools are failures.
 //       [--min-version-code=N] overrides the floor;

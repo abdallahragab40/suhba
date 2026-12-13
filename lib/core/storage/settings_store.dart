@@ -75,6 +75,10 @@ abstract final class SettingsKeys {
   /// The newer version last announced, and when (see `UpdateNotice`).
   static const updateNotice = 'updateNotice';
 
+  /// Whether usage data and crash reports may be sent: 'on', 'off' or
+  /// 'young' (see `UsageChoice`); unset, the reader has not been asked.
+  static const usageData = 'usageData';
+
   /// Every key the app stores. The device refuses to read or write any
   /// other, so a key left out here breaks whatever uses it.
   static const all = {
@@ -84,6 +88,7 @@ abstract final class SettingsKeys {
     prophetsFilmHidden,
     supportUnfinished,
     updateNotice,
+    usageData,
     narrationSpeed,
     narrationPlaces,
     filmCaptions,

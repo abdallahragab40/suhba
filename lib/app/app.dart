@@ -6,6 +6,7 @@ import 'package:suhba/app/opening/opening_cover.dart';
 import 'package:suhba/app/reconciliation/user_data_reconciliation.dart';
 import 'package:suhba/app/router/app_router.dart';
 import 'package:suhba/app/router/routes.dart';
+import 'package:suhba/app/router/screen_tracking.dart';
 import 'package:suhba/core/design_system/theme/app_theme.dart';
 import 'package:suhba/core/design_system/tokens/motion.dart';
 import 'package:suhba/core/format/display_formatter.dart';
@@ -15,6 +16,8 @@ import 'package:suhba/features/rating/presentation/rating_providers.dart';
 import 'package:suhba/features/reminders/presentation/reminder_providers.dart';
 import 'package:suhba/features/settings/presentation/digit_style_controller.dart';
 import 'package:suhba/features/settings/presentation/theme_mode_controller.dart';
+import 'package:suhba/features/usage_data/presentation/usage_data_controller.dart';
+import 'package:suhba/features/usage_data/presentation/usage_data_page.dart';
 import 'package:suhba/features/welcome/presentation/welcome_controller.dart';
 import 'package:suhba/features/welcome/presentation/welcome_page.dart';
 import 'package:suhba/shared/content/presentation/glossary_links.dart';
@@ -50,6 +53,7 @@ class SuhbaApp extends ConsumerWidget {
       WidgetsBinding.instance.ensureVisualUpdate();
     });
     ref.listen(reminderProvider, (_, next) {});
+    ref.listen(screenTrackingProvider, (_, _) {});
     final digitStyle = ref.watch(digitStyleProvider);
     final welcome = ref.watch(welcomeProvider);
     // Check saved items and positions against the content once per build
@@ -82,6 +86,7 @@ class SuhbaApp extends ConsumerWidget {
         if (!context.mounted) return;
         final router = ref.read(appRouterProvider);
         if (ref.read(welcomeProvider) != WelcomeMode.hidden ||
+            ref.read(askUsageDataProvider) ||
             router.state.uri.path != AppRoutes.home) {
           return;
         }
@@ -111,7 +116,7 @@ class SuhbaApp extends ConsumerWidget {
             child: AnimatedSwitcher(
               duration: AppMotion.resolve(context, AppMotion.long),
               child: welcome == WelcomeMode.hidden
-                  ? child!
+                  ? UsageDataGate(child: child!)
                   : WelcomePage(mode: welcome),
             ),
           ),

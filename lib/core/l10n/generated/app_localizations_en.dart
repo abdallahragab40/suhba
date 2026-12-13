@@ -826,7 +826,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutPrivacyBody =>
-      'The app collects no data about you and sends none of your data anywhere: it has no account, no ads, no tracking and no analytics. All content is bundled with it and works offline.\n\nWhen it opens, it asks your device\'s store whether there is a newer version: on Android the Google Play app does this; on iPhone the app connects to Apple\'s public service to learn the latest version number, and sends it none of your data in the app.\n\nSaved items, reading and listening positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.\n\nWhen you open Settings, the app asks your device\'s store for the “Support Suhba” amounts. If you choose to pay, you pay in the store\'s own window; the app never sees your card or account.';
+      'The app has no account and no ads. All content is bundled with it and works offline.\n\nIt sends data about how you use it only if you agree when it asks, and you can change your choice in Settings. If you agree, it sends Google\'s Firebase service what you open and finish in the app, and crash reports, with your device model, your approximate country or city and a random number for this copy of the app. It does not send your name or anything you type, and the data is not used for advertising.\n\nWhen it opens, it asks your device\'s store whether there is a newer version: on Android the Google Play app does this; on iPhone the app connects to Apple\'s public service to learn the latest version number, and sends it none of your data in the app.\n\nSaved items, reading and listening positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.\n\nWhen you open Settings, the app asks your device\'s store for the “Support Suhba” amounts. If you choose to pay, you pay in the store\'s own window; the app never sees your card or account.';
 
   @override
   String get sourceTypeQuran => 'The Qur\'an';
@@ -994,6 +994,50 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bookmarkRemovedUndo => 'Removed from Saved.';
+
+  @override
+  String get usageDataTitle => 'Help improve Suhba';
+
+  @override
+  String get usageDataSent =>
+      'If you agree, the app sends Google\'s Firebase service the pages you open, what you finish reading, listening to and answering, and a report when something goes wrong. With it go your device model and system version, your approximate country or city, and a random number for this copy of the app.';
+
+  @override
+  String get usageDataNotSent =>
+      'It does not send your name, your email or what you type in search, and this data is not used for advertising.';
+
+  @override
+  String get usageDataChoice =>
+      'The whole app works if you do not agree, and you can change your choice in Settings at any time.';
+
+  @override
+  String get usageDataAgree => 'I agree';
+
+  @override
+  String get usageDataRefuse => 'I don\'t agree';
+
+  @override
+  String get usageDataYearTitle => 'What year were you born?';
+
+  @override
+  String get usageDataYearWhy =>
+      'We need it before any data is sent. The app does not keep it or send it.';
+
+  @override
+  String get usageDataYearLabel => 'Year of birth';
+
+  @override
+  String get usageDataBack => 'Back';
+
+  @override
+  String get usageDataContinue => 'Continue';
+
+  @override
+  String get usageDataSetting => 'Usage data and crash reports';
+
+  @override
+  String get usageDataSettingHint =>
+      'Sent to Google\'s Firebase to improve the app, without your name or anything you type';
 
   @override
   String get settingsYourData => 'Reading data on this device';

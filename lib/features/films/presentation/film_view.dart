@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
@@ -95,14 +96,28 @@ class _CoverPainter extends CustomPainter {
 const _fullScreenRoom = 48.0;
 
 /// The film on its page. The sound, the place and the speed are the player's.
-class _FilmView extends StatelessWidget {
+class _FilmView extends ConsumerWidget {
   const _FilmView(this.of, this.track, this.film);
   final WatchOrListen of;
   final NarrationTrack track;
   final Film film;
 
+  /// Not one of the router's pages, so it names itself to analytics.
+  Future<void> _openFullScreen(BuildContext context, WidgetRef ref) async {
+    final analytics = ref.read(analyticsProvider);
+    final page = analytics.currentScreen;
+    analytics.screen(AnalyticsScreens.filmFullScreen);
+    await Navigator.of(context, rootNavigator: true).push(
+      MaterialPageRoute<void>(
+        fullscreenDialog: true,
+        builder: (_) => _FilmPage(view: this),
+      ),
+    );
+    if (page != null) analytics.screen(page);
+  }
+
   @override
-  Widget build(BuildContext context) => Padding(
+  Widget build(BuildContext context, WidgetRef ref) => Padding(
     padding: const EdgeInsets.only(top: AppSpacing.sm),
     child: ClipRRect(
       borderRadius: const BorderRadius.all(AppRadii.md),
@@ -115,12 +130,7 @@ class _FilmView extends StatelessWidget {
             child: _FilmButton(
               icon: Icons.fullscreen,
               label: AppLocalizations.of(context).filmFullScreen,
-              onPressed: () => Navigator.of(context, rootNavigator: true).push(
-                MaterialPageRoute<void>(
-                  fullscreenDialog: true,
-                  builder: (_) => _FilmPage(view: this),
-                ),
-              ),
+              onPressed: () => unawaited(_openFullScreen(context, ref)),
             ),
           ),
         ],
@@ -396,6 +406,7 @@ class _FilmScreenState extends ConsumerState<_FilmScreen>
       widget.view.track,
       title: widget.view.of.title,
       subtitle: widget.view.of.subtitle,
+      event: AnalyticsEvents.filmStarted,
     );
   }
 

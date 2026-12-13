@@ -19,7 +19,11 @@ minTargetSdk: 35
 # which the Play Store app carries out. VIBRATE is for touch feedback.
 # `{package}` is the
 # application ID; AndroidX core adds that signature-level permission to
-# protect its non-exported dynamic receivers. INTERNET is never allowed.
+# protect its non-exported dynamic receivers. INTERNET and the two after it
+# are for usage data and crash reports, sent only if the reader agreed (2.6);
+# the install referrer says which store listing or link led to the install.
+# The advertising ID (AD_ID, ACCESS_ADSERVICES_*) is never allowed: the app is
+# open to children.
 allowedPermissions:
   - android.permission.POST_NOTIFICATIONS
   - android.permission.RECEIVE_BOOT_COMPLETED
@@ -28,18 +32,20 @@ allowedPermissions:
   - android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
   - com.android.vending.BILLING
   - android.permission.VIBRATE
+  - android.permission.INTERNET
+  - android.permission.ACCESS_NETWORK_STATE
+  - com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
   - "{package}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 
 # Components (activities, services, receivers, providers) whose class names
-# start with any of these must not be merged into the app: analytics, ads,
-# telemetry and crash reporting, which the privacy policy rules out.
+# start with any of these must not be merged into the app: ads, which the
+# privacy policy rules out, and the provider that would start Firebase before
+# the reader has agreed.
 # (com.google.android.gms.common.api.GoogleApiActivity is expected: it comes
 # from play-services-base, a dependency of in_app_review.)
 forbiddenComponentPrefixes:
-  - com.google.firebase.
-  - com.google.android.gms.measurement.
+  - com.google.firebase.provider.FirebaseInitProvider
   - com.google.android.gms.ads.
-  - com.google.android.datatransport.
 
 # SHA-256 of the upload certificate (keys/, docs/release.md). The .aab sent
 # to Play must be signed with it; Play re-signs with the app signing key.

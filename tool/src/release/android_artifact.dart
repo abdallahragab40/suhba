@@ -246,8 +246,8 @@ List<String> androidArtifactProblems({
       p.replaceAll('{package}', package ?? expectedPackage),
   };
   for (final p in manifest.permissions.toList()..sort()) {
-    if (p == 'android.permission.INTERNET') {
-      problems.add('Requests INTERNET: the app must stay offline.');
+    if (p.endsWith('.AD_ID') || p.contains('.ACCESS_ADSERVICES_')) {
+      problems.add('Requests $p: the app is open to children.');
     } else if (!allowed.contains(p)) {
       problems.add(
         'Requests a permission not in the allowlist '

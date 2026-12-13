@@ -254,7 +254,7 @@ void main() {
     expect(find.textContaining('لا يتضمن التطبيق صورًا'), findsOneWidget);
     expect(find.text('الخصوصية'), findsOneWidget);
     expect(
-      find.textContaining('لا يجمع التطبيق أي بيانات عنك'),
+      find.textContaining('لا يرسل بيانات عن استخدامك إلا إن وافقت'),
       findsOneWidget,
     );
     expect(find.textContaining('لا يطلب التطبيق إذن الموقع'), findsOneWidget);

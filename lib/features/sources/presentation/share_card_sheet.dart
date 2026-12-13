@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
 import 'package:suhba/core/share/share_service.dart';
 import 'package:suhba/features/sources/presentation/passage_card.dart';
@@ -142,6 +143,7 @@ class _ShareCardSheetState extends ConsumerState<ShareCardSheet> {
                     : () async {
                         final origin = shareOriginOf(button);
                         final service = ref.read(shareServiceProvider);
+                        final analytics = ref.read(analyticsProvider);
                         setState(() {
                           _busy = true;
                           _failed = false;
@@ -155,6 +157,9 @@ class _ShareCardSheetState extends ConsumerState<ShareCardSheet> {
                             subject: widget.origin,
                             origin: origin,
                           );
+                          analytics.event(AnalyticsEvents.contentShared, {
+                            AnalyticsParams.format: 'image_card',
+                          });
                         } on Object {
                           if (mounted) setState(() => _failed = true);
                         } finally {

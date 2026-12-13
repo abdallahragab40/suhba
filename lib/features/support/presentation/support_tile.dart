@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
 import 'package:suhba/core/feedback/haptics.dart';
@@ -66,6 +67,11 @@ class _SupportSheetState extends ConsumerState<SupportSheet> {
 
   SupportStore get _store => ref.read(supportStoreProvider)!;
 
+  void _count(SupportOutcome outcome) => ref.read(analyticsProvider).event(
+    AnalyticsEvents.supportGiftResult,
+    {AnalyticsParams.outcome: analyticsName(outcome)},
+  );
+
   Future<void> _give() async {
     setState(() {
       _busy = true;
@@ -73,6 +79,7 @@ class _SupportSheetState extends ConsumerState<SupportSheet> {
     });
     final outcome = await _store.give(_chosen);
     if (!mounted) return;
+    _count(outcome);
     setState(() {
       _busy = false;
       _outcome = outcome;
@@ -84,6 +91,7 @@ class _SupportSheetState extends ConsumerState<SupportSheet> {
     setState(() => _checking = true);
     final outcome = await _store.recheck();
     if (!mounted) return;
+    if (outcome != SupportOutcome.pending) _count(outcome);
     setState(() {
       _checking = false;
       _outcome = outcome;

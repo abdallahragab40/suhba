@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/theme/app_theme.dart';
 import 'package:suhba/core/design_system/tokens/motion.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
@@ -52,6 +53,9 @@ class _QuizPlayPageState extends ConsumerState<QuizPlayPage> {
     _answers.clear();
     _finished = false;
     _newBest = false;
+    ref.read(analyticsProvider).event(AnalyticsEvents.quizStarted, {
+      AnalyticsParams.mode: analyticsName(widget.mode),
+    });
   }
 
   void _pick(int i) {
@@ -80,6 +84,10 @@ class _QuizPlayPageState extends ConsumerState<QuizPlayPage> {
       });
       return;
     }
+    ref.read(analyticsProvider).event(AnalyticsEvents.quizCompleted, {
+      AnalyticsParams.mode: analyticsName(widget.mode),
+      AnalyticsParams.scoreRange: analyticsScoreRange(_score, round.length),
+    });
     await ref
         .read(quizRecentProvider.notifier)
         .remember(round.map((q) => q.key));

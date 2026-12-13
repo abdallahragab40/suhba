@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:suhba/app/router/routes.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
 import 'package:suhba/core/design_system/widgets/brand_loader.dart';
@@ -146,6 +147,7 @@ class _JourneyPageState extends ConsumerState<JourneyPage> {
     };
     final next = j.steps.where((s) => !finished.contains(s.id)).firstOrNull;
     final actions = ref.read(journeyActionsProvider);
+    final analytics = ref.read(analyticsProvider);
     return ListView(
       padding: const EdgeInsets.all(AppSpacing.gutter),
       children: [
@@ -185,6 +187,11 @@ class _JourneyPageState extends ConsumerState<JourneyPage> {
                 ? null
                 : () => _run(() async {
                     await actions.start(j.id);
+                    if (enrollment == null) {
+                      analytics.event(AnalyticsEvents.journeyStarted, {
+                        AnalyticsParams.journeyId: j.id,
+                      });
+                    }
                     if (enrollment?.paused ?? false) {
                       await actions.pause(j.id, false);
                     }
@@ -515,6 +522,24 @@ class _JourneyPageState extends ConsumerState<JourneyPage> {
                     await ref
                         .read(journeyActionsProvider)
                         .complete(runtime, step.id);
+                    final analytics = ref.read(analyticsProvider);
+                    final journey = {
+                      AnalyticsParams.journeyId: runtime.journey.id,
+                    };
+                    analytics.event(
+                      AnalyticsEvents.journeyStepCompleted,
+                      journey,
+                    );
+                    if (runtime.journey.steps.every(
+                      (s) =>
+                          s.id == step.id ||
+                          progress.any((p) => p.stepId == s.id && p.finished),
+                    )) {
+                      analytics.event(
+                        AnalyticsEvents.journeyCompleted,
+                        journey,
+                      );
+                    }
                     if (mounted) context.pop();
                   })
                 : null,

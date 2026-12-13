@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:suhba/app/app.dart';
 import 'package:suhba/app/font_licenses.dart';
 import 'package:suhba/app/provider_retry.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/error/app_error_widget.dart';
 import 'package:suhba/core/error/error_reporter.dart';
 import 'package:suhba/core/storage/settings_store.dart';
@@ -17,20 +18,23 @@ import 'package:suhba/features/reminders/data/flutter_reminder_service.dart';
 import 'package:suhba/features/reminders/presentation/reminder_providers.dart';
 import 'package:suhba/features/support/data/device_support_store.dart';
 import 'package:suhba/features/support/presentation/support_tile.dart';
+import 'package:suhba/features/usage_data/presentation/usage_data_controller.dart';
 
 /// Starts the app: installs the global error handlers
 /// and runs [SuhbaApp] in a [ProviderScope].
 ///
 /// Settings are loaded before the first frame (so the theme never flashes);
 /// the database opens lazily on first use.
-Future<void> bootstrap({
-  ErrorReporter reporter = const DebugErrorReporter(),
-}) async {
+Future<void> bootstrap() async {
   WidgetsFlutterBinding.ensureInitialized();
-  installErrorHandlers(reporter);
+  final analytics = AnalyticsService(deviceUsageBackend());
+  installErrorHandlers(analytics);
   registerFontLicenses();
 
-  final settings = await openSettingsStore(reporter: reporter);
+  final settings = await openSettingsStore(reporter: analytics);
+  // Before the first frame, so that a crash while starting is reported too.
+  // Firebase stays uninitialized for a reader who has not agreed.
+  if (UsageChoice.of(settings) == UsageChoice.agreed) await analytics.enable();
   final support = DeviceSupportStore(settings);
 
   runApp(
@@ -38,6 +42,7 @@ Future<void> bootstrap({
       retry: noAutomaticRetry,
       overrides: [
         settingsStoreProvider.overrideWithValue(settings),
+        analyticsProvider.overrideWithValue(analytics),
         reminderServiceProvider.overrideWithValue(FlutterReminderService()),
         narrationPlayerProvider.overrideWithValue(DeviceNarrationPlayer()),
         supportStoreProvider.overrideWithValue(support),
@@ -76,12 +81,13 @@ void installErrorHandlers(ErrorReporter reporter) {
     reporter.report(
       details.exception,
       details.stack,
-      context: details.context?.toDescription() ?? 'flutter',
+      // Not `details.context`, which can quote what is on the screen.
+      context: details.library ?? 'flutter',
     );
   };
 
   PlatformDispatcher.instance.onError = (error, stackTrace) {
-    reporter.report(error, stackTrace, context: 'platform');
+    reporter.report(error, stackTrace, context: 'platform', fatal: true);
     return true; // Handled: keep the app running.
   };
 

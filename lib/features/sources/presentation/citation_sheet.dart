@@ -1,5 +1,8 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
@@ -239,24 +242,34 @@ class CitationSheet extends ConsumerWidget {
                 builder: (button) => FilledButton.tonalIcon(
                   icon: const Icon(Icons.ios_share),
                   label: Text(l10n.citationShareAction),
-                  onPressed: () => ref
-                      .read(shareServiceProvider)
-                      .shareText(
-                        formatPassageShare(
-                          passage: share,
-                          sources: shareSources,
-                          sourcesHeading: l10n.shareSourcesHeading,
-                          reliabilityLine: reliability == null
-                              ? null
-                              : l10n.shareReliability(
-                                  reliabilityLabel(l10n, reliability),
-                                ),
-                          draftLine: provisional ? l10n.shareDraftNotice : null,
-                          appLine: l10n.shareFromApp(l10n.appTitle),
-                        ),
-                        subject: share.origin,
-                        origin: shareOriginOf(button),
-                      ),
+                  onPressed: () {
+                    ref.read(analyticsProvider).event(
+                      AnalyticsEvents.contentShared,
+                      {AnalyticsParams.format: 'text'},
+                    );
+                    unawaited(
+                      ref
+                          .read(shareServiceProvider)
+                          .shareText(
+                            formatPassageShare(
+                              passage: share,
+                              sources: shareSources,
+                              sourcesHeading: l10n.shareSourcesHeading,
+                              reliabilityLine: reliability == null
+                                  ? null
+                                  : l10n.shareReliability(
+                                      reliabilityLabel(l10n, reliability),
+                                    ),
+                              draftLine: provisional
+                                  ? l10n.shareDraftNotice
+                                  : null,
+                              appLine: l10n.shareFromApp(l10n.appTitle),
+                            ),
+                            subject: share.origin,
+                            origin: shareOriginOf(button),
+                          ),
+                    );
+                  },
                 ),
               ),
             ],

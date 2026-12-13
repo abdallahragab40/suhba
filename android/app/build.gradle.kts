@@ -4,6 +4,9 @@ plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
+    // Applied below, except in the isolated test builds.
+    id("com.google.gms.google-services") apply false
+    id("com.google.firebase.crashlytics") apply false
 }
 
 // App identity is generated from config/app_identity.yaml by
@@ -41,6 +44,13 @@ if (integrationTarget && !isolatedIntegrationTest && !isolatedDeliveryTest && !r
 }
 if ((isolatedIntegrationTest || isolatedDeliveryTest) && System.getenv("SUHBA_PUBLIC_BUILD") == "true") {
     throw GradleException("An isolated test application cannot be a public build.")
+}
+
+// The test builds have their own application IDs, which are not registered in
+// Firebase; they are debug builds and send nothing.
+if (!isolatedIntegrationTest && !isolatedDeliveryTest && !reminderSmokeTest) {
+    apply(plugin = "com.google.gms.google-services")
+    apply(plugin = "com.google.firebase.crashlytics")
 }
 
 android {

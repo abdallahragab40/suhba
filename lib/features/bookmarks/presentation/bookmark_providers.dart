@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/feedback/haptics.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
@@ -56,6 +57,11 @@ class BookmarkButton extends ConsumerWidget {
               .toggle(target, targetId, parentId: parentId);
           if (context.mounted) {
             nowSaved ? Haptics.tap(context) : Haptics.selection(context);
+          }
+          if (nowSaved) {
+            ref.read(analyticsProvider).event(AnalyticsEvents.bookmarkAdded, {
+              AnalyticsParams.contentType: analyticsName(target),
+            });
           }
           message = nowSaved ? l10n.bookmarkSaved : l10n.bookmarkRemoved;
         } on Object catch (error, stackTrace) {

@@ -167,11 +167,11 @@ void main() {
       ]);
     });
 
-    test('INTERNET and unlisted permissions fail; nothing is required', () {
+    test('the advertising ID and unlisted permissions fail', () {
       final dump = _dump
           .replaceFirst(
             'android.permission.RECEIVE_BOOT_COMPLETED',
-            'android.permission.INTERNET',
+            'com.google.android.gms.permission.AD_ID',
           )
           .replaceFirst(
             'android.permission.POST_NOTIFICATIONS',
@@ -181,7 +181,7 @@ void main() {
         problems(dump),
         unorderedEquals([
           contains('ACCESS_COARSE_LOCATION'),
-          contains('INTERNET'),
+          contains('AD_ID'),
         ]),
       );
     });
@@ -215,11 +215,18 @@ void main() {
         normalizeFingerprint(_upload),
       );
       expect(config.minTargetSdk, greaterThanOrEqualTo(35));
-      expect(config.allowedPermissions, isNot(contains(contains('INTERNET'))));
+      expect(config.allowedPermissions, isNot(contains(contains('AD_ID'))));
+      expect(
+        config.allowedPermissions,
+        isNot(contains(contains('ADSERVICES'))),
+      );
       expect(config.allowedPermissions, isNot(contains(contains('LOCATION'))));
       expect(
         config.forbiddenComponentPrefixes,
-        contains('com.google.firebase.'),
+        containsAll([
+          'com.google.firebase.provider.FirebaseInitProvider',
+          'com.google.android.gms.ads.',
+        ]),
       );
     },
   );

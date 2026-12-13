@@ -1451,7 +1451,7 @@ abstract class AppLocalizations {
   /// About: privacy policy, in short. Must stay true to what the app does; keep in step with site/privacy.html.
   ///
   /// In ar, this message translates to:
-  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل. وكل المحتوى مضمَّن فيه ويعمل دون اتصال.\n\nوعند فتحه يسأل متجر جهازك هل صدر إصدار أحدث: على Android يتولى ذلك تطبيق Google Play، وعلى iPhone يتصل التطبيق بخدمة Apple العامة ليعرف رقم آخر إصدار، ولا يرسل إليها شيئًا من بياناتك في التطبيق.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.'**
+  /// **'لا حساب في التطبيق ولا إعلانات، وكل المحتوى مضمَّن فيه ويعمل دون اتصال.\n\nولا يرسل بيانات عن استخدامك إلا إن وافقت حين يسألك، ويمكنك تغيير اختيارك من الإعدادات. إن وافقت، يرسل إلى خدمة Firebase من Google ما تفتحه وما تتمّه في التطبيق، وتقارير الأعطال، مع نوع جهازك وبلدك أو مدينتك على وجه التقريب ورقم عشوائي لهذه النسخة. ولا يرسل اسمك ولا ما تكتبه، ولا تُستعمل البيانات في الإعلانات.\n\nوعند فتحه يسأل متجر جهازك هل صدر إصدار أحدث: على Android يتولى ذلك تطبيق Google Play، وعلى iPhone يتصل التطبيق بخدمة Apple العامة ليعرف رقم آخر إصدار، ولا يرسل إليها شيئًا من بياناتك في التطبيق.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.'**
   String get aboutPrivacyBody;
 
   /// Source group.
@@ -1735,6 +1735,84 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'أُزيل من المحفوظات.'**
   String get bookmarkRemovedUndo;
+
+  /// Full-screen question after the welcome screens: whether usage data and crash reports may be sent. Its title.
+  ///
+  /// In ar, this message translates to:
+  /// **'ساعد في تحسين «صُحبة»'**
+  String get usageDataTitle;
+
+  /// The question: what is sent. Must stay true to lib/core/analytics and site/privacy.html.
+  ///
+  /// In ar, this message translates to:
+  /// **'إن وافقت، يرسل التطبيق إلى خدمة Firebase من Google: الصفحات التي تفتحها، وما تتمّه من قراءة واستماع ورحلات واختبارات، وتقريرًا حين يقع عطل. ويصحب ذلك نوع جهازك وإصدار نظامه وبلدك أو مدينتك على وجه التقريب، ورقم عشوائي لهذه النسخة من التطبيق.'**
+  String get usageDataSent;
+
+  /// The question: what is not sent.
+  ///
+  /// In ar, this message translates to:
+  /// **'ولا يرسل اسمك ولا بريدك ولا ما تكتبه في البحث، ولا تُستعمل هذه البيانات في الإعلانات.'**
+  String get usageDataNotSent;
+
+  /// The question: refusing costs nothing, and it can be changed.
+  ///
+  /// In ar, this message translates to:
+  /// **'يعمل التطبيق كاملًا وإن لم توافق، ويمكنك تغيير اختيارك من الإعدادات متى شئت.'**
+  String get usageDataChoice;
+
+  /// The question: button that agrees.
+  ///
+  /// In ar, this message translates to:
+  /// **'أوافق'**
+  String get usageDataAgree;
+
+  /// The question: button that refuses.
+  ///
+  /// In ar, this message translates to:
+  /// **'لا أوافق'**
+  String get usageDataRefuse;
+
+  /// After agreeing to send usage data: a neutral age question. Must not say which ages count.
+  ///
+  /// In ar, this message translates to:
+  /// **'في أي سنة وُلدت؟'**
+  String get usageDataYearTitle;
+
+  /// The age question: why it is asked.
+  ///
+  /// In ar, this message translates to:
+  /// **'نحتاج إليها قبل إرسال أي بيانات. لا يحفظها التطبيق ولا يرسلها.'**
+  String get usageDataYearWhy;
+
+  /// The age question: the field, a Gregorian year.
+  ///
+  /// In ar, this message translates to:
+  /// **'سنة الميلاد (الميلادية)'**
+  String get usageDataYearLabel;
+
+  /// The age question: returns to the question before it.
+  ///
+  /// In ar, this message translates to:
+  /// **'رجوع'**
+  String get usageDataBack;
+
+  /// The age question: submits the year.
+  ///
+  /// In ar, this message translates to:
+  /// **'متابعة'**
+  String get usageDataContinue;
+
+  /// Settings switch: changes the answer to the question.
+  ///
+  /// In ar, this message translates to:
+  /// **'بيانات الاستخدام وتقارير الأعطال'**
+  String get usageDataSetting;
+
+  /// Settings switch: explanation.
+  ///
+  /// In ar, this message translates to:
+  /// **'تُرسل إلى Firebase من Google لتحسين التطبيق، دون اسمك ولا ما تكتبه'**
+  String get usageDataSettingHint;
 
   /// Settings group: the reader's own data.
   ///

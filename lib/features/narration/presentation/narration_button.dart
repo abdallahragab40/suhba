@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/motion.dart';
 import 'package:suhba/core/design_system/tokens/radii.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
@@ -30,20 +31,30 @@ String narrationSpeedLabel(BuildContext context, double speed) {
   );
 }
 
-/// Plays [track], and says so if it cannot be played.
+/// Plays [track], and says so if it cannot be played. [event] is what it
+/// counts as: listening, or a film.
 Future<void> startNarration(
   BuildContext context,
   WidgetRef ref,
   NarrationTrack track, {
   required String title,
   required String subtitle,
+  String event = AnalyticsEvents.narrationStarted,
 }) async {
   final messenger = ScaffoldMessenger.of(context);
+  final analytics = ref.read(analyticsProvider);
   final failed = AppLocalizations.of(context).narrationFailed;
   final started = await ref
       .read(narrationProvider.notifier)
       .start(track, title: title, subtitle: subtitle);
-  if (!started) messenger.showSnackBar(SnackBar(content: Text(failed)));
+  if (!started) {
+    messenger.showSnackBar(SnackBar(content: Text(failed)));
+    return;
+  }
+  analytics.event(event, {
+    AnalyticsParams.contentType: track.id.split('/').first,
+    AnalyticsParams.contentId: track.id,
+  });
 }
 
 /// "Listen" beside a text that has a recording; nothing when it has none.

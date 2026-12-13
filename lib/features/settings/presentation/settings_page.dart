@@ -20,6 +20,7 @@ import 'package:suhba/features/settings/presentation/reading_settings.dart';
 import 'package:suhba/features/settings/presentation/settings_storage_notice.dart';
 import 'package:suhba/features/settings/presentation/theme_mode_controller.dart';
 import 'package:suhba/features/support/presentation/support_tile.dart';
+import 'package:suhba/features/usage_data/presentation/usage_data_tile.dart';
 import 'package:suhba/shared/content/providers.dart';
 
 /// Settings (S12): «مكتبتي» first (since 2.5 it is no longer a tab), then
@@ -168,6 +169,7 @@ class SettingsPage extends ConsumerWidget {
           const ReminderSettingsTile(),
           group(l10n.settingsYourData),
           const PersonalDataSection(),
+          const UsageDataTile(),
           group(l10n.settingsContent),
           if (manifest != null)
             ListTile(

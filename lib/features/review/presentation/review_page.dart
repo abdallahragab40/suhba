@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:suhba/app/router/routes.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/typography.dart';
 import 'package:suhba/core/design_system/widgets/brand_loader.dart';
@@ -236,6 +237,13 @@ class _ReviewPageState extends ConsumerState<ReviewPage> {
                 : () => setState(() {
                     if (_index == _round!.length - 1) {
                       _finished = true;
+                      ref
+                          .read(analyticsProvider)
+                          .event(AnalyticsEvents.reviewCompleted, {
+                            AnalyticsParams.cardsRange: analyticsCardsRange(
+                              _round!.length,
+                            ),
+                          });
                     } else {
                       _index++;
                       _picked = null;

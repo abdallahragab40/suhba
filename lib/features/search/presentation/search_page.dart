@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:suhba/app/router/routes.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
 import 'package:suhba/core/design_system/tokens/typography.dart';
@@ -27,8 +30,23 @@ class _SearchPageState extends ConsumerState<SearchPage> {
     text: ref.read(searchQueryProvider),
   );
 
+  /// Counts a search once typing has paused: whether it found anything,
+  /// never what it was.
+  Timer? _settled;
+
+  void _countSearch(List<SearchHit> hits, String query) {
+    _settled?.cancel();
+    if (query.trim().length < 2) return;
+    _settled = Timer(const Duration(seconds: 2), () {
+      ref.read(analyticsProvider).event(AnalyticsEvents.searchPerformed, {
+        AnalyticsParams.hasResults: hits.isEmpty ? 'no' : 'yes',
+      });
+    });
+  }
+
   @override
   void dispose() {
+    _settled?.cancel();
     _field.dispose();
     super.dispose();
   }
@@ -75,6 +93,11 @@ class _SearchPageState extends ConsumerState<SearchPage> {
     final query = ref.watch(searchQueryProvider);
     final results = ref.watch(searchResultsProvider);
     final recent = ref.watch(recentSearchesProvider);
+    ref.listen(searchResultsProvider, (_, next) {
+      if (next case AsyncData(:final value)) {
+        _countSearch(value.hits, ref.read(searchQueryProvider));
+      }
+    });
 
     final Widget body;
     if (query.trim().isEmpty) {

@@ -10,7 +10,12 @@ class _RecordingReporter implements ErrorReporter {
   final reports = <(Object, String?)>[];
 
   @override
-  void report(Object error, StackTrace? stackTrace, {String? context}) {
+  void report(
+    Object error,
+    StackTrace? stackTrace, {
+    String? context,
+    bool fatal = false,
+  }) {
     reports.add((error, context));
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:suhba/core/analytics/analytics_service.dart';
 import 'package:suhba/core/database/database_provider.dart';
 import 'package:suhba/core/design_system/tokens/spacing.dart';
 import 'package:suhba/core/design_system/tokens/suhba_colors.dart';
@@ -144,27 +145,40 @@ class _TrackedReaderScaffoldState extends ConsumerState<TrackedReaderScaffold>
   String _saveFailedMessage = '';
   bool _noticeShown = false;
 
+  /// Whether this passage was already finished, so finishing it counts once.
+  bool _finished = false;
+
   @override
   void initState() {
     super.initState();
     // Read once: saves must keep working while the page is being disposed.
     _repository = ref.read(readingProgressRepositoryProvider);
     final clock = ref.read(clockProvider);
+    final analytics = ref.read(analyticsProvider);
     _recorder = ProgressRecorder(
-      save: (position, completed) => _repository.save(
-        ReadingProgress(
-          target: widget.target,
-          targetId: widget.targetId,
-          parentId: widget.parentId,
-          fraction: position.fraction,
-          completed: completed,
-          contentVersion: _contentVersion,
-          updatedAt: clock(),
-          targetRevision: widget.revision,
-          blockIndex: position.blockIndex,
-          blockOffset: position.blockOffset,
-        ),
-      ),
+      save: (position, completed) async {
+        final justFinished = completed && !_finished;
+        await _repository.save(
+          ReadingProgress(
+            target: widget.target,
+            targetId: widget.targetId,
+            parentId: widget.parentId,
+            fraction: position.fraction,
+            completed: completed,
+            contentVersion: _contentVersion,
+            updatedAt: clock(),
+            targetRevision: widget.revision,
+            blockIndex: position.blockIndex,
+            blockOffset: position.blockOffset,
+          ),
+        );
+        if (!justFinished) return;
+        _finished = true;
+        analytics.event(AnalyticsEvents.readingCompleted, {
+          AnalyticsParams.contentType: analyticsName(widget.target),
+          AnalyticsParams.contentId: widget.targetId,
+        });
+      },
       onError: _reportSaveFailure,
     );
     WidgetsBinding.instance.addObserver(this);
@@ -212,6 +226,7 @@ class _TrackedReaderScaffoldState extends ConsumerState<TrackedReaderScaffold>
   /// Forgets the passage's progress and goes back to its start.
   Future<void> _restart() async {
     _recorder.reset();
+    _finished = false;
     _reader.currentState?.jumpToPosition(PassagePosition.start);
     try {
       await _repository.remove(widget.target, widget.targetId);
@@ -255,6 +270,7 @@ class _TrackedReaderScaffoldState extends ConsumerState<TrackedReaderScaffold>
     PassagePosition? initial;
     if (saved.hasValue && (manifest.hasValue || manifest.hasError)) {
       final progress = saved.value;
+      if (progress?.completed ?? false) _finished = true;
       if (progress == null) {
         initial = PassagePosition.start;
       } else if (progress.fitFor(
