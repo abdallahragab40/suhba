@@ -9,6 +9,7 @@ import 'package:suhba/core/feedback/haptics.dart';
 import 'package:suhba/core/format/digits.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/features/app_update/presentation/update_tile.dart';
 import 'package:suhba/features/rating/presentation/rate_app_tile.dart';
 import 'package:suhba/features/reading_plan/presentation/reading_plan_setting.dart';
 import 'package:suhba/features/reminders/presentation/reminder_page.dart';
@@ -68,6 +69,7 @@ class SettingsPage extends ConsumerWidget {
         children: [
           const SettingsStorageNotice(),
           const SizedBox(height: AppSpacing.sm),
+          const UpdateTile(),
           ListTile(
             contentPadding: EdgeInsets.zero,
             leading: const Icon(Icons.bookmarks_outlined),

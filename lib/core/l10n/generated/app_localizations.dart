@@ -1451,7 +1451,7 @@ abstract class AppLocalizations {
   /// About: privacy policy, in short. Must stay true to what the app does; keep in step with site/privacy.html.
   ///
   /// In ar, this message translates to:
-  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل، ولا يتصل بالإنترنت.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.'**
+  /// **'لا يجمع التطبيق أي بيانات عنك ولا يرسلها إلى أي جهة: لا حساب فيه ولا إعلانات ولا أدوات تتبّع أو تحليل. وكل المحتوى مضمَّن فيه ويعمل دون اتصال.\n\nوعند فتحه يسأل متجر جهازك هل صدر إصدار أحدث: على Android يتولى ذلك تطبيق Google Play، وعلى iPhone يتصل التطبيق بخدمة Apple العامة ليعرف رقم آخر إصدار، ولا يرسل إليها شيئًا من بياناتك في التطبيق.\n\nتُحفظ العناصر المحفوظة ومواضع القراءة والاستماع والإعدادات ونتائج الاختبارات على جهازك فقط. يمكنك مسح المحفوظات ومواضع القراءة من الإعدادات، ويُزال كل شيء بحذف التطبيق. وقد يضمّنها نظام جهازك في نسخه الاحتياطية بحسب إعداداتك.\n\nلا يطلب التطبيق إذن الموقع ولا يقرأ موقعك.\n\nعند مشاركة نص أو تصدير بياناتك يُسلَّم المحتوى إلى نافذة المشاركة في نظام جهازك، وأنت من يختار وجهته. وعند الاستيراد لا يقرأ التطبيق إلا الملف الذي تختاره.\n\nوعند «أرسل ملاحظاتك» يُفتح تطبيق البريد في جهازك برسالة إلى المطوّر، تكتبها وترسلها بنفسك.\n\nوحين تفتح الإعدادات يسأل التطبيق متجر جهازك عن مبالغ «ادعم صُحبة». الدفع، إن اخترته، يكون في نافذة المتجر نفسه، فلا يرى التطبيق بطاقتك ولا حسابك.'**
   String get aboutPrivacyBody;
 
   /// Source group.
@@ -2675,7 +2675,7 @@ abstract class AppLocalizations {
   /// Credit for the bundled Qur'an text; url is tanzil.net.
   ///
   /// In ar, this message translates to:
-  /// **'تُعرض الآيات بالرسم العثماني من مشروع تنزيل ({url})، كما هي دون أي تغيير، برخصة المشاع الإبداعي: نسب المصنَّف ٣٫٠. يحفظ التطبيق الآيات المقتبسة فقط، ولا يتصل بالإنترنت.'**
+  /// **'تُعرض الآيات بالرسم العثماني من مشروع تنزيل ({url})، كما هي دون أي تغيير، برخصة المشاع الإبداعي: نسب المصنَّف ٣٫٠. يحفظ التطبيق الآيات المقتبسة فقط، ويعرضها دون اتصال بالإنترنت.'**
   String sourcesQuranTextBody(String url);
 
   /// Expands the Tanzil copyright notice.
@@ -4992,6 +4992,42 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'تنبيه عند دخول رمضان والعشر الأواخر والعيد.'**
   String get seasonChannelDescription;
+
+  /// Update page: line above the title.
+  ///
+  /// In ar, this message translates to:
+  /// **'تحديث متاح'**
+  String get updateKicker;
+
+  /// Update page: title.
+  ///
+  /// In ar, this message translates to:
+  /// **'إصدار جديد من صُحبة'**
+  String get updateTitle;
+
+  /// Update page: what updating brings, and what it keeps.
+  ///
+  /// In ar, this message translates to:
+  /// **'نُشر إصدار أحدث من الذي على جهازك. حدّث التطبيق لتصلك آخر الإضافات والإصلاحات.\n\nوتبقى محفوظاتك ومواضع قراءتك كما هي.'**
+  String get updateBody;
+
+  /// Update page button, and the line under the update row in Settings; store is Google Play or App Store.
+  ///
+  /// In ar, this message translates to:
+  /// **'حدّث من {store}'**
+  String updateFrom(String store);
+
+  /// Update page: returns to the app without updating.
+  ///
+  /// In ar, this message translates to:
+  /// **'لاحقًا'**
+  String get updateLater;
+
+  /// Update page: the store's page could not be opened.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذّر فتح المتجر. افتحه بنفسك وابحث عن «صُحبة».'**
+  String get updateOpenFailed;
 }
 
 class _AppLocalizationsDelegate

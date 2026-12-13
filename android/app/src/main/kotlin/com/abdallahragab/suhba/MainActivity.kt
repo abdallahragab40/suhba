@@ -1,6 +1,9 @@
 package com.abdallahragab.suhba
 
+import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.os.VibrationEffect
@@ -8,6 +11,8 @@ import android.os.Vibrator
 import android.os.VibratorManager
 import android.provider.Settings
 import android.view.WindowManager
+import com.google.android.play.core.appupdate.AppUpdateManagerFactory
+import com.google.android.play.core.install.model.UpdateAvailability
 import com.ryanheise.audioservice.AudioServiceActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -35,6 +40,15 @@ class MainActivity : AudioServiceActivity() {
                 if (call.arguments == true) window.addFlags(flag) else window.clearFlags(flag)
                 result.success(null)
             }
+        // A newer version in Google Play (lib/features/app_update).
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "suhba/update")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "availableVersionCode" -> availableVersionCode(result)
+                    "openStorePage" -> result.success(openStorePage())
+                    else -> result.notImplemented()
+                }
+            }
         // Touch feedback (lib/core/feedback/haptics.dart).
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "suhba/haptics")
             .setMethodCallHandler { call, result ->
@@ -44,6 +58,39 @@ class MainActivity : AudioServiceActivity() {
                     else -> result.notImplemented()
                 }
             }
+    }
+
+    /**
+     * The version code of a newer version in Google Play, or null. The Play
+     * Store app does the looking, so this needs no Internet permission.
+     */
+    private fun availableVersionCode(result: MethodChannel.Result) {
+        AppUpdateManagerFactory.create(applicationContext).appUpdateInfo
+            .addOnSuccessListener { info ->
+                val available =
+                    info.updateAvailability() == UpdateAvailability.UPDATE_AVAILABLE
+                result.success(if (available) info.availableVersionCode() else null)
+            }
+            // Not installed from Google Play, or Play cannot be reached.
+            .addOnFailureListener { error ->
+                result.error("unavailable", error.message, null)
+            }
+    }
+
+    /** The app's page in the Play Store app, or in the browser without it. */
+    private fun openStorePage(): Boolean {
+        for (page in listOf(
+            "market://details?id=$packageName",
+            "https://play.google.com/store/apps/details?id=$packageName",
+        )) {
+            try {
+                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(page)))
+                return true
+            } catch (e: ActivityNotFoundException) {
+                continue
+            }
+        }
+        return false
     }
 
     private fun vibrator(): Vibrator? {

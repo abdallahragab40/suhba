@@ -826,7 +826,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutPrivacyBody =>
-      'The app collects no data about you and sends nothing anywhere: it has no account, no ads, no tracking or analytics, and it does not connect to the internet.\n\nSaved items, reading and listening positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.\n\nWhen you open Settings, the app asks your device\'s store for the “Support Suhba” amounts. If you choose to pay, you pay in the store\'s own window; the app never sees your card or account.';
+      'The app collects no data about you and sends none of your data anywhere: it has no account, no ads, no tracking and no analytics. All content is bundled with it and works offline.\n\nWhen it opens, it asks your device\'s store whether there is a newer version: on Android the Google Play app does this; on iPhone the app connects to Apple\'s public service to learn the latest version number, and sends it none of your data in the app.\n\nSaved items, reading and listening positions, settings and quiz scores are stored on your device only. You can clear saved items and reading positions in Settings, and deleting the app removes everything. Your device may include them in its backups, depending on your settings.\n\nThe app does not request location permission and never reads your location.\n\nWhen you share a passage or export your data, the content is handed to your device\'s share sheet and you choose where it goes. When you import, the app reads only the file you choose.\n\n“Send feedback” opens your mail app with a message to the developer, which you write and send yourself.\n\nWhen you open Settings, the app asks your device\'s store for the “Support Suhba” amounts. If you choose to pay, you pay in the store\'s own window; the app never sees your card or account.';
 
   @override
   String get sourceTypeQuran => 'The Qur\'an';
@@ -1535,7 +1535,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String sourcesQuranTextBody(String url) {
-    return 'Verses are shown in the Uthmani script from the Tanzil Project ($url), unchanged, under the Creative Commons Attribution 3.0 licence. The app stores only the quoted verses and does not go online.';
+    return 'Verses are shown in the Uthmani script from the Tanzil Project ($url), unchanged, under the Creative Commons Attribution 3.0 licence. The app stores only the quoted verses and shows them offline.';
   }
 
   @override
@@ -3035,4 +3035,26 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get seasonChannelDescription =>
       'Notifications when Ramadan, its last ten nights and Eid begin.';
+
+  @override
+  String get updateKicker => 'Update available';
+
+  @override
+  String get updateTitle => 'A new version of Suhba';
+
+  @override
+  String get updateBody =>
+      'A newer version than the one on your device is out. Update the app to get the latest additions and fixes.\n\nYour saved items and reading positions stay as they are.';
+
+  @override
+  String updateFrom(String store) {
+    return 'Update from $store';
+  }
+
+  @override
+  String get updateLater => 'Later';
+
+  @override
+  String get updateOpenFailed =>
+      'The store could not be opened. Open it yourself and search for “Suhba”.';
 }

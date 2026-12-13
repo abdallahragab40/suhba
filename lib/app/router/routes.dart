@@ -96,6 +96,9 @@ abstract final class AppRoutes {
   static String quizPlay(String mode) => '$quiz/${_id(mode)}';
   static const about = '$settings/about';
 
+  /// The page that announces a newer version in the store.
+  static const update = '/update';
+
   /// Reading history, opened from Settings or «مكتبتي».
   static const settingsReminder = '$settings/reminder';
   static const settingsHistory = '$settings/history';

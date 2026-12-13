@@ -72,6 +72,9 @@ abstract final class SettingsKeys {
   /// '1' while a gift's payment may still need finishing with the store.
   static const supportUnfinished = 'supportUnfinished';
 
+  /// The newer version last announced, and when (see `UpdateNotice`).
+  static const updateNotice = 'updateNotice';
+
   /// Every key the app stores. The device refuses to read or write any
   /// other, so a key left out here breaks whatever uses it.
   static const all = {
@@ -80,6 +83,7 @@ abstract final class SettingsKeys {
     companionsFilmHidden,
     prophetsFilmHidden,
     supportUnfinished,
+    updateNotice,
     narrationSpeed,
     narrationPlaces,
     filmCaptions,

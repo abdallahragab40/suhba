@@ -10,6 +10,7 @@ import 'package:suhba/core/design_system/theme/app_theme.dart';
 import 'package:suhba/core/design_system/tokens/motion.dart';
 import 'package:suhba/core/format/display_formatter.dart';
 import 'package:suhba/core/l10n/generated/app_localizations.dart';
+import 'package:suhba/features/app_update/presentation/update_providers.dart';
 import 'package:suhba/features/rating/presentation/rating_providers.dart';
 import 'package:suhba/features/reminders/presentation/reminder_providers.dart';
 import 'package:suhba/features/settings/presentation/digit_style_controller.dart';
@@ -69,6 +70,25 @@ class SuhbaApp extends ConsumerWidget {
     // store may be asked for its rating card (see `decideRatingPrompt`).
     ref.listen(reachedAchievementsProvider, (_, next) {
       if (next != null) ref.read(ratingPrompterProvider).onReached(next);
+    });
+
+    // A newer version in the store is announced over Home only: a reader who
+    // has already opened something is not interrupted, and hears of it the
+    // next time the app starts.
+    ref.listen(updateToAnnounceProvider, (_, next) {
+      final version = next.value;
+      if (version == null) return;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (!context.mounted) return;
+        final router = ref.read(appRouterProvider);
+        if (ref.read(welcomeProvider) != WelcomeMode.hidden ||
+            router.state.uri.path != AppRoutes.home) {
+          return;
+        }
+        unawaited(recordUpdateAnnounced(ref, version));
+        unawaited(router.push<void>(AppRoutes.update));
+      });
+      WidgetsBinding.instance.ensureVisualUpdate();
     });
 
     return MaterialApp.router(

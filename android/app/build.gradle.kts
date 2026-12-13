@@ -105,6 +105,8 @@ kotlin {
 
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
+    // Asks the Play Store app whether it has a newer version.
+    implementation("com.google.android.play:app-update:2.1.0")
 }
 
 flutter {

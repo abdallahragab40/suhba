@@ -6,6 +6,7 @@ import 'package:suhba/app/router/content_router.dart';
 import 'package:suhba/app/router/not_found_page.dart';
 import 'package:suhba/app/router/routes.dart';
 import 'package:suhba/app/router/transitions.dart';
+import 'package:suhba/features/app_update/presentation/update_page.dart';
 import 'package:suhba/features/atlas/presentation/event_page.dart';
 import 'package:suhba/features/atlas/presentation/place_page.dart';
 import 'package:suhba/features/atlas/presentation/visit_page.dart';
@@ -115,6 +116,11 @@ GoRouter buildAppRouter({String initialLocation = AppRoutes.home}) {
         path: AppRoutes.search,
         pageBuilder: (context, state) =>
             fadeThroughPage(context, state, const SearchPage()),
+      ),
+      GoRoute(
+        path: AppRoutes.update,
+        pageBuilder: (context, state) =>
+            fadeThroughPage(context, state, const UpdatePage()),
       ),
       GoRoute(
         path: AppRoutes.glossary,
