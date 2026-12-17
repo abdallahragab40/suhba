@@ -1,0 +1,25 @@
+<article id="auth">
+<h1>لوحة إدارة صُحبة</h1>
+<p>سجّل الدخول بحساب مالك الموقع للاطّلاع على إحصاءات الزيارات.</p>
+<form id="login">
+<label>البريد الإلكتروني<input name="email" type="email" autocomplete="username" required></label>
+<label>كلمة المرور<input name="password" type="password" autocomplete="current-password" required></label>
+<button class="primary">دخول</button>
+<button type="button" id="resetPassword">تعيين كلمة المرور أو استعادتها</button>
+</form></article>
+<p role="status" id="message"></p>
+<div hidden id="dashboard">
+<div class="controls"><h1>إحصاءات الموقع</h1><button id="reload">تحديث</button><button id="logout">خروج</button></div>
+<div class="metrics">
+<div>كل الزيارات<strong data-total>—</strong></div><div>متصل الآن<strong data-online>—</strong></div>
+<div>زيارات اليوم<strong id="today">—</strong></div><div>زوّار اليوم تقريبًا<strong id="visitors">—</strong></div>
+<div>زيارات أمس<strong id="yesterday">—</strong></div>
+</div>
+<label>الفترة <select id="range"><option value="7">آخر ٧ أيام</option><option value="30">آخر ٣٠ يومًا</option><option value="90">آخر ٩٠ يومًا</option></select></label>
+<h2 id="sum"></h2><p id="delta"></p>
+<div id="graph" aria-hidden="true"></div>
+<details><summary>عرض الأرقام في جدول</summary><table><thead><tr><th>التاريخ</th><th>الزيارات</th><th>الزوّار تقريبًا</th></tr></thead><tbody id="days"></tbody></table></details>
+<div class="grid" id="groups"></div>
+<p>يبدأ اليوم بتوقيت القاهرة. نعدّ المتصفح مرة في اليوم لتقدير عدد الزوّار، وتبدأ زيارة جديدة بعد نصف ساعة من عدم التنقل أو عند فتح تبويب جديد. المتصلون هم الصفحات النشطة خلال آخر ثلاث دقائق. نقرات المتاجر لا تدلّ على اكتمال التنزيل.</p>
+</div>
+<script defer src="/admin.js"></script>

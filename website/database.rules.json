@@ -1,0 +1,27 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "public": {
+      "visits": {
+        ".read": true,
+        ".write": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+      }
+    },
+    "presence": {
+      ".read": true,
+      ".indexOn": ".value",
+      "$sid": {
+        ".write": "$sid.matches(/^[a-f0-9]{32}$/) && (!newData.exists() || (newData.isNumber() && newData.val() <= now + 10000 && newData.val() >= now - 10000))"
+      }
+    },
+    "daily": {
+      ".read": "auth != null && auth.uid === 'vZBVuCN203NbnXspZMDdCok3auD3'",
+      "$day": {
+        "$metric": {
+          ".write": "$day.matches(/^20[2-9][0-9]-[01][0-9]-[0-3][0-9]$/) && $metric.matches(/^(visits|visitors|device_(phone|tablet|desktop)|src_(search|social|direct|other)|page_(home|companions|prophets|seerah|topics|stories|family|journeys|settings|saved|explore|visuals|quiz|search|events|places|relations|glossary|sources|review|visit|plan|history|about)|click_(apple|android|share|listen))$/) && newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+        }
+      }
+    }
+  }
+}

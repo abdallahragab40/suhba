@@ -53,3 +53,8 @@ app.*.map.json
 # Documentation and plans stay local (not committed)
 *.md
 /docs/
+
+/.firebase/
+/firebase-debug*.log
+
+/website/__pycache__/
