@@ -485,17 +485,19 @@ for name in ['index.json', 'questions.json', 'chapters.json']:
 # Pages are not cached, so they always load the current names.
 (out / 'static').mkdir()
 statics = {}
-for name in ['lattice.svg', 'style.css', 'app.js', 'stats.js', 'study.js', 'admin.js']:
+for name in ['lattice.svg', 'style.css', 'app.js', 'stats.js', 'study.js', 'admin.js', 'icon.png']:
     if name == 'style.css':
         css = (out / name).read_text()
         assert 'url(/lattice.svg)' in css
         (out / name).write_text(css.replace('url(/lattice.svg)', f"url({statics['lattice.svg']})"))
     statics[name] = hashed(out / name, 'static')
-    (out / name).unlink()
+    # Pages use the cached copy. /icon.png stays for links from outside the site.
+    if name != 'icon.png':
+        (out / name).unlink()
 for file in [*(out / 'ar').rglob('index.html'), out / '404.html']:
     html = file.read_text()
     for name, url in statics.items():
-        html = html.replace(f'"/{name}"', f'"{url}"')
+        html = html.replace(f'"/{name}"', f'"{url}"').replace(f'"{base}/{name}"', f'"{base}{url}"')
     file.write_text(html)
 (out / 'sitemap.txt').write_text('\n'.join(urls))
 (out / 'robots.txt').write_text(f'Sitemap: {base}/sitemap.txt\n')
