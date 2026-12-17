@@ -58,7 +58,7 @@
         ]
       },
       {
-        "source": "/scenes/**",
+        "source": "/@(scenes|covers)/**",
         "headers": [
           {
             "key": "Cache-Control",
@@ -67,7 +67,7 @@
         ]
       },
       {
-        "source": "/@(ar|audio|video|covers|fonts)/**",
+        "source": "/@(ar|audio|video|fonts)/**",
         "headers": [
           {
             "key": "Cache-Control",

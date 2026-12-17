@@ -67,6 +67,7 @@ print(len(movies), 'videos')
 for group in ('companions','prophets'):
     directory = pages[root/'ar'/group/'index.html']
     thumbnails = [u for u in directory.links if u.startswith('/covers/')]
-    profiles = {f'/covers/{group}-{path.name}.png' for path in (root/'ar'/group).iterdir() if path.is_dir()}
-    assert profiles == set(thumbnails) and len(profiles) == len(thumbnails), group
+    profiles = {path.name for path in (root/'ar'/group).iterdir() if path.is_dir()}
+    # One portrait per profile. Companions with the same artwork share a file.
+    assert len(profiles) == len(thumbnails), group
     print(len(profiles), group, 'illustrated previews')

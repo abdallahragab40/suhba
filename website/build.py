@@ -115,11 +115,17 @@ for shots in slides.values():
 
 people = {c['id']:c for c in load('index/companions')['companions']}
 categories = {c['id']:ar(c['name']) for c in load('categories')['categories']}
-shutil.copytree(export / 'covers', out / 'covers')
+# Like scenes, covers are named by content so they can be cached for a year.
+(out / 'covers').mkdir()
+covers = {}
+for original in (export / 'covers').glob('*.png'):
+    name = hashlib.sha256(original.read_bytes()).hexdigest()[:20] + '.png'
+    shutil.copy(original, out / 'covers' / name)
+    covers[original.stem] = '/covers/' + name
 
 
 def portrait(group, key):
-    return f'/covers/{group}-{key}.png'
+    return covers[f'{group}-{key}']
 
 
 def preview(group, key):
