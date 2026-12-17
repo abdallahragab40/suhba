@@ -421,3 +421,6 @@ nav svg{width:21px}
 .video-slot video{border-radius:12px}
 }
 .movie-card:has(video) strong a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.skip{position:fixed;top:-80px;right:16px;z-index:9;background:var(--green);color:var(--paper);padding:8px 20px;border-radius:0 0 14px 14px;font-weight:bold}
+.skip:focus{top:0;color:var(--paper)}
+main:focus{outline:none}

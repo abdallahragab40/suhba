@@ -44,7 +44,11 @@ print('Checked links on', len(pages), 'pages')
 home = (root / 'ar/index.html').read_text()
 statics = [root / u[1:] for u in re.findall(r'(?:href|src)="(/static/[^"]+)"', home)]
 assert sorted(p.suffix for p in set(statics)) == ['.css', '.js', '.js', '.js', '.png'], statics
-assert all('icon.png' not in f.read_text() for f in pages)
+for file in pages:
+    html = file.read_text()
+    assert 'icon.png' not in html and 'icon-small' not in html, file
+    card = re.search(r'og:image" content="https://suhba-ar\.web\.app(/[^"]+)"', html)[1]
+    assert (root / card[1:]).is_file(), file
 css = next(p for p in statics if p.suffix == '.css').read_text()
 scripts = ''.join(p.read_text() for p in statics if p.suffix == '.js')
 assert not list(root.glob('*.css')) + list(root.glob('*.js')) + list(root.glob('*.svg'))

@@ -1,6 +1,7 @@
 """Build the standalone site from the approved app assets. Run website/check.py before deployment."""
 import json
 import hashlib
+import os
 import re
 import ui
 import shutil
@@ -26,6 +27,18 @@ def hashed(original, folder):
     if not (out / folder / name).exists():
         shutil.copy(original, out / folder / name)
     return f'/{folder}/{name}'
+
+
+def webp(original, folder):
+    """Publish a picture as WebP. Finished conversions are kept between builds."""
+    cache = root / 'build/site-webp'
+    cache.mkdir(exist_ok=True)
+    file = cache / (hashlib.sha256(original.read_bytes()).hexdigest() + '.webp')
+    if not file.exists():
+        part = file.with_suffix('.part')
+        subprocess.run(['cwebp', '-quiet', '-q', '85', original, '-o', part], check=True)
+        part.replace(file)
+    return hashed(file, folder)
 
 
 def load(key):
@@ -72,6 +85,8 @@ def font(match):
 
 (out / 'style.css').write_text(re.sub(r'url\(/(fonts/[^)]+)\)', font, (root / 'website/style.css').read_text()))
 shutil.copy(root / 'ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png', out / 'icon.png')
+subprocess.run([os.environ.get('FFMPEG', 'ffmpeg'), '-nostdin', '-loglevel', 'error', '-i', out / 'icon.png',
+                '-vf', 'scale=180:180:flags=lanczos', out / 'icon-small.png'], check=True)
 (out / 'audio').mkdir()
 quran = load('quran')
 # The app's surah names, so references read as they do in the app.
@@ -120,16 +135,14 @@ stores = """<div class="stores" dir="ltr">
 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 1c0 3-2 5-5 5 0-3 2-5 5-5M20 8c-5 3-3 8 1 9-1 3-3 6-5 6s-3-2-6-1C5 26 0 14 4 9c2-3 5-3 8-1 3-2 6-2 8 0"/></svg>App Store</a>
 <a data-count="android" href="https://play.google.com/store/apps/details?id=com.abdallahragab.suhba" target="_blank" rel="noopener">
 <svg viewBox="0 0 24 24"><path fill="#51b8ff" d="M3 1v22l11-11Z"/><path fill="#5dd48e" d="M3 1l13 7-4 4Z"/><path fill="#ff6464" d="M3 23l13-7-4-4Z"/><path fill="#ffce53" d="M12 12l4-4 7 4-7 4Z"/></svg>Google Play</a></div>"""
-download = f"""<aside class="download"><img src="/icon.png" alt=""><div><b>خذ صُحبة معك</b><small>اقرأ واستمع دون اتصال بالإنترنت في التطبيق.</small></div>
+download = f"""<aside class="download"><img src="/icon-small.png" alt=""><div><b>خذ صُحبة معك</b><small>اقرأ واستمع دون اتصال بالإنترنت في التطبيق.</small></div>
 <div>{stores}<small>قد لا تتوفر نسخة أندرويد للجميع بعد.</small></div></aside>"""
 (out / 'scenes').mkdir()
+# Share previews show the opening card. They stay PNG, which every app can read.
+cards = {track: hashed(export / 'scenes' / shots[0]['image'], 'scenes') for track, shots in slides.items()}
 for shots in slides.values():
     for shot in shots:
-        original = export / 'scenes' / shot['image']
-        name = hashlib.sha256(original.read_bytes()).hexdigest()[:20] + '.png'
-        if not (out / 'scenes' / name).exists():
-            shutil.copy(original, out / 'scenes' / name)
-        shot['image'] = '/scenes/' + name
+        shot['image'] = webp(export / 'scenes' / shot['image'], 'scenes')
 
 
 people = {c['id']:c for c in load('index/companions')['companions']}
@@ -138,9 +151,7 @@ categories = {c['id']:ar(c['name']) for c in load('categories')['categories']}
 (out / 'covers').mkdir()
 covers = {}
 for original in (export / 'covers').glob('*.png'):
-    name = hashlib.sha256(original.read_bytes()).hexdigest()[:20] + '.png'
-    shutil.copy(original, out / 'covers' / name)
-    covers[original.stem] = '/covers/' + name
+    covers[original.stem] = webp(original, 'covers')
 
 
 def portrait(group, key):
@@ -289,7 +300,7 @@ urls = []
 description = 'اقرأ السيرة النبوية وقصص الأنبياء وسير الصحابة، واستمع إلى مختارات منها، واختبر فهمك بعد كل قراءة.'
 
 
-def page(path, title, body, desc=description):
+def page(path, title, body, desc=description, track=None):
     missing = path == '404'
     dest = out if missing else out / 'ar' / path
     dest.mkdir(parents=True, exist_ok=True)
@@ -302,6 +313,11 @@ def page(path, title, body, desc=description):
     banner = '' if private else f'<aside class="strip"><b>حمّل تطبيق صُحبة</b>{stores}{stats}</aside>'
     promo = '' if private else download
     nav = ui.navigation(path)
+    if track in cards:
+        picture = (f'<meta property="og:image" content="{base}{cards[track]}"><meta property="og:image:width" content="800">'
+                   '<meta property="og:image:height" content="450"><meta name="twitter:card" content="summary_large_image">')
+    else:
+        picture = f'<meta property="og:image" content="{base}/icon.png"><meta name="twitter:card" content="summary">'
     # Cut long summaries by characters, never inside an HTML entity.
     desc = escape(unescape(desc)[:180])
     (dest / ('404.html' if missing else 'index.html')).write_text(f'''<!doctype html>
@@ -311,15 +327,16 @@ def page(path, title, body, desc=description):
 {'' if missing else f'<link rel="canonical" href="{url}">'}<meta name="theme-color" content="#124A39">
 <meta property="og:type" content="website"><meta property="og:site_name" content="صُحبة"><meta property="og:locale" content="ar_AR">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}">
-<meta property="og:image" content="{base}/icon.png"><meta name="twitter:card" content="summary">
-<link rel="icon" href="/icon.png"><link rel="apple-touch-icon" href="/icon.png">
+{picture}
+<link rel="icon" href="/icon-small.png"><link rel="apple-touch-icon" href="/icon-small.png">
+<script>try{{if(JSON.parse(localStorage.getItem('suhba.web')).dark)document.documentElement.className='dark'}}catch{{}}</script>
 <link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script><script defer src="/stats.js"></script><script defer src="/study.js"></script></head>
-<body>{banner}<header><a class="brand" href="/ar/"><img src="/icon.png" alt="">صُحبة</a>
+<body><a class="skip" href="#main">انتقل إلى المحتوى</a>{banner}<header><a class="brand" href="/ar/"><img src="/icon-small.png" alt="">صُحبة</a>
 <nav aria-label="التنقّل الرئيسي">{nav}</nav><div class="tools">
 <a href="/ar/search/" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></a>
 <a href="/ar/saved/" aria-label="المحفوظات"><svg viewBox="0 0 24 24"><path d="M5 3H19V21L12 16L5 21Z"/></svg></a>
 {ui.settings}</div></header>
-<main>{body}</main>
+<main id="main" tabindex="-1">{body}</main>
 {promo}
 {stats}
 <footer><a href="/ar/explore/videos/">الفيديوهات</a><a href="/ar/">الرئيسية</a><a href="/ar/journeys/">رحلات القراءة</a><a href="/ar/glossary/">معجم الألفاظ</a><a href="/ar/sources/">المصادر</a><a href="/ar/about/">عن الموقع</a><a href="/support.html">الدعم</a><a href="/privacy.html">خصوصية التطبيق</a></footer>
@@ -346,7 +363,7 @@ featured = gallery(['seerah/hijrah-to-madinah', 'prophets/yunus', 'companions/ab
 sections = ''.join(section(g, 3) for g in ['seerah', 'prophets', 'companions', 'stories', 'topics', 'family'])
 page('', 'السيرة النبوية وقصص الأنبياء وسير الصحابة', ui.home(
     cover('app/overview'), ar(seerah['introduction'][0]['text']), featured,
-    num(len(movies)), selections('companions')+selections('prophets'), sections, '/ar/seerah/'+seerah['chapterIds'][0]+'/'))
+    num(len(movies)), selections('companions')+selections('prophets'), sections, '/ar/seerah/'+seerah['chapterIds'][0]+'/'), track='app/overview')
 page('search/', 'البحث', '<article><h1>البحث في المكتبة</h1><input type="search" aria-label="كلمات البحث" placeholder="ابحث باسم أو كلمة من النص…" autofocus><div id="results" aria-live="polite"></div></article>')
 page('saved/', 'المحفوظات', '<article><h1>المحفوظات</h1><p>تُحفظ اختياراتك وموضع قراءتك في هذا المتصفح فقط.</p><div id="saved"></div></article>')
 page('glossary/', 'معجم الألفاظ', '<article><h1>معجم الألفاظ</h1>' + ''.join(
@@ -434,7 +451,7 @@ for g, (label, ids) in groups.items():
     else:
         style = 'story-list' if g in ('stories','family') else 'directory list-cards'
         directory = f'<div class="{style}">'+''.join(preview(g,k) for k in ids)+'</div>'
-    page(g+'/', label, f'<article><h1>{label}</h1>'+player('app/'+g)+more+directory+'</article>')
+    page(g+'/', label, f'<article><h1>{label}</h1>'+player('app/'+g)+more+directory+'</article>', track='app/'+g)
     for i, key in enumerate(ids):
         title, desc, data = items[g, key]
         path = f'{g}/{key}/'
@@ -459,7 +476,7 @@ for g, (label, ids) in groups.items():
                 html += block(b)
                 words.append(ar(b.get('text')))
             html += '</div>'
-        index.append(dict(url='/ar/'+path, label=label, title=title, text=' '.join(words)))
+        index.append(dict(url='/ar/'+path, label=label, title=unescape(title), text=unescape(' '.join(words))))
         html += '<button id="complete" class="primary">أتممت القراءة</button>'
         for visual in data.get('visualIds', []):
             html += f'<a class="row" href="/ar/visuals/{visual}/">{visual_titles[visual]}</a>'
@@ -467,7 +484,7 @@ for g, (label, ids) in groups.items():
             html += f'<a class="row" href="/ar/relations/#{key}">الصلات والأنساب وخطّ الحياة</a>'
         if i+1 < len(ids):
             html += '<h2>القراءة التالية</h2>' + link(g, ids[i+1])
-        page(path, title, html+'</article>', desc)
+        page(path, title, html+'</article>', desc, track)
 
 from sections import build_sections
 build_sections(page, load, items, groups, ar, num, citation, index, out, player, export)
@@ -485,7 +502,7 @@ for name in ['index.json', 'questions.json', 'chapters.json']:
 # Pages are not cached, so they always load the current names.
 (out / 'static').mkdir()
 statics = {}
-for name in ['lattice.svg', 'style.css', 'app.js', 'stats.js', 'study.js', 'admin.js', 'icon.png']:
+for name in ['lattice.svg', 'style.css', 'app.js', 'stats.js', 'study.js', 'admin.js', 'icon.png', 'icon-small.png']:
     if name == 'style.css':
         css = (out / name).read_text()
         assert 'url(/lattice.svg)' in css

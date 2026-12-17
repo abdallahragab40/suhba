@@ -79,7 +79,7 @@ if ($('#saved')) {
 }
 
 function normalize(text) {
-  return text.normalize('NFKD').replace(/[\p{M}ـ]/gu, '').replace(/ى/g, 'ي').replace(/\s+/g, ' ').trim();
+  return text.normalize('NFKD').replace(/[\p{M}ـ]/gu, '').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/\s+/g, ' ').trim();
 }
 async function search() {
   const input = $('input');

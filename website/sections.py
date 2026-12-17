@@ -52,7 +52,7 @@ def build_sections(page, load, items, groups, ar, num, citation, index, out, pla
     visuals = load('visuals')['visuals']
     for g, collection, title in [('events',events,'الأحداث'), ('places',places,'الأماكن')]:
         for k,v in collection.items():
-            index.append(dict(url=f'/ar/{g}/#{k}', label=title, title=ar(v['name']),text=ar(v['name'])+' '+ar(v['summary'])))
+            index.append(dict(url=f'/ar/{g}/#{k}', label=title, title=unescape(ar(v['name'])),text=unescape(ar(v['name'])+' '+ar(v['summary']))))
 
     sequence = next(v['eventIds'] for v in visuals if v['id']=='seerah-timeline')
     write('events','الأحداث على خط الزمن',''.join(
