@@ -1,5 +1,6 @@
 """Check local routes, reading anchors and assets after building."""
 import json
+import re
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -40,6 +41,8 @@ for file, parser in pages.items():
             assert anchor in pages[target].ids, (file, url)
 print('Checked links on', len(pages), 'pages')
 
+fonts = re.findall(r'url\((/fonts/[^)]+)\)', (root / 'style.css').read_text())
+assert fonts and all(re.fullmatch(r'/fonts/[0-9a-f]{20}\.ttf', u) and (root / u[1:]).is_file() for u in fonts), fonts
 missing = (root / '404.html').read_text()
 assert 'noindex' in missing and 'canonical' not in missing
 assert '/404' not in (root / 'sitemap.txt').read_text()

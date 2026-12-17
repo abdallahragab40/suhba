@@ -49,9 +49,20 @@ if out.exists():
 out.mkdir(parents=True)
 for name in ['privacy.html', 'support.html']:
     shutil.copy(root / 'site' / name, out)
-for name in ['style.css', 'lattice.svg', 'app.js', 'stats.js', 'admin.js', 'study.js']:
+for name in ['lattice.svg', 'app.js', 'stats.js', 'admin.js', 'study.js']:
     shutil.copy(root / 'website' / name, out)
-shutil.copytree(assets / 'fonts', out / 'fonts')
+# Fonts are named by content so they can be cached for a year. Licences stay beside them.
+shutil.copytree(assets / 'fonts', out / 'fonts', ignore=shutil.ignore_patterns('*.ttf'))
+
+
+def font(match):
+    original = assets / match[1]
+    name = hashlib.sha256(original.read_bytes()).hexdigest()[:20] + original.suffix
+    shutil.copy(original, out / 'fonts' / name)
+    return f'url(/fonts/{name})'
+
+
+(out / 'style.css').write_text(re.sub(r'url\(/(fonts/[^)]+)\)', font, (root / 'website/style.css').read_text()))
 shutil.copy(root / 'ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png', out / 'icon.png')
 (out / 'audio').mkdir()
 quran = load('quran')
