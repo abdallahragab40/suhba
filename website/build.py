@@ -481,6 +481,22 @@ for name in ['index.json', 'questions.json', 'chapters.json']:
     scripts = [out / s for s in ['app.js', 'study.js'] if f"fetch('/{name}')" in (out / s).read_text()]
     assert len(scripts) == 1, name
     scripts[0].write_text(scripts[0].read_text().replace(f"fetch('/{name}')", f"fetch('{url}')"))
+# Styles and scripts come last, once the font and data names are written into them.
+# Pages are not cached, so they always load the current names.
+(out / 'static').mkdir()
+statics = {}
+for name in ['lattice.svg', 'style.css', 'app.js', 'stats.js', 'study.js', 'admin.js']:
+    if name == 'style.css':
+        css = (out / name).read_text()
+        assert 'url(/lattice.svg)' in css
+        (out / name).write_text(css.replace('url(/lattice.svg)', f"url({statics['lattice.svg']})"))
+    statics[name] = hashed(out / name, 'static')
+    (out / name).unlink()
+for file in [*(out / 'ar').rglob('index.html'), out / '404.html']:
+    html = file.read_text()
+    for name, url in statics.items():
+        html = html.replace(f'"/{name}"', f'"{url}"')
+    file.write_text(html)
 (out / 'sitemap.txt').write_text('\n'.join(urls))
 (out / 'robots.txt').write_text(f'Sitemap: {base}/sitemap.txt\n')
 print(len(urls), 'public pages', len(index), 'search entries')

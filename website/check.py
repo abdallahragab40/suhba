@@ -41,9 +41,17 @@ for file, parser in pages.items():
             assert anchor in pages[target].ids, (file, url)
 print('Checked links on', len(pages), 'pages')
 
-fonts = re.findall(r'url\((/fonts/[^)]+)\)', (root / 'style.css').read_text())
+home = (root / 'ar/index.html').read_text()
+statics = [root / u[1:] for u in re.findall(r'(?:href|src)="(/static/[^"]+)"', home)]
+assert sorted(p.suffix for p in statics) == ['.css', '.js', '.js', '.js'], statics
+css = next(p for p in statics if p.suffix == '.css').read_text()
+scripts = ''.join(p.read_text() for p in statics if p.suffix == '.js')
+assert not list(root.glob('*.css')) + list(root.glob('*.js')) + list(root.glob('*.svg'))
+for url in re.findall(r'url\(([^)]+)\)', css):
+    assert (root / url[1:]).is_file(), url
+fonts = re.findall(r'url\((/fonts/[^)]+)\)', css)
 assert fonts and all(re.fullmatch(r'/fonts/[0-9a-f]{20}\.ttf', u) and (root / u[1:]).is_file() for u in fonts), fonts
-for folder in ['audio', 'video', 'scenes', 'covers', 'data']:
+for folder in ['audio', 'video', 'scenes', 'covers', 'data', 'static']:
     assert all(re.fullmatch(r'[0-9a-f]{20}\.[a-z0-9]+', f.name) for f in (root / folder).iterdir()), folder
 missing = (root / '404.html').read_text()
 assert 'noindex' in missing and 'canonical' not in missing
@@ -61,7 +69,7 @@ for file in pages:
             assert html.count(f'data-count="{store}"') == 2, file
     assert 'data-total' in html and 'data-online' in html
     assert 'flutter_bootstrap' not in html
-fetched = re.findall(r"fetch\('(/[^']+)'\)", (root / 'app.js').read_text() + (root / 'study.js').read_text())
+fetched = re.findall(r"fetch\('(/[^']+)'\)", scripts)
 assert len(fetched) == 3 and all(re.fullmatch(r'/data/[0-9a-f]{20}\.json', u) and (root / u[1:]).is_file() for u in fetched), fetched
 assert not list(root.glob('*.json'))
 data = [json.loads((root / u[1:]).read_text()) for u in fetched]
