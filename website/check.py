@@ -43,7 +43,7 @@ print('Checked links on', len(pages), 'pages')
 
 fonts = re.findall(r'url\((/fonts/[^)]+)\)', (root / 'style.css').read_text())
 assert fonts and all(re.fullmatch(r'/fonts/[0-9a-f]{20}\.ttf', u) and (root / u[1:]).is_file() for u in fonts), fonts
-for folder in ['audio', 'video', 'scenes', 'covers']:
+for folder in ['audio', 'video', 'scenes', 'covers', 'data']:
     assert all(re.fullmatch(r'[0-9a-f]{20}\.[a-z0-9]+', f.name) for f in (root / folder).iterdir()), folder
 missing = (root / '404.html').read_text()
 assert 'noindex' in missing and 'canonical' not in missing
@@ -61,7 +61,11 @@ for file in pages:
             assert html.count(f'data-count="{store}"') == 2, file
     assert 'data-total' in html and 'data-online' in html
     assert 'flutter_bootstrap' not in html
-questions = json.loads((root / 'questions.json').read_text())
+fetched = re.findall(r"fetch\('(/[^']+)'\)", (root / 'app.js').read_text() + (root / 'study.js').read_text())
+assert len(fetched) == 3 and all(re.fullmatch(r'/data/[0-9a-f]{20}\.json', u) and (root / u[1:]).is_file() for u in fetched), fetched
+assert not list(root.glob('*.json'))
+data = [json.loads((root / u[1:]).read_text()) for u in fetched]
+questions = next(d for d in data if 'options' in d[0])
 assert len({q['id'] for q in questions}) == len(questions)
 assert all(len(set(q['options'])) == len(q['options']) >= 2 for q in questions)
 print(len(questions), 'questions')

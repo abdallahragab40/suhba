@@ -472,6 +472,15 @@ for g, (label, ids) in groups.items():
 from sections import build_sections
 build_sections(page, load, items, groups, ar, num, citation, index, out, player, export)
 (out / 'index.json').write_text(json.dumps(index, ensure_ascii=False))
+# Data files are named by content so they can be cached for a year.
+# The scripts are not cached, so they always fetch the current names.
+(out / 'data').mkdir()
+for name in ['index.json', 'questions.json', 'chapters.json']:
+    url = hashed(out / name, 'data')
+    (out / name).unlink()
+    scripts = [out / s for s in ['app.js', 'study.js'] if f"fetch('/{name}')" in (out / s).read_text()]
+    assert len(scripts) == 1, name
+    scripts[0].write_text(scripts[0].read_text().replace(f"fetch('/{name}')", f"fetch('{url}')"))
 (out / 'sitemap.txt').write_text('\n'.join(urls))
 (out / 'robots.txt').write_text(f'Sitemap: {base}/sitemap.txt\n')
 print(len(urls), 'public pages', len(index), 'search entries')
