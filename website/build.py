@@ -20,6 +20,14 @@ if manifest['channel'] != 'published' or manifest['unapprovedCount']:
     raise ValueError('Expected approved published content')
 
 
+def hashed(original, folder):
+    """Copy a file under a name taken from its content, so it can be cached for a year."""
+    name = hashlib.sha256(original.read_bytes()).hexdigest()[:20] + original.suffix
+    if not (out / folder / name).exists():
+        shutil.copy(original, out / folder / name)
+    return f'/{folder}/{name}'
+
+
 def load(key):
     name = key + '.json'
     raw = (content / name).read_bytes()
@@ -238,12 +246,11 @@ for track in tracks:
     if abs(duration - tracks[track]['seconds'] - 10) > 1:
         raise ValueError(f'Check movie length against narration: {track}')
     minutes, seconds = divmod(round(duration), 60)
-    shutil.copy(src, out / 'video' / name)
-    movies[track] = (name, title, read, num(f'{minutes}:{seconds:02}'))
+    movies[track] = (hashed(src, 'video'), title, read, num(f'{minutes}:{seconds:02}'))
 
 
 def cover(track, card=False):
-    name, title, read, duration = movies[track]
+    video, title, read, duration = movies[track]
     shots = slides[track]
     image = shots[min(2, len(shots)-1) if card else 0]['image']
     if card and track.startswith(('companions/', 'prophets/')):
@@ -253,7 +260,7 @@ def cover(track, card=False):
         label = f'<a href="{read}" title="اقرأ النص">{title}</a>' if read else title
         caption = f'<strong>{label}</strong>'
     loading = 'loading="lazy"' if card else 'fetchpriority="high"'
-    return f"""<div class="movie-card"><div class="video-slot"><button class="movie" data-video="/video/{name}" data-title="{title}" aria-label="شاهد {title}، {duration}">
+    return f"""<div class="movie-card"><div class="video-slot"><button class="movie" data-video="{video}" data-title="{title}" aria-label="شاهد {title}، {duration}">
     <span class="poster"><img {loading} src="{image}" alt="">
     <span class="play" aria-hidden="true"></span><b dir="ltr">{duration}</b></span></button></div>{caption}</div>"""
 
@@ -266,10 +273,9 @@ def player(track):
     if track not in tracks:
         return ''
     audio = assets / 'narration' / tracks[track]['file']
-    shutil.copy(audio, out / 'audio')
     shots = slides[track]
     frames = escape(json.dumps(shots, separators=(',', ':')))
-    controls = f"""<audio id="listen" controls preload="none" src="/audio/{audio.name}"></audio>
+    controls = f"""<audio id="listen" controls preload="none" src="{hashed(audio, 'audio')}"></audio>
     <div class="quick"><button data-skip="-1">المشهد السابق</button><button data-skip="1">المشهد التالي</button>
     <button id="screen">ملء الشاشة</button></div>
     <small>قراءة آلية مسجّلة بتقنية Gemini من Google، لا تشمل الآيات القرآنية.</small>"""

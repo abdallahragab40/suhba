@@ -43,6 +43,8 @@ print('Checked links on', len(pages), 'pages')
 
 fonts = re.findall(r'url\((/fonts/[^)]+)\)', (root / 'style.css').read_text())
 assert fonts and all(re.fullmatch(r'/fonts/[0-9a-f]{20}\.ttf', u) and (root / u[1:]).is_file() for u in fonts), fonts
+for folder in ['audio', 'video', 'scenes', 'covers']:
+    assert all(re.fullmatch(r'[0-9a-f]{20}\.[a-z0-9]+', f.name) for f in (root / folder).iterdir()), folder
 missing = (root / '404.html').read_text()
 assert 'noindex' in missing and 'canonical' not in missing
 assert '/404' not in (root / 'sitemap.txt').read_text()
